@@ -1,0 +1,2412 @@
+{
+  "actualizado": "2026-11-02",
+  "fuentes": [
+    "Recopilado el 28/10/2026 solo a partir de los datos ya investigados en oposiciones/*/oposicion.json (campos convocatoria.referencia, notas y verificado), que proceden de resúmenes de buscador de webs oficiales (web.gencat.cat, mossos.gencat.cat, interior.gencat.cat, ICS, bop.diba.cat, boe.es) y de academias, sindicatos y CIDO. En esta sesión no se pudo hacer ninguna búsqueda nueva (límite de WebSearch agotado) y DOGC/BOP/gencat.cat están bloqueados para lectura directa: ningún texto oficial se ha leído completo.",
+    "No se incluyen OPO 2026, Educació (docents), Agents Rurals, Guàrdia Urbana/policías locales ni ediciones 2027 porque no hay datos verificados disponibles; quedan pendientes de una búsqueda posterior.",
+    "Actualización del 28/10/2026: 21 entradas nuevas y datos añadidos a 9 de las existentes a partir de resúmenes del buscador (WebSearch). WebFetch no pudo abrir ninguna web (redopositor.com y ccoo.cat no resuelven en la red de la sesión) y DOGC/BOE/gencat.cat están bloqueados, así que ningún texto oficial se ha leído completo. Fuentes de los resúmenes: redopositor.com, adams.es, 3cat.cat, naciodigital.cat, diaridetarragona.com, diarimes.com, campuseducacion.com, csif.es, ccoo.cat (presons y generalitat), cido.diba.cat, preparaoposiciones.com, bop.diba.cat (sumarios) y ajuntament.barcelona.cat (Guàrdia Urbana). Solo se marca fuente primaria donde el resumen cita una web oficial o un boletín. Las ofertas (OPO) no llevan plazas para no sumarlas a las convocatorias que salen de ellas.",
+    "Comprovació del 02/11/2026: s'han llegit directament el BOPB de 02/07/2026 (bases 128/2026 de l'Ajuntament de Barcelona), el BOE-A-2026-2275 (Figueres), la web oficial de la convocatòria 870 i les fitxes del CIDO de la Diputació de Barcelona. Les dades comprovades són al camp 'comprobado' de cada convocatòria (camps, fonts i dades); són les úniques que es mostren a les pàgines de convocatòries amb font secundària.",
+    "Comprovació del 02/11/2026 (segona tanda): s'han llegit les fonts oficials dels 29 processos que no tenien dades comprovades (DOGC, BOE, BOPB, BOPT, BOPG, webs de la Generalitat, d'Interior, d'Educació, de l'ICS i dels ajuntaments, i el CIDO de la Diputació de Barcelona). Tots tenen ara el camp 'comprobado' amb només els camps llegits a la font; s'han corregit les dades que no coincidien (places de Terrassa, L'Hospitalet i Barcelona 127/2026, terminis, dates d'examen, estats resolts, organisme d'Agents Rurals, grup de zelador i TEEI) i el final de la inscripció de la convocatòria 870 (17/02/2026 a les 8.59 h)."
+  ],
+  "convocatorias": [
+    {
+      "id": "generalitat-870-auxiliar-administratiu",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Cos auxiliar d'administració, escala auxiliar administrativa (procés 878)",
+        "es": "Cuerpo auxiliar de administración, escala auxiliar administrativa (proceso 878)"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu Generalitat",
+        "es": "auxiliar administrativo Generalitat"
+      },
+      "grupo": "C2",
+      "plazas": 114,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/212/2026, de 28 de gener (convocatòria 870, procés 878)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-02-02",
+      "plazoHasta": null,
+      "fechaExamen": "2026-06-28",
+      "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+      "oposicion": "auxiliar-administratiu-generalitat",
+      "verificado": "fuente primaria",
+      "nota": {
+        "ca": "Prova feta el 28/06/2026; els tribunals van publicar les notes el 03/09/2026 i van obrir la fase de concurs (63 places de torn lliure i 51 de promoció interna, segons acadèmies). CCOO preveu que els processos de la 870 acabin el primer trimestre de 2027.",
+        "es": "Prueba celebrada el 28/06/2026; los tribunales publicaron las notas el 03/09/2026 y abrieron la fase de concurso (63 plazas de turno libre y 51 de promoción interna, según academias). CCOO prevé que los procesos de la 870 terminen en el primer trimestre de 2027."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [],
+        "fuentes": [
+          {
+            "nombre": "Web de la Generalitat, convocatòria 870",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Inscripció del 03/02/2026 (9 h) al 17/02/2026 (8.59 h), segons la web oficial. El termini ja és tancat.",
+            "es": "Inscripción del 03/02/2026 (9 h) al 17/02/2026 (8.59 h), según la web oficial. El plazo ya está cerrado."
+          },
+          {
+            "ca": "Concurs oposició: fase d'oposició de 60 punts (una prova) i fase de concurs de 40 punts (mèrits), que només es valora si se supera l'oposició.",
+            "es": "Concurso-oposición: fase de oposición de 60 puntos (una prueba) y fase de concurso de 40 puntos (méritos), que solo se valora si se supera la oposición."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-870-diversos-cossos",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Diversos cossos i escales de personal funcionari (31 processos, convocatòria 870)",
+        "es": "Diversos cuerpos y escalas de personal funcionario (31 procesos, convocatoria 870)"
+      },
+      "nombreCorto": {
+        "ca": "Generalitat convocatòria 870",
+        "es": "Generalitat convocatoria 870"
+      },
+      "grupo": "varios",
+      "plazas": 1325,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/212/2026, de 28 de gener (convocatòria 870; DOGC núm. 9595)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-02-02",
+      "plazoHasta": null,
+      "fechaExamen": "2026-06",
+      "url": "https://web.gencat.cat/en/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+      "oposicion": null,
+      "verificado": "fuente primaria",
+      "nota": {
+        "ca": "Convocatòria conjunta amb places de les OPO 2024 i 2025. Desglossament segons fonts secundàries: cos superior 376, administratiu 366, subaltern 228, titulació superior (17 escales) 118, auxiliar 114, diplomatura (9 escales) 95 i gestió 28. Proves el 27 i 28/06/2026; notes i obertura de la fase de mèrits el 03/09/2026 (trámit OPO870, modalitat MERI); final previst el primer trimestre de 2027 segons CCOO.",
+        "es": "Convocatoria conjunta con plazas de las OPE 2024 y 2025. Desglose según fuentes secundarias: cuerpo superior 376, administrativo 366, subalterno 228, titulación superior (17 escalas) 118, auxiliar 114, diplomatura (9 escalas) 95 y gestión 28. Pruebas el 27 y 28/06/2026; notas y apertura de la fase de méritos el 03/09/2026 (trámite OPO870, modalidad MERI); final previsto en el primer trimestre de 2027 según CCOO."
+      },
+      "agrupa": true,
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [],
+        "fuentes": [
+          {
+            "nombre": "Web de la Generalitat, convocatòria 870",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "1.325 vacants en 31 processos de selecció (cossos superior, de gestió, administratiu, auxiliar, subaltern, de titulació superior i de diplomatura). Òrgan convocant: Escola d'Administració Pública de Catalunya.",
+            "es": "1.325 vacantes en 31 procesos de selección (cuerpos superior, de gestión, administrativo, auxiliar, subalterno, de titulación superior y de diplomatura). Órgano convocante: Escuela de Administración Pública de Cataluña."
+          },
+          {
+            "ca": "Inscripció del 03/02/2026 (9 h) al 17/02/2026 (8.59 h), segons la web oficial. El termini ja és tancat.",
+            "es": "Inscripción del 03/02/2026 (9 h) al 17/02/2026 (8.59 h), según la web oficial. El plazo ya está cerrado."
+          },
+          {
+            "ca": "Concurs oposició: fase d'oposició de 60 punts (una prova) i fase de concurs de 40 punts (mèrits), que només es valora si se supera l'oposició.",
+            "es": "Concurso-oposición: fase de oposición de 60 puntos (una prueba) y fase de concurso de 40 puntos (méritos), que solo se valora si se supera la oposición."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-opo-2024",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Oferta pública d'ocupació 2024 (personal funcionari)",
+        "es": "Oferta pública de empleo 2024 (personal funcionario)"
+      },
+      "nombreCorto": {
+        "ca": "Generalitat OPO 2024",
+        "es": "Generalitat OPE 2024"
+      },
+      "grupo": "varios",
+      "plazas": null,
+      "estado": "en curso",
+      "referencia": "Acord GOV/96/2024, de 30 d'abril (DOGC núm. 9155)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2024-05-03",
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=984811",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Oferta de 9.033 places (1.645 de l'ICS, 2.963 d'administració i serveis i 4.425 docents), ampliada amb 400 places de mosso/a per l'Acord GOV/208/2024. Part de les places s'executen a la convocatòria 870; les 1.744 del cos de mestres encara no tenen convocatòria.",
+        "es": "Oferta de 9.033 plazas (1.645 del ICS, 2.963 de administración y servicios y 4.425 docentes), ampliada con 400 plazas de mosso/a por el Acord GOV/208/2024. Parte de las plazas se ejecutan en la convocatoria 870; las 1.744 del cuerpo de maestros aún no tienen convocatoria."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9155, 03/05/2024 (Acord GOV/96/2024)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=984811"
+          },
+          {
+            "nombre": "DOGC núm. 9595, 02/02/2026 (convocatòria 870)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1035641"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Oferta d'ocupació pública de 2024 de la Generalitat amb un total de 9.033 places: 1.645 de l'ICS, 2.963 d'administració i serveis i 4.425 de cossos docents (2.615 de secundària i 1.744 de mestres, entre d'altres).",
+            "es": "Oferta de empleo público de 2024 de la Generalitat con un total de 9.033 plazas: 1.645 del ICS, 2.963 de administración y servicios y 4.425 de cuerpos docentes (2.615 de secundaria y 1.744 de maestros, entre otros)."
+          },
+          {
+            "ca": "L'Acord GOV/208/2024, d'1 d'octubre, hi va afegir 400 places de mosso/a. La convocatòria 870 (Resolució PRE/212/2026) executa places d'aquesta oferta i de la de 2025.",
+            "es": "El Acord GOV/208/2024, de 1 de octubre, añadió 400 plazas de mosso/a. La convocatoria 870 (Resolución PRE/212/2026) ejecuta plazas de esta oferta y de la de 2025."
+          },
+          {
+            "ca": "A 02/11/2026 les 1.744 places del cos de mestres encara no tenen convocatòria al DOGC.",
+            "es": "A 02/11/2026 las 1.744 plazas del cuerpo de maestros aún no tienen convocatoria en el DOGC."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-opo-2025",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Oferta pública d'ocupació 2025 (personal funcionari)",
+        "es": "Oferta pública de empleo 2025 (personal funcionario)"
+      },
+      "nombreCorto": {
+        "ca": "Generalitat OPO 2025",
+        "es": "Generalitat OPE 2025"
+      },
+      "grupo": "varios",
+      "plazas": null,
+      "estado": "en curso",
+      "referencia": "Acord GOV/101/2025, de 15 d'abril (DOGC núm. 9395)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-04-17",
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1011976",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Oferta de 7.896 places (GOV/101/2025), més 542 d'una oferta parcial (GOV/303/2025): 8.438 en total. Part de les places s'executen a la convocatòria 870; les 909 del cos de mestres i les 946 de secundària encara no tenen convocatòria.",
+        "es": "Oferta de 7.896 plazas (GOV/101/2025), más 542 de una oferta parcial (GOV/303/2025): 8.438 en total. Parte de las plazas se ejecutan en la convocatoria 870; las 909 del cuerpo de maestros y las 946 de secundaria aún no tienen convocatoria."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9395, 17/04/2025 (Acord GOV/101/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1011976"
+          },
+          {
+            "nombre": "DOGC núm. 9572, 29/12/2025 (Acord GOV/303/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1033114"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Oferta d'ocupació pública de 2025 amb un total de 7.896 places: 2.304 de l'ICS, 3.673 d'administració i serveis i 1.919 docents (946 de secundària i 909 de mestres, entre d'altres).",
+            "es": "Oferta de empleo público de 2025 con un total de 7.896 plazas: 2.304 del ICS, 3.673 de administración y servicios y 1.919 docentes (946 de secundaria y 909 de maestros, entre otros)."
+          },
+          {
+            "ca": "L'oferta parcial de l'Acord GOV/303/2025, de 23 de desembre, n'hi afegeix 542 (8.438 en total entre les dues).",
+            "es": "La oferta parcial del Acord GOV/303/2025, de 23 de diciembre, añade 542 (8.438 en total entre las dos)."
+          },
+          {
+            "ca": "A 02/11/2026 les places de mestres (909) i de secundària (946) d'aquesta oferta encara no tenen convocatòria al DOGC.",
+            "es": "A 02/11/2026 las plazas de maestros (909) y de secundaria (946) de esta oferta aún no tienen convocatoria en el DOGC."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mossos-esquadra-46-26",
+      "organismo": "Generalitat de Catalunya · Departament d'Interior i Seguretat Pública",
+      "cuerpo": {
+        "ca": "Cos de Mossos d'Esquadra, escala bàsica, categoria de mosso/a (convocatòria 46/26)",
+        "es": "Cuerpo de Mossos d'Esquadra, escala básica, categoría de mosso/a (convocatoria 46/26)"
+      },
+      "nombreCorto": {
+        "ca": "Mossos d'Esquadra",
+        "es": "Mossos d'Esquadra"
+      },
+      "grupo": "C1",
+      "plazas": 1587,
+      "estado": "en curso",
+      "referencia": "Resolució ISP/1763/2026, de 3 de juny (convocatòria 46/26)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-06-08",
+      "plazoHasta": "2026-06-22",
+      "fechaExamen": "2026-10-17",
+      "url": "https://mossos.gencat.cat/ca/els_mossos_desquadra/acces_al_cos/Mosso_a/mosso-a-convocatoria-46-26/",
+      "oposicion": "mossos-esquadra",
+      "verificado": "fuente primaria",
+      "nota": {
+        "ca": "634 places reservades a dones. 1a prova feta el 17/10/2026 a la UAB (convocada per la Resolució ISP/3282/2026); la prova física està prevista per al 23/11/2026.",
+        "es": "634 plazas reservadas a mujeres. 1.ª prueba celebrada el 17/10/2026 en la UAB (convocada por la Resolución ISP/3282/2026); la prueba física está prevista para el 23/11/2026."
+      }
+    },
+    {
+      "id": "bombers-generalitat-81-26",
+      "organismo": "Generalitat de Catalunya · Departament d'Interior i Seguretat Pública",
+      "cuerpo": {
+        "ca": "Cos de Bombers de la Generalitat, escala tècnica, bomber/a de primera (convocatòria 81/26)",
+        "es": "Cuerpo de Bomberos de la Generalitat, escala técnica, bombero/a de primera (convocatoria 81/26)"
+      },
+      "nombreCorto": {
+        "ca": "Bombers de la Generalitat",
+        "es": "Bomberos de la Generalitat"
+      },
+      "grupo": "C1",
+      "plazas": 300,
+      "estado": "en curso",
+      "referencia": "Resolució ISP/3218/2026, de 10 de setembre (convocatòria 81/26)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-09-15",
+      "plazoHasta": "2026-09-29",
+      "fechaExamen": null,
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/",
+      "oposicion": "bombers-generalitat",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "120 places reservades a dones. Llista provisional d'admesos publicada al DOGC 9783 (29/10/2026), amb al·legacions fins al 12/11/2026; encara no hi ha data de la prova de coneixements.",
+        "es": "120 plazas reservadas a mujeres. Lista provisional de admitidos publicada en el DOGC 9783 (29/10/2026), con alegaciones hasta el 12/11/2026; aún no hay fecha de la prueba de conocimientos."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9751, 15/09/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1054245"
+          },
+          {
+            "nombre": "DOGC núm. 9783, 29/10/2026 (llista provisional d'admesos)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1058004"
+          },
+          {
+            "nombre": "Web d'Interior, convocatòria 81/26",
+            "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/22120383"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "300 places de bomber/a de primera de l'escala tècnica (C1), 120 reservades a dones: 53 de l'oferta de 2025 i 247 de l'ampliació de plantilla.",
+            "es": "300 plazas de bombero/a de primera de la escala técnica (C1), 120 reservadas a mujeres: 53 de la oferta de 2025 y 247 de la ampliación de plantilla."
+          },
+          {
+            "ca": "Inscripció del 16/09/2026 al 29/09/2026 (deu dies hàbils). Llista provisional d'admesos al DOGC 9783 (29/10/2026), amb al·legacions del 30/10 al 12/11/2026.",
+            "es": "Inscripción del 16/09/2026 al 29/09/2026 (diez días hábiles). Lista provisional de admitidos en el DOGC 9783 (29/10/2026), con alegaciones del 30/10 al 12/11/2026."
+          },
+          {
+            "ca": "Sis proves: coneixements (test de 70 preguntes i 7 de reserva), física, oficis, avaluació psicològica, mèdica i llengua.",
+            "es": "Seis pruebas: conocimientos (test de 70 preguntas y 7 de reserva), física, oficios, evaluación psicológica, médica y lengua."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic o superior; tenir 18 anys.",
+            "es": "Bachillerato, técnico o superior; tener 18 años."
+          },
+          {
+            "ca": "Permís de conduir C en vigor i nivell C1 de català.",
+            "es": "Permiso de conducir C en vigor y nivel C1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ics-100-2025-tcai",
+      "organismo": "ICS",
+      "cuerpo": {
+        "ca": "Tècnic/a especialista de grau mitjà sanitari en cures d'infermeria (TCAI, codi C2-159)",
+        "es": "Técnico/a especialista de grado medio sanitario en cuidados de enfermería (TCAI, código C2-159)"
+      },
+      "nombreCorto": {
+        "ca": "TCAI ICS",
+        "es": "TCAE ICS"
+      },
+      "grupo": "C2",
+      "plazas": 757,
+      "estado": "en curso",
+      "referencia": "Resolució SLT/2380/2025, de 20 de juny (convocatòria 100-2025)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-06-26",
+      "plazoHasta": "2025-07-31",
+      "fechaExamen": "2027-01",
+      "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
+      "oposicion": "tcai-ics",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "757 places de torn lliure (75 reservades a persones amb discapacitat; 2 a temps parcial). Segons l'avís de l'ICS del 17/09/2026, la prova serà a partir de gener, sense dia fixat.",
+        "es": "757 plazas de turno libre (75 reservadas a personas con discapacidad; 2 a tiempo parcial). Según el aviso del ICS del 17/09/2026, la prueba será a partir de enero, sin día fijado."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9441, 26/06/2025 (Resolució SLT/2380/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017813"
+          },
+          {
+            "nombre": "ICS, convocatòria 100-2025",
+            "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/"
+          },
+          {
+            "nombre": "ICS, novetats de la convocatòria",
+            "url": "https://ics.gencat.cat/ca/lics/treballeu-a-lics/treball-fix/novetats/"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/19766975"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "757 places pel torn lliure, de les quals 75 són reservades a persones amb discapacitat i 2 són a temps parcial. No hi ha torn de promoció interna.",
+            "es": "757 plazas de turno libre, de las que 75 están reservadas a personas con discapacidad y 2 son a tiempo parcial. No hay turno de promoción interna."
+          },
+          {
+            "ca": "Inscripció del 27/06/2025 al 31/07/2025 (25 dies hàbils). Llista definitiva d'admesos publicada el 19/06/2026.",
+            "es": "Inscripción del 27/06/2025 al 31/07/2025 (25 días hábiles). Lista definitiva de admitidos publicada el 19/06/2026."
+          },
+          {
+            "ca": "Avís de l'ICS del 17/09/2026: «la previsió de convocatòria d'exàmens d'oposicions» d'infermeria, TCAI i auxiliar administratiu «seran a partir de gener», sense dia fixat.",
+            "es": "Aviso del ICS del 17/09/2026: la previsión de convocatoria de exámenes de enfermería, TCAI y auxiliar administrativo es «a partir de enero», sin día fijado."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Títol oficial de tècnic/a en cures auxiliars d'infermeria o equivalent.",
+            "es": "Título oficial de técnico/a en cuidados auxiliares de enfermería o equivalente."
+          },
+          {
+            "ca": "Nivell B1 de català o superior.",
+            "es": "Nivel B1 de catalán o superior."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ics-100-2025-infermeria",
+      "organismo": "ICS",
+      "cuerpo": {
+        "ca": "Diplomat/ada sanitari/ària en infermeria (codi A2-129, convocatòria 100-2025)",
+        "es": "Diplomado/a sanitario/a en enfermería (código A2-129, convocatoria 100-2025)"
+      },
+      "nombreCorto": {
+        "ca": "infermeria ICS",
+        "es": "enfermería ICS"
+      },
+      "grupo": "A2",
+      "plazas": 1713,
+      "estado": "en curso",
+      "referencia": "Resolució SLT/2380/2025, de 20 de juny (convocatòria 100-2025)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-06-26",
+      "plazoHasta": "2025-07-31",
+      "fechaExamen": "2027-01",
+      "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "1.371 places de torn lliure i 342 de promoció interna. Les especialitats són categories a part: obstetricoginecològica 47, familiar i comunitària 26, pediàtrica 9, geriàtrica 5, salut mental 4 i del treball 2 (per primera vegada l'ICS convoca especialitats d'infermeria). Prova a partir de gener segons l'avís de l'ICS del 17/09/2026.",
+        "es": "1.371 plazas de turno libre y 342 de promoción interna. Las especialidades son categorías aparte: obstétrico-ginecológica 47, familiar y comunitaria 26, pediátrica 9, geriátrica 5, salud mental 4 y del trabajo 2 (por primera vez el ICS convoca especialidades de enfermería). Prueba a partir de enero según el aviso del ICS del 17/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9441, 26/06/2025 (Resolució SLT/2380/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017813"
+          },
+          {
+            "nombre": "ICS, convocatòria 100-2025",
+            "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/"
+          },
+          {
+            "nombre": "ICS, novetats de la convocatòria",
+            "url": "https://ics.gencat.cat/ca/lics/treballeu-a-lics/treball-fix/novetats/"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/19766453"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "1.713 places: 1.371 pel torn lliure (137 reservades a persones amb discapacitat; 4 a temps parcial) i 342 pel torn de promoció interna (34 reservades).",
+            "es": "1.713 plazas: 1.371 de turno libre (137 reservadas a personas con discapacidad; 4 a tiempo parcial) y 342 de promoción interna (34 reservadas)."
+          },
+          {
+            "ca": "Les especialitats d'infermeria es convoquen com a categories separades: obstetricoginecològica (47), familiar i comunitària (26), pediàtrica (9), geriàtrica (5), salut mental (4) i del treball (2).",
+            "es": "Las especialidades de enfermería se convocan como categorías separadas: obstétrico-ginecológica (47), familiar y comunitaria (26), pediátrica (9), geriátrica (5), salud mental (4) y del trabajo (2)."
+          },
+          {
+            "ca": "Inscripció del 27/06/2025 al 31/07/2025 (25 dies hàbils). Llista definitiva d'admesos publicada el 19/06/2026.",
+            "es": "Inscripción del 27/06/2025 al 31/07/2025 (25 días hábiles). Lista definitiva de admitidos publicada el 19/06/2026."
+          },
+          {
+            "ca": "Avís de l'ICS del 17/09/2026: «la previsió de convocatòria d'exàmens d'oposicions» d'infermeria, TCAI i auxiliar administratiu «seran a partir de gener», sense dia fixat.",
+            "es": "Aviso del ICS del 17/09/2026: la previsión de convocatoria de exámenes de enfermería, TCAI y auxiliar administrativo es «a partir de enero», sin día fijado."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Grau o diplomatura en infermeria.",
+            "es": "Grado o diplomatura en enfermería."
+          },
+          {
+            "ca": "Nivell C1 de català.",
+            "es": "Nivel C1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ics-100-2025-auxiliar-administratiu",
+      "organismo": "ICS",
+      "cuerpo": {
+        "ca": "Auxiliar administratiu/iva de la funció administrativa (codi C2-161, convocatòria 100-2025)",
+        "es": "Auxiliar administrativo/a de la función administrativa (código C2-161, convocatoria 100-2025)"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu ICS",
+        "es": "auxiliar administrativo ICS"
+      },
+      "grupo": "C2",
+      "plazas": 1295,
+      "estado": "en curso",
+      "referencia": "Resolució SLT/2380/2025, de 20 de juny (convocatòria 100-2025)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-06-26",
+      "plazoHasta": "2025-07-31",
+      "fechaExamen": "2027-01",
+      "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "1.036 places de torn lliure (103 reservades a persones amb discapacitat) i 259 de promoció interna; graduat escolar, ESO o FP de grau mitjà i català C1. Personal estatutari de l'ICS (no és la mateixa oposició que l'auxiliar de la Generalitat); prova a partir de gener segons l'avís del 17/09/2026.",
+        "es": "1.036 plazas de turno libre (103 reservadas a personas con discapacidad) y 259 de promoción interna; graduado escolar, ESO o FP de grado medio y catalán C1. Personal estatutario del ICS (no es la misma oposición que el auxiliar de la Generalitat); prueba a partir de enero según el aviso del 17/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9441, 26/06/2025 (Resolució SLT/2380/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017813"
+          },
+          {
+            "nombre": "ICS, convocatòria 100-2025",
+            "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/"
+          },
+          {
+            "nombre": "ICS, novetats de la convocatòria",
+            "url": "https://ics.gencat.cat/ca/lics/treballeu-a-lics/treball-fix/novetats/"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "1.295 places: 1.036 pel torn lliure (103 reservades a persones amb discapacitat; 4 a temps parcial) i 259 pel torn de promoció interna (25 reservades).",
+            "es": "1.295 plazas: 1.036 de turno libre (103 reservadas a personas con discapacidad; 4 a tiempo parcial) y 259 de promoción interna (25 reservadas)."
+          },
+          {
+            "ca": "Inscripció del 27/06/2025 al 31/07/2025 (25 dies hàbils). Llista definitiva d'admesos publicada el 19/06/2026.",
+            "es": "Inscripción del 27/06/2025 al 31/07/2025 (25 días hábiles). Lista definitiva de admitidos publicada el 19/06/2026."
+          },
+          {
+            "ca": "Avís de l'ICS del 17/09/2026: «la previsió de convocatòria d'exàmens d'oposicions» d'infermeria, TCAI i auxiliar administratiu «seran a partir de gener», sense dia fixat.",
+            "es": "Aviso del ICS del 17/09/2026: la previsión de convocatoria de exámenes de enfermería, TCAI y auxiliar administrativo es «a partir de enero», sin día fijado."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Graduat escolar, ESO, formació professional de grau mitjà o equivalent.",
+            "es": "Graduado escolar, ESO, formación profesional de grado medio o equivalente."
+          },
+          {
+            "ca": "Nivell C1 de català.",
+            "es": "Nivel C1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ics-100-2025-global",
+      "organismo": "ICS",
+      "cuerpo": {
+        "ca": "Personal estatutari fix, 74 categories (convocatòria ordinària 100-2025)",
+        "es": "Personal estatutario fijo, 74 categorías (convocatoria ordinaria 100-2025)"
+      },
+      "nombreCorto": {
+        "ca": "ICS convocatòria 100-2025",
+        "es": "ICS convocatoria 100-2025"
+      },
+      "grupo": "varios",
+      "plazas": 6037,
+      "estado": "en curso",
+      "referencia": "Resolució SLT/2380/2025, de 20 de juny (convocatòria 100-2025; DOGC núm. 9441)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-06-26",
+      "plazoHasta": "2025-07-31",
+      "fechaExamen": null,
+      "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Les proves es fan per categories: vuit es van examinar el 18/10/2026 a la UPF (Campus Ciutadella) i infermeria, TCAI i auxiliar administratiu s'examinaran a partir de gener de 2027. Les bases preveuen un 20% de places addicionals per a vacants de les ofertes 2025 i 2026.",
+        "es": "Las pruebas se hacen por categorías: ocho se examinaron el 18/10/2026 en la UPF (Campus Ciutadella) y enfermería, TCAI y auxiliar administrativo se examinarán a partir de enero de 2027. Las bases prevén un 20% de plazas adicionales para vacantes de las ofertas 2025 y 2026."
+      },
+      "agrupa": true,
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9441, 26/06/2025 (Resolució SLT/2380/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017813"
+          },
+          {
+            "nombre": "ICS, convocatòria 100-2025",
+            "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/"
+          },
+          {
+            "nombre": "ICS, novetats de la convocatòria",
+            "url": "https://ics.gencat.cat/ca/lics/treballeu-a-lics/treball-fix/novetats/"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "6.037 places de personal estatutari fix en 74 categories, de les ofertes de 2022 (parcial), 2023 i 2024 i de la taxa específica de reposició de 2023 (parcial). Les bases preveuen cobrir un 20% de places addicionals per a futures vacants de les ofertes de 2025 i 2026.",
+            "es": "6.037 plazas de personal estatutario fijo en 74 categorías, de las ofertas de 2022 (parcial), 2023 y 2024 y de la tasa específica de reposición de 2023 (parcial). Las bases prevén cubrir un 20% de plazas adicionales para futuras vacantes de las ofertas de 2025 y 2026."
+          },
+          {
+            "ca": "Inscripció del 27/06/2025 al 31/07/2025 (25 dies hàbils). Llista definitiva d'admesos publicada el 19/06/2026.",
+            "es": "Inscripción del 27/06/2025 al 31/07/2025 (25 días hábiles). Lista definitiva de admitidos publicada el 19/06/2026."
+          },
+          {
+            "ca": "Les proves es fan per categories: vuit es van examinar el 18/10/2026 a la UPF (Campus Ciutadella); infermeria, TCAI i auxiliar administratiu, a partir de gener segons l'avís del 17/09/2026.",
+            "es": "Las pruebas se hacen por categorías: ocho se examinaron el 18/10/2026 en la UPF (Campus Ciutadella); enfermería, TCAI y auxiliar administrativo, a partir de enero según el aviso del 17/09/2026."
+          }
+        ]
+      }
+    },
+    {
+      "id": "barcelona-128-2026-auxiliar-administratiu",
+      "organismo": "Ajuntament de Barcelona",
+      "cuerpo": {
+        "ca": "Auxiliar administratiu/iva, subgrup C2 (convocatòria 128/2026)",
+        "es": "Auxiliar administrativo/a, subgrupo C2 (convocatoria 128/2026)"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu Ajuntament de Barcelona",
+        "es": "auxiliar administrativo Ayuntamiento de Barcelona"
+      },
+      "grupo": "C2",
+      "plazas": 67,
+      "estado": "en curso",
+      "referencia": "Bases de la convocatòria de l'any 2026 C2 i AP, concurs oposició lliure (128/2026; exp. OP2026_1040)",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-07-02",
+      "plazoHasta": "2026-07-28",
+      "fechaExamen": "2027-02",
+      "url": "https://bop.diba.cat/anunci/3963057/bases-de-la-convocatoria-de-l-any-2026-per-a-la-cobertura-de-places-del-subgrup-de-titulacio-c2-i-grups-agrupacions-professionals-ap-de-l-ajuntament-de-barcelona-mitjancant-concurs-oposicio-lliure-128-2026-ajuntament-de-barcelona",
+      "oposicion": "auxiliar-administratiu-ajuntaments",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "62 places de torn lliure i 5 per a persones amb discapacitat (una acadèmia en compta 69); el primer examen previst per al febrer de 2027 surt d'una acadèmia i no està confirmat.",
+        "es": "62 plazas de turno libre y 5 para personas con discapacidad (una academia cuenta 69); el primer examen previsto para febrero de 2027 procede de una academia y no está confirmado."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 02/07/2026 (CVE 202610113296)",
+            "url": "https://bop.diba.cat/anunci/3963057"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21852726"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Les bases publicades al BOPB el 02/07/2026 convocaven 64 places de torn lliure i 5 de reserva per a persones amb discapacitat. El DOGC 9713 (22/07/2026) en va modificar el nombre i el CIDO de la Diputació de Barcelona en recull 67, 5 de les quals reservades a persones amb discapacitat.",
+            "es": "Las bases publicadas en el BOPB el 02/07/2026 convocaban 64 plazas de turno libre y 5 de reserva para personas con discapacidad. El DOGC 9713 (22/07/2026) modificó el número y el CIDO de la Diputación de Barcelona recoge 67, 5 de ellas reservadas a personas con discapacidad."
+          },
+          {
+            "ca": "Sistema: concurs oposició lliure. Anunci al BOE 163 (06/07/2026) i bases al DOGC 9703 (08/07/2026).",
+            "es": "Sistema: concurso-oposición libre. Anuncio en el BOE 163 (06/07/2026) y bases en el DOGC 9703 (08/07/2026)."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Graduat en Educació Secundària Obligatòria, equivalent o superior.",
+            "es": "Graduado en Educación Secundaria Obligatoria, equivalente o superior."
+          },
+          {
+            "ca": "Nivell C1 de català (o superar la prova de català del procés).",
+            "es": "Nivel C1 de catalán (o superar la prueba de catalán del proceso)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "reus-2025-auxiliar-administratiu",
+      "organismo": "Ajuntament de Reus",
+      "cuerpo": {
+        "ca": "Auxiliar administratiu/iva, subgrup C2, concurs oposició lliure",
+        "es": "Auxiliar administrativo/a, subgrupo C2, concurso-oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu Ajuntament de Reus",
+        "es": "auxiliar administrativo Ayuntamiento de Reus"
+      },
+      "grupo": "C2",
+      "plazas": 36,
+      "estado": "cerrada",
+      "referencia": "Decret 2025012140, de 20/05/2025 (bases al BOPT de 02/06/2025; extracte al DOGC 9533 i anunci BOE-A-2025-22999)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-11-03",
+      "plazoHasta": "2025-12-03",
+      "fechaExamen": "2026-04-11",
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1028293",
+      "oposicion": "auxiliar-administratiu-ajuntaments",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Places de les OPO 2023 (24), 2024 (5) i 2025 (7). La prova es va fer l'11/04/2026 a la Fira de Reus (hi havia unes 733 persones inscrites) i la convocatòria es va resoldre el 14/08/2026.",
+        "es": "Plazas de las OPE 2023 (24), 2024 (5) y 2025 (7). La prueba se celebró el 11/04/2026 en la Fira de Reus (había unas 733 personas inscritas) y la convocatoria se resolvió el 14/08/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPT, 02/06/2025 (bases específiques)",
+            "url": "https://www.dipta.cat/bopt/web/anunci/346341"
+          },
+          {
+            "nombre": "DOGC núm. 9533, 03/11/2025",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1028293"
+          },
+          {
+            "nombre": "BOE núm. 273, 13/11/2025 (BOE-A-2025-22999)",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-22999"
+          },
+          {
+            "nombre": "DOGC núm. 9602, 11/02/2026 (data de la prova)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1036463"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/15724034"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "36 places d'auxiliar administratiu/iva (escala d'administració general, subescala auxiliar) per concurs oposició en torn lliure, de les OPO 2023 (24), 2024 (5) i 2025 (7).",
+            "es": "36 plazas de auxiliar administrativo/a (escala de administración general, subescala auxiliar) por concurso-oposición en turno libre, de las OPE 2023 (24), 2024 (5) y 2025 (7)."
+          },
+          {
+            "ca": "El termini de sol·licituds va començar l'endemà de les bases al BOPT i va acabar 20 dies naturals després de l'anunci al BOE (13/11/2025): el 03/12/2025.",
+            "es": "El plazo de solicitudes empezó al día siguiente de las bases en el BOPT y terminó 20 días naturales después del anuncio en el BOE (13/11/2025): el 03/12/2025."
+          },
+          {
+            "ca": "La primera prova (test) es va fer el dissabte 11/04/2026 (DOGC 9602). El CIDO dona la convocatòria per resolta amb la resolució publicada al tauler d'anuncis el 14/08/2026.",
+            "es": "La primera prueba (test) se celebró el sábado 11/04/2026 (DOGC 9602). El CIDO da la convocatoria por resuelta con la resolución publicada en el tablón de anuncios el 14/08/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Graduat escolar, ESO, tècnic de cicle formatiu de grau mitjà o FP de primer grau.",
+            "es": "Graduado escolar, ESO, técnico de ciclo formativo de grado medio o FP de primer grado."
+          },
+          {
+            "ca": "Nivell C1 de català (o superar la prova de català del procés).",
+            "es": "Nivel C1 de catalán (o superar la prueba de catalán del proceso)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "figueres-2026-auxiliar-administratiu-oposicio",
+      "organismo": "Ajuntament de Figueres",
+      "cuerpo": {
+        "ca": "Auxiliar administratiu/iva, subgrup C2, oposició lliure",
+        "es": "Auxiliar administrativo/a, subgrupo C2, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu Ajuntament de Figueres (oposició lliure)",
+        "es": "auxiliar administrativo Ayuntamiento de Figueres (oposición libre)"
+      },
+      "grupo": "C2",
+      "plazas": 12,
+      "estado": "en curso",
+      "referencia": "Decret 2026LLDC006516, de 20/08/2026 (bases al BOPG núm. 164, edicte 7537; anunci al DOGC 9740; exp. PRSE2026000032)",
+      "diario": "BOPG",
+      "fechaPublicacion": "2026-08-26",
+      "plazoHasta": "2026-09-17",
+      "fechaExamen": null,
+      "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/164/202616407537.pdf",
+      "oposicion": "auxiliar-administratiu-ajuntaments",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Places de l'OPO 2024 (3 de taxa ordinària i 9 d'extraordinària). Termini fins al 17/09/2026; no s'ha pogut comprovar en quina fase és.",
+        "es": "Plazas de la OPE 2024 (3 de tasa ordinaria y 9 de extraordinaria). Plazo hasta el 17/09/2026; no se ha podido comprobar en qué fase está."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPG núm. 164, 26/08/2026 (edicte 7537)",
+            "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/164/202616407537.pdf"
+          },
+          {
+            "nombre": "DOGC núm. 9740, 28/08/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1053317"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/18904924"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Dotze places d'auxiliar administratiu/iva (subescala auxiliar, subgrup C2) per oposició lliure, de l'OPO 2024: tres de taxa de reposició ordinària i nou d'extraordinària. També es crea una borsa de treball.",
+            "es": "Doce plazas de auxiliar administrativo/a (subescala auxiliar, subgrupo C2) por oposición libre, de la OPE 2024: tres de tasa de reposición ordinaria y nueve de extraordinaria. También se crea una bolsa de trabajo."
+          },
+          {
+            "ca": "Termini de sol·licituds: vint dies naturals des de l'endemà de l'anunci al DOGC (28/08/2026), és a dir, fins al 17/09/2026.",
+            "es": "Plazo de solicitudes: veinte días naturales desde el día siguiente al anuncio en el DOGC (28/08/2026), es decir, hasta el 17/09/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Graduat en ESO, graduat escolar, FP1 o equivalent; tenir 16 anys.",
+            "es": "Graduado en ESO, graduado escolar, FP1 o equivalente; tener 16 años."
+          },
+          {
+            "ca": "Nivell C1 de català.",
+            "es": "Nivel C1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "figueres-2025-auxiliar-administratiu-concurs-oposicio",
+      "organismo": "Ajuntament de Figueres",
+      "cuerpo": {
+        "ca": "Auxiliar administratiu/iva, subgrup C2, concurs oposició",
+        "es": "Auxiliar administrativo/a, subgrupo C2, concurso-oposición"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar administratiu Ajuntament de Figueres (concurs oposició)",
+        "es": "auxiliar administrativo Ayuntamiento de Figueres (concurso-oposición)"
+      },
+      "grupo": "C2",
+      "plazas": 13,
+      "estado": "en curso",
+      "referencia": "Bases al DOGC 9559, de 09/12/2025; anunci BOE-A-2026-2275",
+      "diario": "BOE",
+      "fechaPublicacion": "2026-01-31",
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://boe.es/boe/dias/2026/01/31/pdfs/BOE-A-2026-2275.pdf",
+      "oposicion": "auxiliar-administratiu-ajuntaments",
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Procés diferent de l'oposició lliure de 12 places del 2026; no s'ha pogut comprovar en quina fase és.",
+        "es": "Proceso distinto de la oposición libre de 12 plazas de 2026; no se ha podido comprobar en qué fase está."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOE núm. 28, 31/01/2026 (BOE-A-2026-2275)",
+            "url": "https://boe.es/boe/dias/2026/01/31/pdfs/BOE-A-2026-2275.pdf"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Tretze places d'auxiliar administratiu/iva de l'escala d'administració general, subescala auxiliar, per concurs oposició en torn lliure. Les bases es van publicar al DOGC núm. 9559, de 09/12/2025.",
+            "es": "Trece plazas de auxiliar administrativo/a de la escala de administración general, subescala auxiliar, por concurso-oposición en turno libre. Las bases se publicaron en el DOGC núm. 9559, de 09/12/2025."
+          },
+          {
+            "ca": "Termini de sol·licituds: vint dies naturals a comptar de l'endemà de la publicació de l'anunci al DOGC.",
+            "es": "Plazo de solicitudes: veinte días naturales a contar desde el día siguiente a la publicación del anuncio en el DOGC."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-opo-2026",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Oferta pública d'ocupació 2026 (8.474 places)",
+        "es": "Oferta pública de empleo 2026 (8.474 plazas)"
+      },
+      "nombreCorto": {
+        "ca": "Generalitat OPO 2026",
+        "es": "Generalitat OPE 2026"
+      },
+      "grupo": "varios",
+      "plazas": null,
+      "estado": "en curso",
+      "referencia": "Acord GOV/61/2026, de 24 de març (DOGC núm. 9633)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-03-26",
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Oferta, no convocatòria: les places surten després amb bases pròpies. Inclou fins a 2.317 places de l'ICS i 10 de l'Agència Tributària, i 6.147 d'administració i serveis, entre les quals 1.604 de Mossos d'Esquadra, 174 d'execució penal, 23 de Bombers i 12 d'Agents Rurals. No inclou places docents.",
+        "es": "Oferta, no convocatoria: las plazas salen después con bases propias. Incluye hasta 2.317 plazas del ICS y 10 de la Agència Tributària, y 6.147 de administración y servicios, entre ellas 1.604 de Mossos d'Esquadra, 174 de ejecución penal, 23 de Bombers y 12 de Agents Rurals. No incluye plazas docentes."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9633, 26/03/2026 (Acord GOV/61/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427"
+          },
+          {
+            "nombre": "DOGC, 14/05/2026 (Acord GOV/104/2026, modificació)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1044215"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Oferta d'ocupació pública de 2026 de la Generalitat amb un total de 8.474 places: fins a 2.317 de l'ICS, fins a 10 de l'Agència Tributària i 6.147 d'administració i serveis.",
+            "es": "Oferta de empleo público de 2026 de la Generalitat con un total de 8.474 plazas: hasta 2.317 del ICS, hasta 10 de la Agència Tributària y 6.147 de administración y servicios."
+          },
+          {
+            "ca": "Entre les d'administració i serveis: 1.604 de Mossos d'Esquadra, 174 d'execució penal, 23 de Bombers i 12 d'Agents Rurals. L'Acord GOV/104/2026 en va redistribuir algunes sense canviar el total.",
+            "es": "Entre las de administración y servicios: 1.604 de Mossos d'Esquadra, 174 de ejecución penal, 23 de Bombers y 12 de Agents Rurals. El Acord GOV/104/2026 redistribuyó algunas sin cambiar el total."
+          },
+          {
+            "ca": "L'oferta no inclou cossos docents; a 02/11/2026 no s'ha publicat cap oferta docent de 2026.",
+            "es": "La oferta no incluye cuerpos docentes; a 02/11/2026 no se ha publicado ninguna oferta docente de 2026."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-opo-2026-execucio-penal",
+      "organismo": "Generalitat de Catalunya · Departament de Justícia",
+      "cuerpo": {
+        "ca": "Personal de l'àmbit d'execució penal (OPO 2026)",
+        "es": "Personal del ámbito de ejecución penal (OPE 2026)"
+      },
+      "nombreCorto": {
+        "ca": "execució penal",
+        "es": "ejecución penal"
+      },
+      "grupo": "varios",
+      "plazas": 174,
+      "estado": "prevista",
+      "referencia": "Acord GOV/61/2026, de 24 de març (OPO 2026, annex 1)",
+      "diario": "DOGC",
+      "fechaPublicacion": null,
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Previsió: places aprovades a l'oferta però encara sense convocatòria. 1 del cos superior (A1), 40 d'educació social (A2) i 133 del cos tècnic d'especialistes de serveis penitenciaris (C1).",
+        "es": "Previsión: plazas aprobadas en la oferta pero aún sin convocatoria. 1 del cuerpo superior (A1), 40 de educación social (A2) y 133 del cuerpo técnico de especialistas de servicios penitenciarios (C1)."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "plazas",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9633, 26/03/2026 (Acord GOV/61/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "174 places de l'àmbit d'execució penal a l'oferta de 2026: 1 del cos superior (A1, reservada a persones amb discapacitat), 40 d'educació social (A2; 35 de torn lliure i 5 de reserva) i 133 del cos tècnic d'especialistes, serveis penitenciaris (C1; 73 de torn lliure i 60 de promoció interna).",
+            "es": "174 plazas del ámbito de ejecución penal en la oferta de 2026: 1 del cuerpo superior (A1, reservada a personas con discapacidad), 40 de educación social (A2; 35 de turno libre y 5 de reserva) y 133 del cuerpo técnico de especialistas, servicios penitenciarios (C1; 73 de turno libre y 60 de promoción interna)."
+          },
+          {
+            "ca": "A 02/11/2026 no hi ha cap convocatòria d'aquestes places al DOGC.",
+            "es": "A 02/11/2026 no hay ninguna convocatoria de estas plazas en el DOGC."
+          }
+        ]
+      }
+    },
+    {
+      "id": "agents-rurals-dgar-01-26",
+      "organismo": "Generalitat de Catalunya · Departament d'Interior i Seguretat Pública",
+      "cuerpo": {
+        "ca": "Cos d'Agents Rurals, escala bàsica, agent (convocatòria DGAR/01/26/AG)",
+        "es": "Cuerpo de Agentes Rurales, escala básica, agente (convocatoria DGAR/01/26/AG)"
+      },
+      "nombreCorto": {
+        "ca": "Agents Rurals",
+        "es": "Agentes Rurales"
+      },
+      "grupo": "C1",
+      "plazas": 100,
+      "estado": "en curso",
+      "referencia": "Resolució ISP/3680/2026, de 13 d'octubre (convocatòria DGAR/01/26/AG; DOGC núm. 9774)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-10-16",
+      "plazoHasta": "2026-10-30",
+      "fechaExamen": null,
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/agents-rurals/fes-te-agent-rural/convocatories/acces-a-agent-de-lescala-basica-01-26/",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "40 places reservades a dones. Termini tancat el 30/10/2026; encara no hi ha llista d'admesos ni data d'examen.",
+        "es": "40 plazas reservadas a mujeres. Plazo cerrado el 30/10/2026; aún no hay lista de admitidos ni fecha de examen."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9774, 16/10/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1057045"
+          },
+          {
+            "nombre": "Web d'Interior, convocatòria 01/26",
+            "url": "https://interior.gencat.cat/ca/arees_dactuacio/agents-rurals/fes-te-agent-rural/convocatories/acces-a-agent-de-lescala-basica-01-26/"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/22121434"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "100 places d'agent de l'escala bàsica del cos d'Agents Rurals (C1), 40 reservades a dones: 39 de l'oferta de 2025 i 61 de l'oferta parcial de 2025.",
+            "es": "100 plazas de agente de la escala básica del cuerpo de Agentes Rurales (C1), 40 reservadas a mujeres: 39 de la oferta de 2025 y 61 de la oferta parcial de 2025."
+          },
+          {
+            "ca": "Inscripció del 19 al 30 d'octubre de 2026, ambdós inclosos.",
+            "es": "Inscripción del 19 al 30 de octubre de 2026, ambos incluidos."
+          },
+          {
+            "ca": "Proves: qüestionari de coneixements i test aptitudinal (80 preguntes i 8 de reserva), aptitud física, adequació psicoprofessional, mèdica i català; després, curs selectiu a l'ISPC i pràctiques.",
+            "es": "Pruebas: cuestionario de conocimientos y test aptitudinal (80 preguntas y 8 de reserva), aptitud física, adecuación psicoprofesional, médica y catalán; después, curso selectivo en el ISPC y prácticas."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic o superior; tenir 18 anys.",
+            "es": "Bachillerato, técnico o superior; tener 18 años."
+          },
+          {
+            "ca": "Permís de conduir B i nivell C1 de català.",
+            "es": "Permiso de conducir B y nivel C1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "educacio-mestres-2027",
+      "organismo": "Generalitat de Catalunya · Departament d'Educació i Formació Professional",
+      "cuerpo": {
+        "ca": "Cos de mestres (oposicions 2027)",
+        "es": "Cuerpo de maestros (oposiciones 2027)"
+      },
+      "nombreCorto": {
+        "ca": "mestres",
+        "es": "maestros Cataluña"
+      },
+      "grupo": "A2",
+      "plazas": 2653,
+      "estado": "prevista",
+      "referencia": "OPO 2024 (1.744 places) i OPO 2025 (909 places)",
+      "diario": null,
+      "fechaPublicacion": null,
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": null,
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Previsió: a 02/11/2026 no hi ha convocatòria d'oposicions de mestres al DOGC. Les 2.653 places són les del cos de mestres aprovades a les ofertes de 2024 (1.744) i 2025 (909).",
+        "es": "Previsión: a 02/11/2026 no hay convocatoria de oposiciones de maestros en el DOGC. Las 2.653 plazas son las del cuerpo de maestros aprobadas en las ofertas de 2024 (1.744) y 2025 (909)."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "plazas",
+          "grupo",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9155, 03/05/2024 (Acord GOV/96/2024)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=984811"
+          },
+          {
+            "nombre": "DOGC núm. 9395, 17/04/2025 (Acord GOV/101/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1011976"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Places del cos de mestres aprovades i encara no convocades: 1.744 a l'oferta de 2024 (1.656 de torn lliure i 88 de reserva per discapacitat) i 909 a la de 2025 (863 i 46).",
+            "es": "Plazas del cuerpo de maestros aprobadas y aún no convocadas: 1.744 en la oferta de 2024 (1.656 de turno libre y 88 de reserva por discapacidad) y 909 en la de 2025 (863 y 46)."
+          },
+          {
+            "ca": "A 02/11/2026 no hi ha convocatòria d'oposicions de mestres al DOGC (l'última resolució d'Educació publicada és un concurs de trasllats).",
+            "es": "A 02/11/2026 no hay convocatoria de oposiciones de maestros en el DOGC (la última resolución de Educació publicada es un concurso de traslados)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "educacio-secundaria-2027",
+      "organismo": "Generalitat de Catalunya · Departament d'Educació i Formació Professional",
+      "cuerpo": {
+        "ca": "Professorat d'ensenyament secundari i altres cossos docents (convocatòria 2027)",
+        "es": "Profesorado de enseñanza secundaria y otros cuerpos docentes (convocatoria 2027)"
+      },
+      "nombreCorto": {
+        "ca": "secundària",
+        "es": "secundaria Cataluña"
+      },
+      "grupo": "A1",
+      "plazas": null,
+      "estado": "prevista",
+      "referencia": null,
+      "diario": null,
+      "fechaPublicacion": null,
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": null,
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Previsió no confirmada: l'última convocatòria va ser la Resolució EDF/3865/2025 (DOGC 27/10/2025, 1.100 places) i a 02/11/2026 no n'hi ha cap de nova. L'oferta de 2025 té 946 places de secundària pendents de convocar.",
+        "es": "Previsión no confirmada: la última convocatoria fue la Resolución EDF/3865/2025 (DOGC 27/10/2025, 1.100 plazas) y a 02/11/2026 no hay ninguna nueva. La oferta de 2025 tiene 946 plazas de secundaria pendientes de convocar."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9528, 27/10/2025 (Resolució EDF/3865/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1027801"
+          },
+          {
+            "nombre": "DOGC núm. 9395, 17/04/2025 (Acord GOV/101/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1011976"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "L'última convocatòria d'ingrés als cossos docents és la Resolució EDF/3865/2025, de 22 d'octubre (DOGC 9528), amb 1.100 places: 1.033 de secundària, 34 de sectors singulars d'FP, 29 d'arts plàstiques i 4 de mestres de taller.",
+            "es": "La última convocatoria de ingreso en los cuerpos docentes es la Resolución EDF/3865/2025, de 22 de octubre (DOGC 9528), con 1.100 plazas: 1.033 de secundaria, 34 de sectores singulares de FP, 29 de artes plásticas y 4 de maestros de taller."
+          },
+          {
+            "ca": "L'oferta de 2025 (Acord GOV/101/2025) inclou 946 places de secundària que a 02/11/2026 encara no tenen convocatòria.",
+            "es": "La oferta de 2025 (Acord GOV/101/2025) incluye 946 plazas de secundaria que a 02/11/2026 aún no tienen convocatoria."
+          }
+        ]
+      }
+    },
+    {
+      "id": "educacio-educador-educacio-especial-opo-2026",
+      "organismo": "Generalitat de Catalunya · Departament d'Educació i Formació Professional",
+      "cuerpo": {
+        "ca": "Educador/a d'educació especial (personal laboral, OPO 2026)",
+        "es": "Educador/a de educación especial (personal laboral, OPE 2026)"
+      },
+      "nombreCorto": {
+        "ca": "educador d'educació especial",
+        "es": "educador de educación especial"
+      },
+      "grupo": "C1",
+      "plazas": 593,
+      "estado": "prevista",
+      "referencia": "Acord GOV/61/2026, de 24 de març (OPO 2026, annex 2)",
+      "diario": "DOGC",
+      "fechaPublicacion": null,
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Previsió: places de l'oferta de 2026 (44 reservades a persones amb discapacitat) que a 02/11/2026 encara no tenen convocatòria. L'anterior (Resolució EDF/4570/2024) va oferir 384 places.",
+        "es": "Previsión: plazas de la oferta de 2026 (44 reservadas a personas con discapacidad) que a 02/11/2026 aún no tienen convocatoria. La anterior (Resolución EDF/4570/2024) ofreció 384 plazas."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "plazas",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9633, 26/03/2026 (Acord GOV/61/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427"
+          },
+          {
+            "nombre": "DOGC, 19/12/2024 (Resolució EDF/4570/2024)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1002280"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "593 places d'educador/a d'educació especial en centres públics (C1, personal laboral) a l'oferta de 2026, 44 reservades a persones amb discapacitat; n'hi ha 9 més per jubilació parcial.",
+            "es": "593 plazas de educador/a de educación especial en centros públicos (C1, personal laboral) en la oferta de 2026, 44 reservadas a personas con discapacidad; hay 9 más por jubilación parcial."
+          },
+          {
+            "ca": "A 02/11/2026 no hi ha cap convocatòria d'aquestes places al DOGC.",
+            "es": "A 02/11/2026 no hay ninguna convocatoria de estas plazas en el DOGC."
+          },
+          {
+            "ca": "La convocatòria anterior, Resolució EDF/4570/2024, va oferir 384 places.",
+            "es": "La convocatoria anterior, Resolución EDF/4570/2024, ofreció 384 plazas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "educacio-teei-opo-2026",
+      "organismo": "Generalitat de Catalunya · Departament d'Educació i Formació Professional",
+      "cuerpo": {
+        "ca": "Tècnic/a especialista en educació infantil (TEEI, OPO 2026)",
+        "es": "Técnico/a especialista en educación infantil (TEEI, OPE 2026)"
+      },
+      "nombreCorto": {
+        "ca": "TEEI",
+        "es": "TEEI"
+      },
+      "grupo": "C1",
+      "plazas": 280,
+      "estado": "prevista",
+      "referencia": "Acord GOV/61/2026, de 24 de març (OPO 2026, annex 2)",
+      "diario": "DOGC",
+      "fechaPublicacion": null,
+      "plazoHasta": null,
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Previsió: places de l'oferta de 2026 (21 reservades a persones amb discapacitat) sense convocatòria a 02/11/2026. El procés anterior (Resolució EDF/1596/2025) va convocar 143 places.",
+        "es": "Previsión: plazas de la oferta de 2026 (21 reservadas a personas con discapacidad) sin convocatoria a 02/11/2026. El proceso anterior (Resolución EDF/1596/2025) convocó 143 plazas."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "plazas",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9633, 26/03/2026 (Acord GOV/61/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1040427"
+          },
+          {
+            "nombre": "DOGC, 07/05/2025 (Resolució EDF/1596/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1013274"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "280 places de tècnic/a especialista d'educació infantil (C1, personal laboral) a l'oferta de 2026, 21 reservades a persones amb discapacitat; n'hi ha 8 més per jubilació parcial.",
+            "es": "280 plazas de técnico/a especialista de educación infantil (C1, personal laboral) en la oferta de 2026, 21 reservadas a personas con discapacidad; hay 8 más por jubilación parcial."
+          },
+          {
+            "ca": "A 02/11/2026 no hi ha cap convocatòria d'aquestes places al DOGC.",
+            "es": "A 02/11/2026 no hay ninguna convocatoria de estas plazas en el DOGC."
+          },
+          {
+            "ca": "El procés anterior, Resolució EDF/1596/2025, de 4 de maig, va convocar 143 places.",
+            "es": "El proceso anterior, Resolución EDF/1596/2025, de 4 de mayo, convocó 143 plazas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "educacio-auxiliar-educacio-especial-2026",
+      "organismo": "Generalitat de Catalunya · Departament d'Educació i Formació Professional",
+      "cuerpo": {
+        "ca": "Auxiliar d'educació especial (personal laboral)",
+        "es": "Auxiliar de educación especial (personal laboral)"
+      },
+      "nombreCorto": {
+        "ca": "auxiliar d'educació especial",
+        "es": "auxiliar de educación especial"
+      },
+      "grupo": "D1",
+      "plazas": 42,
+      "estado": "en curso",
+      "referencia": "Resolució EDF/2945/2026, de 8 d'agost (DOGC núm. 9736)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-08-24",
+      "plazoHasta": "2026-09-07",
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1053075",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "ESO i català B2; oposició de 35 punts i concurs de 65. La mateixa resolució convoca 28 places de logopeda i 7 d'audioprotesista. A 02/11/2026 no s'ha publicat la llista d'admesos ni la data de l'examen.",
+        "es": "ESO y catalán B2; oposición de 35 puntos y concurso de 65. La misma resolución convoca 28 plazas de logopeda y 7 de audioprotesista. A 02/11/2026 no se ha publicado la lista de admitidos ni la fecha del examen."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9736, 24/08/2026 (Resolució EDF/2945/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1053075"
+          },
+          {
+            "nombre": "Web d'Educació, procés de logopeda, audioprotesista i auxiliar d'educació especial",
+            "url": "https://educacio.gencat.cat/ca/serveis-tramits/treballa-amb-nosaltres/oposicions/personal-laboral/logopeda-audioprotesista-auxiliar-educacio-especial/"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/22098432"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "42 places d'auxiliar d'educació especial (grup professional D1, personal laboral): 33 de l'oferta de 2026 (2 reservades a persones amb discapacitat), 3 per jubilació parcial, 1 de l'oferta parcial de 2025 i 5 de l'oferta de 2024, més un 15% de places addicionals.",
+            "es": "42 plazas de auxiliar de educación especial (grupo profesional D1, personal laboral): 33 de la oferta de 2026 (2 reservadas a personas con discapacidad), 3 por jubilación parcial, 1 de la oferta parcial de 2025 y 5 de la oferta de 2024, más un 15% de plazas adicionales."
+          },
+          {
+            "ca": "Inscripció del 25/08/2026 al 07/09/2026 (10 dies hàbils).",
+            "es": "Inscripción del 25/08/2026 al 07/09/2026 (10 días hábiles)."
+          },
+          {
+            "ca": "Oposició de 35 punts (una prova amb dos exercicis eliminatoris; el primer, un test de 40 preguntes) i concurs de 65 punts.",
+            "es": "Oposición de 35 puntos (una prueba con dos ejercicios eliminatorios; el primero, un test de 40 preguntas) y concurso de 65 puntos."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "ESO, tècnic d'FP de primer grau o equivalent; tenir 16 anys.",
+            "es": "ESO, técnico de FP de primer grado o equivalente; tener 16 años."
+          },
+          {
+            "ca": "Nivell B2 de català.",
+            "es": "Nivel B2 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-870-cos-superior",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Cos superior d'administració (A1), convocatòria 870",
+        "es": "Cuerpo superior de administración (A1), convocatoria 870"
+      },
+      "nombreCorto": {
+        "ca": "cos superior Generalitat (A1)",
+        "es": "cuerpo superior Generalitat (A1)"
+      },
+      "grupo": "A1",
+      "plazas": 376,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/212/2026, de 28 de gener (convocatòria 870; DOGC núm. 9595)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-02-02",
+      "plazoHasta": "2026-02-17",
+      "fechaExamen": "2026-06-27",
+      "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "211 places de torn lliure i 165 de promoció interna, en quatre opcions (general, jurídica, econòmica i prevenció). Fase de mèrits oberta des del 03/09/2026.",
+        "es": "211 plazas de turno libre y 165 de promoción interna, en cuatro opciones (general, jurídica, económica y prevención). Fase de méritos abierta desde el 03/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9595, 02/02/2026 (Resolució PRE/212/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1035641"
+          },
+          {
+            "nombre": "Web de la Generalitat, convocatòria 870",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "376 places: 211 de torn lliure (general 176, jurídica 25, econòmica 5 i prevenció 5) i 165 de promoció interna (general 139, jurídica 20, econòmica 3 i prevenció 3).",
+            "es": "376 plazas: 211 de turno libre (general 176, jurídica 25, económica 5 y prevención 5) y 165 de promoción interna (general 139, jurídica 20, económica 3 y prevención 3)."
+          },
+          {
+            "ca": "Inscripció del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 es van publicar els resultats de la fase d'oposició i es va obrir la fase de mèrits.",
+            "es": "Inscripción del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 se publicaron los resultados de la fase de oposición y se abrió la fase de méritos."
+          },
+          {
+            "ca": "Concurs oposició: fase d'oposició de 60 punts (test teoricopràctic de 100 preguntes per al torn lliure, fet el 27/06/2026) i fase de concurs de 40 punts.",
+            "es": "Concurso-oposición: fase de oposición de 60 puntos (test teórico-práctico de 100 preguntas para turno libre, celebrado el 27/06/2026) y fase de concurso de 40 puntos."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Títol universitari de grau, llicenciatura, enginyeria o arquitectura (Dret per a l'opció jurídica).",
+            "es": "Título universitario de grado, licenciatura, ingeniería o arquitectura (Derecho para la opción jurídica)."
+          },
+          {
+            "ca": "Nivell C1 de català i de castellà.",
+            "es": "Nivel C1 de catalán y de castellano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-870-cos-administratiu",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Cos administratiu (C1), convocatòria 870",
+        "es": "Cuerpo administrativo (C1), convocatoria 870"
+      },
+      "nombreCorto": {
+        "ca": "administratiu Generalitat (C1)",
+        "es": "administrativo Generalitat (C1)"
+      },
+      "grupo": "C1",
+      "plazas": 366,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/212/2026, de 28 de gener (convocatòria 870; DOGC núm. 9595)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-02-02",
+      "plazoHasta": "2026-02-17",
+      "fechaExamen": "2026-06-28",
+      "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "201 places de torn lliure i 165 de promoció interna. Examen fet al juny de 2026; fase de mèrits oberta des del 03/09/2026.",
+        "es": "201 plazas de turno libre y 165 de promoción interna. Examen celebrado en junio de 2026; fase de méritos abierta desde el 03/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9595, 02/02/2026 (Resolució PRE/212/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1035641"
+          },
+          {
+            "nombre": "Web de la Generalitat, convocatòria 870",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "366 places: 201 de torn lliure (22 reservades a discapacitat legal i 11 a discapacitat intel·lectual) i 165 de promoció interna.",
+            "es": "366 plazas: 201 de turno libre (22 reservadas a discapacidad legal y 11 a discapacidad intelectual) y 165 de promoción interna."
+          },
+          {
+            "ca": "Inscripció del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 es van publicar els resultats de la fase d'oposició i es va obrir la fase de mèrits.",
+            "es": "Inscripción del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 se publicaron los resultados de la fase de oposición y se abrió la fase de méritos."
+          },
+          {
+            "ca": "Test de 75 preguntes per al torn lliure, fet el 28/06/2026.",
+            "es": "Test de 75 preguntas para turno libre, celebrado el 28/06/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxiller o tècnic.",
+            "es": "Bachiller o técnico."
+          },
+          {
+            "ca": "Nivell C1 de català i de castellà.",
+            "es": "Nivel C1 de catalán y de castellano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-870-cos-subaltern",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Cos subaltern d'administració (agrupació professional), convocatòria 870",
+        "es": "Cuerpo subalterno de administración (agrupación profesional), convocatoria 870"
+      },
+      "nombreCorto": {
+        "ca": "subaltern Generalitat",
+        "es": "subalterno Generalitat"
+      },
+      "grupo": "AP",
+      "plazas": 228,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/212/2026, de 28 de gener (convocatòria 870; DOGC núm. 9595)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-02-02",
+      "plazoHasta": "2026-02-17",
+      "fechaExamen": "2026-06-27",
+      "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Només torn lliure, amb un torn de promoció habilitat d'ofici per al personal laboral fix. Proves al juny de 2026.",
+        "es": "Solo turno libre, con un turno de promoción habilitado de oficio para el personal laboral fijo. Pruebas en junio de 2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9595, 02/02/2026 (Resolució PRE/212/2026)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1035641"
+          },
+          {
+            "nombre": "Web de la Generalitat, convocatòria 870",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-870"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "228 places de torn lliure (32 reservades a discapacitat legal i 15 a discapacitat intel·lectual), amb un torn de promoció habilitat d'ofici per al personal laboral fix de la categoria subalterna.",
+            "es": "228 plazas de turno libre (32 reservadas a discapacidad legal y 15 a discapacidad intelectual), con un turno de promoción habilitado de oficio para el personal laboral fijo de la categoría subalterna."
+          },
+          {
+            "ca": "Inscripció del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 es van publicar els resultats de la fase d'oposició i es va obrir la fase de mèrits.",
+            "es": "Inscripción del 03/02/2026 (9 h) al 17/02/2026 (8.59 h). El 03/09/2026 se publicaron los resultados de la fase de oposición y se abrió la fase de méritos."
+          },
+          {
+            "ca": "Test de 60 preguntes per al torn lliure, fet el 27/06/2026.",
+            "es": "Test de 60 preguntas para turno libre, celebrado el 27/06/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "No cal titulació.",
+            "es": "No se exige titulación."
+          },
+          {
+            "ca": "Nivell B2 de català i de castellà.",
+            "es": "Nivel B2 de catalán y de castellano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "generalitat-907-estadistica",
+      "organismo": "Generalitat de Catalunya",
+      "cuerpo": {
+        "ca": "Cos superior d'administració, escala d'estadística i d'anàlisi (convocatòria 907)",
+        "es": "Cuerpo superior de administración, escala de estadística y de análisis (convocatoria 907)"
+      },
+      "nombreCorto": {
+        "ca": "estadística Generalitat",
+        "es": "estadística Generalitat"
+      },
+      "grupo": "A1",
+      "plazas": 29,
+      "estado": "en curso",
+      "referencia": "Resolució PRE/3213/2026, de 4 de setembre (convocatòria 907; DOGC núm. 9750)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-09-14",
+      "plazoHasta": "2026-09-29",
+      "fechaExamen": null,
+      "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Totes de torn lliure (3 reservades a persones amb discapacitat). Les bases preveuen la prova per al primer trimestre de 2027, sense data.",
+        "es": "Todas de turno libre (3 reservadas a personas con discapacidad). Las bases prevén la prueba para el primer trimestre de 2027, sin fecha."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9750, 14/09/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1054149"
+          },
+          {
+            "nombre": "Web de la Generalitat, convocatòria 907",
+            "url": "https://web.gencat.cat/ca/generalitat/treballar-generalitat/oposicions/funcionari/funcio-publica/convocatoria-907"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/17360463"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "29 places de torn lliure de l'escala d'estadística i d'anàlisi (A1), 3 reservades a persones amb discapacitat, de les ofertes de 2024, 2025 i 2026.",
+            "es": "29 plazas de turno libre de la escala de estadística y de análisis (A1), 3 reservadas a personas con discapacidad, de las ofertas de 2024, 2025 y 2026."
+          },
+          {
+            "ca": "Inscripció del 15/09/2026 al 29/09/2026; el termini ja és tancat.",
+            "es": "Inscripción del 15/09/2026 al 29/09/2026; el plazo ya está cerrado."
+          },
+          {
+            "ca": "Concurs oposició (60 + 40 punts). Les bases preveuen que la prova es faci durant el primer trimestre de 2027.",
+            "es": "Concurso-oposición (60 + 40 puntos). Las bases prevén que la prueba se celebre durante el primer trimestre de 2027."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Títol universitari de grau, llicenciatura, enginyeria o arquitectura.",
+            "es": "Título universitario de grado, licenciatura, ingeniería o arquitectura."
+          },
+          {
+            "ca": "Nivell C1 de català i de castellà.",
+            "es": "Nivel C1 de catalán y de castellano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ics-100-2025-zelador",
+      "organismo": "ICS",
+      "cuerpo": {
+        "ca": "Zelador/a (codi E-177, convocatòria 100-2025)",
+        "es": "Celador/a (código E-177, convocatoria 100-2025)"
+      },
+      "nombreCorto": {
+        "ca": "zelador ICS",
+        "es": "celador ICS"
+      },
+      "grupo": "AP",
+      "plazas": 313,
+      "estado": "en curso",
+      "referencia": "Resolució SLT/2380/2025, de 20 de juny (convocatòria 100-2025)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2025-06-26",
+      "plazoHasta": "2025-07-31",
+      "fechaExamen": null,
+      "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "251 places de torn lliure (218 a jornada completa i 33 a temps parcial) i 62 de promoció interna; certificat d'escolaritat i català B1. Tribunal publicat al DOGC 9758 (25/09/2026); a 02/11/2026 no hi ha data d'examen.",
+        "es": "251 plazas de turno libre (218 a jornada completa y 33 a tiempo parcial) y 62 de promoción interna; certificado de escolaridad y catalán B1. Tribunal publicado en el DOGC 9758 (25/09/2026); a 02/11/2026 no hay fecha de examen."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9441, 26/06/2025 (Resolució SLT/2380/2025)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017813"
+          },
+          {
+            "nombre": "ICS, convocatòria 100-2025",
+            "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/"
+          },
+          {
+            "nombre": "ICS, novetats de la convocatòria",
+            "url": "https://ics.gencat.cat/ca/lics/treballeu-a-lics/treball-fix/novetats/"
+          },
+          {
+            "nombre": "DOGC núm. 9758, 25/09/2026 (tribunal)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1055126"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/19767240"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "313 places (agrupacions professionals, codi E-177): 218 pel torn lliure a jornada completa (25 reservades), 33 de torn lliure a temps parcial (2 reservades) i 62 pel torn de promoció interna (6 reservades).",
+            "es": "313 plazas (agrupaciones profesionales, código E-177): 218 de turno libre a jornada completa (25 reservadas), 33 de turno libre a tiempo parcial (2 reservadas) y 62 de promoción interna (6 reservadas)."
+          },
+          {
+            "ca": "Inscripció del 27/06/2025 al 31/07/2025 (25 dies hàbils). Llista definitiva d'admesos publicada el 19/06/2026.",
+            "es": "Inscripción del 27/06/2025 al 31/07/2025 (25 días hábiles). Lista definitiva de admitidos publicada el 19/06/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Certificat d'escolaritat, d'EGB o equivalent.",
+            "es": "Certificado de escolaridad, de EGB o equivalente."
+          },
+          {
+            "ca": "Nivell B1 de català.",
+            "es": "Nivel B1 de catalán."
+          }
+        ]
+      }
+    },
+    {
+      "id": "barcelona-guardia-urbana-agents-2025",
+      "organismo": "Ajuntament de Barcelona",
+      "cuerpo": {
+        "ca": "Agent de la Guàrdia Urbana de Barcelona",
+        "es": "Agente de la Guardia Urbana de Barcelona"
+      },
+      "nombreCorto": {
+        "ca": "Guàrdia Urbana de Barcelona",
+        "es": "Guardia Urbana de Barcelona"
+      },
+      "grupo": null,
+      "plazas": 134,
+      "estado": "en curso",
+      "referencia": "Bases aprovades per la Comissió de Govern el 06/03/2025",
+      "diario": "BOPB",
+      "fechaPublicacion": "2025-03-12",
+      "plazoHasta": "2025-04-08",
+      "fechaExamen": null,
+      "url": "https://ajuntament.barcelona.cat/guardiaurbana/en/noticia/1494885",
+      "oposicion": null,
+      "verificado": "fuente primaria",
+      "nota": {
+        "ca": "100 places de l'OPO 2025 i 34 d'ofertes anteriors, ampliables amb vacants de l'OPO 2026. Set proves; l'Ajuntament volia acabar el procés a final de 2026. No s'han trobat resultats de la primera prova ni cap convocatòria d'agents del 2026.",
+        "es": "100 plazas de la OPE 2025 y 34 de ofertas anteriores, ampliables con vacantes de la OPE 2026. Siete pruebas; el Ayuntamiento quería terminar el proceso a finales de 2026. No se han encontrado resultados de la primera prueba ni ninguna convocatoria de agentes de 2026."
+      }
+    },
+    {
+      "id": "barcelona-127-2026-a1-a2-c1",
+      "organismo": "Ajuntament de Barcelona",
+      "cuerpo": {
+        "ca": "Places dels subgrups A1, A2 i C1, concurs oposició lliure (exp. 127/2026)",
+        "es": "Plazas de los subgrupos A1, A2 y C1, concurso-oposición libre (exp. 127/2026)"
+      },
+      "nombreCorto": {
+        "ca": "Ajuntament de Barcelona A1, A2 i C1",
+        "es": "Ayuntamiento de Barcelona A1, A2 y C1"
+      },
+      "grupo": "varios",
+      "plazas": 280,
+      "estado": "en curso",
+      "referencia": "Bases de la convocatòria de l'any 2026 per als subgrups A1, A2 i C1, concurs oposició lliure (127/2026), aprovades per la Comissió de Govern el 25/06/2026",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-07-02",
+      "plazoHasta": "2026-07-28",
+      "fechaExamen": null,
+      "url": "https://bop.diba.cat/anunci/3963051",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "31 categories, entre d'altres 37 places de TS en dret, 35 de gestió d'administració general (A2), 31 de TM en treball social, 20 de TS en arquitectura i 17 de TS en gestió. Termini tancat el 28/07/2026; encara no hi ha dates d'examen.",
+        "es": "31 categorías, entre otras 37 plazas de TS en derecho, 35 de gestión de administración general (A2), 31 de TM en trabajo social, 20 de TS en arquitectura y 17 de TS en gestión. Plazo cerrado el 28/07/2026; aún no hay fechas de examen."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 02/07/2026 (CVE 202610113299)",
+            "url": "https://bop.diba.cat/anunci/3963051"
+          },
+          {
+            "nombre": "DOGC núm. 9713, 22/07/2026 (esmena de les bases)",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1050522"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21856457"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "31 categories dels subgrups A1, A2 i C1 per concurs oposició lliure. Les bases del BOPB en sumaven 295 places; l'esmena del DOGC 9713 (22/07/2026) en va reduir algunes (TA laboratori 5, TE educació especial 15, TE educació infantil 6 + 1 de reserva) i el total queda en 280.",
+            "es": "31 categorías de los subgrupos A1, A2 y C1 por concurso-oposición libre. Las bases del BOPB sumaban 295 plazas; la enmienda del DOGC 9713 (22/07/2026) redujo algunas (TA laboratorio 5, TE educación especial 15, TE educación infantil 6 + 1 de reserva) y el total queda en 280."
+          },
+          {
+            "ca": "Entre d'altres: 37 places de TS en dret, 35 de gestió d'administració general, 31 de TM en treball social, 20 de TS en arquitectura, 17 de TS en gestió i 16 de TS en TIC.",
+            "es": "Entre otras: 37 plazas de TS en derecho, 35 de gestión de administración general, 31 de TM en trabajo social, 20 de TS en arquitectura, 17 de TS en gestión y 16 de TS en TIC."
+          },
+          {
+            "ca": "Termini de sol·licituds: fins a vint dies naturals des de l'endemà de l'anunci al DOGC 9703 (08/07/2026), és a dir, fins al 28/07/2026.",
+            "es": "Plazo de solicitudes: hasta veinte días naturales desde el día siguiente al anuncio en el DOGC 9703 (08/07/2026), es decir, hasta el 28/07/2026."
+          }
+        ]
+      }
+    },
+    {
+      "id": "badalona-guardia-urbana-2026",
+      "organismo": "Ajuntament de Badalona",
+      "cuerpo": {
+        "ca": "Agent de la Guàrdia Urbana de Badalona, oposició lliure",
+        "es": "Agente de la Guardia Urbana de Badalona, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Guàrdia Urbana de Badalona",
+        "es": "Guardia Urbana de Badalona"
+      },
+      "grupo": "C1",
+      "plazas": 67,
+      "estado": "en curso",
+      "referencia": "Resolució núm. 2026007874, de 12/06/2026 (bases al BOPB de 16/06/2026; DOGC 9690; BOE-A-2026-13701)",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-06-16",
+      "plazoHasta": "2026-07-09",
+      "fechaExamen": null,
+      "url": "https://bop.diba.cat/anunci/3958461",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "50 places de l'OPO 2026 i 17 de taxa de reposició; torn reservat del 40% per a dones. Llistes d'admesos del 14 i el 30/07/2026; el CIDO registra una resolució de la convocatòria al tauler el 28/09/2026, que no s'ha pogut llegir.",
+        "es": "50 plazas de la OPE 2026 y 17 de tasa de reposición; turno reservado del 40% para mujeres. Listas de admitidos del 14 y el 30/07/2026; el CIDO registra una resolución de la convocatoria en el tablón el 28/09/2026, que no se ha podido leer."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 16/06/2026 (CVE 202610107895)",
+            "url": "https://bop.diba.cat/anunci/3958461"
+          },
+          {
+            "nombre": "BOE núm. 153, 24/06/2026 (BOE-A-2026-13701)",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13701"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21766402"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "67 places vacants d'agent de la Guàrdia Urbana (subgrup C1) per oposició: 50 de l'OPO 2026 i 17 de taxa de reposició, amb un torn reservat del 40% per a dones.",
+            "es": "67 plazas vacantes de agente de la Guardia Urbana (subgrupo C1) por oposición: 50 de la OPE 2026 y 17 de tasa de reposición, con un turno reservado del 40% para mujeres."
+          },
+          {
+            "ca": "Termini de sol·licituds: vint dies naturals des de l'endemà de la publicació al DOGC (DOGC 9690, 19/06/2026), fins al 09/07/2026.",
+            "es": "Plazo de solicitudes: veinte días naturales desde el día siguiente a la publicación en el DOGC (DOGC 9690, 19/06/2026), hasta el 09/07/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic o un altre títol oficial equivalent o superior; tenir 18 anys.",
+            "es": "Bachillerato, técnico u otro título oficial equivalente o superior; tener 18 años."
+          },
+          {
+            "ca": "Nivell B2 de català i permisos de conduir B i A2 (l'A2 es pot presentar més tard, abans de les pràctiques).",
+            "es": "Nivel B2 de catalán y permisos de conducir B y A2 (el A2 se puede presentar más tarde, antes de las prácticas)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "terrassa-policia-municipal-2026",
+      "organismo": "Ajuntament de Terrassa",
+      "cuerpo": {
+        "ca": "Agent de la Policia Municipal de Terrassa, oposició lliure",
+        "es": "Agente de la Policía Municipal de Terrassa, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Policia Municipal de Terrassa",
+        "es": "Policía Municipal de Terrassa"
+      },
+      "grupo": "C1",
+      "plazas": 9,
+      "estado": "cerrada",
+      "referencia": "Resolució núm. 2026-02-27 ABPS-02257/2026 (bases 1f/AGENTS/2026), ampliada a 9 places per la Resolució 2026-03-25 ABPS 03943/2026",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-03-03",
+      "plazoHasta": "2026-04-07",
+      "fechaExamen": "2026-05-30",
+      "url": "https://bop.diba.cat/anunci/3905598",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "7 places de l'OPO 2025 i 2 de l'OPO 2026, 4 reservades a dones. La prova cultural i teòrica es va fer el 30/05/2026 i el tribunal va proposar els nomenaments en pràctiques el 29/09/2026.",
+        "es": "7 plazas de la OPE 2025 y 2 de la OPE 2026, 4 reservadas a mujeres. La prueba cultural y teórica se celebró el 30/05/2026 y el tribunal propuso los nombramientos en prácticas el 29/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 03/03/2026 (CVE 202610040223)",
+            "url": "https://bop.diba.cat/anunci/3905598"
+          },
+          {
+            "nombre": "BOPB, 27/03/2026 (ampliació a 9 places)",
+            "url": "https://bop.diba.cat/anunci/3916017"
+          },
+          {
+            "nombre": "Acta final del tribunal, 29/09/2026",
+            "url": "https://aoberta.terrassa.cat/documents/ocupacio1760811700.pdf?codidoc=RTQ3RkQ3MDg0REZFRjBEQ0NBMkUzOEI2RDdEM0I2Rjg=&idrel=5266"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21179389"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Les bases (BOPB 03/03/2026, DOGC 9619 de 06/03/2026) convocaven 7 places d'agent per oposició lliure; el 25/03/2026 se n'hi van afegir 2 de l'OPO 2026 i el total va passar a 9, amb 4 reservades a dones.",
+            "es": "Las bases (BOPB 03/03/2026, DOGC 9619 de 06/03/2026) convocaban 7 plazas de agente por oposición libre; el 25/03/2026 se añadieron 2 de la OPE 2026 y el total pasó a 9, con 4 reservadas a mujeres."
+          },
+          {
+            "ca": "Termini de 20 dies hàbils des de l'endemà de la convocatòria al DOGC; el CIDO el tanca el 07/04/2026.",
+            "es": "Plazo de 20 días hábiles desde el día siguiente a la convocatoria en el DOGC; el CIDO lo cierra el 07/04/2026."
+          },
+          {
+            "ca": "Prova de català el 20 i 21/05/2026 i prova cultural i teòrica el 30/05/2026 a la UAB. El 29/09/2026 el tribunal va proposar el nomenament de funcionaris en pràctiques.",
+            "es": "Prueba de catalán el 20 y 21/05/2026 y prueba cultural y teórica el 30/05/2026 en la UAB. El 29/09/2026 el tribunal propuso el nombramiento de funcionarios en prácticas."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat o tècnic, o equivalent.",
+            "es": "Bachillerato o técnico, o equivalente."
+          },
+          {
+            "ca": "Nivell B2 de català i permisos de conduir B i A2.",
+            "es": "Nivel B2 de catalán y permisos de conducir B y A2."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sabadell-policia-municipal-2026",
+      "organismo": "Ajuntament de Sabadell",
+      "cuerpo": {
+        "ca": "Agent/a de la Policia Municipal de Sabadell, oposició lliure",
+        "es": "Agente de la Policía Municipal de Sabadell, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Policia Municipal de Sabadell",
+        "es": "Policía Municipal de Sabadell"
+      },
+      "grupo": "C1",
+      "plazas": 5,
+      "estado": "cerrada",
+      "referencia": "Decret núm. 3041/2026, de 18 de març (codi OPC10326)",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-03-19",
+      "plazoHasta": "2026-04-17",
+      "fechaExamen": "2026-06-02",
+      "url": "https://bop.diba.cat/anunci/3912657",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "2 places reservades a dones; batxillerat, català B2 i permisos B i A2. L'ordre de prelació final es va publicar el 15/09/2026.",
+        "es": "2 plazas reservadas a mujeres; bachillerato, catalán B2 y permisos B y A2. El orden de prelación final se publicó el 15/09/2026."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 19/03/2026 (CVE 202610052515)",
+            "url": "https://bop.diba.cat/anunci/3912657"
+          },
+          {
+            "nombre": "BOE núm. 77, 28/03/2026 (BOE-A-2026-7150)",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7150"
+          },
+          {
+            "nombre": "Ordre de prelació final, 15/09/2026",
+            "url": "https://www.sabadell.cat/images/seleccio/OPC103226Ordre_de_prelacio_resultats_finals.pdf"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21170304"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "5 places d'agent de la Policia Municipal per oposició lliure (OPO 2026), 2 reservades a dones, més el 10% de les vacants que es produeixin fins a les proves i fins a un 50% addicional per a vacants futures de les OPO 2027 i 2028.",
+            "es": "5 plazas de agente de la Policía Municipal por oposición libre (OPE 2026), 2 reservadas a mujeres, más el 10% de las vacantes que se produzcan hasta las pruebas y hasta un 50% adicional para vacantes futuras de las OPE 2027 y 2028."
+          },
+          {
+            "ca": "Termini de 20 dies naturals des de l'endemà de l'última publicació (BOE del 28/03/2026): del 29/03 al 17/04/2026. Primera prova el 02/06/2026 segons el CIDO.",
+            "es": "Plazo de 20 días naturales desde el día siguiente a la última publicación (BOE del 28/03/2026): del 29/03 al 17/04/2026. Primera prueba el 02/06/2026 según el CIDO."
+          },
+          {
+            "ca": "L'Ajuntament va publicar l'ordre de prelació amb els resultats finals el 15/09/2026.",
+            "es": "El Ayuntamiento publicó el orden de prelación con los resultados finales el 15/09/2026."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxiller, tècnic o títol equivalent o superior.",
+            "es": "Bachiller, técnico o título equivalente o superior."
+          },
+          {
+            "ca": "Nivell B2 de català i permisos de conduir B i A2.",
+            "es": "Nivel B2 de catalán y permisos de conducir B y A2."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mataro-policia-local-2026",
+      "organismo": "Ajuntament de Mataró",
+      "cuerpo": {
+        "ca": "Agent de la Policia Local de Mataró, oposició lliure",
+        "es": "Agente de la Policía Local de Mataró, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Policia Local de Mataró",
+        "es": "Policía Local de Mataró"
+      },
+      "grupo": "C1",
+      "plazas": 15,
+      "estado": "cerrada",
+      "referencia": "Decret 2499/2026, de 6 de març (exp. 2026/000010365)",
+      "diario": "BOPB",
+      "fechaPublicacion": "2026-03-12",
+      "plazoHasta": "2026-04-01",
+      "fechaExamen": "2026-06-13",
+      "url": "https://bop.diba.cat/anunci/3908891",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Català B2, permisos B i A2; es procurarà que el 40% de les places siguin per a dones. Proves teòrica i pràctica el 13/06/2026; el 16/10/2026 el tribunal va proposar els 15 nomenaments.",
+        "es": "Catalán B2, permisos B y A2; se procurará que el 40% de las plazas sean para mujeres. Pruebas teórica y práctica el 13/06/2026; el 16/10/2026 el tribunal propuso los 15 nombramientos."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "BOPB, 12/03/2026 (CVE 202610045529)",
+            "url": "https://bop.diba.cat/anunci/3908891"
+          },
+          {
+            "nombre": "DOGC núm. 9623, 12/03/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1039240"
+          },
+          {
+            "nombre": "Llista provisional d'admesos i dates de les proves",
+            "url": "https://www.mataro.cat/ca/lajuntament/oferta-docupacio-publica/acces-lliure/ofertes/15-places-dagent-de-la-policia-local-subgrup-c1/anunci_llista-prov-adm-i-excl-15-places-agents-pl26_firma.pdf"
+          },
+          {
+            "nombre": "Acta final III, 16/10/2026",
+            "url": "https://www.mataro.cat/ca/lajuntament/oferta-docupacio-publica/acces-lliure/ofertes/15-places-dagent-de-la-policia-local-subgrup-c1/07_acta-final_iii_15-places-agentpl_firma.pdf"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21236265"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "15 places d'agent de la Policia Local (subgrup C1) per oposició lliure; es procurarà que el 40% siguin ocupades per dones.",
+            "es": "15 plazas de agente de la Policía Local (subgrupo C1) por oposición libre; se procurará que el 40% sean ocupadas por mujeres."
+          },
+          {
+            "ca": "Termini de 20 dies naturals des de l'endemà de la convocatòria al DOGC (12/03/2026), fins a l'01/04/2026. Prova teòrica i cultural tipus test i prova pràctica el 13/06/2026 al TecnoCampus.",
+            "es": "Plazo de 20 días naturales desde el día siguiente a la convocatoria en el DOGC (12/03/2026), hasta el 01/04/2026. Prueba teórica y cultural tipo test y prueba práctica el 13/06/2026 en el TecnoCampus."
+          },
+          {
+            "ca": "El 16/10/2026 el tribunal va publicar la relació de les 15 propostes de nomenament en pràctiques.",
+            "es": "El 16/10/2026 el tribunal publicó la relación de las 15 propuestas de nombramiento en prácticas."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic o equivalent o superior; tenir 18 anys.",
+            "es": "Bachillerato, técnico o equivalente o superior; tener 18 años."
+          },
+          {
+            "ca": "Nivell B2 de català (o superar la prova) i permisos de conduir B i A2.",
+            "es": "Nivel B2 de catalán (o superar la prueba) y permisos de conducir B y A2."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tarragona-guardia-urbana-2026",
+      "organismo": "Ajuntament de Tarragona",
+      "cuerpo": {
+        "ca": "Agent de la Guàrdia Urbana de Tarragona, oposició lliure",
+        "es": "Agente de la Guardia Urbana de Tarragona, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Guàrdia Urbana de Tarragona",
+        "es": "Guardia Urbana de Tarragona"
+      },
+      "grupo": "C1",
+      "plazas": 12,
+      "estado": "cerrada",
+      "referencia": "Resolució de 30/03/2026 (bases al BOPT de 13/04/2026; DOGC 9642; BOE-A-2026-8735; exp. 2026/2-G510)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-04-10",
+      "plazoHasta": "2026-05-20",
+      "fechaExamen": "2026-06-29",
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1041556",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "Places de les OPO 2025 i 2026, 5 reservades a dones, més 1 plaça addicional per a una futura vacant. Primera i segona prova el 29/06/2026; el 17/09/2026 el tribunal va proposar el nomenament de les 12 persones en pràctiques.",
+        "es": "Plazas de las OPE 2025 y 2026, 5 reservadas a mujeres, más 1 plaza adicional para una futura vacante. Primera y segunda prueba el 29/06/2026; el 17/09/2026 el tribunal propuso el nombramiento de las 12 personas en prácticas."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "fechaExamen",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9642, 10/04/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1041556"
+          },
+          {
+            "nombre": "BOE núm. 97, 21/04/2026 (BOE-A-2026-8735)",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8735"
+          },
+          {
+            "nombre": "Resolució de 23/06/2026 (admesos i data de les proves)",
+            "url": "https://seu2.tarragona.cat/documentPublic/download/42894"
+          },
+          {
+            "nombre": "Anunci del tribunal, 17/09/2026",
+            "url": "https://seu2.tarragona.cat/documentPublic/download/43059"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/20881471"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Dotze places d'agent de la Guàrdia Urbana (subgrup C1) per oposició lliure, de les OPO 2025 i 2026, cinc reservades a dones, més una plaça addicional per a una futura vacant.",
+            "es": "Doce plazas de agente de la Guardia Urbana (subgrupo C1) por oposición libre, de las OPE 2025 y 2026, cinco reservadas a mujeres, más una plaza adicional para una futura vacante."
+          },
+          {
+            "ca": "Termini de vint dies hàbils des de l'endemà de l'última publicació (BOE del 21/04/2026): fins al 20/05/2026. Primera i segona prova el 29/06/2026.",
+            "es": "Plazo de veinte días hábiles desde el día siguiente a la última publicación (BOE del 21/04/2026): hasta el 20/05/2026. Primera y segunda prueba el 29/06/2026."
+          },
+          {
+            "ca": "El 17/09/2026 el tribunal va proposar les 12 persones aprovades com a funcionàries en pràctiques.",
+            "es": "El 17/09/2026 el tribunal propuso a las 12 personas aprobadas como funcionarias en prácticas."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic o equivalent o superior; alçada mínima d'1,55 m (dones) i 1,65 m (homes).",
+            "es": "Bachillerato, técnico o equivalente o superior; estatura mínima de 1,55 m (mujeres) y 1,65 m (hombres)."
+          },
+          {
+            "ca": "Nivell B2 de català (o superar la prova) i permisos de conduir B i A2.",
+            "es": "Nivel B2 de catalán (o superar la prueba) y permisos de conducir B y A2."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hospitalet-policia-local-2026",
+      "organismo": "Ajuntament de L'Hospitalet de Llobregat",
+      "cuerpo": {
+        "ca": "Agent de la Policia Local (Guàrdia Urbana) de L'Hospitalet, oposició lliure",
+        "es": "Agente de la Policía Local (Guardia Urbana) de L'Hospitalet, oposición libre"
+      },
+      "nombreCorto": {
+        "ca": "Guàrdia Urbana de L'Hospitalet",
+        "es": "Guardia Urbana de L'Hospitalet"
+      },
+      "grupo": "C1",
+      "plazas": 27,
+      "estado": "cerrada",
+      "referencia": "Resolució 6612/2026, de 12 de maig (exp. AJT/42000/2026)",
+      "diario": "DOGC",
+      "fechaPublicacion": "2026-05-15",
+      "plazoHasta": "2026-06-15",
+      "fechaExamen": null,
+      "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1044342",
+      "oposicion": null,
+      "verificado": "fuente secundaria",
+      "nota": {
+        "ca": "27 places de les OPO 2025 i 2026, amb reserva del 40% per a dones; cal tenir entre 18 i 35 anys. El 15/10/2026 el tribunal va proposar els nomenaments en pràctiques.",
+        "es": "27 plazas de las OPE 2025 y 2026, con reserva del 40% para mujeres; hay que tener entre 18 y 35 años. El 15/10/2026 el tribunal propuso los nombramientos en prácticas."
+      },
+      "comprobado": {
+        "fecha": "2026-11-02",
+        "campos": [
+          "referencia",
+          "diario",
+          "fechaPublicacion",
+          "plazas",
+          "plazoHasta",
+          "grupo",
+          "url",
+          "estado"
+        ],
+        "fuentes": [
+          {
+            "nombre": "DOGC núm. 9666, 15/05/2026",
+            "url": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1044342"
+          },
+          {
+            "nombre": "BOE núm. 127, 25/05/2026 (BOE-A-2026-11214)",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-11214"
+          },
+          {
+            "nombre": "Anunci del tribunal, 15/10/2026",
+            "url": "https://seuelectronica2.l-h.cat/siac/Publicacion_ver_doc.aspx?coddoc=GPG1AI01K1&id=4126"
+          },
+          {
+            "nombre": "CIDO, Diputació de Barcelona",
+            "url": "https://cido.diba.cat/oposicions/21493147"
+          }
+        ],
+        "datos": [
+          {
+            "ca": "Vint-i-set places d'agent de la Policia Local (subgrup C1) per oposició lliure, de les OPO 2025 i 2026, amb una reserva del 40% per a dones.",
+            "es": "Veintisiete plazas de agente de la Policía Local (subgrupo C1) por oposición libre, de las OPE 2025 y 2026, con una reserva del 40% para mujeres."
+          },
+          {
+            "ca": "Termini de 20 dies hàbils des de l'endemà de la publicació al DOGC (15/05/2026); el CIDO, segons la web municipal, el tanca el 15/06/2026.",
+            "es": "Plazo de 20 días hábiles desde el día siguiente a la publicación en el DOGC (15/05/2026); el CIDO, según la web municipal, lo cierra el 15/06/2026."
+          },
+          {
+            "ca": "El 15/10/2026 el tribunal va proposar el nomenament dels aspirants amb més puntuació com a agents en pràctiques.",
+            "es": "El 15/10/2026 el tribunal propuso el nombramiento de los aspirantes con mayor puntuación como agentes en prácticas."
+          }
+        ],
+        "requisitos": [
+          {
+            "ca": "Batxillerat, tècnic superior de cicle formatiu, tècnic especialista d'FP2 o equivalent; tenir 18 anys i no haver complert els 36.",
+            "es": "Bachillerato, técnico superior de ciclo formativo, técnico especialista de FP2 o equivalente; tener 18 años y no haber cumplido 36."
+          },
+          {
+            "ca": "Nivell B2 de català i permisos de conduir B i A2.",
+            "es": "Nivel B2 de catalán y permisos de conducir B y A2."
+          }
+        ]
+      }
+    }
+  ]
+}
