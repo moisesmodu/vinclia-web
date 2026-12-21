@@ -25,7 +25,7 @@
       "pdfUrl": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf",
       "plazas": 1587,
       "estado": "en curso",
-      "notas": "Concurs oposició lliure, 1.587 places (634 reservades a dones, dada de premsa/acadèmies). Inscripció del 9 al 22 de juny de 2026; taxa 46,45 €. 1a prova (coneixements, aptitudinal i idiomes) feta el 17-10-2026 a la UAB (Bellaterra); el 22-10-2026 la web oficial va publicar els models 01 i 02 de la subprova de coneixements i les plantilles de correcció. Calendari previst: prova física el 23-11-2026. Llista definitiva d'admesos: Resolució ISP/3282/2026 (DOGC 9755, 21-09-2026; dada de fonts secundàries). El text del DOGC no s'ha pogut obrir (dogc.gencat.cat bloquejat): referència, núm. DOGC i places surten de resultats de cerca de mossos.gencat.cat i tramits.gencat.cat. 'pdfUrl' apunta a la Guia d'estudi oficial (edició juny 2026, fe d'errades setembre 2026), no a les bases. TEMARI: les bases remeten al temari oficial (segons acadèmies, aprovat per la Resolució INT/1219/2017, DOGC 7382; NO confirmat amb fonts primàries). Estructura: àmbit A (7 temes), B (8) i C (5), que desenvolupa la guia oficial, més un àmbit D d'actualitat que la guia no desenvolupa (tema 21 aquí, amb pes reduït). Els títols dels temes s'han reconstruït de fragments de la guia oficial i de webs de preparació; cal contrastar-ne la redacció literal amb l'índex de la guia. No confirmat: si hi ha preguntes de reserva; una font diu que el qüestionari té 27 preguntes de temari + 3 d'actualitat; l'ordre exacte de les proves 2a-5a; les ponderacions de la prova física (33/33/33 o 30/30/40 segons la font).",
+      "notas": "Concurs oposició lliure, 1.587 places (634 reservades a dones, dada de premsa/acadèmies). Inscripció del 9 al 22 de juny de 2026; taxa 46,45 €. 1a prova (coneixements, aptitudinal i idiomes) feta el 17-10-2026 a la UAB (Bellaterra); el 22-10-2026 la web oficial va publicar els models 01 i 02 de la subprova de coneixements i les plantilles de correcció. Calendari previst: prova física el 23-11-2026. Llista definitiva d'admesos: Resolució ISP/3282/2026 (DOGC 9755, 21-09-2026; dada de fonts secundàries). El text del DOGC no s'ha pogut obrir (dogc.gencat.cat bloquejat): referència, núm. DOGC i places surten de resultats de cerca de mossos.gencat.cat i tramits.gencat.cat. 'pdfUrl' apunta a la Guia d'estudi oficial (edició juny 2026, fe d'errades setembre 2026), no a les bases. TEMARI: les bases remeten al temari oficial (segons acadèmies, aprovat per la Resolució INT/1219/2017, DOGC 7382; NO confirmat amb fonts primàries). Estructura: àmbit A (7 temes), B (8) i C (5), que desenvolupa la guia oficial, més un àmbit D d'actualitat que la guia no desenvolupa (tema 21 aquí, amb pes reduït). Els títols dels temes s'han reconstruït de fragments de la guia oficial i de webs de preparació; cal contrastar-ne la redacció literal amb l'índex de la guia. No confirmat: si hi ha preguntes de reserva; una font diu que el qüestionari té 27 preguntes de temari + 3 d'actualitat; l'ordre exacte de les proves 2a-5a; les ponderacions de la prova física (33/33/33 o 30/30/40 segons la font). ACTUALITZACIÓ 21-12-2026 (font secundària: resums del buscador; el PDF oficial no s'ha pogut obrir): segons la diligència 4 del tribunal (17-11-2026), la nota de tall per a la prova física a les places no reservades és de 13,785 punts i 2.922 dones van superar la 1a prova a les places reservades; segons acadèmies, la prova física es fa del 23-11 al 21-12-2026 i el calendari previst situa els resultats de la física i la convocatòria al test de competències el 15-01-2027 (orientatiu).",
       "verificado": "fuente primaria parcial (web oficial mossos.gencat.cat y tramits.gencat.cat citadas en resultados de búsqueda: referencia, DOGC 9681, fecha, 1.587 plazas, fechas de la 1a prova, formato 30 preguntas/eliminatoria/mínimo 4 en FAQ y documento '1a prova' 46/24); texto del DOGC y annex del temari no consultados directamente; temario y penalización contrastados con fuente secundaria (academias): comprobar"
     },
     "examen": {
@@ -1884,6 +1884,228 @@
       "gratis": false
     },
     {
+      "id": "moss-t01-028",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿En qué año desembarcó en Empúries un ejército romano, en el marco de la Segunda Guerra Púnica, hecho que marca el inicio de la romanización del actual territorio catalán?",
+        "opciones": [
+          "En el 575 a. C.",
+          "En el 218 a. C.",
+          "En el 133 a. C.",
+          "En el 27 a. C."
+        ],
+        "explicacion": "En el 218 a. C. Gneo Cornelio Escipión desembarcó en Empúries para cortar la retaguardia de Aníbal durante la Segunda Guerra Púnica; a partir de ahí comenzó la romanización."
+      },
+      "ca": {
+        "enunciado": "En quin any va desembarcar a Empúries un exèrcit romà, en el marc de la Segona Guerra Púnica, fet que marca l'inici de la romanització de l'actual territori català?",
+        "opciones": [
+          "El 575 aC",
+          "El 218 aC",
+          "El 133 aC",
+          "El 27 aC"
+        ],
+        "explicacion": "El 218 aC Gneu Corneli Escipió va desembarcar a Empúries per tallar la rereguarda d'Anníbal durant la Segona Guerra Púnica; a partir d'aquí va començar la romanització."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t01-029",
+      "tema": 1,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿Qué tratado firmaron en 1258 Jaume I y Luis IX de Francia, por el que el rey francés renunció a sus derechos sobre los condados catalanes y Jaume I a la mayor parte de sus pretensiones en Occitania?",
+        "opciones": [
+          "El Tratado de Corbeil",
+          "El Tratado de Almizra",
+          "El Tratado de Anagni",
+          "El Tratado de Cazola"
+        ],
+        "explicacion": "Por el Tratado de Corbeil (1258) Luis IX renunció a los derechos que tenía, como heredero de los reyes francos, sobre los condados catalanes, y Jaume I a sus pretensiones occitanas. Almizra (1244) y Cazola (1179) fueron tratados de reparto de conquistas con Castilla."
+      },
+      "ca": {
+        "enunciado": "Quin tractat van signar el 1258 Jaume I i Lluís IX de França, pel qual el rei francès va renunciar als seus drets sobre els comtats catalans i Jaume I a la major part de les seves pretensions a Occitània?",
+        "opciones": [
+          "El Tractat de Corbeil",
+          "El Tractat d'Almirra",
+          "El Tractat d'Anagni",
+          "El Tractat de Cazola"
+        ],
+        "explicacion": "Pel Tractat de Corbeil (1258) Lluís IX va renunciar als drets que tenia, com a hereu dels reis francs, sobre els comtats catalans, i Jaume I a les seves pretensions occitanes. Almirra (1244) i Cazola (1179) van ser tractats de repartiment de conquestes amb Castella."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t01-030",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Cuántos brazos o estamentos componían las Corts Catalanas medievales?",
+        "opciones": [
+          "Dos: el nobiliario y el real",
+          "Tres: el eclesiástico, el militar o nobiliario y el real",
+          "Cuatro: el eclesiástico, el de la alta nobleza, el de los caballeros y el real",
+          "Cinco: uno por cada veguería principal"
+        ],
+        "explicacion": "Las Corts Catalanas se componían de tres brazos: el eclesiástico, el militar (nobleza) y el real (ciudades y villas reales). Las Cortes de Aragón, en cambio, tenían cuatro, porque la nobleza se dividía en dos."
+      },
+      "ca": {
+        "enunciado": "Quants braços o estaments componien les Corts Catalanes medievals?",
+        "opciones": [
+          "Dos: el nobiliari i el reial",
+          "Tres: l'eclesiàstic, el militar o nobiliari i el reial",
+          "Quatre: l'eclesiàstic, el de l'alta noblesa, el dels cavallers i el reial",
+          "Cinc: un per cada vegueria principal"
+        ],
+        "explicacion": "Les Corts Catalanes es componien de tres braços: l'eclesiàstic, el militar (noblesa) i el reial (ciutats i viles reials). Les Corts d'Aragó, en canvi, en tenien quatre, perquè la noblesa es dividia en dos."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t01-031",
+      "tema": 1,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿En qué batalla, librada en 1213 contra los cruzados de Simón de Montfort, murió el rey Pere el Catòlic, padre de Jaume I?",
+        "opciones": [
+          "En la batalla de Las Navas de Tolosa",
+          "En la batalla de Portopí",
+          "En la batalla de El Puig",
+          "En la batalla de Muret"
+        ],
+        "explicacion": "Pere el Catòlic murió en la batalla de Muret (1213), cerca de Toulouse, defendiendo a sus vasallos occitanos frente a la cruzada albigense. Un año antes había participado en la victoria de Las Navas de Tolosa (1212)."
+      },
+      "ca": {
+        "enunciado": "En quina batalla, lliurada el 1213 contra els croats de Simó de Montfort, va morir el rei Pere el Catòlic, pare de Jaume I?",
+        "opciones": [
+          "A la batalla de Las Navas de Tolosa",
+          "A la batalla de Portopí",
+          "A la batalla del Puig",
+          "A la batalla de Muret"
+        ],
+        "explicacion": "Pere el Catòlic va morir a la batalla de Muret (1213), prop de Tolosa, defensant els seus vassalls occitans davant la croada albigesa. Un any abans havia participat en la victòria de Las Navas de Tolosa (1212)."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t01-032",
+      "tema": 1,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Con quién contrajo matrimonio en 1469 el futuro Fernando II de Aragón (el Católico), enlace que dio lugar a la unión dinástica de las coronas de Aragón y de Castilla?",
+        "opciones": [
+          "Con Juana la Beltraneja",
+          "Con Isabel de Castilla",
+          "Con Germana de Foix",
+          "Con Juana Enríquez"
+        ],
+        "explicacion": "Fernando se casó en 1469 con Isabel de Castilla; cuando ambos accedieron a sus tronos, las dos coronas quedaron unidas dinásticamente, aunque cada una conservó sus instituciones y leyes. Germana de Foix fue su segunda esposa, ya en el siglo XVI."
+      },
+      "ca": {
+        "enunciado": "Amb qui es va casar el 1469 el futur Ferran II d'Aragó (el Catòlic), enllaç que va donar lloc a la unió dinàstica de les corones d'Aragó i de Castella?",
+        "opciones": [
+          "Amb Joana la Beltraneja",
+          "Amb Isabel de Castella",
+          "Amb Germana de Foix",
+          "Amb Joana Enríquez"
+        ],
+        "explicacion": "Ferran es va casar el 1469 amb Isabel de Castella; quan tots dos van accedir als seus trons, les dues corones van quedar unides dinàsticament, tot i que cadascuna va conservar les seves institucions i lleis. Germana de Foix va ser la seva segona esposa, ja al segle XVI."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t01-033",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Qué presidente de la Generalitat proclamó en enero de 1641, durante la Guerra de los Segadores, la República Catalana bajo la protección de Francia?",
+        "opciones": [
+          "Rafael Casanova",
+          "Joan Fiveller",
+          "Pau Claris",
+          "Berenguer de Cruïlles"
+        ],
+        "explicacion": "Pau Claris, canónigo de Urgell y presidente de la Generalitat, proclamó en enero de 1641 la República Catalana bajo protección francesa; pocos días después se reconoció a Luis XIII como conde de Barcelona."
+      },
+      "ca": {
+        "enunciado": "Quin president de la Generalitat va proclamar el gener de 1641, durant la Guerra dels Segadors, la República Catalana sota la protecció de França?",
+        "opciones": [
+          "Rafael Casanova",
+          "Joan Fiveller",
+          "Pau Claris",
+          "Berenguer de Cruïlles"
+        ],
+        "explicacion": "Pau Claris, canonge d'Urgell i president de la Generalitat, va proclamar el gener de 1641 la República Catalana sota protecció francesa; pocs dies després es va reconèixer Lluís XIII com a comte de Barcelona."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.1",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "moss-t02-001",
       "tema": 2,
       "dificultad": 2,
@@ -2874,6 +3096,265 @@
         "tipo": "web",
         "norma": "Enciclopèdia.cat",
         "url": "https://www.enciclopedia.cat/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-028",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿En qué lugar, cercano a Montserrat, sufrieron las tropas napoleónicas en junio de 1808 sus primeros reveses en Cataluña, al inicio de la Guerra de la Independencia (Guerra del Francès)?",
+        "opciones": [
+          "En Girona",
+          "En Molins de Rei",
+          "En El Bruc",
+          "En Tarragona"
+        ],
+        "explicacion": "En los combates de El Bruc (junio de 1808) los somatenes y soldados frenaron por dos veces a las columnas francesas; de ahí nace la leyenda del tamborilero del Bruc. Girona es conocida por sus sitios de 1808-1809."
+      },
+      "ca": {
+        "enunciado": "En quin lloc, proper a Montserrat, van patir les tropes napoleòniques el juny de 1808 els primers revessos a Catalunya, a l'inici de la Guerra del Francès?",
+        "opciones": [
+          "A Girona",
+          "A Molins de Rei",
+          "Al Bruc",
+          "A Tarragona"
+        ],
+        "explicacion": "Als combats del Bruc (juny de 1808) els sometents i soldats van frenar dues vegades les columnes franceses; d'aquí neix la llegenda del timbaler del Bruc. Girona és coneguda pels setges de 1808-1809."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-029",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿Qué trayecto cubría la primera línea de ferrocarril de la península Ibérica, inaugurada en 1848?",
+        "opciones": [
+          "Barcelona-Mataró",
+          "Madrid-Aranjuez",
+          "Barcelona-Sabadell",
+          "Barcelona-Tarragona"
+        ],
+        "explicacion": "La línea Barcelona-Mataró, inaugurada en 1848, fue el primer ferrocarril de la península. La línea Madrid-Aranjuez se inauguró en 1851."
+      },
+      "ca": {
+        "enunciado": "Quin trajecte cobria la primera línia de ferrocarril de la península Ibèrica, inaugurada el 1848?",
+        "opciones": [
+          "Barcelona-Mataró",
+          "Madrid-Aranjuez",
+          "Barcelona-Sabadell",
+          "Barcelona-Tarragona"
+        ],
+        "explicacion": "La línia Barcelona-Mataró, inaugurada el 1848, va ser el primer ferrocarril de la península. La línia Madrid-Aranjuez es va inaugurar el 1851."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-030",
+      "tema": 2,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿A qué rey se presentó en 1885 el Memorial de Greuges, considerado el primer acto político del catalanismo ante el poder central?",
+        "opciones": [
+          "A Isabel II",
+          "A Alfonso XII",
+          "A Amadeo I",
+          "A Alfonso XIII"
+        ],
+        "explicacion": "El Memorial de Greuges (Memoria en defensa de los intereses morales y materiales de Cataluña) se presentó en 1885 a Alfonso XII, que murió ese mismo año. Alfonso XIII nació en 1886."
+      },
+      "ca": {
+        "enunciado": "A quin rei es va presentar el 1885 el Memorial de Greuges, considerat el primer acte polític del catalanisme davant el poder central?",
+        "opciones": [
+          "A Isabel II",
+          "A Alfons XII",
+          "A Amadeu I",
+          "A Alfons XIII"
+        ],
+        "explicacion": "El Memorial de Greuges (Memòria en defensa dels interessos morals i materials de Catalunya) es va presentar el 1885 a Alfons XII, que va morir aquell mateix any. Alfons XIII va néixer el 1886."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-031",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Qué conquista laboral se logró en España a raíz de la huelga de La Canadiense (Barcelona, 1919)?",
+        "opciones": [
+          "El reconocimiento del derecho de huelga",
+          "El descanso dominical",
+          "El sufragio universal masculino",
+          "La jornada laboral de ocho horas"
+        ],
+        "explicacion": "La huelga de La Canadiense (febrero-marzo de 1919) paralizó Barcelona y desembocó en el decreto que estableció la jornada laboral de ocho horas."
+      },
+      "ca": {
+        "enunciado": "Quina conquesta laboral es va assolir a Espanya arran de la vaga de La Canadenca (Barcelona, 1919)?",
+        "opciones": [
+          "El reconeixement del dret de vaga",
+          "El descans dominical",
+          "El sufragi universal masculí",
+          "La jornada laboral de vuit hores"
+        ],
+        "explicacion": "La vaga de La Canadenca (febrer-març de 1919) va paralitzar Barcelona i va desembocar en el decret que va establir la jornada laboral de vuit hores."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-032",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Qué central sindical de orientación anarcosindicalista se fundó en Barcelona en 1910?",
+        "opciones": [
+          "La Unión General de Trabajadores (UGT)",
+          "La Confederación Nacional del Trabajo (CNT)",
+          "Comisiones Obreras (CCOO)",
+          "La Unió de Rabassaires"
+        ],
+        "explicacion": "La CNT se fundó en Barcelona en 1910 y fue el sindicato hegemónico del movimiento obrero catalán hasta la Guerra Civil. La UGT, socialista, también se fundó en Barcelona, pero en 1888."
+      },
+      "ca": {
+        "enunciado": "Quina central sindical d'orientació anarcosindicalista es va fundar a Barcelona el 1910?",
+        "opciones": [
+          "La Unió General de Treballadors (UGT)",
+          "La Confederació Nacional del Treball (CNT)",
+          "Comissions Obreres (CCOO)",
+          "La Unió de Rabassaires"
+        ],
+        "explicacion": "La CNT es va fundar a Barcelona el 1910 i va ser el sindicat hegemònic del moviment obrer català fins a la Guerra Civil. La UGT, socialista, també es va fundar a Barcelona, però el 1888."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-033",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Qué batalla de la Guerra Civil, librada entre julio y noviembre de 1938, fue la más larga del conflicto y precedió a la ocupación de Cataluña por el ejército franquista?",
+        "opciones": [
+          "La batalla del Jarama",
+          "La batalla de Teruel",
+          "La batalla del Ebro",
+          "La batalla de Brunete"
+        ],
+        "explicacion": "La batalla del Ebro (julio-noviembre de 1938) fue la más larga y cruenta de la Guerra Civil; la derrota republicana abrió paso a la ofensiva sobre Cataluña y a la caída de Barcelona en enero de 1939."
+      },
+      "ca": {
+        "enunciado": "Quina batalla de la Guerra Civil, lliurada entre el juliol i el novembre de 1938, va ser la més llarga del conflicte i va precedir l'ocupació de Catalunya per l'exèrcit franquista?",
+        "opciones": [
+          "La batalla del Jarama",
+          "La batalla de Terol",
+          "La batalla de l'Ebre",
+          "La batalla de Brunete"
+        ],
+        "explicacion": "La batalla de l'Ebre (juliol-novembre de 1938) va ser la més llarga i cruenta de la Guerra Civil; la derrota republicana va obrir pas a l'ofensiva sobre Catalunya i a la caiguda de Barcelona el gener de 1939."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t02-034",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Quién sucedió a Jordi Pujol como presidente de la Generalitat en diciembre de 2003?",
+        "opciones": [
+          "Artur Mas",
+          "José Montilla",
+          "Pasqual Maragall",
+          "Josep-Lluís Carod-Rovira"
+        ],
+        "explicacion": "Pasqual Maragall fue investido presidente de la Generalitat en diciembre de 2003, tras veintitrés años de gobiernos de Jordi Pujol. José Montilla le sucedió en 2006 y Artur Mas fue presidente a partir de 2010."
+      },
+      "ca": {
+        "enunciado": "Qui va succeir Jordi Pujol com a president de la Generalitat el desembre de 2003?",
+        "opciones": [
+          "Artur Mas",
+          "José Montilla",
+          "Pasqual Maragall",
+          "Josep-Lluís Carod-Rovira"
+        ],
+        "explicacion": "Pasqual Maragall va ser investit president de la Generalitat el desembre de 2003, després de vint-i-tres anys de governs de Jordi Pujol. José Montilla el va succeir el 2006 i Artur Mas va ser president a partir del 2010."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.2",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
       },
       "origen": "ia",
       "verificacion": {
@@ -3937,6 +4418,326 @@
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777"
       },
       "cita": "el número de plazas que se hayan cubierto por este sistema no puede ser superior al quince por ciento de la plantilla en cada categoría.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-028",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 1.2 de la Ley 10/1994, en el campo de la seguridad pública las entidades locales y la Generalidad:",
+        "opciones": [
+          "Actúan con plena independencia y sin deber de información recíproca",
+          "Coordinarán sus actuaciones y colaborarán en el ejercicio de sus funciones",
+          "Quedan sometidas al mando único del Departamento de Gobernación",
+          "Solo pueden actuar conjuntamente previa autorización de la Junta de Seguridad de Cataluña"
+        ],
+        "explicacion": "El artículo 1.2 establece que las entidades locales y la Generalidad, en el ámbito de sus competencias en seguridad pública, coordinarán sus actuaciones y colaborarán en el ejercicio de sus funciones; no prevé mando único ni autorización previa."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 1.2 de la Llei 10/1994, en el camp de la seguretat pública les entitats locals i la Generalitat:",
+        "opciones": [
+          "Actuen amb plena independència i sense deure d'informació recíproca",
+          "Han de coordinar llurs actuacions i col·laborar en l'exercici de llurs funcions",
+          "Queden sotmeses al comandament únic del Departament de Governació",
+          "Només poden actuar conjuntament amb l'autorització prèvia de la Junta de Seguretat de Catalunya"
+        ],
+        "explicacion": "L'article 1.2 estableix que les entitats locals i la Generalitat, en l'àmbit de llurs competències en seguretat pública, han de coordinar llurs actuacions i col·laborar en l'exercici de llurs funcions; no preveu comandament únic ni autorització prèvia."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "1.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a1"
+      },
+      "cita": "Las entidades locales y la Generalidad, en el ámbito de sus competencias en el campo de la seguridad pública, coordinarán sus actuaciones y colaborarán en el ejercicio de sus funciones.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-029",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "El artículo 2 de la Ley 10/1994 atribuye el mando supremo del Cuerpo de Mossos d'Esquadra al Gobierno de la Generalidad. Según ese mismo artículo, ¿quién ejerce dicho mando?",
+        "opciones": [
+          "La persona titular de la Dirección General de la Policía",
+          "El comisario jefe del Cuerpo",
+          "La Junta de Seguridad de Cataluña",
+          "La persona titular del Departamento de Gobernación"
+        ],
+        "explicacion": "El artículo 2 dispone que el mando supremo, que corresponde al Gobierno por medio del Presidente, lo ejerce la persona titular del Departamento de Gobernación, en los términos del artículo 16."
+      },
+      "ca": {
+        "enunciado": "L'article 2 de la Llei 10/1994 atribueix el comandament suprem del Cos de Mossos d'Esquadra al Govern de la Generalitat. Segons aquest mateix article, qui exerceix aquest comandament?",
+        "opciones": [
+          "La persona titular de la Direcció General de la Policia",
+          "El comissari en cap del Cos",
+          "La Junta de Seguretat de Catalunya",
+          "La persona titular del Departament de Governació"
+        ],
+        "explicacion": "L'article 2 disposa que el comandament suprem, que correspon al Govern per mitjà del president, l'exerceix la persona titular del Departament de Governació, en els termes de l'article 16."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a2"
+      },
+      "cita": "Este mando lo ejerce la persona titular del Departamento de Gobernación, en los términos que establece el artículo 16.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-030",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 7 de la Ley 10/1994, en los delitos de atentado en que se empleen armas de fuego, explosivos u otros medios de peligrosidad análoga, los miembros del Cuerpo de Mossos d'Esquadra tienen, a efectos de su protección penal, la consideración de:",
+        "opciones": [
+          "Autoridad",
+          "Agentes de la autoridad",
+          "Funcionarios públicos sin protección penal específica",
+          "Miembros de las Fuerzas Armadas"
+        ],
+        "explicacion": "El artículo 7 les otorga la consideración de autoridad a efectos de protección penal en esos delitos de atentado. La condición de agentes de la autoridad es la regla general del artículo 6."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 7 de la Llei 10/1994, en els delictes d'atemptat en què s'emprin armes de foc, explosius o altres mitjans de perillositat anàloga, els membres del Cos de Mossos d'Esquadra tenen, a efectes de llur protecció penal, la consideració de:",
+        "opciones": [
+          "Autoritat",
+          "Agents de l'autoritat",
+          "Funcionaris públics sense protecció penal específica",
+          "Membres de les Forces Armades"
+        ],
+        "explicacion": "L'article 7 els atorga la consideració d'autoritat a efectes de protecció penal en aquests delictes d'atemptat. La condició d'agents de l'autoritat és la regla general de l'article 6."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "7",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a7"
+      },
+      "cita": "éstos tienen, a efectos de su protección penal, la consideración de autoridad.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-031",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 8 de la Ley 10/1994, ¿qué jurisdicción es competente para conocer de los delitos cometidos contra miembros del Cuerpo de Mossos d'Esquadra y de los cometidos por estos en el ejercicio de sus funciones?",
+        "opciones": [
+          "La jurisdicción militar",
+          "La jurisdicción contencioso-administrativa",
+          "La jurisdicción ordinaria",
+          "Una jurisdicción especial de policía"
+        ],
+        "explicacion": "El artículo 8.a) establece que la jurisdicción competente es la ordinaria; al ser un instituto armado de naturaleza civil, sus miembros no están sometidos a la jurisdicción militar."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 8 de la Llei 10/1994, quina jurisdicció és competent per conèixer dels delictes comesos contra membres del Cos de Mossos d'Esquadra i dels comesos per aquests en l'exercici de llurs funcions?",
+        "opciones": [
+          "La jurisdicció militar",
+          "La jurisdicció contenciosa administrativa",
+          "La jurisdicció ordinària",
+          "Una jurisdicció especial de policia"
+        ],
+        "explicacion": "L'article 8.a) estableix que la jurisdicció competent és l'ordinària; com que és un institut armat de naturalesa civil, els seus membres no estan sotmesos a la jurisdicció militar."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "8",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a8"
+      },
+      "cita": "La jurisdicción competente para conocer de los delitos que se cometan contra miembros del Cuerpo de «Mossos d’Esquadra» así como de los cometidos por éstos en el ejercicio de sus funciones es la jurisdicción ordinaria.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-032",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "De acuerdo con el artículo 10.1 de la Ley 10/1994, el Cuerpo de Mossos d'Esquadra es:",
+        "opciones": [
+          "Un instituto armado de naturaleza militar, con estructura y organización jerarquizadas",
+          "Un cuerpo civil no armado, con estructura descentralizada",
+          "Un instituto armado de naturaleza mixta, civil y militar",
+          "Un instituto armado de naturaleza civil, con estructura y organización jerarquizadas"
+        ],
+        "explicacion": "El artículo 10.1 define el Cuerpo como instituto armado de naturaleza civil, con estructura y organización jerarquizadas. La naturaleza militar es propia de la Guardia Civil, no de los Mossos."
+      },
+      "ca": {
+        "enunciado": "D'acord amb l'article 10.1 de la Llei 10/1994, el Cos de Mossos d'Esquadra és:",
+        "opciones": [
+          "Un institut armat de naturalesa militar, amb estructura i organització jerarquitzades",
+          "Un cos civil no armat, amb estructura descentralitzada",
+          "Un institut armat de naturalesa mixta, civil i militar",
+          "Un institut armat de naturalesa civil, amb estructura i organització jerarquitzades"
+        ],
+        "explicacion": "L'article 10.1 defineix el Cos com a institut armat de naturalesa civil, amb estructura i organització jerarquitzades. La naturalesa militar és pròpia de la Guàrdia Civil, no dels Mossos."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "10.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a10"
+      },
+      "cita": "El Cuerpo de «Mossos d’Esquadra» es un instituto armado de naturaleza civil, con estructura y organización jerarquizadas.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-033",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 8.c) de la Ley 10/1994, si se inicia un procedimiento penal contra un miembro del Cuerpo de Mossos d'Esquadra y se tramita un expediente disciplinario por los mismos hechos, la resolución definitiva del expediente:",
+        "opciones": [
+          "Debe dictarse antes de que se abra el juicio oral",
+          "Solo puede producirse cuando la sentencia dictada en el ámbito penal sea firme",
+          "Puede dictarse en cualquier momento, con independencia del proceso penal",
+          "No puede dictarse nunca, porque el proceso penal impide tramitar el expediente"
+        ],
+        "explicacion": "El artículo 8.c) permite tramitar el expediente disciplinario, pero su resolución definitiva solo puede producirse cuando la sentencia penal sea firme, y los hechos probados vinculan a la Administración."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 8.c) de la Llei 10/1994, si s'inicia un procediment penal contra un membre del Cos de Mossos d'Esquadra i es tramita un expedient disciplinari pels mateixos fets, la resolució definitiva de l'expedient:",
+        "opciones": [
+          "S'ha de dictar abans que s'obri el judici oral",
+          "Només es pot produir quan la sentència dictada en l'àmbit penal sigui ferma",
+          "Es pot dictar en qualsevol moment, amb independència del procés penal",
+          "No es pot dictar mai, perquè el procés penal impedeix tramitar l'expedient"
+        ],
+        "explicacion": "L'article 8.c) permet tramitar l'expedient disciplinari, però la resolució definitiva només es pot produir quan la sentència penal sigui ferma, i els fets provats vinculen l'Administració."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "8",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a8"
+      },
+      "cita": "la resolución definitiva del expediente sólo puede producirse cuando la sentencia dictada en el ámbito penal sea firme, vinculando la declaración de los hechos probados a la Administración.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-034",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 9.1 de la Ley 10/1994, los miembros del Cuerpo de Mossos d'Esquadra pueden ejercer sus funciones sin el uniforme reglamentario en determinados puestos de trabajo o por necesidades del servicio. En esos casos se exige:",
+        "opciones": [
+          "Autorización previa del órgano que se determine por reglamento y acreditar siempre su identidad profesional",
+          "Autorización judicial previa para cada servicio concreto",
+          "Únicamente comunicarlo al alcalde del municipio en que se actúa",
+          "Autorización de la Junta de Seguridad de Cataluña y no portar armas"
+        ],
+        "explicacion": "El artículo 9.1 exige autorización previa del órgano determinado reglamentariamente y añade que, en cualquier caso, acreditarán siempre su identidad profesional."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 9.1 de la Llei 10/1994, els membres del Cos de Mossos d'Esquadra poden exercir llurs funcions sense l'uniforme reglamentari en determinats llocs de treball o per necessitats del servei. En aquests casos s'exigeix:",
+        "opciones": [
+          "Autorització prèvia de l'òrgan que es determini per reglament i acreditar sempre llur identitat professional",
+          "Autorització judicial prèvia per a cada servei concret",
+          "Únicament comunicar-ho a l'alcalde del municipi on s'actua",
+          "Autorització de la Junta de Seguretat de Catalunya i no portar armes"
+        ],
+        "explicacion": "L'article 9.1 exigeix l'autorització prèvia de l'òrgan determinat per reglament i afegeix que, en qualsevol cas, han d'acreditar sempre llur identitat professional."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "9.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777#a9"
+      },
+      "cita": "pueden ejercer sus funciones sin el uniforme, previa autorización del órgano que se determine por reglamento. En cualquier caso, acreditarán siempre su identidad profesional.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t03-035",
+      "tema": 3,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el apartado 3 de la disposición adicional séptima de la Ley 10/1994, la reserva de plazas para mujeres en las convocatorias de acceso NO es aplicable si en la categoría objeto de la convocatoria la presencia de mujeres funcionarias es igual o superior al:",
+        "opciones": [
+          "25%",
+          "33%",
+          "40%",
+          "50%"
+        ],
+        "explicacion": "El apartado 3 excluye la reserva cuando en la categoría convocada ya hay una presencia de mujeres funcionarias igual o superior al 40%. El 25% es el mínimo de plazas que puede reservarse según el apartado 1."
+      },
+      "ca": {
+        "enunciado": "Segons l'apartat 3 de la disposició addicional setena de la Llei 10/1994, la reserva de places per a dones en les convocatòries d'accés NO és aplicable si en la categoria objecte de la convocatòria la presència de dones funcionàries és igual o superior al:",
+        "opciones": [
+          "25%",
+          "33%",
+          "40%",
+          "50%"
+        ],
+        "explicacion": "L'apartat 3 exclou la reserva quan en la categoria convocada ja hi ha una presència de dones funcionàries igual o superior al 40%. El 25% és el mínim de places que es pot reservar segons l'apartat 1."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1994-18777",
+        "norma": "Ley 10/1994, de 11 de julio, de la Policía de la Generalidad-«Mossos d'Esquadra»",
+        "articulo": "adicional séptima.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-18777"
+      },
+      "cita": "La reserva de plazas regulada por la presente disposición no es aplicable si en la categoría objeto de la convocatoria hay una presencia de mujeres funcionarias igual o superior al 40%.",
       "origen": "ia",
       "verificacion": {
         "maquina": "ok",
@@ -5025,6 +5826,366 @@
       "gratis": false
     },
     {
+      "id": "moss-t04-028",
+      "tema": 4,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 6.1 del Estatuto de autonomía de Cataluña, ¿cuál es la lengua propia de Cataluña?",
+        "opciones": [
+          "El catalán y el castellano",
+          "El catalán y el occitano",
+          "El catalán",
+          "El catalán, el castellano y el occitano"
+        ],
+        "explicacion": "El artículo 6.1 declara que la lengua propia de Cataluña es el catalán. El castellano es también lengua oficial (art. 6.2) y el occitano es la lengua propia de Arán y oficial en Cataluña (art. 6.5), pero no son la lengua propia de Cataluña."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 6.1 de l'Estatut d'autonomia de Catalunya, quina és la llengua pròpia de Catalunya?",
+        "opciones": [
+          "El català i el castellà",
+          "El català i l'occità",
+          "El català",
+          "El català, el castellà i l'occità"
+        ],
+        "explicacion": "L'article 6.1 declara que la llengua pròpia de Catalunya és el català. El castellà també és llengua oficial (art. 6.2) i l'occità és la llengua pròpia de l'Aran i oficial a Catalunya (art. 6.5), però no són la llengua pròpia de Catalunya."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "6.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a6"
+      },
+      "cita": "La lengua propia de Cataluña es el catalán.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-029",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 6.3 del Estatuto de autonomía, ¿quién debe emprender las acciones necesarias para el reconocimiento de la oficialidad del catalán en la Unión Europea?",
+        "opciones": [
+          "La Generalitat y el Estado",
+          "Únicamente la Generalitat",
+          "Únicamente el Estado",
+          "El Institut d'Estudis Catalans"
+        ],
+        "explicacion": "El artículo 6.3 impone ese deber conjuntamente a la Generalitat y al Estado, también respecto de la presencia del catalán en los organismos internacionales."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 6.3 de l'Estatut d'autonomia, qui ha d'emprendre les accions necessàries per al reconeixement de l'oficialitat del català a la Unió Europea?",
+        "opciones": [
+          "La Generalitat i l'Estat",
+          "Únicament la Generalitat",
+          "Únicament l'Estat",
+          "L'Institut d'Estudis Catalans"
+        ],
+        "explicacion": "L'article 6.3 imposa aquest deure conjuntament a la Generalitat i a l'Estat, també respecte de la presència del català en els organismes internacionals."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "6.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a6"
+      },
+      "cita": "La Generalitat y el Estado deben emprender las acciones necesarias para el reconocimiento de la oficialidad del catalán en la Unión Europea",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-030",
+      "tema": 4,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 11.1 del Estatuto de autonomía, el pueblo aranés ejerce el autogobierno mediante el propio Estatuto, las demás instituciones propias y:",
+        "opciones": [
+          "El Consejo Comarcal de Arán",
+          "El Síndic de Greuges",
+          "La Diputación de Lleida",
+          "El Conselh Generau de Aran"
+        ],
+        "explicacion": "El artículo 11.1 cita expresamente el Conselh Generau de Aran como institución de autogobierno del pueblo aranés, junto con el Estatuto y las demás instituciones propias."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 11.1 de l'Estatut d'autonomia, el poble aranès exerceix l'autogovern mitjançant el mateix Estatut, les altres institucions pròpies i:",
+        "opciones": [
+          "El Consell Comarcal de l'Aran",
+          "El Síndic de Greuges",
+          "La Diputació de Lleida",
+          "El Conselh Generau d'Aran"
+        ],
+        "explicacion": "L'article 11.1 esmenta expressament el Conselh Generau d'Aran com a institució d'autogovern del poble aranès, juntament amb l'Estatut i les altres institucions pròpies."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "11.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a11"
+      },
+      "cita": "El pueblo aranés ejerce el autogobierno mediante el presente Estatuto, el Conselh Generau de Aran y las demás instituciones propias.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-031",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 35.2 del Estatuto de autonomía, ¿en qué momento tienen los alumnos el derecho y el deber de conocer con suficiencia oral y escrita el catalán y el castellano?",
+        "opciones": [
+          "Al finalizar la educación primaria",
+          "Al finalizar la enseñanza obligatoria",
+          "Al finalizar el bachillerato",
+          "Al incorporarse a la enseñanza"
+        ],
+        "explicacion": "El artículo 35.2 sitúa ese derecho y deber al finalizar la enseñanza obligatoria, sea cual sea la lengua habitual del alumno al incorporarse a la enseñanza."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 35.2 de l'Estatut d'autonomia, en quin moment tenen els alumnes el dret i el deure de conèixer amb suficiència oral i escrita el català i el castellà?",
+        "opciones": [
+          "En finalitzar l'educació primària",
+          "En finalitzar l'ensenyament obligatori",
+          "En finalitzar el batxillerat",
+          "En incorporar-se a l'ensenyament"
+        ],
+        "explicacion": "L'article 35.2 situa aquest dret i deure en finalitzar l'ensenyament obligatori, sigui quina sigui la llengua habitual de l'alumne en incorporar-se a l'ensenyament."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "35.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a35"
+      },
+      "cita": "Tienen también el derecho y el deber de conocer con suficiencia oral y escrita el catalán y el castellano al finalizar la enseñanza obligatoria, sea cual sea su lengua habitual al incorporarse a la enseñanza.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-032",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 143.1 del Estatuto de autonomía, ¿qué tipo de competencia corresponde a la Generalitat en materia de lengua propia?",
+        "opciones": [
+          "Competencia compartida con el Estado",
+          "Competencia ejecutiva",
+          "Competencia exclusiva",
+          "Competencia delegada por el Estado"
+        ],
+        "explicacion": "El artículo 143.1 atribuye a la Generalitat la competencia exclusiva en materia de lengua propia, que incluye la determinación del alcance, los usos y los efectos jurídicos de su oficialidad y la normalización lingüística del catalán."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 143.1 de l'Estatut d'autonomia, quin tipus de competència correspon a la Generalitat en matèria de llengua pròpia?",
+        "opciones": [
+          "Competència compartida amb l'Estat",
+          "Competència executiva",
+          "Competència exclusiva",
+          "Competència delegada per l'Estat"
+        ],
+        "explicacion": "L'article 143.1 atribueix a la Generalitat la competència exclusiva en matèria de llengua pròpia, que inclou la determinació de l'abast, els usos i els efectes jurídics de la seva oficialitat i la normalització lingüística del català."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "143.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a143"
+      },
+      "cita": "Corresponde a la Generalitat de Cataluña la competencia exclusiva en materia de lengua propia",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-033",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 11.3 de la Ley 1/1998, de política lingüística, en los procesos de selección para acceder a plazas de personal de la Administración de la Generalidad y de la Administración local, el conocimiento de la lengua catalana:",
+        "opciones": [
+          "Se valora únicamente como mérito",
+          "Debe acreditarse, en la expresión oral y en la escrita, en el grado adecuado a las funciones de las plazas",
+          "Debe acreditarse solo en la expresión oral",
+          "Debe acreditarse en el mismo nivel superior para todas las plazas"
+        ],
+        "explicacion": "El artículo 11.3 exige acreditar el conocimiento del catalán, tanto oral como escrito, en el grado adecuado a las funciones propias de cada plaza; no es un simple mérito ni un nivel único para todas."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 11.3 de la Llei 1/1998, de política lingüística, en els processos de selecció per accedir a places de personal de l'Administració de la Generalitat i de l'Administració local, el coneixement de la llengua catalana:",
+        "opciones": [
+          "Es valora únicament com a mèrit",
+          "S'ha d'acreditar, en l'expressió oral i en l'escrita, en el grau adequat a les funcions de les places",
+          "S'ha d'acreditar només en l'expressió oral",
+          "S'ha d'acreditar en el mateix nivell superior per a totes les places"
+        ],
+        "explicacion": "L'article 11.3 exigeix acreditar el coneixement del català, tant oral com escrit, en el grau adequat a les funcions pròpies de cada plaça; no és un simple mèrit ni un nivell únic per a totes."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1998-2989",
+        "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+        "articulo": "11.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a11"
+      },
+      "cita": "debe acreditarse el conocimiento de la lengua catalana, tanto en la expresión oral como en la escrita, en el grado adecuado a las funciones propias de las plazas de que se trate",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-034",
+      "tema": 4,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 7.2 de la Ley 35/2010, del occitano, aranés en Arán, las disposiciones, las resoluciones y los acuerdos de las instituciones y entes que conforman la Generalidad deben publicarse también en aranés:",
+        "opciones": [
+          "En todos los casos, igual que las leyes",
+          "Solo si lo solicita el Conselh Generau d'Aran",
+          "Solo si se dirigen a personas residentes en Arán",
+          "Si afectan específicamente a Arán"
+        ],
+        "explicacion": "El artículo 7.2 limita el deber de publicación en aranés de esas disposiciones a las que afecten específicamente a Arán. La publicación en aranés en todo caso es la regla de las leyes del Parlamento (art. 7.1)."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 7.2 de la Llei 35/2010, de l'occità, aranès a l'Aran, les disposicions, les resolucions i els acords de les institucions i els ens que conformen la Generalitat s'han de publicar també en aranès:",
+        "opciones": [
+          "En tots els casos, igual que les lleis",
+          "Només si ho sol·licita el Conselh Generau d'Aran",
+          "Només si s'adrecen a persones residents a l'Aran",
+          "Si afecten específicament l'Aran"
+        ],
+        "explicacion": "L'article 7.2 limita el deure de publicació en aranès d'aquestes disposicions a les que afectin específicament l'Aran. La publicació en aranès en tot cas és la regla de les lleis del Parlament (art. 7.1)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-17710",
+        "norma": "Ley 35/2010, de 1 de octubre, del occitano, aranés en Arán",
+        "articulo": "7.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-17710#a7"
+      },
+      "cita": "deben publicarse también en aranés si afectan específicamente a Arán.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-035",
+      "tema": 4,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 8.4 de la Ley 35/2010, los documentos privados redactados en aranés son válidos en cuanto a la lengua y no requieren traducción alguna para exigir su cumplimiento judicial o extrajudicial:",
+        "opciones": [
+          "Únicamente en el territorio de Arán",
+          "En Arán y en la provincia de Lleida",
+          "En el ámbito territorial de Cataluña",
+          "En todo el territorio del Estado"
+        ],
+        "explicacion": "El artículo 8.4 extiende esa validez sin traducción al ámbito territorial de Cataluña, no solo a Arán, porque el aranés es lengua oficial en toda Cataluña."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 8.4 de la Llei 35/2010, els documents privats redactats en aranès són vàlids pel que fa a la llengua i no requereixen cap traducció per exigir-ne el compliment judicial o extrajudicial:",
+        "opciones": [
+          "Únicament al territori de l'Aran",
+          "A l'Aran i a la província de Lleida",
+          "En l'àmbit territorial de Catalunya",
+          "A tot el territori de l'Estat"
+        ],
+        "explicacion": "L'article 8.4 estén aquesta validesa sense traducció a l'àmbit territorial de Catalunya, no només a l'Aran, perquè l'aranès és llengua oficial a tot Catalunya."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-17710",
+        "norma": "Ley 35/2010, de 1 de octubre, del occitano, aranés en Arán",
+        "articulo": "8.4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-17710#a8"
+      },
+      "cita": "Los documentos privados de cualquier naturaleza redactados en aranés son válidos, en cuanto a la lengua, y no requieren traducción alguna para exigir judicial o extrajudicialmente su cumplimiento en el ámbito territorial de Cataluña.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t04-036",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 8.3 de la Ley 35/2010, en la provisión de las notarías en Arán, el conocimiento del aranés:",
+        "opciones": [
+          "Es un requisito imprescindible para concursar",
+          "No puede tenerse en cuenta",
+          "Solo se exige al personal auxiliar del despacho",
+          "Se valora como mérito, en la forma establecida por las leyes"
+        ],
+        "explicacion": "El artículo 8.3 establece que en la provisión de las notarías en Arán el conocimiento del aranés se valora como mérito. Además, los despachos deben disponer de personal con conocimiento adecuado y suficiente de aranés."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 8.3 de la Llei 35/2010, en la provisió de les notaries a l'Aran, el coneixement de l'aranès:",
+        "opciones": [
+          "És un requisit imprescindible per concursar",
+          "No es pot tenir en compte",
+          "Només s'exigeix al personal auxiliar del despatx",
+          "Es valora com a mèrit, en la forma establerta per les lleis"
+        ],
+        "explicacion": "L'article 8.3 estableix que en la provisió de les notaries a l'Aran el coneixement de l'aranès es valora com a mèrit. A més, els despatxos han de disposar de personal amb un coneixement adequat i suficient d'aranès."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-17710",
+        "norma": "Ley 35/2010, de 1 de octubre, del occitano, aranés en Arán",
+        "articulo": "8.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-17710#a8"
+      },
+      "cita": "En la provisión de las notarías en Arán, el conocimiento del aranés se valora como mérito, en la forma establecida por las leyes.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "moss-t05-001",
       "tema": 5,
       "dificultad": 1,
@@ -5645,6 +6806,376 @@
         "tipo": "web",
         "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
         "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-018",
+      "tema": 5,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿En cuántas veguerías se divide actualmente Cataluña a efectos de la organización territorial de la Generalitat?",
+        "opciones": [
+          "Ocho",
+          "Siete",
+          "Seis",
+          "Cuatro"
+        ],
+        "explicacion": "Son ocho (art. 9 de la Ley 30/2010, de veguerías): Alt Pirineu, Barcelona, Camp de Tarragona, Catalunya Central, Girona, Lleida, Terres de l'Ebre y Penedès, esta última añadida por la Ley 2/2017. Arán tiene un régimen especial propio. Cuatro son las provincias."
+      },
+      "ca": {
+        "enunciado": "En quantes vegueries es divideix actualment Catalunya a l'efecte de l'organització territorial de la Generalitat?",
+        "opciones": [
+          "Vuit",
+          "Set",
+          "Sis",
+          "Quatre"
+        ],
+        "explicacion": "Són vuit (art. 9 de la Llei 30/2010, de vegueries): Alt Pirineu, Barcelona, Camp de Tarragona, Catalunya Central, Girona, Lleida, Terres de l'Ebre i Penedès, aquesta darrera afegida per la Llei 2/2017. L'Aran té un règim especial propi. Quatre són les províncies."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "corregida"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-019",
+      "tema": 5,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Cuál es la comarca catalana de creación más reciente, constituida en 2023 con capital en Prats de Lluçanès?",
+        "opciones": [
+          "El Moianès",
+          "El Lluçanès",
+          "El Pla de l'Estany",
+          "El Pla d'Urgell"
+        ],
+        "explicacion": "El Lluçanès se creó por la Ley 7/2023 y tiene la capital en Prats de Lluçanès. El Moianès es de 2015, y el Pla de l'Estany y el Pla d'Urgell, de 1988."
+      },
+      "ca": {
+        "enunciado": "Quina és la comarca catalana de creació més recent, constituïda el 2023 amb capital a Prats de Lluçanès?",
+        "opciones": [
+          "El Moianès",
+          "El Lluçanès",
+          "El Pla de l'Estany",
+          "El Pla d'Urgell"
+        ],
+        "explicacion": "El Lluçanès es va crear per la Llei 7/2023 i té la capital a Prats de Lluçanès. El Moianès és del 2015, i el Pla de l'Estany i el Pla d'Urgell, del 1988."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-020",
+      "tema": 5,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Qué río desemboca en el Mediterráneo formando un delta al sur de Barcelona, en el término de El Prat?",
+        "opciones": [
+          "El Besòs",
+          "El Ter",
+          "El Llobregat",
+          "El Foix"
+        ],
+        "explicacion": "El Llobregat forma su delta al suroeste de Barcelona, donde se encuentran El Prat de Llobregat y el aeropuerto. El Besòs desemboca al norte de la ciudad, en Sant Adrià de Besòs."
+      },
+      "ca": {
+        "enunciado": "Quin riu desemboca a la Mediterrània formant un delta al sud de Barcelona, al terme del Prat?",
+        "opciones": [
+          "El Besòs",
+          "El Ter",
+          "El Llobregat",
+          "El Foix"
+        ],
+        "explicacion": "El Llobregat forma el seu delta al sud-oest de Barcelona, on hi ha el Prat de Llobregat i l'aeroport. El Besòs desemboca al nord de la ciutat, a Sant Adrià de Besòs."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Institut Cartogràfic i Geològic de Catalunya",
+        "url": "https://www.icgc.cat/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-021",
+      "tema": 5,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Qué río nace en el Ripollès, pasa por Ripoll y por Girona y desemboca en el Mediterráneo en el Baix Empordà?",
+        "opciones": [
+          "El Fluvià",
+          "El Llobregat",
+          "La Muga",
+          "El Ter"
+        ],
+        "explicacion": "El Ter nace en el Pirineo del Ripollès (Ulldeter), atraviesa Ripoll, Osona y Girona y desemboca cerca de l'Estartit, en el Baix Empordà. El Fluvià y la Muga desembocan en el golfo de Roses, en el Alt Empordà."
+      },
+      "ca": {
+        "enunciado": "Quin riu neix al Ripollès, passa per Ripoll i per Girona i desemboca a la Mediterrània al Baix Empordà?",
+        "opciones": [
+          "El Fluvià",
+          "El Llobregat",
+          "La Muga",
+          "El Ter"
+        ],
+        "explicacion": "El Ter neix al Pirineu del Ripollès (Ulldeter), travessa Ripoll, Osona i Girona i desemboca a prop de l'Estartit, al Baix Empordà. El Fluvià i la Muga desemboquen al golf de Roses, a l'Alt Empordà."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Institut Cartogràfic i Geològic de Catalunya",
+        "url": "https://www.icgc.cat/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-022",
+      "tema": 5,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿De qué río es afluente la Noguera Pallaresa?",
+        "opciones": [
+          "Del Segre",
+          "Del Ebro, directamente",
+          "Del Llobregat",
+          "Del Garona"
+        ],
+        "explicacion": "La Noguera Pallaresa, que recorre los Pallars, desemboca en el Segre, igual que la Noguera Ribagorçana; el Segre es, a su vez, el principal afluente del Ebro en Cataluña."
+      },
+      "ca": {
+        "enunciado": "De quin riu és afluent la Noguera Pallaresa?",
+        "opciones": [
+          "Del Segre",
+          "De l'Ebre, directament",
+          "Del Llobregat",
+          "De la Garona"
+        ],
+        "explicacion": "La Noguera Pallaresa, que recorre els Pallars, desemboca al Segre, igual que la Noguera Ribagorçana; el Segre és, alhora, el principal afluent de l'Ebre a Catalunya."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Institut Cartogràfic i Geològic de Catalunya",
+        "url": "https://www.icgc.cat/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-023",
+      "tema": 5,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Cuál es la capital de la comarca del Baix Llobregat?",
+        "opciones": [
+          "Cornellà de Llobregat",
+          "Sant Feliu de Llobregat",
+          "Martorell",
+          "El Prat de Llobregat"
+        ],
+        "explicacion": "La capital del Baix Llobregat es Sant Feliu de Llobregat, aunque no sea su municipio más poblado. L'Hospitalet de Llobregat, en cambio, pertenece al Barcelonès."
+      },
+      "ca": {
+        "enunciado": "Quina és la capital de la comarca del Baix Llobregat?",
+        "opciones": [
+          "Cornellà de Llobregat",
+          "Sant Feliu de Llobregat",
+          "Martorell",
+          "El Prat de Llobregat"
+        ],
+        "explicacion": "La capital del Baix Llobregat és Sant Feliu de Llobregat, encara que no en sigui el municipi més poblat. L'Hospitalet de Llobregat, en canvi, pertany al Barcelonès."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-024",
+      "tema": 5,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Cuál es la capital de la comarca del Bages?",
+        "opciones": [
+          "Berga",
+          "Igualada",
+          "Manresa",
+          "Solsona"
+        ],
+        "explicacion": "Manresa es la capital del Bages. Berga lo es del Berguedà, Igualada del Anoia y Solsona del Solsonès."
+      },
+      "ca": {
+        "enunciado": "Quina és la capital de la comarca del Bages?",
+        "opciones": [
+          "Berga",
+          "Igualada",
+          "Manresa",
+          "Solsona"
+        ],
+        "explicacion": "Manresa és la capital del Bages. Berga ho és del Berguedà, Igualada de l'Anoia i Solsona del Solsonès."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-025",
+      "tema": 5,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Cómo se denomina el viento del norte, frío y seco, que sopla con fuerza en el Empordà?",
+        "opciones": [
+          "Garbí",
+          "Llevant",
+          "Mestral",
+          "Tramuntana"
+        ],
+        "explicacion": "La tramuntana es el viento del norte característico del Empordà. El mestral sopla del noroeste (típico de las Terres de l'Ebre), el llevant del este y el garbí del suroeste."
+      },
+      "ca": {
+        "enunciado": "Com s'anomena el vent del nord, fred i sec, que bufa amb força a l'Empordà?",
+        "opciones": [
+          "Garbí",
+          "Llevant",
+          "Mestral",
+          "Tramuntana"
+        ],
+        "explicacion": "La tramuntana és el vent del nord característic de l'Empordà. El mestral bufa del nord-oest (típic de les Terres de l'Ebre), el llevant de l'est i el garbí del sud-oest."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-026",
+      "tema": 5,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Qué nombre recibe el litoral de las comarcas de Girona, entre Portbou y Blanes?",
+        "opciones": [
+          "Costa Daurada",
+          "Costa Brava",
+          "Costa del Maresme",
+          "Costa del Garraf"
+        ],
+        "explicacion": "La Costa Brava es el litoral gerundense, de Portbou a Blanes. La Costa Daurada corresponde al litoral de Tarragona."
+      },
+      "ca": {
+        "enunciado": "Quin nom rep el litoral de les comarques de Girona, entre Portbou i Blanes?",
+        "opciones": [
+          "Costa Daurada",
+          "Costa Brava",
+          "Costa del Maresme",
+          "Costa del Garraf"
+        ],
+        "explicacion": "La Costa Brava és el litoral gironí, de Portbou a Blanes. La Costa Daurada correspon al litoral de Tarragona."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.5 (i fe d'errades de setembre de 2026)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t05-027",
+      "tema": 5,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿En qué macizo de la Serralada Prelitoral se encuentra el Turó de l'Home?",
+        "opciones": [
+          "El Montseny",
+          "Montserrat",
+          "Sant Llorenç del Munt",
+          "El Montsant"
+        ],
+        "explicacion": "El Turó de l'Home es la cima más alta del Montseny; otras cimas destacadas del macizo son Les Agudes y el Matagalls. El Montsant pertenece al Priorat."
+      },
+      "ca": {
+        "enunciado": "En quin massís de la Serralada Prelitoral es troba el Turó de l'Home?",
+        "opciones": [
+          "El Montseny",
+          "Montserrat",
+          "Sant Llorenç del Munt",
+          "El Montsant"
+        ],
+        "explicacion": "El Turó de l'Home és el cim més alt del Montseny; altres cims destacats del massís són les Agudes i el Matagalls. El Montsant pertany al Priorat."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Institut Cartogràfic i Geològic de Catalunya",
+        "url": "https://www.icgc.cat/"
       },
       "origen": "ia",
       "verificacion": {
@@ -6334,6 +7865,406 @@
       "gratis": false
     },
     {
+      "id": "moss-t06-018",
+      "tema": 6,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 3 de la Ley 10/2010, de acogida de las personas inmigradas y de las regresadas a Cataluña, ¿en qué se estructuran los servicios de acogida?",
+        "opciones": [
+          "En el servicio de primera acogida y en programas de acogida especializada",
+          "En servicios de acogida básicos y en servicios de acogida residenciales",
+          "En el servicio de primera acogida y en el servicio de acogida permanente",
+          "En programas de acogida municipal y en programas de acogida comarcal"
+        ],
+        "explicacion": "El artículo 3 estructura los servicios de acogida en dos niveles: el servicio de primera acogida y los programas de acogida especializada."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 3 de la Llei 10/2010, d'acollida de les persones immigrades i de les retornades a Catalunya, en què s'estructuren els serveis d'acollida?",
+        "opciones": [
+          "En el servei de primera acollida i en programes d'acollida especialitzada",
+          "En serveis d'acollida bàsics i en serveis d'acollida residencials",
+          "En el servei de primera acollida i en el servei d'acollida permanent",
+          "En programes d'acollida municipal i en programes d'acollida comarcal"
+        ],
+        "explicacion": "L'article 3 estructura els serveis d'acollida en dos nivells: el servei de primera acollida i els programes d'acollida especialitzada."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-9107",
+        "norma": "Ley 10/2010, de 7 de mayo, de acogida de las personas inmigradas y de las regresadas a Cataluña",
+        "articulo": "3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9107#a3"
+      },
+      "cita": "a) Servicio de primera acogida. … b) Programas de acogida especializada.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-019",
+      "tema": 6,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 4 de la Ley 10/2010, ¿qué principio general de los servicios de acogida permite limitar el derecho de acceso a periodos concretos en relación con el inicio de la estancia del usuario en Cataluña?",
+        "opciones": [
+          "Normalidad",
+          "Temporalidad",
+          "Subsidiariedad",
+          "Enfoques diferenciados"
+        ],
+        "explicacion": "El principio de temporalidad (art. 4, tercero) define la acogida como un proceso temporal, por lo que el derecho de acceso puede limitarse a periodos concretos. La subsidiariedad es un principio de gestión (art. 5) que se refiere a la administración más próxima."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 4 de la Llei 10/2010, quin principi general dels serveis d'acollida permet limitar el dret d'accés a períodes concrets en relació amb l'inici de l'estada de l'usuari a Catalunya?",
+        "opciones": [
+          "Normalitat",
+          "Temporalitat",
+          "Subsidiarietat",
+          "Enfocaments diferenciats"
+        ],
+        "explicacion": "El principi de temporalitat (art. 4, tercer) defineix l'acollida com un procés temporal, de manera que el dret d'accés es pot limitar a períodes concrets. La subsidiarietat és un principi de gestió (art. 5) que es refereix a l'administració més propera."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-9107",
+        "norma": "Ley 10/2010, de 7 de mayo, de acogida de las personas inmigradas y de las regresadas a Cataluña",
+        "articulo": "4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9107#a4"
+      },
+      "cita": "Tercero.–Temporalidad. La acogida es un proceso temporal cuya finalidad es la promoción de la autonomía personal y la igualdad de oportunidades, por cuyo motivo el derecho de acceso puede ser limitado a periodos concretos",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-020",
+      "tema": 6,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 2 de la Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España, ¿quiénes quedan excluidos del ámbito de aplicación de la ley?",
+        "opciones": [
+          "Los extranjeros con autorización de residencia de larga duración",
+          "Los trabajadores transfronterizos",
+          "Los agentes diplomáticos y los funcionarios consulares acreditados en España",
+          "Los estudiantes extranjeros que cursan estudios en España"
+        ],
+        "explicacion": "El artículo 2.a) excluye a los agentes diplomáticos y funcionarios consulares acreditados en España (y a los demás miembros de las misiones diplomáticas y oficinas consulares), exentos por el Derecho internacional de inscribirse como extranjeros."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 2 de la Llei orgànica 4/2000, sobre drets i llibertats dels estrangers a Espanya, qui queda exclòs de l'àmbit d'aplicació de la llei?",
+        "opciones": [
+          "Els estrangers amb autorització de residència de llarga durada",
+          "Els treballadors transfronterers",
+          "Els agents diplomàtics i els funcionaris consulars acreditats a Espanya",
+          "Els estudiants estrangers que cursen estudis a Espanya"
+        ],
+        "explicacion": "L'article 2.a) exclou els agents diplomàtics i els funcionaris consulars acreditats a Espanya (i els altres membres de les missions diplomàtiques i oficines consulars), exempts pel dret internacional d'inscriure's com a estrangers."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2000-544",
+        "norma": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+        "articulo": "2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544#a2"
+      },
+      "cita": "Quedan excluidos del ámbito de aplicación de esta ley: … a) Los agentes diplomáticos y los funcionarios consulares acreditados en España",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-021",
+      "tema": 6,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 2 ter.4 de la Ley Orgánica 4/2000, ¿qué acuerdan el Gobierno y las comunidades autónomas en la Conferencia Sectorial de Inmigración para reforzar la integración social de los inmigrantes?",
+        "opciones": [
+          "Programas de acción anuales",
+          "Programas de acción trienales",
+          "Programas de acción cuatrienales",
+          "Programas de acción bienales"
+        ],
+        "explicacion": "El artículo 2 ter.4 prevé programas de acción bienales, de acuerdo con el Plan Estratégico de Inmigración, financiados con cargo a un fondo estatal para la integración de los inmigrantes."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 2 ter.4 de la Llei orgànica 4/2000, què acorden el Govern i les comunitats autònomes en la Conferència Sectorial d'Immigració per reforçar la integració social dels immigrants?",
+        "opciones": [
+          "Programes d'acció anuals",
+          "Programes d'acció triennals",
+          "Programes d'acció quadriennals",
+          "Programes d'acció biennals"
+        ],
+        "explicacion": "L'article 2 ter.4 preveu programes d'acció biennals, d'acord amb el Pla estratègic d'immigració, finançats a càrrec d'un fons estatal per a la integració dels immigrants."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2000-544",
+        "norma": "Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social",
+        "articulo": "2 ter.4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-544"
+      },
+      "cita": "el Gobierno y las Comunidades autónomas acordarán en la Conferencia Sectorial de Inmigración programas de acción bienales para reforzar la integración social de los inmigrantes",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-022",
+      "tema": 6,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 16 de la Ley 12/2007, de servicios sociales, ¿qué servicios constituyen el primer nivel del sistema público de servicios sociales?",
+        "opciones": [
+          "Los servicios sociales básicos",
+          "Los servicios sociales especializados",
+          "Los servicios sociales de urgencia",
+          "Los servicios sociales residenciales"
+        ],
+        "explicacion": "El artículo 16.1 define los servicios sociales básicos como el primer nivel del sistema público y la garantía de más proximidad a los usuarios; los especializados forman el segundo nivel."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 16 de la Llei 12/2007, de serveis socials, quins serveis constitueixen el primer nivell del sistema públic de serveis socials?",
+        "opciones": [
+          "Els serveis socials bàsics",
+          "Els serveis socials especialitzats",
+          "Els serveis socials d'urgència",
+          "Els serveis socials residencials"
+        ],
+        "explicacion": "L'article 16.1 defineix els serveis socials bàsics com el primer nivell del sistema públic i la garantia de més proximitat als usuaris; els especialitzats formen el segon nivell."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2007-19189",
+        "norma": "Ley 12/2007, de 11 de octubre, de Servicios Sociales",
+        "articulo": "16.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19189#a16"
+      },
+      "cita": "Los servicios sociales básicos son el primer nivel del sistema público de servicios sociales y la garantía de más proximidad a los usuarios y a los ámbitos familiar y social.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-023",
+      "tema": 6,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 10 de la Ley 12/2007, de servicios sociales, el derecho de las personas a acceder a sus expedientes individuales y obtener copia de ellos no incluye el acceso a:",
+        "opciones": [
+          "Los informes de valoración de su situación",
+          "Los datos personales que ellas mismas han facilitado",
+          "Las anotaciones que el personal profesional haya realizado en el expediente",
+          "Las resoluciones sobre las prestaciones concedidas"
+        ],
+        "explicacion": "El artículo 10.d) reconoce el acceso al expediente y la obtención de copias, pero precisa que este derecho no incluye las anotaciones que el personal profesional haya realizado en él."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 10 de la Llei 12/2007, de serveis socials, el dret de les persones a accedir als seus expedients individuals i obtenir-ne còpia no inclou l'accés a:",
+        "opciones": [
+          "Els informes de valoració de la seva situació",
+          "Les dades personals que elles mateixes han facilitat",
+          "Les anotacions que el personal professional hagi fet a l'expedient",
+          "Les resolucions sobre les prestacions concedides"
+        ],
+        "explicacion": "L'article 10.d) reconeix l'accés a l'expedient i l'obtenció de còpies, però precisa que aquest dret no inclou les anotacions que el personal professional hi hagi fet."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2007-19189",
+        "norma": "Ley 12/2007, de 11 de octubre, de Servicios Sociales",
+        "articulo": "10",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19189#a10"
+      },
+      "cita": "Este derecho no incluye, sin embargo, el acceso a las anotaciones que el personal profesional haya realizado en el expediente.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-024",
+      "tema": 6,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 12.3 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, ¿quién está legitimado en los litigios sobre acoso sexual y acoso por razón de sexo?",
+        "opciones": [
+          "Cualquier persona física o jurídica con interés legítimo",
+          "Únicamente la persona acosada",
+          "La persona acosada y los sindicatos más representativos",
+          "El Ministerio Fiscal, de oficio"
+        ],
+        "explicacion": "El artículo 12.3 dispone que la persona acosada es la única legitimada en estos litigios; la legitimación amplia de quien tenga interés legítimo (art. 12.2) se refiere a los demás procesos sobre el derecho a la igualdad."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 12.3 de la Llei orgànica 3/2007, per a la igualtat efectiva de dones i homes, qui està legitimat en els litigis sobre assetjament sexual i assetjament per raó de sexe?",
+        "opciones": [
+          "Qualsevol persona física o jurídica amb interès legítim",
+          "Únicament la persona assetjada",
+          "La persona assetjada i els sindicats més representatius",
+          "El Ministeri Fiscal, d'ofici"
+        ],
+        "explicacion": "L'article 12.3 disposa que la persona assetjada és l'única legitimada en aquests litigis; la legitimació àmplia de qui tingui interès legítim (art. 12.2) es refereix als altres processos sobre el dret a la igualtat."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2007-6115",
+        "norma": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+        "articulo": "12.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a12"
+      },
+      "cita": "La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso por razón de sexo.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-025",
+      "tema": 6,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 13 de la Ley Orgánica 3/2007, cuando la parte actora alega actuaciones discriminatorias por razón de sexo, corresponde a la parte demandada probar la ausencia de discriminación. ¿En qué procesos no se aplica esta regla?",
+        "opciones": [
+          "En los procesos laborales",
+          "En los procesos contencioso-administrativos",
+          "En los procesos civiles",
+          "En los procesos penales"
+        ],
+        "explicacion": "El artículo 13.1 invierte la carga de la prueba en favor de quien alega la discriminación, pero el artículo 13.2 excluye expresamente de esta regla los procesos penales."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 13 de la Llei orgànica 3/2007, quan la part actora al·lega actuacions discriminatòries per raó de sexe, correspon a la part demandada provar l'absència de discriminació. En quins processos no s'aplica aquesta regla?",
+        "opciones": [
+          "En els processos laborals",
+          "En els processos contenciosos administratius",
+          "En els processos civils",
+          "En els processos penals"
+        ],
+        "explicacion": "L'article 13.1 inverteix la càrrega de la prova a favor de qui al·lega la discriminació, però l'article 13.2 exclou expressament d'aquesta regla els processos penals."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2007-6115",
+        "norma": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+        "articulo": "13",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115#a13"
+      },
+      "cita": "corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad. … Lo establecido en el apartado anterior no será de aplicación a los procesos penales.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-026",
+      "tema": 6,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 3 de la Ley 5/2008, del derecho de las mujeres a erradicar la violencia machista, ¿cómo se denomina el maltrato adicional ejercido contra las mujeres en situación de violencia machista, y sus hijos e hijas, como consecuencia de los déficits de las intervenciones de los organismos responsables?",
+        "opciones": [
+          "Victimización secundaria o revictimización",
+          "Violencia vicaria",
+          "Diligencia debida",
+          "Interseccionalidad"
+        ],
+        "explicacion": "El artículo 3.i) define la victimización secundaria o revictimización como ese maltrato adicional derivado de intervenciones deficientes, desacertadas o negligentes de los organismos responsables."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 3 de la Llei 5/2008, del dret de les dones a erradicar la violència masclista, com s'anomena el maltractament addicional exercit contra les dones en situació de violència masclista, i els seus fills i filles, com a conseqüència dels dèficits de les intervencions dels organismes responsables?",
+        "opciones": [
+          "Victimització secundària o revictimització",
+          "Violència vicària",
+          "Diligència deguda",
+          "Interseccionalitat"
+        ],
+        "explicacion": "L'article 3.i) defineix la victimització secundària o revictimització com aquest maltractament addicional derivat d'intervencions deficients, desencertades o negligents dels organismes responsables."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-9294",
+        "norma": "Ley 5/2008, de 24 de abril, del derecho de las mujeres a erradicar la violencia machista",
+        "articulo": "3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-9294#a3"
+      },
+      "cita": "Victimización secundaria o revictimización: el maltrato adicional ejercido contra las mujeres que se hallan en situaciones de violencia machista y sus hijos e hijas, como consecuencia directa o indirecta de los déficits cuantitativos y cualitativos de las intervenciones",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t06-027",
+      "tema": 6,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 2.f) de la Ley Orgánica 1/2004, de protección integral contra la violencia de género, ¿a través de qué órgano (con la denominación que utiliza la ley) impulsa la Administración General del Estado, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer, el sistema integral de tutela institucional?",
+        "opciones": [
+          "El Instituto de las Mujeres",
+          "La Fiscalía contra la Violencia sobre la Mujer",
+          "La Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
+          "La Conferencia Sectorial de Igualdad"
+        ],
+        "explicacion": "El artículo 2.f) atribuye ese impulso a la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer. Es la denominación original de la ley: hoy el órgano se llama Delegación del Gobierno contra la Violencia de Género."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 2.f) de la Llei orgànica 1/2004, de protecció integral contra la violència de gènere, a través de quin òrgan (amb la denominació que fa servir la llei) impulsa l'Administració General de l'Estat, en col·laboració amb l'Observatori Estatal de la Violència sobre la Dona, el sistema integral de tutela institucional?",
+        "opciones": [
+          "L'Institut de les Dones",
+          "La Fiscalia contra la Violència sobre la Dona",
+          "La Delegació Especial del Govern contra la Violència sobre la Dona",
+          "La Conferència Sectorial d'Igualtat"
+        ],
+        "explicacion": "L'article 2.f) atribueix aquest impuls a la Delegació Especial del Govern contra la Violència sobre la Dona, en col·laboració amb l'Observatori Estatal de la Violència sobre la Dona. És la denominació original de la llei: avui l'òrgan s'anomena Delegació del Govern contra la Violència de Gènere."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2004-21760",
+        "norma": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
+        "articulo": "2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760#a2"
+      },
+      "cita": "la Administración General del Estado, a través de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer, impulse la creación de políticas públicas",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "corregida"
+      },
+      "gratis": false
+    },
+    {
       "id": "moss-t07-001",
       "tema": 7,
       "dificultad": 2,
@@ -6973,6 +8904,376 @@
           "L'autoregulació voluntària de les empreses, sense obligacions legals"
         ],
         "explicacion": "El Reglament europeu d'IA classifica els sistemes segons el risc (inacceptable, alt, limitat o mínim): prohibeix les pràctiques de risc inacceptable i imposa requisits més exigents als d'alt risc."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-018",
+      "tema": 7,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Qué componente de un ordenador interpreta y ejecuta las instrucciones de los programas?",
+        "opciones": [
+          "El disco duro",
+          "La unidad central de procesamiento (CPU)",
+          "La tarjeta de red",
+          "La memoria RAM"
+        ],
+        "explicacion": "La CPU o procesador interpreta y ejecuta las instrucciones. La RAM solo guarda temporalmente datos y programas en uso, y el disco duro los almacena de forma permanente."
+      },
+      "ca": {
+        "enunciado": "Quin component d'un ordinador interpreta i executa les instruccions dels programes?",
+        "opciones": [
+          "El disc dur",
+          "La unitat central de processament (CPU)",
+          "La targeta de xarxa",
+          "La memòria RAM"
+        ],
+        "explicacion": "La CPU o processador interpreta i executa les instruccions. La RAM només guarda temporalment dades i programes en ús, i el disc dur els emmagatzema de manera permanent."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-019",
+      "tema": 7,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Cuál de los siguientes programas es un sistema operativo?",
+        "opciones": [
+          "Un navegador web",
+          "Un procesador de textos",
+          "Linux",
+          "Una hoja de cálculo"
+        ],
+        "explicacion": "Linux, igual que Windows, macOS o Android, es un sistema operativo: gestiona el hardware y permite ejecutar las aplicaciones. Navegadores, procesadores de textos y hojas de cálculo son aplicaciones."
+      },
+      "ca": {
+        "enunciado": "Quin dels programes següents és un sistema operatiu?",
+        "opciones": [
+          "Un navegador web",
+          "Un processador de textos",
+          "Linux",
+          "Un full de càlcul"
+        ],
+        "explicacion": "Linux, igual que Windows, macOS o Android, és un sistema operatiu: gestiona el maquinari i permet executar les aplicacions. Navegadors, processadors de textos i fulls de càlcul són aplicacions."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-020",
+      "tema": 7,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Cómo se denomina la red que conecta los equipos de un ámbito reducido, como una oficina o un edificio?",
+        "opciones": [
+          "WAN (red de área extensa)",
+          "MAN (red de área metropolitana)",
+          "VPN (red privada virtual)",
+          "LAN (red de área local)"
+        ],
+        "explicacion": "Una LAN (local area network) conecta dispositivos en un espacio limitado, como una oficina. Una WAN cubre grandes distancias, e Internet es el ejemplo más amplio."
+      },
+      "ca": {
+        "enunciado": "Com s'anomena la xarxa que connecta els equips d'un àmbit reduït, com una oficina o un edifici?",
+        "opciones": [
+          "WAN (xarxa d'àrea extensa)",
+          "MAN (xarxa d'àrea metropolitana)",
+          "VPN (xarxa privada virtual)",
+          "LAN (xarxa d'àrea local)"
+        ],
+        "explicacion": "Una LAN (local area network) connecta dispositius en un espai limitat, com una oficina. Una WAN cobreix grans distàncies, i Internet n'és l'exemple més ampli."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-021",
+      "tema": 7,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿Qué es una dirección IP?",
+        "opciones": [
+          "Un identificador numérico que permite localizar un dispositivo conectado a una red",
+          "La contraseña de acceso a una red wifi",
+          "El nombre de dominio de una página web",
+          "El código que identifica a un usuario en una red social"
+        ],
+        "explicacion": "La dirección IP es el identificador numérico de cada dispositivo en una red que usa el protocolo IP, como Internet. El nombre de dominio (p. ej., gencat.cat) es una forma legible que se traduce a una IP."
+      },
+      "ca": {
+        "enunciado": "Què és una adreça IP?",
+        "opciones": [
+          "Un identificador numèric que permet localitzar un dispositiu connectat a una xarxa",
+          "La contrasenya d'accés a una xarxa wifi",
+          "El nom de domini d'una pàgina web",
+          "El codi que identifica un usuari en una xarxa social"
+        ],
+        "explicacion": "L'adreça IP és l'identificador numèric de cada dispositiu en una xarxa que fa servir el protocol IP, com Internet. El nom de domini (p. ex., gencat.cat) és una forma llegible que es tradueix a una IP."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-022",
+      "tema": 7,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Qué función cumple el sistema de nombres de dominio (DNS) en Internet?",
+        "opciones": [
+          "Cifrar las comunicaciones entre el navegador y el servidor",
+          "Traducir los nombres de dominio a las direcciones IP correspondientes",
+          "Asignar el ancho de banda a cada usuario",
+          "Bloquear el acceso a páginas web maliciosas"
+        ],
+        "explicacion": "El DNS actúa como una guía que convierte nombres de dominio fáciles de recordar en las direcciones IP que usan los equipos para comunicarse. El cifrado corresponde a protocolos como HTTPS/TLS."
+      },
+      "ca": {
+        "enunciado": "Quina funció compleix el sistema de noms de domini (DNS) a Internet?",
+        "opciones": [
+          "Xifrar les comunicacions entre el navegador i el servidor",
+          "Traduir els noms de domini a les adreces IP corresponents",
+          "Assignar l'amplada de banda a cada usuari",
+          "Bloquejar l'accés a pàgines web malicioses"
+        ],
+        "explicacion": "El DNS actua com una guia que converteix noms de domini fàcils de recordar en les adreces IP que fan servir els equips per comunicar-se. El xifratge correspon a protocols com HTTPS/TLS."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-023",
+      "tema": 7,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Qué es un cortafuegos (firewall)?",
+        "opciones": [
+          "Un programa que elimina los virus ya instalados en el equipo",
+          "Un sistema de copias de seguridad automáticas",
+          "Un sistema que controla el tráfico de red y permite o bloquea conexiones según unas reglas",
+          "Un dispositivo que amplía la cobertura de la red wifi"
+        ],
+        "explicacion": "El cortafuegos filtra el tráfico entrante y saliente según reglas de seguridad para impedir accesos no autorizados. Eliminar malware ya instalado es función del antivirus."
+      },
+      "ca": {
+        "enunciado": "Què és un tallafoc (firewall)?",
+        "opciones": [
+          "Un programa que elimina els virus ja instal·lats a l'equip",
+          "Un sistema de còpies de seguretat automàtiques",
+          "Un sistema que controla el trànsit de xarxa i permet o bloqueja connexions segons unes regles",
+          "Un dispositiu que amplia la cobertura de la xarxa wifi"
+        ],
+        "explicacion": "El tallafoc filtra el trànsit entrant i sortint segons regles de seguretat per impedir accessos no autoritzats. Eliminar programari maliciós ja instal·lat és funció de l'antivirus."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-024",
+      "tema": 7,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Qué tipo de programa malicioso se replica y se propaga por sí mismo a través de las redes sin necesidad de infectar otro archivo ni de intervención del usuario?",
+        "opciones": [
+          "Troyano",
+          "Adware",
+          "Spyware",
+          "Gusano"
+        ],
+        "explicacion": "El gusano (worm) se copia y se difunde de forma autónoma por la red. El troyano necesita que el usuario lo ejecute, engañado por su apariencia legítima, y el spyware espía la actividad sin propagarse por sí mismo."
+      },
+      "ca": {
+        "enunciado": "Quin tipus de programa maliciós es replica i es propaga per si mateix a través de les xarxes sense necessitat d'infectar un altre fitxer ni d'intervenció de l'usuari?",
+        "opciones": [
+          "Troià",
+          "Adware",
+          "Spyware",
+          "Cuc"
+        ],
+        "explicacion": "El cuc (worm) es copia i es difon de manera autònoma per la xarxa. El troià necessita que l'usuari l'executi, enganyat per la seva aparença legítima, i l'spyware espia l'activitat sense propagar-se per si mateix."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-025",
+      "tema": 7,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "En ciberseguridad, ¿qué es un troyano?",
+        "opciones": [
+          "Un programa que aparenta ser legítimo pero oculta funciones maliciosas",
+          "Un mensaje masivo de publicidad no solicitada",
+          "Un ataque que satura un servidor con peticiones",
+          "Un fallo de seguridad aún desconocido por el fabricante"
+        ],
+        "explicacion": "El troyano se presenta como un programa útil o inofensivo para que el usuario lo instale y, una vez dentro, permite el robo de datos o el control remoto del equipo. Saturar un servidor es un ataque de denegación de servicio (DoS)."
+      },
+      "ca": {
+        "enunciado": "En ciberseguretat, què és un troià?",
+        "opciones": [
+          "Un programa que aparenta ser legítim però amaga funcions malicioses",
+          "Un missatge massiu de publicitat no sol·licitada",
+          "Un atac que satura un servidor amb peticions",
+          "Una vulnerabilitat encara desconeguda pel fabricant"
+        ],
+        "explicacion": "El troià es presenta com un programa útil o inofensiu perquè l'usuari l'instal·li i, un cop dins, permet el robatori de dades o el control remot de l'equip. Saturar un servidor és un atac de denegació de servei (DoS)."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-026",
+      "tema": 7,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "En el ámbito de la inteligencia artificial generativa, ¿qué se entiende por «alucinación»?",
+        "opciones": [
+          "La generación de imágenes a partir de una descripción en texto",
+          "Una respuesta que parece plausible y coherente pero contiene información falsa o inventada",
+          "El bloqueo del sistema cuando recibe una instrucción prohibida",
+          "El entrenamiento del modelo con datos sintéticos"
+        ],
+        "explicacion": "Se llama alucinación a la respuesta segura y verosímil de un modelo que, sin embargo, es incorrecta o inventada (datos, citas o fuentes inexistentes). Por eso los resultados de la IA deben verificarse."
+      },
+      "ca": {
+        "enunciado": "En l'àmbit de la intel·ligència artificial generativa, què s'entén per «al·lucinació»?",
+        "opciones": [
+          "La generació d'imatges a partir d'una descripció en text",
+          "Una resposta que sembla plausible i coherent però conté informació falsa o inventada",
+          "El bloqueig del sistema quan rep una instrucció prohibida",
+          "L'entrenament del model amb dades sintètiques"
+        ],
+        "explicacion": "S'anomena al·lucinació la resposta segura i versemblant d'un model que, tanmateix, és incorrecta o inventada (dades, cites o fonts inexistents). Per això els resultats de la IA s'han de verificar."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+        "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t07-027",
+      "tema": 7,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿Cómo funciona el cifrado asimétrico o de clave pública?",
+        "opciones": [
+          "Con un par de claves: lo que se cifra con la clave pública solo se puede descifrar con la clave privada correspondiente",
+          "Con una sola clave secreta que comparten el emisor y el receptor",
+          "Con una clave que cambia en cada sesión y que se envía en abierto junto con el mensaje",
+          "Con una función que transforma el mensaje de forma irreversible, sin posibilidad de descifrarlo"
+        ],
+        "explicacion": "El cifrado asimétrico usa dos claves vinculadas: la pública se puede difundir y la privada la guarda su titular. Usar una sola clave compartida es cifrado simétrico, y la transformación irreversible es propia de las funciones hash."
+      },
+      "ca": {
+        "enunciado": "Com funciona el xifratge asimètric o de clau pública?",
+        "opciones": [
+          "Amb un parell de claus: el que es xifra amb la clau pública només es pot desxifrar amb la clau privada corresponent",
+          "Amb una sola clau secreta que comparteixen l'emissor i el receptor",
+          "Amb una clau que canvia a cada sessió i que s'envia en obert juntament amb el missatge",
+          "Amb una funció que transforma el missatge de manera irreversible, sense possibilitat de desxifrar-lo"
+        ],
+        "explicacion": "El xifratge asimètric fa servir dues claus vinculades: la pública es pot difondre i la privada la guarda el seu titular. Fer servir una sola clau compartida és xifratge simètric, i la transformació irreversible és pròpia de les funcions hash."
       },
       "fuente": {
         "tipo": "web",
@@ -7667,6 +9968,406 @@
       "gratis": false
     },
     {
+      "id": "moss-t08-018",
+      "tema": 8,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 6.5 del Estatuto de autonomía, ¿qué lengua, además del catalán y el castellano, es oficial en Cataluña?",
+        "opciones": [
+          "La lengua occitana, denominada aranés en Arán",
+          "La lengua de signos catalana",
+          "El aragonés hablado en la Franja",
+          "El francés en los municipios fronterizos"
+        ],
+        "explicacion": "El artículo 6.5 declara que la lengua occitana, denominada aranés en Arán, es la lengua propia de ese territorio y es oficial en Cataluña. La lengua de signos catalana es objeto de protección (art. 50.6), pero no se declara oficial."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 6.5 de l'Estatut d'autonomia, quina llengua, a més del català i el castellà, és oficial a Catalunya?",
+        "opciones": [
+          "La llengua occitana, denominada aranès a l'Aran",
+          "La llengua de signes catalana",
+          "L'aragonès parlat a la Franja",
+          "El francès als municipis fronterers"
+        ],
+        "explicacion": "L'article 6.5 declara que la llengua occitana, denominada aranès a l'Aran, és la llengua pròpia d'aquest territori i és oficial a Catalunya. La llengua de signes catalana és objecte de protecció (art. 50.6), però no es declara oficial."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "6.5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a6"
+      },
+      "cita": "La lengua occitana, denominada aranés en Arán, es la lengua propia de este territorio y es oficial en Cataluña",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-019",
+      "tema": 8,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 9 del Estatuto de autonomía, el territorio de Cataluña es el que corresponde a los límites geográficos y administrativos de la Generalitat:",
+        "opciones": [
+          "Fijados por la Constitución de 1978",
+          "En el momento de la entrada en vigor del presente Estatuto",
+          "Establecidos por el Estatuto de autonomía de 1979",
+          "Que determine una ley del Parlamento de Cataluña"
+        ],
+        "explicacion": "El artículo 9 remite a los límites geográficos y administrativos de la Generalitat en el momento de la entrada en vigor del Estatuto de 2006."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 9 de l'Estatut d'autonomia, el territori de Catalunya és el que correspon als límits geogràfics i administratius de la Generalitat:",
+        "opciones": [
+          "Fixats per la Constitució de 1978",
+          "En el moment de l'entrada en vigor d'aquest Estatut",
+          "Establerts per l'Estatut d'autonomia de 1979",
+          "Que determini una llei del Parlament de Catalunya"
+        ],
+        "explicacion": "L'article 9 remet als límits geogràfics i administratius de la Generalitat en el moment de l'entrada en vigor de l'Estatut del 2006."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "9",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a9"
+      },
+      "cita": "El territorio de Cataluña es el que corresponde a los límites geográficos y administrativos de la Generalitat en el momento de la entrada en vigor del presente Estatuto.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-020",
+      "tema": 8,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Cómo reconoce el artículo 11 del Estatuto de autonomía a Arán dentro de Cataluña?",
+        "opciones": [
+          "Como comarca de régimen especial",
+          "Como veguería propia",
+          "Como entidad territorial singular",
+          "Como municipio de régimen especial"
+        ],
+        "explicacion": "El artículo 11.2 reconoce Arán como entidad territorial singular dentro de Cataluña, objeto de una particular protección por medio de un régimen jurídico especial."
+      },
+      "ca": {
+        "enunciado": "Com reconeix l'article 11 de l'Estatut d'autonomia l'Aran dins de Catalunya?",
+        "opciones": [
+          "Com a comarca de règim especial",
+          "Com a vegueria pròpia",
+          "Com a entitat territorial singular",
+          "Com a municipi de règim especial"
+        ],
+        "explicacion": "L'article 11.2 reconeix l'Aran com a entitat territorial singular dins de Catalunya, objecte d'una protecció particular per mitjà d'un règim jurídic especial."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "11.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a11"
+      },
+      "cita": "reconoce Arán como entidad territorial singular dentro de Cataluña, la cual es objeto de una particular protección por medio de un régimen jurídico especial",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-021",
+      "tema": 8,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 29.6 del Estatuto de autonomía, los ciudadanos de Cataluña tienen derecho a promover la convocatoria de consultas populares por parte de:",
+        "opciones": [
+          "El Parlamento de Cataluña y las Cortes Generales",
+          "Únicamente el Gobierno de la Generalitat",
+          "Los consejos comarcales y las diputaciones provinciales",
+          "La Generalitat y los ayuntamientos, en materia de las competencias respectivas"
+        ],
+        "explicacion": "El artículo 29.6 reconoce el derecho a promover la convocatoria de consultas populares por parte de la Generalitat y los ayuntamientos, en materia de sus competencias respectivas y en la forma que establezcan las leyes."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 29.6 de l'Estatut d'autonomia, els ciutadans de Catalunya tenen dret a promoure la convocatòria de consultes populars per part de:",
+        "opciones": [
+          "El Parlament de Catalunya i les Corts Generals",
+          "Únicament el Govern de la Generalitat",
+          "Els consells comarcals i les diputacions provincials",
+          "La Generalitat i els ajuntaments, en matèria de les competències respectives"
+        ],
+        "explicacion": "L'article 29.6 reconeix el dret a promoure la convocatòria de consultes populars per part de la Generalitat i els ajuntaments, en matèria de les competències respectives i en la forma que estableixin les lleis."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "29.6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a29"
+      },
+      "cita": "Los ciudadanos de Cataluña tienen derecho a promover la convocatoria de consultas populares por parte de la Generalitat y los Ayuntamientos, en materia de las competencias respectivas",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-022",
+      "tema": 8,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 33.5 del Estatuto de autonomía, los ciudadanos de Cataluña tienen derecho a relacionarse por escrito en catalán con:",
+        "opciones": [
+          "Los órganos constitucionales y los órganos jurisdiccionales de ámbito estatal",
+          "Las instituciones de la Unión Europea",
+          "Las administraciones de las demás comunidades autónomas",
+          "Los organismos internacionales de los que España forma parte"
+        ],
+        "explicacion": "El artículo 33.5 reconoce el derecho a relacionarse por escrito en catalán con los órganos constitucionales y con los órganos jurisdiccionales de ámbito estatal, que deben tramitar esos escritos con plena eficacia jurídica."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 33.5 de l'Estatut d'autonomia, els ciutadans de Catalunya tenen dret a relacionar-se per escrit en català amb:",
+        "opciones": [
+          "Els òrgans constitucionals i els òrgans jurisdiccionals d'àmbit estatal",
+          "Les institucions de la Unió Europea",
+          "Les administracions de les altres comunitats autònomes",
+          "Els organismes internacionals dels quals Espanya forma part"
+        ],
+        "explicacion": "L'article 33.5 reconeix el dret a relacionar-se per escrit en català amb els òrgans constitucionals i amb els òrgans jurisdiccionals d'àmbit estatal, que han de tramitar aquests escrits amb plena eficàcia jurídica."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "33.5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a33"
+      },
+      "cita": "Los ciudadanos de Cataluña tienen el derecho a relacionarse por escrito en catalán con los órganos constitucionales y con los órganos jurisdiccionales de ámbito estatal",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-023",
+      "tema": 8,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 50.6 del Estatuto de autonomía, los poderes públicos deben garantizar el uso de la lengua de signos catalana y las condiciones que permitan alcanzar la igualdad de:",
+        "opciones": [
+          "Las personas con discapacidad intelectual",
+          "Las personas con sordera que opten por esta lengua",
+          "Las personas recién llegadas a Cataluña",
+          "Las personas con discapacidad visual"
+        ],
+        "explicacion": "El artículo 50.6 vincula la lengua de signos catalana a la igualdad de las personas con sordera que opten por ella, y dispone que debe ser objeto de enseñanza, protección y respeto."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 50.6 de l'Estatut d'autonomia, els poders públics han de garantir l'ús de la llengua de signes catalana i les condicions que permetin assolir la igualtat de:",
+        "opciones": [
+          "Les persones amb discapacitat intel·lectual",
+          "Les persones amb sordesa que optin per aquesta llengua",
+          "Les persones nouvingudes a Catalunya",
+          "Les persones amb discapacitat visual"
+        ],
+        "explicacion": "L'article 50.6 vincula la llengua de signes catalana a la igualtat de les persones amb sordesa que optin per aquesta llengua, i disposa que ha de ser objecte d'ensenyament, protecció i respecte."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "50.6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a50"
+      },
+      "cita": "Los poderes públicos deben garantizar el uso de la lengua de signos catalana y las condiciones que permitan alcanzar la igualdad de las personas con sordera que opten por esta lengua",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-024",
+      "tema": 8,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 52.1 del Estatuto de autonomía, en el caso de los medios de comunicación de titularidad pública, la información también debe ser:",
+        "opciones": [
+          "Gratuita",
+          "Bilingüe",
+          "Neutral",
+          "Institucional"
+        ],
+        "explicacion": "El artículo 52.1 exige a todos los medios una información veraz y respetuosa con la dignidad y el pluralismo y añade que, en los de titularidad pública, la información también debe ser neutral."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 52.1 de l'Estatut d'autonomia, en el cas dels mitjans de comunicació de titularitat pública, la informació també ha de ser:",
+        "opciones": [
+          "Gratuïta",
+          "Bilingüe",
+          "Neutral",
+          "Institucional"
+        ],
+        "explicacion": "L'article 52.1 exigeix a tots els mitjans una informació veraç i respectuosa amb la dignitat i el pluralisme i afegeix que, en els de titularitat pública, la informació també ha de ser neutral."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "52.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a52"
+      },
+      "cita": "En el caso de los medios de comunicación de titularidad pública la información también debe ser neutral.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-025",
+      "tema": 8,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 110.2 del Estatuto de autonomía, en materia de las competencias exclusivas de la Generalitat, el derecho catalán es el derecho aplicable en su territorio:",
+        "opciones": [
+          "De forma supletoria respecto al derecho estatal",
+          "Solo cuando no exista legislación básica estatal",
+          "En el marco de las bases que fije el Estado",
+          "Con preferencia sobre cualquier otro"
+        ],
+        "explicacion": "El artículo 110.2 establece que, en las competencias exclusivas, el derecho catalán se aplica en su territorio con preferencia sobre cualquier otro. El marco de las bases estatales es propio de las competencias compartidas (art. 111)."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 110.2 de l'Estatut d'autonomia, en matèria de les competències exclusives de la Generalitat, el dret català és el dret aplicable en el seu territori:",
+        "opciones": [
+          "De manera supletòria respecte al dret estatal",
+          "Només quan no hi hagi legislació bàsica estatal",
+          "En el marc de les bases que fixi l'Estat",
+          "Amb preferència sobre qualsevol altre"
+        ],
+        "explicacion": "L'article 110.2 estableix que, en les competències exclusives, el dret català s'aplica en el seu territori amb preferència sobre qualsevol altre. El marc de les bases estatals és propi de les competències compartides (art. 111)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "110.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a110"
+      },
+      "cita": "El derecho catalán, en materia de las competencias exclusivas de la Generalitat, es el derecho aplicable en su territorio con preferencia sobre cualquier otro.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-026",
+      "tema": 8,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 223 del Estatuto, la reforma de los títulos no incluidos en el artículo 222 requiere, además de la aprobación de las Cortes Generales mediante ley orgánica y del referéndum, el voto favorable de:",
+        "opciones": [
+          "Las dos terceras partes de los miembros del Parlamento",
+          "La mayoría absoluta de los miembros del Parlamento",
+          "Las tres quintas partes de los miembros del Parlamento",
+          "La mayoría simple del Pleno del Parlamento"
+        ],
+        "explicacion": "El artículo 223.1.b) exige el voto favorable de las dos terceras partes de los miembros del Parlamento, la aprobación de las Cortes Generales mediante ley orgánica y el referéndum positivo de los electores."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 223 de l'Estatut, la reforma dels títols no inclosos en l'article 222 requereix, a més de l'aprovació de les Corts Generals mitjançant una llei orgànica i del referèndum, el vot favorable de:",
+        "opciones": [
+          "Les dues terceres parts dels membres del Parlament",
+          "La majoria absoluta dels membres del Parlament",
+          "Les tres cinquenes parts dels membres del Parlament",
+          "La majoria simple del Ple del Parlament"
+        ],
+        "explicacion": "L'article 223.1.b) exigeix el vot favorable de les dues terceres parts dels membres del Parlament, l'aprovació de les Corts Generals mitjançant una llei orgànica i el referèndum positiu dels electors."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "223.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a223"
+      },
+      "cita": "La aprobación de la reforma requiere el voto favorable de las dos terceras partes de los miembros del Parlamento, la aprobación de las Cortes Generales mediante una ley orgánica y, finalmente, el referéndum positivo de los electores.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t08-027",
+      "tema": 8,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 223.2 del Estatuto, si una propuesta de reforma no es aprobada por el Parlamento, por las Cortes Generales o por el cuerpo electoral, no puede volver a someterse a debate y votación del Parlamento hasta que haya transcurrido:",
+        "opciones": [
+          "Seis meses",
+          "Dos años",
+          "Un año",
+          "Una legislatura"
+        ],
+        "explicacion": "El artículo 223.2 impide someter de nuevo la propuesta rechazada a debate y votación del Parlamento hasta que haya transcurrido un año."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 223.2 de l'Estatut, si una proposta de reforma no és aprovada pel Parlament, per les Corts Generals o pel cos electoral, no es pot tornar a sotmetre a debat i votació del Parlament fins que hagi transcorregut:",
+        "opciones": [
+          "Sis mesos",
+          "Dos anys",
+          "Un any",
+          "Una legislatura"
+        ],
+        "explicacion": "L'article 223.2 impedeix sotmetre novament la proposta rebutjada a debat i votació del Parlament fins que hagi transcorregut un any."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "223.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a223"
+      },
+      "cita": "Si la propuesta de reforma no es aprobada por el Parlamento, por las Cortes Generales o por el cuerpo electoral, no puede ser sometida nuevamente a debate y votación del Parlamento hasta que haya transcurrido un año.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "moss-t09-001",
       "tema": 9,
       "dificultad": 1,
@@ -8339,6 +11040,406 @@
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-5085#a2"
       },
       "cita": "El Consejo de Garantías Estatutarias cumple sus funciones con plena independencia de los órganos ejecutivos, legislativos y judiciales, mediante dictámenes tecnicojurídicos que en ningún caso expresan criterios de oportunidad o conveniencia.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-018",
+      "tema": 9,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 62.3 del Estatuto de autonomía, ¿cuál de las siguientes iniciativas no puede delegar el Pleno del Parlamento en las comisiones legislativas permanentes?",
+        "opciones": [
+          "El presupuesto de la Generalitat",
+          "Una ley de creación de un colegio profesional",
+          "Una ley de declaración de un espacio natural protegido",
+          "Una ley de modificación de la normativa de comercio interior"
+        ],
+        "explicacion": "El artículo 62.3 permite delegar la tramitación y aprobación de iniciativas legislativas en las comisiones, salvo la reforma del Estatuto, las leyes de desarrollo básico, el presupuesto de la Generalitat y las leyes de delegación legislativa al Gobierno."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 62.3 de l'Estatut d'autonomia, quina de les iniciatives següents no pot delegar el Ple del Parlament a les comissions legislatives permanents?",
+        "opciones": [
+          "El pressupost de la Generalitat",
+          "Una llei de creació d'un col·legi professional",
+          "Una llei de declaració d'un espai natural protegit",
+          "Una llei de modificació de la normativa de comerç interior"
+        ],
+        "explicacion": "L'article 62.3 permet delegar la tramitació i l'aprovació d'iniciatives legislatives a les comissions, llevat de la reforma de l'Estatut, les lleis de desenvolupament bàsic, el pressupost de la Generalitat i les lleis de delegació legislativa al Govern."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "62.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a62"
+      },
+      "cita": "No pueden ser objeto de delegación a las Comisiones la reforma del Estatuto, las leyes de desarrollo básico, el presupuesto de la Generalitat y las leyes de delegación legislativa al Gobierno.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-019",
+      "tema": 9,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 67.3 del Estatuto de autonomía, si ningún candidato resulta elegido presidente o presidenta de la Generalitat, el Parlamento queda disuelto automáticamente una vez transcurridos:",
+        "opciones": [
+          "Un mes desde la constitución del Parlamento",
+          "Dos meses desde la primera votación de investidura",
+          "Dos meses desde la celebración de las elecciones",
+          "Tres meses desde la primera votación de investidura"
+        ],
+        "explicacion": "El artículo 67.3 fija el plazo en dos meses desde la primera votación de investidura; entonces el presidente en funciones convoca elecciones de forma inmediata."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 67.3 de l'Estatut d'autonomia, si cap candidat no resulta elegit president o presidenta de la Generalitat, el Parlament queda dissolt automàticament un cop transcorreguts:",
+        "opciones": [
+          "Un mes des de la constitució del Parlament",
+          "Dos mesos des de la primera votació d'investidura",
+          "Dos mesos des de la celebració de les eleccions",
+          "Tres mesos des de la primera votació d'investidura"
+        ],
+        "explicacion": "L'article 67.3 fixa el termini en dos mesos des de la primera votació d'investidura; aleshores el president en funcions convoca eleccions de manera immediata."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "67.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a67"
+      },
+      "cita": "Si una vez transcurridos dos meses desde la primera votación de investidura, ningún candidato o candidata es elegido, el Parlamento queda disuelto automáticamente",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-020",
+      "tema": 9,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 14 de la Ley 13/2008, de la presidencia de la Generalidad y del Gobierno, el consejero primero o consejera primera:",
+        "opciones": [
+          "Es el titular del Departamento de la Presidencia",
+          "Es elegido por el Parlamento a propuesta del presidente",
+          "Es miembro del Gobierno y no es titular de ningún departamento",
+          "No es miembro del Gobierno, aunque asiste a sus reuniones"
+        ],
+        "explicacion": "El artículo 14.2 dispone que el consejero primero es miembro del Gobierno y no es titular de ningún departamento. Lo nombra el presidente, que debe dar cuenta al Parlamento (art. 14.1)."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 14 de la Llei 13/2008, de la presidència de la Generalitat i del Govern, el conseller primer o consellera primera:",
+        "opciones": [
+          "És el titular del Departament de la Presidència",
+          "És elegit pel Parlament a proposta del president",
+          "És membre del Govern i no és titular de cap departament",
+          "No és membre del Govern, encara que assisteix a les seves reunions"
+        ],
+        "explicacion": "L'article 14.2 disposa que el conseller primer és membre del Govern i no és titular de cap departament. El nomena el president, que n'ha de donar compte al Parlament (art. 14.1)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "14.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a14"
+      },
+      "cita": "El consejero primero o consejera primera es miembro del Gobierno y no es titular de ningún departamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-021",
+      "tema": 9,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 70.2 del Estatuto de autonomía, fuera del territorio de Cataluña la responsabilidad penal del presidente o presidenta de la Generalitat y de los consejeros es exigible ante:",
+        "opciones": [
+          "El Tribunal Superior de Justicia de Cataluña",
+          "La Audiencia Nacional",
+          "El Tribunal Constitucional",
+          "La Sala de lo Penal del Tribunal Supremo"
+        ],
+        "explicacion": "Por actos cometidos en Cataluña decide el Tribunal Superior de Justicia de Cataluña; fuera de Cataluña, el artículo 70.2 remite a la Sala de lo Penal del Tribunal Supremo."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 70.2 de l'Estatut d'autonomia, fora del territori de Catalunya la responsabilitat penal del president o presidenta de la Generalitat i dels consellers és exigible davant:",
+        "opciones": [
+          "El Tribunal Superior de Justícia de Catalunya",
+          "L'Audiència Nacional",
+          "El Tribunal Constitucional",
+          "La Sala Penal del Tribunal Suprem"
+        ],
+        "explicacion": "Pels actes comesos a Catalunya decideix el Tribunal Superior de Justícia de Catalunya; fora de Catalunya, l'article 70.2 remet a la Sala Penal del Tribunal Suprem."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "70.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a70"
+      },
+      "cita": "Fuera del territorio de Cataluña la responsabilidad penal es exigible en los mismos términos ante la Sala de lo Penal del Tribunal Supremo.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-022",
+      "tema": 9,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 74.1 del Estatuto de autonomía, ¿cómo responden políticamente ante el Parlamento el presidente o presidenta de la Generalitat y los consejeros?",
+        "opciones": [
+          "De forma solidaria, sin perjuicio de la responsabilidad directa de cada uno",
+          "Solo de forma individual, cada uno por la gestión de su departamento",
+          "De forma solidaria, sin que quepa exigir responsabilidad individual",
+          "Solo el presidente ante el Parlamento; los consejeros, ante el presidente"
+        ],
+        "explicacion": "El artículo 74.1 establece la responsabilidad política solidaria del presidente y los consejeros ante el Parlamento, sin perjuicio de la responsabilidad directa de cada uno de ellos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 74.1 de l'Estatut d'autonomia, com responen políticament davant el Parlament el president o presidenta de la Generalitat i els consellers?",
+        "opciones": [
+          "De manera solidària, sens perjudici de la responsabilitat directa de cadascun",
+          "Només de manera individual, cadascun per la gestió del seu departament",
+          "De manera solidària, sense que es pugui exigir responsabilitat individual",
+          "Només el president davant el Parlament; els consellers, davant el president"
+        ],
+        "explicacion": "L'article 74.1 estableix la responsabilitat política solidària del president i els consellers davant el Parlament, sens perjudici de la responsabilitat directa de cadascun."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "74.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a74"
+      },
+      "cita": "El Presidente o Presidenta de la Generalitat y los Consejeros responden políticamente ante el Parlamento de forma solidaria, sin perjuicio de la responsabilidad directa de cada uno de ellos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-023",
+      "tema": 9,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 77.1 del Estatuto de autonomía, ¿cómo se reparten las propuestas de nombramiento de los miembros del Consejo de Garantías Estatutarias?",
+        "opciones": [
+          "La mitad a propuesta del Parlamento y la otra mitad a propuesta del Gobierno",
+          "Dos terceras partes a propuesta del Parlamento, por mayoría de tres quintas partes, y una tercera parte a propuesta del Gobierno",
+          "Todos a propuesta del Parlamento, por mayoría de dos terceras partes",
+          "Una tercera parte a propuesta del Parlamento y dos terceras partes a propuesta del Gobierno"
+        ],
+        "explicacion": "El artículo 77.1 dispone que el presidente de la Generalitat nombra a los miembros entre juristas de reconocida competencia: dos terceras partes a propuesta del Parlamento por mayoría de tres quintas partes y una tercera parte a propuesta del Gobierno."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 77.1 de l'Estatut d'autonomia, com es reparteixen les propostes de nomenament dels membres del Consell de Garanties Estatutàries?",
+        "opciones": [
+          "La meitat a proposta del Parlament i l'altra meitat a proposta del Govern",
+          "Dues terceres parts a proposta del Parlament, per majoria de tres cinquenes parts, i una tercera part a proposta del Govern",
+          "Tots a proposta del Parlament, per majoria de dues terceres parts",
+          "Una tercera part a proposta del Parlament i dues terceres parts a proposta del Govern"
+        ],
+        "explicacion": "L'article 77.1 disposa que el president de la Generalitat nomena els membres entre juristes de competència reconeguda: dues terceres parts a proposta del Parlament per majoria de tres cinquenes parts i una tercera part a proposta del Govern."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "77.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a77"
+      },
+      "cita": "dos terceras partes a propuesta del Parlamento por mayoría de tres quintas partes de los Diputados, y una tercera parte a propuesta del Gobierno.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-024",
+      "tema": 9,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿Qué mayoría exige el artículo 79.1 del Estatuto de autonomía para que el Parlamento elija al síndic o síndica de greuges?",
+        "opciones": [
+          "La mayoría absoluta de sus miembros",
+          "Las dos terceras partes de sus miembros",
+          "Las tres quintas partes de sus miembros",
+          "La mayoría simple de los votos emitidos"
+        ],
+        "explicacion": "El artículo 79.1 exige la mayoría de tres quintas partes de los miembros del Parlamento para elegir al síndic o síndica de greuges."
+      },
+      "ca": {
+        "enunciado": "Quina majoria exigeix l'article 79.1 de l'Estatut d'autonomia perquè el Parlament elegeixi el síndic o síndica de greuges?",
+        "opciones": [
+          "La majoria absoluta dels seus membres",
+          "Les dues terceres parts dels seus membres",
+          "Les tres cinquenes parts dels seus membres",
+          "La majoria simple dels vots emesos"
+        ],
+        "explicacion": "L'article 79.1 exigeix la majoria de tres cinquenes parts dels membres del Parlament per elegir el síndic o síndica de greuges."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "79.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a79"
+      },
+      "cita": "El Síndic o Síndica de Greuges es elegido por el Parlamento por mayoría de tres quintas partes de sus miembros.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-025",
+      "tema": 9,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 5.1 de la Ley 13/2008, tras ser investido por el Parlamento, el presidente o presidenta de la Generalidad es nombrado por el rey o reina a propuesta de:",
+        "opciones": [
+          "El presidente del Gobierno del Estado",
+          "El Consejo de Ministros",
+          "La Mesa del Parlamento",
+          "El presidente o presidenta del Parlamento"
+        ],
+        "explicacion": "El artículo 5.1 dispone que el nombramiento lo hace el rey o reina a propuesta del presidente o presidenta del Parlamento; se publica en el DOGC y tiene efectos desde la toma de posesión."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 5.1 de la Llei 13/2008, després de ser investit pel Parlament, el president o presidenta de la Generalitat és nomenat pel rei o reina a proposta de:",
+        "opciones": [
+          "El president del Govern de l'Estat",
+          "El Consell de Ministres",
+          "La Mesa del Parlament",
+          "El president o presidenta del Parlament"
+        ],
+        "explicacion": "L'article 5.1 disposa que el nomenament el fa el rei o reina a proposta del president o presidenta del Parlament; es publica al DOGC i té efectes des de la presa de possessió."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "5.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a5"
+      },
+      "cita": "El presidente o presidenta de la Generalidad, tras ser investido por el Parlamento, es nombrado por el rey o reina a propuesta del presidente o presidenta del Parlamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-026",
+      "tema": 9,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 9 de la Ley 24/2009, del Síndic de Greuges, ¿ante quién toma posesión del cargo el síndic o síndica de greuges?",
+        "opciones": [
+          "Ante la Mesa del Parlamento",
+          "Ante el presidente o presidenta de la Generalitat",
+          "Ante el Pleno del Parlamento",
+          "Ante la Comisión del Síndic de Greuges"
+        ],
+        "explicacion": "El artículo 9 establece que la toma de posesión se hace ante la Mesa del Parlamento, con promesa o juramento de respetar la Constitución y el Estatuto."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 9 de la Llei 24/2009, del Síndic de Greuges, davant de qui pren possessió del càrrec el síndic o síndica de greuges?",
+        "opciones": [
+          "Davant la Mesa del Parlament",
+          "Davant el president o presidenta de la Generalitat",
+          "Davant el Ple del Parlament",
+          "Davant la Comissió del Síndic de Greuges"
+        ],
+        "explicacion": "L'article 9 estableix que la presa de possessió es fa davant la Mesa del Parlament, amb promesa o jurament de respectar la Constitució i l'Estatut."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-735",
+        "norma": "Ley 24/2009, de 23 de diciembre, del Síndic de Greuges",
+        "articulo": "9",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-735#a9"
+      },
+      "cita": "El síndic o síndica de greuges debe tomar posesión del cargo ante la Mesa del Parlamento, en cuyo acto debe prometer o jurar respetar la Constitución y el Estatuto.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t09-027",
+      "tema": 9,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 4.6 de la Ley 2/2009, del Consejo de Garantías Estatutarias, ¿qué ocurre con los miembros del Consejo que pierden su condición por extinción del mandato?",
+        "opciones": [
+          "Cesan de inmediato y el Consejo funciona con los miembros restantes",
+          "Los sustituyen provisionalmente miembros de la Comisión Jurídica Asesora",
+          "Continúan ejerciendo su cometido en funciones hasta que los nuevos miembros tomen posesión",
+          "Quedan reelegidos automáticamente por un único mandato más"
+        ],
+        "explicacion": "El artículo 4.6 dispone que los miembros cuyo mandato se extingue continúan ejerciendo su cometido en funciones hasta que los nuevos miembros tomen posesión de sus cargos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 4.6 de la Llei 2/2009, del Consell de Garanties Estatutàries, què passa amb els membres del Consell que perden la seva condició per extinció del mandat?",
+        "opciones": [
+          "Cessen immediatament i el Consell funciona amb els membres restants",
+          "Els substitueixen provisionalment membres de la Comissió Jurídica Assessora",
+          "Continuen exercint el càrrec en funcions fins que els nous membres prenguin possessió",
+          "Queden reelegits automàticament per un únic mandat més"
+        ],
+        "explicacion": "L'article 4.6 disposa que els membres el mandat dels quals s'extingeix continuen exercint el càrrec en funcions fins que els nous membres prenguin possessió dels càrrecs."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2009-5085",
+        "norma": "Ley 2/2009, de 12 de febrero, del Consejo de Garantías Estatutarias",
+        "articulo": "4.6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-5085#a4"
+      },
+      "cita": "Los miembros del Consejo de Garantías Estatutarias que pierdan su condición por extinción del mandato, de acuerdo con lo establecido por la letra c del apartado 1, continuarán ejerciendo su cometido en funciones, hasta que los nuevos miembros tomen posesión de sus cargos.",
       "origen": "ia",
       "verificacion": {
         "maquina": "ok",
@@ -16335,21 +19436,391 @@
         "revision": "ok"
       },
       "gratis": false
+    },
+    {
+      "id": "moss-t21-017",
+      "tema": 21,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿En qué ciudad tiene su sede el Banco Central Europeo?",
+        "opciones": [
+          "Fráncfort del Meno",
+          "Bruselas",
+          "Luxemburgo",
+          "París"
+        ],
+        "explicacion": "El Banco Central Europeo tiene su sede en Fráncfort del Meno (Alemania). En Luxemburgo están, entre otros, el Tribunal de Justicia de la Unión Europea y el Tribunal de Cuentas Europeo."
+      },
+      "ca": {
+        "enunciado": "En quina ciutat té la seu el Banc Central Europeu?",
+        "opciones": [
+          "Frankfurt del Main",
+          "Brussel·les",
+          "Luxemburg",
+          "París"
+        ],
+        "explicacion": "El Banc Central Europeu té la seu a Frankfurt del Main (Alemanya). A Luxemburg hi ha, entre d'altres, el Tribunal de Justícia de la Unió Europea i el Tribunal de Comptes Europeu."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Banco Central Europeo",
+        "url": "https://www.ecb.europa.eu/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-018",
+      "tema": 21,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿En qué año se hizo efectiva la adhesión de España a las Comunidades Europeas, hoy Unión Europea?",
+        "opciones": [
+          "En 1978",
+          "En 1982",
+          "En 1986",
+          "En 1992"
+        ],
+        "explicacion": "España firmó el Tratado de adhesión en junio de 1985 y es Estado miembro desde el 1 de enero de 1986, junto con Portugal. 1992 es el año de la firma del Tratado de Maastricht."
+      },
+      "ca": {
+        "enunciado": "En quin any es va fer efectiva l'adhesió d'Espanya a les Comunitats Europees, avui Unió Europea?",
+        "opciones": [
+          "El 1978",
+          "El 1982",
+          "El 1986",
+          "El 1992"
+        ],
+        "explicacion": "Espanya va signar el Tractat d'adhesió el juny de 1985 i és estat membre des de l'1 de gener de 1986, juntament amb Portugal. El 1992 és l'any de la signatura del Tractat de Maastricht."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Unión Europea · historia de la UE",
+        "url": "https://european-union.europa.eu/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-019",
+      "tema": 21,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿Cuál es el número de teléfono único de emergencias, gratuito y común a todos los Estados miembros de la Unión Europea?",
+        "opciones": [
+          "El 091",
+          "El 061",
+          "El 092",
+          "El 112"
+        ],
+        "explicacion": "El 112 es el número único europeo de emergencias, gratuito y operativo en todos los Estados miembros; en Cataluña lo gestiona el servicio de emergencias 112 de la Generalitat."
+      },
+      "ca": {
+        "enunciado": "Quin és el número de telèfon únic d'emergències, gratuït i comú a tots els estats membres de la Unió Europea?",
+        "opciones": [
+          "El 091",
+          "El 061",
+          "El 092",
+          "El 112"
+        ],
+        "explicacion": "El 112 és el número únic europeu d'emergències, gratuït i operatiu a tots els estats membres; a Catalunya el gestiona el servei d'emergències 112 de la Generalitat."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "112 Catalunya · Generalitat de Catalunya",
+        "url": "https://112.gencat.cat/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-020",
+      "tema": 21,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿En qué ciudad tiene su sede oficial el Parlamento Europeo, donde celebra la mayoría de sus sesiones plenarias?",
+        "opciones": [
+          "Bruselas",
+          "Estrasburgo",
+          "Luxemburgo",
+          "La Haya"
+        ],
+        "explicacion": "La sede oficial del Parlamento Europeo está en Estrasburgo (Francia). En Bruselas se reúnen las comisiones parlamentarias y se celebran plenos adicionales, y en Luxemburgo está la Secretaría General."
+      },
+      "ca": {
+        "enunciado": "En quina ciutat té la seu oficial el Parlament Europeu, on celebra la majoria de les sessions plenàries?",
+        "opciones": [
+          "Brussel·les",
+          "Estrasburg",
+          "Luxemburg",
+          "La Haia"
+        ],
+        "explicacion": "La seu oficial del Parlament Europeu és a Estrasburg (França). A Brussel·les es reuneixen les comissions parlamentàries i s'hi fan plens addicionals, i a Luxemburg hi ha la Secretaria General."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Parlamento Europeo",
+        "url": "https://www.europarl.europa.eu/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-021",
+      "tema": 21,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿En qué fecha dejó el Reino Unido de ser Estado miembro de la Unión Europea?",
+        "opciones": [
+          "El 23 de junio de 2016",
+          "El 29 de marzo de 2019",
+          "El 31 de enero de 2020",
+          "El 31 de diciembre de 2020"
+        ],
+        "explicacion": "El Reino Unido salió de la Unión Europea el 31 de enero de 2020. El 23 de junio de 2016 fue el referéndum y el 31 de diciembre de 2020 terminó el periodo transitorio."
+      },
+      "ca": {
+        "enunciado": "En quina data va deixar el Regne Unit de ser estat membre de la Unió Europea?",
+        "opciones": [
+          "El 23 de juny de 2016",
+          "El 29 de març de 2019",
+          "El 31 de gener de 2020",
+          "El 31 de desembre de 2020"
+        ],
+        "explicacion": "El Regne Unit va sortir de la Unió Europea el 31 de gener de 2020. El 23 de juny de 2016 va ser el referèndum i el 31 de desembre de 2020 va acabar el període transitori."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Unión Europea · historia de la UE",
+        "url": "https://european-union.europa.eu/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-022",
+      "tema": 21,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿Cuántos Objetivos de Desarrollo Sostenible (ODS) fija la Agenda 2030, aprobada por la Asamblea General de las Naciones Unidas en 2015?",
+        "opciones": [
+          "17",
+          "8",
+          "10",
+          "30"
+        ],
+        "explicacion": "La Agenda 2030 establece 17 Objetivos de Desarrollo Sostenible. Los 8 corresponden a los anteriores Objetivos de Desarrollo del Milenio (2000-2015)."
+      },
+      "ca": {
+        "enunciado": "Quants Objectius de Desenvolupament Sostenible (ODS) fixa l'Agenda 2030, aprovada per l'Assemblea General de les Nacions Unides el 2015?",
+        "opciones": [
+          "17",
+          "8",
+          "10",
+          "30"
+        ],
+        "explicacion": "L'Agenda 2030 estableix 17 Objectius de Desenvolupament Sostenible. Els 8 corresponen als anteriors Objectius de Desenvolupament del Mil·lenni (2000-2015)."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Naciones Unidas · Objetivos de Desarrollo Sostenible",
+        "url": "https://www.un.org/sustainabledevelopment/es/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-023",
+      "tema": 21,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "¿En qué año ingresó España en la Organización del Tratado del Atlántico Norte (OTAN)?",
+        "opciones": [
+          "En 1955",
+          "En 1978",
+          "En 1986",
+          "En 1982"
+        ],
+        "explicacion": "España ingresó en la OTAN en 1982. En 1986 se celebró el referéndum sobre la permanencia en la Alianza y 1955 es el año de ingreso de España en la ONU."
+      },
+      "ca": {
+        "enunciado": "En quin any va ingressar Espanya a l'Organització del Tractat de l'Atlàntic Nord (OTAN)?",
+        "opciones": [
+          "El 1955",
+          "El 1978",
+          "El 1986",
+          "El 1982"
+        ],
+        "explicacion": "Espanya va ingressar a l'OTAN el 1982. El 1986 es va fer el referèndum sobre la permanència a l'Aliança i el 1955 és l'any d'ingrés d'Espanya a l'ONU."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "OTAN · Organización del Tratado del Atlántico Norte",
+        "url": "https://www.nato.int/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-024",
+      "tema": 21,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "¿Cuántos diputados componen el Congreso de los Diputados?",
+        "opciones": [
+          "300",
+          "350",
+          "400",
+          "266"
+        ],
+        "explicacion": "El Congreso está formado por 350 diputados: la Constitución fija una horquilla de entre 300 y 400 y la Ley Orgánica del Régimen Electoral General concreta la cifra en 350."
+      },
+      "ca": {
+        "enunciado": "Quants diputats componen el Congrés dels Diputats?",
+        "opciones": [
+          "300",
+          "350",
+          "400",
+          "266"
+        ],
+        "explicacion": "El Congrés està format per 350 diputats: la Constitució fixa una forquilla d'entre 300 i 400 i la Llei orgànica del règim electoral general concreta la xifra en 350."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Congreso de los Diputados",
+        "url": "https://www.congreso.es/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-025",
+      "tema": 21,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "¿En qué ciudad tiene su sede Frontex, la Agencia Europea de la Guardia de Fronteras y Costas?",
+        "opciones": [
+          "Varsovia",
+          "La Haya",
+          "Bruselas",
+          "Viena"
+        ],
+        "explicacion": "Frontex tiene su sede en Varsovia (Polonia). En La Haya están Europol y Eurojust."
+      },
+      "ca": {
+        "enunciado": "En quina ciutat té la seu Frontex, l'Agència Europea de la Guàrdia de Fronteres i Costes?",
+        "opciones": [
+          "Varsòvia",
+          "La Haia",
+          "Brussel·les",
+          "Viena"
+        ],
+        "explicacion": "Frontex té la seu a Varsòvia (Polònia). A la Haia hi ha Europol i Eurojust."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Frontex · Agencia Europea de la Guardia de Fronteras y Costas",
+        "url": "https://www.frontex.europa.eu/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "moss-t21-026",
+      "tema": 21,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "¿De qué organización internacional depende el Tribunal Europeo de Derechos Humanos, con sede en Estrasburgo?",
+        "opciones": [
+          "De la Unión Europea",
+          "De la Organización de las Naciones Unidas",
+          "Del Consejo de Europa",
+          "De la Organización para la Seguridad y la Cooperación en Europa (OSCE)"
+        ],
+        "explicacion": "El Tribunal Europeo de Derechos Humanos es el órgano jurisdiccional del Consejo de Europa que garantiza el Convenio Europeo de Derechos Humanos. No es una institución de la Unión Europea, cuyo tribunal es el Tribunal de Justicia, con sede en Luxemburgo."
+      },
+      "ca": {
+        "enunciado": "De quina organització internacional depèn el Tribunal Europeu de Drets Humans, amb seu a Estrasburg?",
+        "opciones": [
+          "De la Unió Europea",
+          "De l'Organització de les Nacions Unides",
+          "Del Consell d'Europa",
+          "De l'Organització per a la Seguretat i la Cooperació a Europa (OSCE)"
+        ],
+        "explicacion": "El Tribunal Europeu de Drets Humans és l'òrgan jurisdiccional del Consell d'Europa que garanteix el Conveni europeu de drets humans. No és una institució de la Unió Europea, el tribunal de la qual és el Tribunal de Justícia, amb seu a Luxemburg."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Consejo de Europa · Tribunal Europeo de Derechos Humanos",
+        "url": "https://www.echr.coe.int/"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
     }
   ],
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-12-21",
   "resumen": {
-    "total": 395,
+    "total": 485,
     "porTema": {
-      "1": 27,
-      "2": 27,
-      "3": 27,
-      "4": 27,
-      "5": 17,
-      "6": 17,
-      "7": 17,
-      "8": 17,
-      "9": 17,
+      "1": 33,
+      "2": 34,
+      "3": 35,
+      "4": 36,
+      "5": 27,
+      "6": 27,
+      "7": 27,
+      "8": 27,
+      "9": 27,
       "10": 17,
       "11": 17,
       "12": 17,
@@ -16361,9 +19832,9 @@
       "18": 17,
       "19": 17,
       "20": 17,
-      "21": 15
+      "21": 25
     },
-    "verificadasLiteral": 279,
+    "verificadasLiteral": 326,
     "examenOficial": 0
   }
 }
