@@ -318,5 +318,325 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-011",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Por una conducción circula un caudal constante. Si en un tramo la sección se reduce a la mitad, la velocidad del agua en ese tramo:",
+      "opciones": [
+        "Se reduce a la mitad",
+        "Se duplica",
+        "Se mantiene igual",
+        "Se cuadruplica"
+      ],
+      "explicacion": "Por la ecuación de continuidad, Q = S · v: si el caudal no cambia y la sección se reduce a la mitad, la velocidad tiene que duplicarse."
+    },
+    "ca": {
+      "enunciado": "Per una conducció circula un cabal constant. Si en un tram la secció es redueix a la meitat, la velocitat de l'aigua en aquest tram:",
+      "opciones": [
+        "Es redueix a la meitat",
+        "Es duplica",
+        "Es manté igual",
+        "Es quadruplica"
+      ],
+      "explicacion": "Per l'equació de continuïtat, Q = S · v: si el cabal no canvia i la secció es redueix a la meitat, la velocitat s'ha de duplicar."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-012",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un caudal de 600 L/min equivale a:",
+      "opciones": [
+        "6 L/s",
+        "60 L/s",
+        "100 L/s",
+        "10 L/s"
+      ],
+      "explicacion": "Un minuto tiene 60 segundos: 600 L/min ÷ 60 = 10 L/s."
+    },
+    "ca": {
+      "enunciado": "Un cabal de 600 L/min equival a:",
+      "opciones": [
+        "6 L/s",
+        "60 L/s",
+        "100 L/s",
+        "10 L/s"
+      ],
+      "explicacion": "Un minut té 60 segons: 600 L/min ÷ 60 = 10 L/s."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-013",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Dos bombas centrífugas iguales acopladas en paralelo (aspiran y descargan a un colector común) permiten, respecto a una sola bomba:",
+      "opciones": [
+        "Aumentar el caudal manteniendo aproximadamente la misma presión",
+        "Aumentar la presión manteniendo aproximadamente el mismo caudal",
+        "Duplicar a la vez el caudal y la presión",
+        "Reducir la altura de aspiración necesaria"
+      ],
+      "explicacion": "En paralelo los caudales de las bombas se suman a una presión similar; el acoplamiento en serie es el que suma presiones con el mismo caudal."
+    },
+    "ca": {
+      "enunciado": "Dues bombes centrífugues iguals acoblades en paral·lel (aspiren i descarreguen a un col·lector comú) permeten, respecte a una sola bomba:",
+      "opciones": [
+        "Augmentar el cabal mantenint aproximadament la mateixa pressió",
+        "Augmentar la pressió mantenint aproximadament el mateix cabal",
+        "Duplicar alhora el cabal i la pressió",
+        "Reduir l'altura d'aspiració necessària"
+      ],
+      "explicacion": "En paral·lel els cabals de les bombes se sumen a una pressió similar; l'acoblament en sèrie és el que suma pressions amb el mateix cabal."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-014",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En un tendido de mangueras, la presión dinámica (o residual) es la que hay:",
+      "opciones": [
+        "Con la lanza cerrada y el agua en reposo",
+        "En la aspiración de la bomba antes de cebarla",
+        "Mientras el agua circula por el tendido",
+        "Solo en el depósito del vehículo"
+      ],
+      "explicacion": "La presión dinámica o residual se mide con el agua en movimiento y es menor que la estática (agua en reposo) porque ya incluye las pérdidas de carga."
+    },
+    "ca": {
+      "enunciado": "En una estesa de mànegues, la pressió dinàmica (o residual) és la que hi ha:",
+      "opciones": [
+        "Amb la llança tancada i l'aigua en repòs",
+        "A l'aspiració de la bomba abans d'encebar-la",
+        "Mentre l'aigua circula per l'estesa",
+        "Només al dipòsit del vehicle"
+      ],
+      "explicacion": "La pressió dinàmica o residual es mesura amb l'aigua en moviment i és més baixa que l'estàtica (aigua en repòs) perquè ja inclou les pèrdues de càrrega."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-015",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En un mismo tendido de mangueras, si aumenta el caudal que circula, la pérdida de carga por rozamiento:",
+      "opciones": [
+        "Se mantiene igual, porque solo depende de la longitud",
+        "Aumenta más que proporcionalmente al caudal",
+        "Disminuye, porque el agua circula más deprisa",
+        "Aumenta exactamente en la misma proporción que el caudal"
+      ],
+      "explicacion": "Más caudal en la misma manguera significa más velocidad, y las pérdidas por rozamiento crecen mucho más deprisa que el caudal (aproximadamente con su cuadrado)."
+    },
+    "ca": {
+      "enunciado": "En una mateixa estesa de mànegues, si augmenta el cabal que hi circula, la pèrdua de càrrega per fricció:",
+      "opciones": [
+        "Es manté igual, perquè només depèn de la longitud",
+        "Augmenta més que proporcionalment al cabal",
+        "Disminueix, perquè l'aigua circula més de pressa",
+        "Augmenta exactament en la mateixa proporció que el cabal"
+      ],
+      "explicacion": "Més cabal en la mateixa mànega vol dir més velocitat, i les pèrdues per fricció creixen molt més de pressa que el cabal (aproximadament amb el seu quadrat)."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-016",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el teorema de Bernoulli, en un fluido ideal en movimiento permanente se mantiene constante a lo largo de una línea de corriente:",
+      "opciones": [
+        "La suma de las energías de presión, cinética y de posición",
+        "La velocidad del fluido en todos los puntos",
+        "La presión en todas las secciones",
+        "El producto de la presión por el volumen"
+      ],
+      "explicacion": "Bernoulli expresa la conservación de la energía: lo que se gana en velocidad o altura se pierde en presión, y al revés. El producto presión-volumen constante es la ley de Boyle-Mariotte, propia de los gases."
+    },
+    "ca": {
+      "enunciado": "Segons el teorema de Bernoulli, en un fluid ideal en moviment permanent es manté constant al llarg d'una línia de corrent:",
+      "opciones": [
+        "La suma de les energies de pressió, cinètica i de posició",
+        "La velocitat del fluid en tots els punts",
+        "La pressió en totes les seccions",
+        "El producte de la pressió pel volum"
+      ],
+      "explicacion": "Bernoulli expressa la conservació de l'energia: el que es guanya en velocitat o altura es perd en pressió, i a l'inrevés. El producte pressió-volum constant és la llei de Boyle-Mariotte, pròpia dels gasos."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-017",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Los premezcladores de espumógeno en línea aspiran el espumógeno gracias al efecto Venturi, según el cual, al estrecharse la sección de paso:",
+      "opciones": [
+        "Disminuye la velocidad del agua y aumenta su presión",
+        "Aumentan a la vez la velocidad y la presión",
+        "Disminuye el caudal y se mantiene la presión",
+        "Aumenta la velocidad del agua y disminuye su presión"
+      ],
+      "explicacion": "En el estrechamiento el agua se acelera y, por Bernoulli, su presión baja por debajo de la atmosférica; esa depresión aspira el espumógeno."
+    },
+    "ca": {
+      "enunciado": "Els premescladors d'escumogen en línia aspiren l'escumogen gràcies a l'efecte Venturi, segons el qual, quan s'estreny la secció de pas:",
+      "opciones": [
+        "Disminueix la velocitat de l'aigua i augmenta la seva pressió",
+        "Augmenten alhora la velocitat i la pressió",
+        "Disminueix el cabal i es manté la pressió",
+        "Augmenta la velocitat de l'aigua i disminueix la seva pressió"
+      ],
+      "explicacion": "A l'estrenyiment l'aigua s'accelera i, per Bernoulli, la seva pressió baixa per sota de l'atmosfèrica; aquesta depressió aspira l'escumogen."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-018",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "La presión absoluta es igual a:",
+      "opciones": [
+        "La presión manométrica menos la presión atmosférica",
+        "La presión manométrica multiplicada por la densidad del agua",
+        "La presión manométrica más la presión atmosférica",
+        "La presión dinámica más la pérdida de carga"
+      ],
+      "explicacion": "Los manómetros miden respecto a la atmósfera (presión relativa o manométrica); para obtener la absoluta hay que sumarle la presión atmosférica."
+    },
+    "ca": {
+      "enunciado": "La pressió absoluta és igual a:",
+      "opciones": [
+        "La pressió manomètrica menys la pressió atmosfèrica",
+        "La pressió manomètrica multiplicada per la densitat de l'aigua",
+        "La pressió manomètrica més la pressió atmosfèrica",
+        "La pressió dinàmica més la pèrdua de càrrega"
+      ],
+      "explicacion": "Els manòmetres mesuren respecte a l'atmosfera (pressió relativa o manomètrica); per obtenir l'absoluta cal sumar-hi la pressió atmosfèrica."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-019",
+    "tema": 13,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Una bomba centrífuga gira a régimen constante. Si se abren más salidas y aumenta el caudal que entrega, la presión de impulsión:",
+      "opciones": [
+        "Disminuye, según su curva característica",
+        "Aumenta proporcionalmente al caudal",
+        "Se mantiene constante, porque solo depende del régimen",
+        "Aumenta, porque baja la pérdida de carga"
+      ],
+      "explicacion": "La curva característica de una bomba centrífuga muestra que, a régimen constante, la altura o presión que da disminuye a medida que aumenta el caudal; para recuperar presión hay que acelerar el motor."
+    },
+    "ca": {
+      "enunciado": "Una bomba centrífuga gira a règim constant. Si s'obren més sortides i augmenta el cabal que lliura, la pressió d'impulsió:",
+      "opciones": [
+        "Disminueix, segons la seva corba característica",
+        "Augmenta proporcionalment al cabal",
+        "Es manté constant, perquè només depèn del règim",
+        "Augmenta, perquè baixa la pèrdua de càrrega"
+      ],
+      "explicacion": "La corba característica d'una bomba centrífuga mostra que, a règim constant, l'altura o pressió que dona disminueix a mesura que augmenta el cabal; per recuperar pressió cal accelerar el motor."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t13-020",
+    "tema": 13,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una bomba centrífuga multietapa (con varios rodetes montados en serie sobre el mismo eje) se utiliza para:",
+      "opciones": [
+        "Aspirar agua desde más de 10,33 m de profundidad",
+        "Obtener presiones más altas que con un solo rodete",
+        "Funcionar sin necesidad de cebado",
+        "Bombear agua con sólidos en suspensión"
+      ],
+      "explicacion": "Cada rodete añade presión al agua que le entrega el anterior, como dos bombas en serie; así se consigue alta presión. La altura de aspiración sigue limitada por la presión atmosférica."
+    },
+    "ca": {
+      "enunciado": "Una bomba centrífuga multietapa (amb diversos rodets muntats en sèrie sobre el mateix eix) s'utilitza per:",
+      "opciones": [
+        "Aspirar aigua des de més de 10,33 m de profunditat",
+        "Obtenir pressions més altes que amb un sol rodet",
+        "Funcionar sense necessitat d'encebament",
+        "Bombar aigua amb sòlids en suspensió"
+      ],
+      "explicacion": "Cada rodet afegeix pressió a l'aigua que li lliura l'anterior, com dues bombes en sèrie; així s'aconsegueix alta pressió. L'altura d'aspiració continua limitada per la pressió atmosfèrica."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

@@ -318,5 +318,325 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-011",
+    "tema": 16,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Ante un cable eléctrico caído en la vía pública, mientras la compañía distribuidora no confirme el corte, se debe:",
+      "opciones": [
+        "Retirarlo con guantes de trabajo de piel",
+        "Considerarlo en tensión, mantener una distancia de seguridad y acordonar la zona",
+        "Apartarlo con una herramienta metálica larga",
+        "Mojarlo con agua para descargar la tensión"
+      ],
+      "explicacion": "Un conductor caído se trata siempre como si estuviera en tensión: se aleja a las personas, se balizan los alrededores y se pide el corte a la compañía. Los guantes de trabajo, las herramientas metálicas y el agua no aíslan."
+    },
+    "ca": {
+      "enunciado": "Davant d'un cable elèctric caigut a la via pública, mentre la companyia distribuïdora no confirmi el tall, cal:",
+      "opciones": [
+        "Retirar-lo amb guants de treball de pell",
+        "Considerar-lo en tensió, mantenir una distància de seguretat i acordonar la zona",
+        "Apartar-lo amb una eina metàl·lica llarga",
+        "Mullar-lo amb aigua per descarregar la tensió"
+      ],
+      "explicacion": "Un conductor caigut es tracta sempre com si estigués en tensió: s'allunya les persones, s'abalisen els voltants i es demana el tall a la companyia. Els guants de treball, les eines metàl·liques i l'aigua no aïllen."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-012",
+    "tema": 16,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Al utilizar una motosierra, además del casco con pantalla y los protectores auditivos, el EPI específico para proteger las piernas es:",
+      "opciones": [
+        "El pantalón o las perneras de protección anticorte",
+        "El pantalón de intervención en incendios estructurales",
+        "Unas rodilleras rígidas",
+        "Un pantalón impermeable"
+      ],
+      "explicacion": "El pantalón anticorte lleva capas de fibras largas que se enredan en la cadena y la detienen en caso de contacto; el resto de prendas no protegen frente al corte de la motosierra."
+    },
+    "ca": {
+      "enunciado": "Quan s'utilitza una motoserra, a més del casc amb pantalla i els protectors auditius, l'EPI específic per protegir les cames és:",
+      "opciones": [
+        "Els pantalons o les camaleres de protecció anticort",
+        "Els pantalons d'intervenció en incendis estructurals",
+        "Unes genolleres rígides",
+        "Uns pantalons impermeables"
+      ],
+      "explicacion": "Els pantalons anticort porten capes de fibres llargues que s'enreden a la cadena i l'aturen en cas de contacte; la resta de peces no protegeixen davant del tall de la motoserra."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-013",
+    "tema": 16,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En una fuga de agua por la rotura de una tubería en el interior de un edificio, la primera medida para controlarla es:",
+      "opciones": [
+        "Achicar el agua acumulada con una bomba sumergible",
+        "Abrir todos los grifos del edificio para bajar la presión",
+        "Cerrar la llave de paso que alimenta el tramo afectado",
+        "Taponar la rotura con cinta adhesiva"
+      ],
+      "explicacion": "Cortar el suministro con la llave de paso detiene la fuga en origen; después se achica el agua y se valora la reparación. Además, conviene cortar la electricidad si el agua puede alcanzar la instalación."
+    },
+    "ca": {
+      "enunciado": "En una fuita d'aigua per la ruptura d'una canonada a l'interior d'un edifici, la primera mesura per controlar-la és:",
+      "opciones": [
+        "Buidar l'aigua acumulada amb una bomba submergible",
+        "Obrir totes les aixetes de l'edifici per abaixar la pressió",
+        "Tancar la clau de pas que alimenta el tram afectat",
+        "Taponar la ruptura amb cinta adhesiva"
+      ],
+      "explicacion": "Tallar el subministrament amb la clau de pas atura la fuita a l'origen; després es buida l'aigua i es valora la reparació. A més, convé tallar l'electricitat si l'aigua pot arribar a la instal·lació."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-014",
+    "tema": 16,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En una apertura de puerta por una posible persona indispuesta en el interior, el criterio general es elegir:",
+      "opciones": [
+        "Siempre la entrada por una ventana o un balcón",
+        "Siempre la rotura de la puerta con ariete, por ser lo más rápido",
+        "Esperar en todo caso a que llegue un cerrajero",
+        "La técnica menos destructiva que permita acceder con la rapidez que exige la situación"
+      ],
+      "explicacion": "Se busca el equilibrio entre rapidez y daños: si hay una vida en riesgo prima entrar deprisa, pero se elige el método que cause menos destrozos entre los que lo permiten."
+    },
+    "ca": {
+      "enunciado": "En una obertura de porta per una possible persona indisposada a l'interior, el criteri general és triar:",
+      "opciones": [
+        "Sempre l'entrada per una finestra o un balcó",
+        "Sempre el trencament de la porta amb ariet, perquè és el més ràpid",
+        "Esperar en tot cas que arribi un serraller",
+        "La tècnica menys destructiva que permeti accedir amb la rapidesa que exigeix la situació"
+      ],
+      "explicacion": "Es busca l'equilibri entre rapidesa i danys: si hi ha una vida en risc preval entrar de pressa, però es tria el mètode que causi menys destrosses entre els que ho permeten."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-015",
+    "tema": 16,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En el extremo del mangote de aspiración de una motobomba de achique se coloca una alcachofa (filtro de aspiración) para:",
+      "opciones": [
+        "Evitar que entren en la bomba piedras, ramas y otros sólidos",
+        "Aumentar la presión de impulsión de la bomba",
+        "Medir el caudal que se aspira",
+        "Conectar la bomba a la red de hidrantes"
+      ],
+      "explicacion": "La alcachofa es una rejilla que filtra el agua aspirada e impide que los sólidos obstruyan o dañen el rodete; se mantiene sumergida y separada del fondo para no aspirar lodo."
+    },
+    "ca": {
+      "enunciado": "A l'extrem de la mànega d'aspiració d'una motobomba d'esgotament es col·loca una carxofa (filtre d'aspiració) per:",
+      "opciones": [
+        "Evitar que entrin a la bomba pedres, branques i altres sòlids",
+        "Augmentar la pressió d'impulsió de la bomba",
+        "Mesurar el cabal que s'aspira",
+        "Connectar la bomba a la xarxa d'hidrants"
+      ],
+      "explicacion": "La carxofa és una reixeta que filtra l'aigua aspirada i impedeix que els sòlids obstrueixin o malmetin el rodet; es manté submergida i separada del fons per no aspirar llot."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-016",
+    "tema": 16,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una escalera de mano utilizada para acceder a un nivel superior debe sobrepasar el punto de llegada al menos:",
+      "opciones": [
+        "0,5 m",
+        "1 m",
+        "2 m",
+        "3 m"
+      ],
+      "explicacion": "Sobresalir al menos un metro del nivel al que se accede permite al usuario agarrarse al pasar de la escalera a la superficie de llegada, y al bajar, al iniciar el descenso."
+    },
+    "ca": {
+      "enunciado": "Una escala de mà utilitzada per accedir a un nivell superior ha de sobrepassar el punt d'arribada com a mínim:",
+      "opciones": [
+        "0,5 m",
+        "1 m",
+        "2 m",
+        "3 m"
+      ],
+      "explicacion": "Sobresortir com a mínim un metre del nivell al qual s'accedeix permet a l'usuari agafar-se en passar de l'escala a la superfície d'arribada i, en baixar, en iniciar el descens."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-017",
+    "tema": 16,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El nudo ballestrinque se utiliza habitualmente para:",
+      "opciones": [
+        "Unir dos cuerdas de distinto diámetro",
+        "Hacer en el extremo de la cuerda un lazo fijo que no se cierra",
+        "Amarrar una cuerda a un poste, una barra o un tubo, porque es rápido de hacer y fácil de ajustar",
+        "Acortar una cuerda sin necesidad de cortarla"
+      ],
+      "explicacion": "El ballestrinque son dos vueltas cruzadas alrededor de un elemento y sirve para amarres rápidos y ajustables. Unir cuerdas de distinto diámetro es propio de la vuelta de escota, y el lazo fijo, del as de guía."
+    },
+    "ca": {
+      "enunciado": "El nus de ballestrinca s'utilitza habitualment per:",
+      "opciones": [
+        "Unir dues cordes de diàmetre diferent",
+        "Fer a l'extrem de la corda un llaç fix que no es tanca",
+        "Amarrar una corda a un pal, una barra o un tub, perquè és ràpid de fer i fàcil d'ajustar",
+        "Escurçar una corda sense haver-la de tallar"
+      ],
+      "explicacion": "La ballestrinca són dues voltes creuades al voltant d'un element i serveix per a amarratges ràpids i ajustables. Unir cordes de diàmetre diferent és propi del nus d'escota, i el llaç fix, de l'as de guia."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-018",
+    "tema": 16,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "El tráctel (tirfor) es un aparato manual que sirve para:",
+      "opciones": [
+        "Cortar chapa y pilares de vehículos",
+        "Separar elementos aplicando presión hidráulica",
+        "Elevar cargas mediante cojines de aire comprimido",
+        "Arrastrar, elevar o tensar cargas mediante un cable que pasa por su interior"
+      ],
+      "explicacion": "El tráctel es un aparato de tracción por cable accionado con una palanca: unas mordazas internas hacen avanzar el cable, lo que permite arrastrar, elevar o retener cargas."
+    },
+    "ca": {
+      "enunciado": "El tràctel (tirfor) és un aparell manual que serveix per:",
+      "opciones": [
+        "Tallar xapa i pilars de vehicles",
+        "Separar elements aplicant pressió hidràulica",
+        "Elevar càrregues mitjançant coixins d'aire comprimit",
+        "Arrossegar, elevar o tensar càrregues mitjançant un cable que passa pel seu interior"
+      ],
+      "explicacion": "El tràctel és un aparell de tracció per cable accionat amb una palanca: unes mordasses internes fan avançar el cable, cosa que permet arrossegar, elevar o retenir càrregues."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-019",
+    "tema": 16,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En la tala dirigida de un árbol con motosierra, la entalladura (boca) se hace:",
+      "opciones": [
+        "En el lado opuesto a la caída, y el corte de tala por el mismo lado de la caída",
+        "En el lado hacia el que debe caer el árbol, y el corte de tala por el lado opuesto, dejando una bisagra",
+        "A la misma altura que el corte de tala, hasta seccionar completamente el tronco",
+        "Después del corte de tala, para liberar la espada si queda atrapada"
+      ],
+      "explicacion": "La entalladura marca la dirección de caída; el corte de tala, por detrás, no llega a unirse con ella y deja una bisagra de madera que guía el árbol al caer. Cortar el tronco del todo hace perder el control de la caída."
+    },
+    "ca": {
+      "enunciado": "En la tala dirigida d'un arbre amb motoserra, l'entalla (boca) es fa:",
+      "opciones": [
+        "Al costat oposat a la caiguda, i el tall de tala pel mateix costat de la caiguda",
+        "Al costat cap al qual ha de caure l'arbre, i el tall de tala pel costat oposat, deixant una frontissa",
+        "A la mateixa altura que el tall de tala, fins a seccionar completament el tronc",
+        "Després del tall de tala, per alliberar l'espasa si queda atrapada"
+      ],
+      "explicacion": "L'entalla marca la direcció de caiguda; el tall de tala, pel darrere, no arriba a unir-s'hi i deixa una frontissa de fusta que guia l'arbre en caure. Tallar el tronc del tot fa perdre el control de la caiguda."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t16-020",
+    "tema": 16,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Con un sistema de poleas que proporciona una ventaja mecánica teórica de 2:1, para elevar una carga de 100 kg hay que aplicar, sin tener en cuenta los rozamientos, una fuerza equivalente a unos:",
+      "opciones": [
+        "50 kg",
+        "100 kg",
+        "200 kg",
+        "25 kg"
+      ],
+      "explicacion": "Con ventaja mecánica 2:1 la fuerza necesaria es la mitad de la carga (100 / 2 = 50 kg), a cambio de recorrer el doble de cuerda; en la práctica, los rozamientos hacen que haga falta algo más."
+    },
+    "ca": {
+      "enunciado": "Amb un sistema de politges que proporciona un avantatge mecànic teòric de 2:1, per elevar una càrrega de 100 kg cal aplicar, sense tenir en compte els fregaments, una força equivalent a uns:",
+      "opciones": [
+        "50 kg",
+        "100 kg",
+        "200 kg",
+        "25 kg"
+      ],
+      "explicacion": "Amb avantatge mecànic 2:1 la força necessària és la meitat de la càrrega (100 / 2 = 50 kg), a canvi de recórrer el doble de corda; a la pràctica, els fregaments fan que en calgui una mica més."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

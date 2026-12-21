@@ -566,5 +566,325 @@
       "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
     },
     "origen": "ia"
+  },
+  {
+    "id": "moss-t07-018",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "¿Qué componente de un ordenador interpreta y ejecuta las instrucciones de los programas?",
+      "opciones": [
+        "El disco duro",
+        "La unidad central de procesamiento (CPU)",
+        "La tarjeta de red",
+        "La memoria RAM"
+      ],
+      "explicacion": "La CPU o procesador interpreta y ejecuta las instrucciones. La RAM solo guarda temporalmente datos y programas en uso, y el disco duro los almacena de forma permanente."
+    },
+    "ca": {
+      "enunciado": "Quin component d'un ordinador interpreta i executa les instruccions dels programes?",
+      "opciones": [
+        "El disc dur",
+        "La unitat central de processament (CPU)",
+        "La targeta de xarxa",
+        "La memòria RAM"
+      ],
+      "explicacion": "La CPU o processador interpreta i executa les instruccions. La RAM només guarda temporalment dades i programes en ús, i el disc dur els emmagatzema de manera permanent."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-019",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Cuál de los siguientes programas es un sistema operativo?",
+      "opciones": [
+        "Un navegador web",
+        "Un procesador de textos",
+        "Linux",
+        "Una hoja de cálculo"
+      ],
+      "explicacion": "Linux, igual que Windows, macOS o Android, es un sistema operativo: gestiona el hardware y permite ejecutar las aplicaciones. Navegadores, procesadores de textos y hojas de cálculo son aplicaciones."
+    },
+    "ca": {
+      "enunciado": "Quin dels programes següents és un sistema operatiu?",
+      "opciones": [
+        "Un navegador web",
+        "Un processador de textos",
+        "Linux",
+        "Un full de càlcul"
+      ],
+      "explicacion": "Linux, igual que Windows, macOS o Android, és un sistema operatiu: gestiona el maquinari i permet executar les aplicacions. Navegadors, processadors de textos i fulls de càlcul són aplicacions."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-020",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Cómo se denomina la red que conecta los equipos de un ámbito reducido, como una oficina o un edificio?",
+      "opciones": [
+        "WAN (red de área extensa)",
+        "MAN (red de área metropolitana)",
+        "VPN (red privada virtual)",
+        "LAN (red de área local)"
+      ],
+      "explicacion": "Una LAN (local area network) conecta dispositivos en un espacio limitado, como una oficina. Una WAN cubre grandes distancias, e Internet es el ejemplo más amplio."
+    },
+    "ca": {
+      "enunciado": "Com s'anomena la xarxa que connecta els equips d'un àmbit reduït, com una oficina o un edifici?",
+      "opciones": [
+        "WAN (xarxa d'àrea extensa)",
+        "MAN (xarxa d'àrea metropolitana)",
+        "VPN (xarxa privada virtual)",
+        "LAN (xarxa d'àrea local)"
+      ],
+      "explicacion": "Una LAN (local area network) connecta dispositius en un espai limitat, com una oficina. Una WAN cobreix grans distàncies, i Internet n'és l'exemple més ampli."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-021",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Qué es una dirección IP?",
+      "opciones": [
+        "Un identificador numérico que permite localizar un dispositivo conectado a una red",
+        "La contraseña de acceso a una red wifi",
+        "El nombre de dominio de una página web",
+        "El código que identifica a un usuario en una red social"
+      ],
+      "explicacion": "La dirección IP es el identificador numérico de cada dispositivo en una red que usa el protocolo IP, como Internet. El nombre de dominio (p. ej., gencat.cat) es una forma legible que se traduce a una IP."
+    },
+    "ca": {
+      "enunciado": "Què és una adreça IP?",
+      "opciones": [
+        "Un identificador numèric que permet localitzar un dispositiu connectat a una xarxa",
+        "La contrasenya d'accés a una xarxa wifi",
+        "El nom de domini d'una pàgina web",
+        "El codi que identifica un usuari en una xarxa social"
+      ],
+      "explicacion": "L'adreça IP és l'identificador numèric de cada dispositiu en una xarxa que fa servir el protocol IP, com Internet. El nom de domini (p. ex., gencat.cat) és una forma llegible que es tradueix a una IP."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-022",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "¿Qué función cumple el sistema de nombres de dominio (DNS) en Internet?",
+      "opciones": [
+        "Cifrar las comunicaciones entre el navegador y el servidor",
+        "Traducir los nombres de dominio a las direcciones IP correspondientes",
+        "Asignar el ancho de banda a cada usuario",
+        "Bloquear el acceso a páginas web maliciosas"
+      ],
+      "explicacion": "El DNS actúa como una guía que convierte nombres de dominio fáciles de recordar en las direcciones IP que usan los equipos para comunicarse. El cifrado corresponde a protocolos como HTTPS/TLS."
+    },
+    "ca": {
+      "enunciado": "Quina funció compleix el sistema de noms de domini (DNS) a Internet?",
+      "opciones": [
+        "Xifrar les comunicacions entre el navegador i el servidor",
+        "Traduir els noms de domini a les adreces IP corresponents",
+        "Assignar l'amplada de banda a cada usuari",
+        "Bloquejar l'accés a pàgines web malicioses"
+      ],
+      "explicacion": "El DNS actua com una guia que converteix noms de domini fàcils de recordar en les adreces IP que fan servir els equips per comunicar-se. El xifratge correspon a protocols com HTTPS/TLS."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-023",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Qué es un cortafuegos (firewall)?",
+      "opciones": [
+        "Un programa que elimina los virus ya instalados en el equipo",
+        "Un sistema de copias de seguridad automáticas",
+        "Un sistema que controla el tráfico de red y permite o bloquea conexiones según unas reglas",
+        "Un dispositivo que amplía la cobertura de la red wifi"
+      ],
+      "explicacion": "El cortafuegos filtra el tráfico entrante y saliente según reglas de seguridad para impedir accesos no autorizados. Eliminar malware ya instalado es función del antivirus."
+    },
+    "ca": {
+      "enunciado": "Què és un tallafoc (firewall)?",
+      "opciones": [
+        "Un programa que elimina els virus ja instal·lats a l'equip",
+        "Un sistema de còpies de seguretat automàtiques",
+        "Un sistema que controla el trànsit de xarxa i permet o bloqueja connexions segons unes regles",
+        "Un dispositiu que amplia la cobertura de la xarxa wifi"
+      ],
+      "explicacion": "El tallafoc filtra el trànsit entrant i sortint segons regles de seguretat per impedir accessos no autoritzats. Eliminar programari maliciós ja instal·lat és funció de l'antivirus."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-024",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Qué tipo de programa malicioso se replica y se propaga por sí mismo a través de las redes sin necesidad de infectar otro archivo ni de intervención del usuario?",
+      "opciones": [
+        "Troyano",
+        "Adware",
+        "Spyware",
+        "Gusano"
+      ],
+      "explicacion": "El gusano (worm) se copia y se difunde de forma autónoma por la red. El troyano necesita que el usuario lo ejecute, engañado por su apariencia legítima, y el spyware espía la actividad sin propagarse por sí mismo."
+    },
+    "ca": {
+      "enunciado": "Quin tipus de programa maliciós es replica i es propaga per si mateix a través de les xarxes sense necessitat d'infectar un altre fitxer ni d'intervenció de l'usuari?",
+      "opciones": [
+        "Troià",
+        "Adware",
+        "Spyware",
+        "Cuc"
+      ],
+      "explicacion": "El cuc (worm) es copia i es difon de manera autònoma per la xarxa. El troià necessita que l'usuari l'executi, enganyat per la seva aparença legítima, i l'spyware espia l'activitat sense propagar-se per si mateix."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-025",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En ciberseguridad, ¿qué es un troyano?",
+      "opciones": [
+        "Un programa que aparenta ser legítimo pero oculta funciones maliciosas",
+        "Un mensaje masivo de publicidad no solicitada",
+        "Un ataque que satura un servidor con peticiones",
+        "Un fallo de seguridad aún desconocido por el fabricante"
+      ],
+      "explicacion": "El troyano se presenta como un programa útil o inofensivo para que el usuario lo instale y, una vez dentro, permite el robo de datos o el control remoto del equipo. Saturar un servidor es un ataque de denegación de servicio (DoS)."
+    },
+    "ca": {
+      "enunciado": "En ciberseguretat, què és un troià?",
+      "opciones": [
+        "Un programa que aparenta ser legítim però amaga funcions malicioses",
+        "Un missatge massiu de publicitat no sol·licitada",
+        "Un atac que satura un servidor amb peticions",
+        "Una vulnerabilitat encara desconeguda pel fabricant"
+      ],
+      "explicacion": "El troià es presenta com un programa útil o inofensiu perquè l'usuari l'instal·li i, un cop dins, permet el robatori de dades o el control remot de l'equip. Saturar un servidor és un atac de denegació de servei (DoS)."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-026",
+    "tema": 7,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En el ámbito de la inteligencia artificial generativa, ¿qué se entiende por «alucinación»?",
+      "opciones": [
+        "La generación de imágenes a partir de una descripción en texto",
+        "Una respuesta que parece plausible y coherente pero contiene información falsa o inventada",
+        "El bloqueo del sistema cuando recibe una instrucción prohibida",
+        "El entrenamiento del modelo con datos sintéticos"
+      ],
+      "explicacion": "Se llama alucinación a la respuesta segura y verosímil de un modelo que, sin embargo, es incorrecta o inventada (datos, citas o fuentes inexistentes). Por eso los resultados de la IA deben verificarse."
+    },
+    "ca": {
+      "enunciado": "En l'àmbit de la intel·ligència artificial generativa, què s'entén per «al·lucinació»?",
+      "opciones": [
+        "La generació d'imatges a partir d'una descripció en text",
+        "Una resposta que sembla plausible i coherent però conté informació falsa o inventada",
+        "El bloqueig del sistema quan rep una instrucció prohibida",
+        "L'entrenament del model amb dades sintètiques"
+      ],
+      "explicacion": "S'anomena al·lucinació la resposta segura i versemblant d'un model que, tanmateix, és incorrecta o inventada (dades, cites o fonts inexistents). Per això els resultats de la IA s'han de verificar."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "moss-t07-027",
+    "tema": 7,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Cómo funciona el cifrado asimétrico o de clave pública?",
+      "opciones": [
+        "Con un par de claves: lo que se cifra con la clave pública solo se puede descifrar con la clave privada correspondiente",
+        "Con una sola clave secreta que comparten el emisor y el receptor",
+        "Con una clave que cambia en cada sesión y que se envía en abierto junto con el mensaje",
+        "Con una función que transforma el mensaje de forma irreversible, sin posibilidad de descifrarlo"
+      ],
+      "explicacion": "El cifrado asimétrico usa dos claves vinculadas: la pública se puede difundir y la privada la guarda su titular. Usar una sola clave compartida es cifrado simétrico, y la transformación irreversible es propia de las funciones hash."
+    },
+    "ca": {
+      "enunciado": "Com funciona el xifratge asimètric o de clau pública?",
+      "opciones": [
+        "Amb un parell de claus: el que es xifra amb la clau pública només es pot desxifrar amb la clau privada corresponent",
+        "Amb una sola clau secreta que comparteixen l'emissor i el receptor",
+        "Amb una clau que canvia a cada sessió i que s'envia en obert juntament amb el missatge",
+        "Amb una funció que transforma el missatge de manera irreversible, sense possibilitat de desxifrar-lo"
+      ],
+      "explicacion": "El xifratge asimètric fa servir dues claus vinculades: la pública es pot difondre i la privada la guarda el seu titular. Fer servir una sola clau compartida és xifratge simètric, i la transformació irreversible és pròpia de les funcions hash."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Guia d'estudi per accedir a la categoria de mosso/a (edició juny 2026), tema A.7 (inclou apartat nou sobre intel·ligència artificial)",
+      "url": "https://mossos.gencat.cat/web/.content/home/01_els_mossos_desquadra/ingres-cos/Escala-bAsica/convocatoria-46-26/Guia_Mossos_Edicio_Juny_2026.pdf"
+    },
+    "origen": "ia"
   }
 ]

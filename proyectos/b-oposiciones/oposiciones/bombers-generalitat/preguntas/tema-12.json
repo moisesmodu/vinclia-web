@@ -333,5 +333,340 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-011",
+    "tema": 12,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el RIPCI, ¿en qué caso pueden los extintores ser colocados por la propia persona usuaria?",
+      "opciones": [
+        "Cuando la superficie del establecimiento no sea mayor de 500 m² o se trate de un edificio de viviendas",
+        "Solo cuando se trate de extintores de CO₂ de menos de 5 kg",
+        "Cuando la superficie del establecimiento no sea mayor de 100 m² o se trate de una vivienda unifamiliar",
+        "En ningún caso: siempre deben colocarlos empresas instaladoras habilitadas"
+      ],
+      "explicacion": "El artículo 9.2.a) del RIPCI exige que los extintores los coloquen empresas instaladoras o mantenedoras, pero permite que lo haga la persona usuaria en establecimientos de hasta 100 m² o en viviendas unifamiliares."
+    },
+    "ca": {
+      "enunciado": "Segons el RIPCI, en quin cas els extintors poden ser col·locats per la mateixa persona usuària?",
+      "opciones": [
+        "Quan la superfície de l'establiment no sigui superior a 500 m² o es tracti d'un edifici d'habitatges",
+        "Només quan es tracti d'extintors de CO₂ de menys de 5 kg",
+        "Quan la superfície de l'establiment no sigui superior a 100 m² o es tracti d'un habitatge unifamiliar",
+        "En cap cas: sempre els han de col·locar empreses instal·ladores habilitades"
+      ],
+      "explicacion": "L'article 9.2.a) del RIPCI exigeix que els extintors els col·loquin empreses instal·ladores o mantenidores, però permet que ho faci la persona usuària en establiments de fins a 100 m² o en habitatges unifamiliars."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2017-6606",
+      "norma": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios",
+      "articulo": "9.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606#a9"
+    },
+    "cita": "Los extintores, que deberán ser colocados por empresas instaladoras … Cuando la superficie del establecimiento no sea mayor de 100 m<sup>2</sup> o se trate de una vivienda unifamiliar, también podrán ser colocados por la persona usuaria.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-012",
+    "tema": 12,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Si durante la instalación la empresa instaladora considera que el proyecto no se ajusta al RIPCI y no hay acuerdo entre las partes, la cuestión se somete al órgano competente de la comunidad autónoma, que debe resolver en un plazo máximo de:",
+      "opciones": [
+        "Dos meses",
+        "Un mes",
+        "Tres meses",
+        "Seis meses"
+      ],
+      "explicacion": "El artículo 12.c) del RIPCI obliga a la instaladora a comunicarlo por escrito al autor del proyecto y al titular y, si no hay acuerdo, la comunidad autónoma resuelve en un plazo máximo de dos meses."
+    },
+    "ca": {
+      "enunciado": "Si durant la instal·lació l'empresa instal·ladora considera que el projecte no s'ajusta al RIPCI i no hi ha acord entre les parts, la qüestió se sotmet a l'òrgan competent de la comunitat autònoma, que ha de resoldre en un termini màxim de:",
+      "opciones": [
+        "Dos mesos",
+        "Un mes",
+        "Tres mesos",
+        "Sis mesos"
+      ],
+      "explicacion": "L'article 12.c) del RIPCI obliga la instal·ladora a comunicar-ho per escrit a l'autor del projecte i al titular i, si no hi ha acord, la comunitat autònoma resol en un termini màxim de dos mesos."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2017-6606",
+      "norma": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606#a12"
+    },
+    "cita": "Si no hubiera acuerdo entre las partes, se someterá la cuestión al órgano competente de la Comunidad Autónoma, para que ésta resuelva en un plazo máximo de dos meses.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-013",
+    "tema": 12,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el RIPCI, el usuario de equipos o sistemas de protección contra incendios puede adquirir la condición de mantenedor de estos si:",
+      "opciones": [
+        "Obtiene una autorización previa del ayuntamiento y supera un examen de aptitud",
+        "Contrata a un técnico titulado que firme un proyecto de mantenimiento",
+        "Lo autoriza por escrito la empresa instaladora que ejecutó la instalación",
+        "Dispone de medios técnicos y humanos suficientes y de un seguro de responsabilidad civil, y presenta la declaración responsable"
+      ],
+      "explicacion": "El artículo 14.2 del RIPCI permite al usuario ser mantenedor de sus propios equipos si tiene medios técnicos y humanos suficientes y seguro de responsabilidad civil, presentando la declaración responsable ante la comunidad autónoma."
+    },
+    "ca": {
+      "enunciado": "Segons el RIPCI, l'usuari d'equips o sistemes de protecció contra incendis pot adquirir la condició de mantenidor d'aquests si:",
+      "opciones": [
+        "Obté una autorització prèvia de l'ajuntament i supera un examen d'aptitud",
+        "Contracta un tècnic titulat que signi un projecte de manteniment",
+        "Ho autoritza per escrit l'empresa instal·ladora que va executar la instal·lació",
+        "Disposa de mitjans tècnics i humans suficients i d'una assegurança de responsabilitat civil, i presenta la declaració responsable"
+      ],
+      "explicacion": "L'article 14.2 del RIPCI permet a l'usuari ser mantenidor dels seus propis equips si té mitjans tècnics i humans suficients i assegurança de responsabilitat civil, i presenta la declaració responsable davant la comunitat autònoma."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2017-6606",
+      "norma": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios",
+      "articulo": "14.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606#a14"
+    },
+    "cita": "El usuario de equipos o sistemas de protección contra incendios que disponga de medios técnicos y humanos suficientes para efectuar su correcto mantenimiento, así como de un seguro de responsabilidad civil, según el apartado e) del artículo 15, podrá adquirir la condición de mantenedor de éstos",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-014",
+    "tema": 12,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "El RIPCI se aplica con carácter supletorio a las instalaciones de protección activa contra incendios en los aspectos no regulados por legislaciones específicas, con la excepción de:",
+      "opciones": [
+        "Los establecimientos industriales",
+        "Los túneles de carreteras del Estado",
+        "Los edificios de uso hospitalario",
+        "Las estaciones de ferrocarril"
+      ],
+      "explicacion": "El artículo 1.2 del RIPCI excluye de esa aplicación supletoria los túneles de carreteras del Estado, cuya seguridad se rige por el Real Decreto 635/2006."
+    },
+    "ca": {
+      "enunciado": "El RIPCI s'aplica amb caràcter supletori a les instal·lacions de protecció activa contra incendis en els aspectes no regulats per legislacions específiques, amb l'excepció de:",
+      "opciones": [
+        "Els establiments industrials",
+        "Els túnels de carreteres de l'Estat",
+        "Els edificis d'ús hospitalari",
+        "Les estacions de ferrocarril"
+      ],
+      "explicacion": "L'article 1.2 del RIPCI exclou d'aquesta aplicació supletòria els túnels de carreteres de l'Estat, la seguretat dels quals es regeix pel Reial decret 635/2006."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2017-6606",
+      "norma": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606#a1"
+    },
+    "cita": "con la excepción de los túneles de carreteras del Estado, cuya regulación en materia de seguridad se regirá por el Real Decreto 635/2006",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-015",
+    "tema": 12,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el RIPCI, en los edificios a los que es aplicable el Documento Básico «Seguridad en caso de incendio (SI)» del CTE, las instalaciones de protección contra incendios:",
+      "opciones": [
+        "Se atienen a lo dispuesto en ese Documento Básico",
+        "Requieren siempre un proyecto ante los servicios de industria conforme al reglamento de establecimientos industriales",
+        "Quedan exentas de las operaciones de mantenimiento",
+        "Se rigen exclusivamente por las ordenanzas municipales"
+      ],
+      "explicacion": "El artículo 19.2 del RIPCI remite al DB SI del CTE las instalaciones de los edificios a los que se aplica; el proyecto ante industria del apartado 1 es para los establecimientos industriales."
+    },
+    "ca": {
+      "enunciado": "Segons el RIPCI, en els edificis als quals és aplicable el document bàsic «Seguretat en cas d'incendi (SI)» del CTE, les instal·lacions de protecció contra incendis:",
+      "opciones": [
+        "S'atenen al que disposa aquest document bàsic",
+        "Requereixen sempre un projecte davant els serveis d'indústria d'acord amb el reglament d'establiments industrials",
+        "Queden exemptes de les operacions de manteniment",
+        "Es regeixen exclusivament per les ordenances municipals"
+      ],
+      "explicacion": "L'article 19.2 del RIPCI remet al DB SI del CTE les instal·lacions dels edificis als quals s'aplica; el projecte davant indústria de l'apartat 1 és per als establiments industrials."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2017-6606",
+      "norma": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios",
+      "articulo": "19.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606#a19"
+    },
+    "cita": "En los edificios a los que sea de aplicación el Código Técnico de la Edificación, Documento Básico «Seguridad en caso de incendio (SI)», las instalaciones de protección contra incendios se atendrán a lo dispuesto en el mismo.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-016",
+    "tema": 12,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El alumbrado de emergencia de un edificio:",
+      "opciones": [
+        "Se enciende manualmente desde la central de detección",
+        "Solo funciona mientras hay suministro de la red eléctrica",
+        "Entra en funcionamiento automáticamente cuando falla el alumbrado normal",
+        "Se activa únicamente al pulsar un pulsador de alarma"
+      ],
+      "explicacion": "El alumbrado de emergencia dispone de fuente propia de energía y se enciende de forma automática al fallar la alimentación del alumbrado normal, para permitir la evacuación."
+    },
+    "ca": {
+      "enunciado": "L'enllumenat d'emergència d'un edifici:",
+      "opciones": [
+        "S'encén manualment des de la central de detecció",
+        "Només funciona mentre hi ha subministrament de la xarxa elèctrica",
+        "Entra en funcionament automàticament quan falla l'enllumenat normal",
+        "S'activa únicament en prémer un polsador d'alarma"
+      ],
+      "explicacion": "L'enllumenat d'emergència disposa de font pròpia d'energia i s'encén de manera automàtica quan falla l'alimentació de l'enllumenat normal, per permetre l'evacuació."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-017",
+    "tema": 12,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En un cuadro eléctrico, el interruptor magnetotérmico protege la instalación frente a:",
+      "opciones": [
+        "Los contactos indirectos por corrientes de fuga a tierra",
+        "Las sobretensiones de origen atmosférico",
+        "La falta de conexión a tierra de los receptores",
+        "Las sobrecargas y los cortocircuitos"
+      ],
+      "explicacion": "El magnetotérmico corta por efecto térmico ante sobrecargas y por efecto magnético ante cortocircuitos; las fugas a tierra (contactos indirectos) las detecta el interruptor diferencial."
+    },
+    "ca": {
+      "enunciado": "En un quadre elèctric, l'interruptor magnetotèrmic protegeix la instal·lació davant de:",
+      "opciones": [
+        "Els contactes indirectes per corrents de fuita a terra",
+        "Les sobretensions d'origen atmosfèric",
+        "La manca de connexió a terra dels receptors",
+        "Les sobrecàrregues i els curtcircuits"
+      ],
+      "explicacion": "El magnetotèrmic talla per efecte tèrmic davant de sobrecàrregues i per efecte magnètic davant de curtcircuits; les fuites a terra (contactes indirectes) les detecta l'interruptor diferencial."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-018",
+    "tema": 12,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Un detector térmico termovelocimétrico se activa cuando:",
+      "opciones": [
+        "Detecta partículas de humo en su cámara óptica",
+        "La temperatura aumenta con una velocidad superior a un valor determinado",
+        "Detecta la radiación infrarroja o ultravioleta de las llamas",
+        "La concentración de monóxido de carbono supera un umbral"
+      ],
+      "explicacion": "El termovelocimétrico responde a la velocidad de subida de la temperatura, no a un valor fijo (eso es el termostático). Los ópticos detectan humo y los de llama, radiación."
+    },
+    "ca": {
+      "enunciado": "Un detector tèrmic termovelocimètric s'activa quan:",
+      "opciones": [
+        "Detecta partícules de fum a la seva cambra òptica",
+        "La temperatura augmenta amb una velocitat superior a un valor determinat",
+        "Detecta la radiació infraroja o ultraviolada de les flames",
+        "La concentració de monòxid de carboni supera un llindar"
+      ],
+      "explicacion": "El termovelocimètric respon a la velocitat de pujada de la temperatura, no a un valor fix (això és el termostàtic). Els òptics detecten fum i els de flama, radiació."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-019",
+    "tema": 12,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un hidrante de incendios es:",
+      "opciones": [
+        "Una toma de agua conectada a la red, situada en el exterior, para abastecer a los vehículos y equipos de bomberos",
+        "Una toma en fachada que alimenta una columna seca interior",
+        "Un depósito elevado de reserva de agua del edificio",
+        "Una boca de incendio equipada con manguera semirrígida"
+      ],
+      "explicacion": "El hidrante es una toma exterior conectada a la red de abastecimiento para que los bomberos se suministren de agua. La toma en fachada de la columna seca funciona al revés: el vehículo impulsa agua hacia el edificio."
+    },
+    "ca": {
+      "enunciado": "Un hidrant d'incendis és:",
+      "opciones": [
+        "Una presa d'aigua connectada a la xarxa, situada a l'exterior, per abastir els vehicles i equips de bombers",
+        "Una presa a la façana que alimenta una columna seca interior",
+        "Un dipòsit elevat de reserva d'aigua de l'edifici",
+        "Una boca d'incendi equipada amb mànega semirígida"
+      ],
+      "explicacion": "L'hidrant és una presa exterior connectada a la xarxa d'abastament perquè els bombers s'hi subministrin d'aigua. La presa a la façana de la columna seca funciona a l'inrevés: el vehicle impulsa aigua cap a l'edifici."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t12-020",
+    "tema": 12,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una instalación de rociadores automáticos de tubería seca se utiliza sobre todo:",
+      "opciones": [
+        "En locales con riesgo eléctrico, ya que descarga un gas inerte en lugar de agua",
+        "En oficinas, porque descarga agua por todos los rociadores a la vez",
+        "En locales donde el agua podría helarse, ya que las tuberías contienen aire a presión hasta que actúa un rociador",
+        "En cocinas industriales, porque descarga un agente húmedo sobre el aceite"
+      ],
+      "explicacion": "En la tubería seca la red está llena de aire a presión y el agua solo entra al abrirse un rociador, lo que evita la congelación en locales no calefactados. La descarga por todos los rociadores a la vez es propia del sistema de diluvio."
+    },
+    "ca": {
+      "enunciado": "Una instal·lació de ruixadors automàtics de canonada seca s'utilitza sobretot:",
+      "opciones": [
+        "En locals amb risc elèctric, ja que descarrega un gas inert en lloc d'aigua",
+        "En oficines, perquè descarrega aigua per tots els ruixadors alhora",
+        "En locals on l'aigua es podria glaçar, ja que les canonades contenen aire a pressió fins que actua un ruixador",
+        "En cuines industrials, perquè descarrega un agent humit sobre l'oli"
+      ],
+      "explicacion": "En la canonada seca la xarxa és plena d'aire a pressió i l'aigua només hi entra quan s'obre un ruixador, cosa que evita la congelació en locals no calefactats. La descàrrega per tots els ruixadors alhora és pròpia del sistema de diluvi."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

@@ -756,5 +756,351 @@
       "norma": "Informe Belmont (Comisión Nacional para la Protección de los Sujetos Humanos, EE. UU., 1978)"
     },
     "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-023",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 7 de la Ley 41/2002, toda persona tiene derecho a que se respete el carácter confidencial de los datos referentes a su salud y a que nadie pueda acceder a ellos:",
+      "opciones": [
+        "Sin previa autorización amparada por la Ley",
+        "Sin autorización escrita del director del centro",
+        "Salvo los profesionales del mismo hospital",
+        "Sin orden judicial en todos los casos"
+      ],
+      "explicacion": "El artículo 7.1 reconoce el derecho a la confidencialidad de los datos de salud y a que nadie acceda a ellos sin previa autorización amparada por la Ley; trabajar en el mismo centro no habilita por sí solo el acceso."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 7 de la Llei 41/2002, tota persona té dret que es respecti el caràcter confidencial de les dades referents a la seva salut i que ningú no hi pugui accedir:",
+      "opciones": [
+        "Sense autorització prèvia emparada per la Llei",
+        "Sense autorització escrita del director del centre",
+        "Excepte els professionals del mateix hospital",
+        "Sense ordre judicial en tots els casos"
+      ],
+      "explicacion": "L'article 7.1 reconeix el dret a la confidencialitat de les dades de salut i que ningú no hi accedeixi sense autorització prèvia emparada per la Llei; treballar al mateix centre no habilita per si sol l'accés."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "7.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a7"
+    },
+    "cita": "Toda persona tiene derecho a que se respete el carácter confidencial de los datos referentes a su salud, y a que nadie pueda acceder a ellos sin previa autorización amparada por la Ley.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-024",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Un paciente manifiesta expresamente que no desea ser informado sobre su diagnóstico. Según la Ley 41/2002:",
+      "opciones": [
+        "Debe informarse igualmente al paciente, porque la información es obligatoria",
+        "Se le da el alta voluntaria, ya que no puede consentir sin información",
+        "Se respetará su voluntad haciendo constar su renuncia documentalmente, sin perjuicio de obtener su consentimiento previo para la intervención",
+        "La renuncia lo exime también de prestar consentimiento a la intervención"
+      ],
+      "explicacion": "El artículo 9.1 ordena respetar la voluntad de no ser informado dejando constancia documental de la renuncia, pero sin perjuicio de obtener el consentimiento previo para la intervención; además, la renuncia está limitada por el interés de la salud del paciente, de terceros y de la colectividad."
+    },
+    "ca": {
+      "enunciado": "Un pacient manifesta expressament que no vol ser informat sobre el seu diagnòstic. Segons la Llei 41/2002:",
+      "opciones": [
+        "S'ha d'informar igualment el pacient, perquè la informació és obligatòria",
+        "Se li dona l'alta voluntària, ja que no pot consentir sense informació",
+        "Es respectarà la seva voluntat i es farà constar la seva renúncia documentalment, sens perjudici d'obtenir-ne el consentiment previ per a la intervenció",
+        "La renúncia l'eximeix també de prestar consentiment a la intervenció"
+      ],
+      "explicacion": "L'article 9.1 ordena respectar la voluntat de no ser informat deixant constància documental de la renúncia, però sens perjudici d'obtenir el consentiment previ per a la intervenció; a més, la renúncia està limitada per l'interès de la salut del pacient, de tercers i de la col·lectivitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9"
+    },
+    "cita": "Cuando el paciente manifieste expresamente su deseo de no ser informado, se respetará su voluntad haciendo constar su renuncia documentalmente, sin perjuicio de la obtención de su consentimiento previo para la intervención.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-025",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Cuando un paciente menor de edad no es capaz intelectual ni emocionalmente de comprender el alcance de la intervención, según la Ley 41/2002 el consentimiento lo dará:",
+      "opciones": [
+        "El propio menor, en todo caso",
+        "El representante legal del menor, después de haber escuchado su opinión",
+        "El médico responsable, sin necesidad de consultar a nadie",
+        "El Ministerio Fiscal"
+      ],
+      "explicacion": "El artículo 9.3.c prevé el consentimiento por representación: lo presta el representante legal del menor, después de haber escuchado su opinión conforme a la Ley Orgánica 1/1996."
+    },
+    "ca": {
+      "enunciado": "Quan un pacient menor d'edat no és capaç intel·lectualment ni emocionalment de comprendre l'abast de la intervenció, segons la Llei 41/2002 el consentiment el donarà:",
+      "opciones": [
+        "El mateix menor, en tot cas",
+        "El representant legal del menor, després d'haver escoltat la seva opinió",
+        "El metge responsable, sense necessitat de consultar ningú",
+        "El Ministeri Fiscal"
+      ],
+      "explicacion": "L'article 9.3.c preveu el consentiment per representació: el presta el representant legal del menor, després d'haver escoltat la seva opinió d'acord amb la Llei orgànica 1/1996."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "9.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9"
+    },
+    "cita": "En este caso, el consentimiento lo dará el representante legal del menor, después de haber escuchado su opinión",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-026",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 10 de la Ley 41/2002, el médico responsable deberá ponderar en cada caso que el previo consentimiento por escrito del paciente resulta más necesario:",
+      "opciones": [
+        "Cuanto más joven sea el paciente",
+        "Cuanto más barata sea la intervención",
+        "Cuanto menor sea el número de profesionales que intervienen",
+        "Cuanto más dudoso sea el resultado de la intervención"
+      ],
+      "explicacion": "El artículo 10.2 establece que cuanto más dudoso sea el resultado de una intervención, más necesario resulta el previo consentimiento por escrito del paciente."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 10 de la Llei 41/2002, el metge responsable ha de ponderar en cada cas que el consentiment previ per escrit del pacient és més necessari:",
+      "opciones": [
+        "Com més jove sigui el pacient",
+        "Com més barata sigui la intervenció",
+        "Com menor sigui el nombre de professionals que hi intervenen",
+        "Com més dubtós sigui el resultat de la intervenció"
+      ],
+      "explicacion": "L'article 10.2 estableix que com més dubtós sigui el resultat d'una intervenció, més necessari és el consentiment previ per escrit del pacient."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a10"
+    },
+    "cita": "El médico responsable deberá ponderar en cada caso que cuanto más dudoso sea el resultado de una intervención más necesario resulta el previo consentimiento por escrito del paciente.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-027",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, las instrucciones previas:",
+      "opciones": [
+        "Son irrevocables una vez inscritas en el registro",
+        "Solo pueden revocarse ante notario",
+        "Podrán revocarse libremente en cualquier momento dejando constancia por escrito",
+        "Pueden revocarse verbalmente ante cualquier profesional sanitario"
+      ],
+      "explicacion": "El artículo 11.4 permite revocar libremente las instrucciones previas en cualquier momento, siempre dejando constancia por escrito."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, les instruccions prèvies:",
+      "opciones": [
+        "Són irrevocables un cop inscrites en el registre",
+        "Només es poden revocar davant notari",
+        "Es poden revocar lliurement en qualsevol moment deixant-ne constància per escrit",
+        "Es poden revocar verbalment davant de qualsevol professional sanitari"
+      ],
+      "explicacion": "L'article 11.4 permet revocar lliurement les instruccions prèvies en qualsevol moment, sempre deixant-ne constància per escrit."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "11.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11"
+    },
+    "cita": "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia por escrito.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-028",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, cuando en el consentimiento por representación el representante legal adopta una decisión contraria al mayor beneficio para la vida o salud del paciente, y no hay urgencia:",
+      "opciones": [
+        "Debe ponerse en conocimiento de la autoridad judicial, directamente o a través del Ministerio Fiscal",
+        "Debe acatarse sin más, porque el representante sustituye la voluntad del paciente",
+        "La decide definitivamente el comité de ética asistencial del centro",
+        "Basta con que el médico responsable la anote en la historia clínica"
+      ],
+      "explicacion": "El artículo 9.6 exige que la decisión del representante atienda siempre al mayor beneficio del paciente y que las contrarias se comuniquen a la autoridad judicial, directamente o a través del Ministerio Fiscal; solo en urgencia actúan directamente los profesionales."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, quan en el consentiment per representació el representant legal adopta una decisió contrària al benefici més gran per a la vida o la salut del pacient, i no hi ha urgència:",
+      "opciones": [
+        "S'ha de posar en coneixement de l'autoritat judicial, directament o a través del Ministeri Fiscal",
+        "S'ha d'acatar sense més, perquè el representant substitueix la voluntat del pacient",
+        "La decideix definitivament el comitè d'ètica assistencial del centre",
+        "N'hi ha prou que el metge responsable l'anoti a la història clínica"
+      ],
+      "explicacion": "L'article 9.6 exigeix que la decisió del representant atengui sempre el benefici més gran del pacient i que les contràries es comuniquin a l'autoritat judicial, directament o a través del Ministeri Fiscal; només en urgència actuen directament els professionals."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "9.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9"
+    },
+    "cita": "Aquellas decisiones que sean contrarias a dichos intereses deberán ponerse en conocimiento de la autoridad judicial, directamente o a través del Ministerio Fiscal, para que adopte la resolución correspondiente",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-029",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 197 del Código Penal, quien, sin estar autorizado, acceda por cualquier medio a datos reservados de carácter personal o familiar de otro registrados en ficheros o soportes informáticos será castigado con:",
+      "opciones": [
+        "Multa de tres a seis meses, sin pena de prisión",
+        "Prisión de seis meses a un año",
+        "Inhabilitación especial de uno a tres años, únicamente",
+        "Prisión de uno a cuatro años y multa de doce a veinticuatro meses"
+      ],
+      "explicacion": "El artículo 197.2 impone a quien accede sin autorización a esos datos las mismas penas del apartado 1: prisión de uno a cuatro años y multa de doce a veinticuatro meses; si además los difunde o revela, la pena se agrava (art. 197.3)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 197 del Codi penal, qui, sense estar-hi autoritzat, accedeixi per qualsevol mitjà a dades reservades de caràcter personal o familiar d'una altra persona registrades en fitxers o suports informàtics serà castigat amb:",
+      "opciones": [
+        "Multa de tres a sis mesos, sense pena de presó",
+        "Presó de sis mesos a un any",
+        "Inhabilitació especial d'un a tres anys, únicament",
+        "Presó d'un a quatre anys i multa de dotze a vint-i-quatre mesos"
+      ],
+      "explicacion": "L'article 197.2 imposa a qui accedeix sense autorització a aquestes dades les mateixes penes de l'apartat 1: presó d'un a quatre anys i multa de dotze a vint-i-quatre mesos; si, a més, les difon o revela, la pena s'agreuja (art. 197.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-25444",
+      "norma": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal",
+      "articulo": "197.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a197"
+    },
+    "cita": "será castigado con las penas de prisión de uno a cuatro años y multa de doce a veinticuatro meses. … Iguales penas se impondrán a quien, sin estar autorizado, acceda por cualquier medio a los mismos",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-030",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Entre los requisitos para recibir la prestación de ayuda para morir, la Ley Orgánica 3/2021 exige, en el momento de la solicitud:",
+      "opciones": [
+        "Tener al menos 16 años y el consentimiento de los familiares",
+        "Tener mayoría de edad y ser capaz y consciente",
+        "Ser mayor de 65 años y estar ingresado en un hospital",
+        "Tener nacionalidad española, sin admitir residentes extranjeros"
+      ],
+      "explicacion": "El artículo 5.1.a exige nacionalidad española, residencia legal o empadronamiento de más de doce meses, mayoría de edad y ser capaz y consciente en el momento de la solicitud."
+    },
+    "ca": {
+      "enunciado": "Entre els requisits per rebre la prestació d'ajuda per morir, la Llei orgànica 3/2021 exigeix, en el moment de la sol·licitud:",
+      "opciones": [
+        "Tenir almenys 16 anys i el consentiment dels familiars",
+        "Ser major d'edat i ser capaç i conscient",
+        "Ser més gran de 65 anys i estar ingressat en un hospital",
+        "Tenir la nacionalitat espanyola, sense admetre residents estrangers"
+      ],
+      "explicacion": "L'article 5.1.a exigeix nacionalitat espanyola, residència legal o empadronament de més de dotze mesos, majoria d'edat i ser capaç i conscient en el moment de la sol·licitud."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2021-4628",
+      "norma": "Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia",
+      "articulo": "5.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4628#a5"
+    },
+    "cita": "tener mayoría de edad y ser capaz y consciente en el momento de la solicitud.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-031",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley Orgánica 3/2021, la prestación de ayuda para morir puede producirse en dos modalidades:",
+      "opciones": [
+        "Sedación paliativa y limitación del esfuerzo terapéutico",
+        "Retirada de soporte vital y sedación terminal",
+        "Administración directa de una sustancia por el profesional sanitario, o prescripción o suministro de una sustancia para que el paciente se la autoadministre",
+        "Administración directa por un familiar o por el propio paciente sin intervención sanitaria"
+      ],
+      "explicacion": "El artículo 3.g define las dos modalidades: la administración directa de una sustancia por el profesional sanitario competente y la prescripción o suministro de una sustancia que el paciente se pueda autoadministrar."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei orgànica 3/2021, la prestació d'ajuda per morir es pot produir en dues modalitats:",
+      "opciones": [
+        "Sedació pal·liativa i limitació de l'esforç terapèutic",
+        "Retirada de suport vital i sedació terminal",
+        "Administració directa d'una substància pel professional sanitari, o prescripció o subministrament d'una substància perquè el pacient se l'autoadministri",
+        "Administració directa per un familiar o pel mateix pacient sense intervenció sanitària"
+      ],
+      "explicacion": "L'article 3.g defineix les dues modalitats: l'administració directa d'una substància pel professional sanitari competent i la prescripció o el subministrament d'una substància que el pacient es pugui autoadministrar."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2021-4628",
+      "norma": "Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia",
+      "articulo": "3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-4628#a3"
+    },
+    "cita": "1.ª) La administración directa al paciente de una sustancia por parte del profesional sanitario competente. … 2.ª) La prescripción o suministro al paciente por parte del profesional sanitario de una sustancia, de manera que esta se la pueda auto administrar",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t09-032",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "El principio de la bioética que reconoce la capacidad de la persona para tomar sus propias decisiones sobre su salud, y que se concreta en el consentimiento informado, es el principio de:",
+      "opciones": [
+        "Autonomía",
+        "Beneficencia",
+        "No maleficencia",
+        "Justicia"
+      ],
+      "explicacion": "El principio de autonomía exige respetar las decisiones libres e informadas del paciente; su expresión práctica principal es el consentimiento informado. La beneficencia obliga a actuar en bien del paciente y la justicia, a repartir equitativamente los recursos."
+    },
+    "ca": {
+      "enunciado": "El principi de la bioètica que reconeix la capacitat de la persona per prendre les seves pròpies decisions sobre la seva salut, i que es concreta en el consentiment informat, és el principi de:",
+      "opciones": [
+        "Autonomia",
+        "Beneficència",
+        "No maleficència",
+        "Justícia"
+      ],
+      "explicacion": "El principi d'autonomia exigeix respectar les decisions lliures i informades del pacient; la seva expressió pràctica principal és el consentiment informat. La beneficència obliga a actuar en bé del pacient i la justícia, a repartir equitativament els recursos."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Beauchamp y Childress, Principles of Biomedical Ethics (principios de la bioética)"
+    },
+    "origen": "ia"
   }
 ]

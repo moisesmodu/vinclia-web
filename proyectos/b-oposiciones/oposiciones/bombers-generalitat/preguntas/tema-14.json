@@ -318,5 +318,325 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-011",
+    "tema": 14,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En un mapa a escala 1:50.000, ¿qué distancia sobre el papel corresponde a 2 km en el terreno?",
+      "opciones": [
+        "2 cm",
+        "8 cm",
+        "4 cm",
+        "40 cm"
+      ],
+      "explicacion": "2 km son 200.000 cm; dividido entre 50.000 da 4 cm. A esta escala, 1 cm del mapa equivale a 500 m."
+    },
+    "ca": {
+      "enunciado": "En un mapa a escala 1:50.000, quina distància sobre el paper correspon a 2 km sobre el terreny?",
+      "opciones": [
+        "2 cm",
+        "8 cm",
+        "4 cm",
+        "40 cm"
+      ],
+      "explicacion": "2 km són 200.000 cm; dividit entre 50.000 dona 4 cm. A aquesta escala, 1 cm del mapa equival a 500 m."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-012",
+    "tema": 14,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En un mapa topográfico, las curvas maestras son:",
+      "opciones": [
+        "Curvas de nivel dibujadas con trazo más grueso cada cierto número de curvas, normalmente con la cota rotulada",
+        "Las curvas que unen puntos de igual pendiente",
+        "Curvas que se intercalan entre dos normales cuando el terreno es muy llano",
+        "Las líneas que unen puntos de igual declinación magnética"
+      ],
+      "explicacion": "Las curvas maestras se destacan con trazo grueso (por ejemplo, una de cada cinco) y llevan la cota para facilitar la lectura; las intercaladas en terreno llano son curvas auxiliares."
+    },
+    "ca": {
+      "enunciado": "En un mapa topogràfic, les corbes mestres són:",
+      "opciones": [
+        "Corbes de nivell dibuixades amb traç més gruixut cada cert nombre de corbes, normalment amb la cota retolada",
+        "Les corbes que uneixen punts d'igual pendent",
+        "Corbes que s'intercalen entre dues de normals quan el terreny és molt pla",
+        "Les línies que uneixen punts d'igual declinació magnètica"
+      ],
+      "explicacion": "Les corbes mestres es destaquen amb traç gruixut (per exemple, una de cada cinc) i porten la cota per facilitar-ne la lectura; les intercalades en terreny pla són corbes auxiliars."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-013",
+    "tema": 14,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "El azimut de una dirección es el ángulo:",
+      "opciones": [
+        "Medido desde el norte en sentido contrario a las agujas del reloj, de 0º a 360º",
+        "Medido desde el este en el sentido de las agujas del reloj, de 0º a 360º",
+        "Que forma la dirección con la horizontal, de 0º a 90º",
+        "Medido desde el norte en el sentido de las agujas del reloj, de 0º a 360º"
+      ],
+      "explicacion": "El azimut se cuenta siempre desde el norte y en sentido horario: 90º es el este, 180º el sur y 270º el oeste. El ángulo con la horizontal es la inclinación o pendiente."
+    },
+    "ca": {
+      "enunciado": "L'azimut d'una direcció és l'angle:",
+      "opciones": [
+        "Mesurat des del nord en sentit contrari a les agulles del rellotge, de 0º a 360º",
+        "Mesurat des de l'est en el sentit de les agulles del rellotge, de 0º a 360º",
+        "Que forma la direcció amb l'horitzontal, de 0º a 90º",
+        "Mesurat des del nord en el sentit de les agulles del rellotge, de 0º a 360º"
+      ],
+      "explicacion": "L'azimut es compta sempre des del nord i en sentit horari: 90º és l'est, 180º el sud i 270º l'oest. L'angle amb l'horitzontal és la inclinació o pendent."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-014",
+    "tema": 14,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En el hemisferio norte, la coordenada Y (norte) UTM de un punto expresa:",
+      "opciones": [
+        "Su distancia en metros al meridiano central del huso",
+        "Su distancia en metros al ecuador",
+        "Su altitud en metros sobre el nivel del mar",
+        "Su distancia en metros al meridiano de Greenwich"
+      ],
+      "explicacion": "En el hemisferio norte la coordenada Y UTM es la distancia al ecuador, que tiene Y = 0. La X se refiere al meridiano central del huso y la altitud es una tercera coordenada aparte."
+    },
+    "ca": {
+      "enunciado": "A l'hemisferi nord, la coordenada Y (nord) UTM d'un punt expressa:",
+      "opciones": [
+        "La seva distància en metres al meridià central del fus",
+        "La seva distància en metres a l'equador",
+        "La seva altitud en metres sobre el nivell del mar",
+        "La seva distància en metres al meridià de Greenwich"
+      ],
+      "explicacion": "A l'hemisferi nord la coordenada Y UTM és la distància a l'equador, que té Y = 0. La X es refereix al meridià central del fus i l'altitud és una tercera coordenada a part."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-015",
+    "tema": 14,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona avanza siguiendo un azimut de 225º. ¿En qué dirección se desplaza?",
+      "opciones": [
+        "Sureste",
+        "Noroeste",
+        "Suroeste",
+        "Noreste"
+      ],
+      "explicacion": "225º está justo entre el sur (180º) y el oeste (270º), es decir, en dirección suroeste. El sureste corresponde a 135º."
+    },
+    "ca": {
+      "enunciado": "Una persona avança seguint un azimut de 225º. En quina direcció es desplaça?",
+      "opciones": [
+        "Sud-est",
+        "Nord-oest",
+        "Sud-oest",
+        "Nord-est"
+      ],
+      "explicacion": "225º és just entre el sud (180º) i l'oest (270º), és a dir, en direcció sud-oest. El sud-est correspon a 135º."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-016",
+    "tema": 14,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En la proyección UTM, la superficie terrestre se divide en husos de:",
+      "opciones": [
+        "3º de longitud, 120 husos en total",
+        "15º de longitud, 24 husos en total",
+        "10º de longitud, 36 husos en total",
+        "6º de longitud, 60 husos en total"
+      ],
+      "explicacion": "El sistema UTM divide la Tierra en 60 husos de 6º de longitud (60 × 6º = 360º), numerados del 1 al 60 hacia el este a partir del antimeridiano de Greenwich."
+    },
+    "ca": {
+      "enunciado": "En la projecció UTM, la superfície terrestre es divideix en fusos de:",
+      "opciones": [
+        "3º de longitud, 120 fusos en total",
+        "15º de longitud, 24 fusos en total",
+        "10º de longitud, 36 fusos en total",
+        "6º de longitud, 60 fusos en total"
+      ],
+      "explicacion": "El sistema UTM divideix la Terra en 60 fusos de 6º de longitud (60 × 6º = 360º), numerats de l'1 al 60 cap a l'est a partir de l'antimeridià de Greenwich."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-017",
+    "tema": 14,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En la cartografía oficial de la Península, las altitudes (cotas) se refieren a:",
+      "opciones": [
+        "El nivel medio del mar en Alicante",
+        "El nivel medio del mar en Barcelona",
+        "El nivel medio del mar en Santander",
+        "El nivel de la bajamar en Cádiz"
+      ],
+      "explicacion": "El origen de altitudes de la red de nivelación peninsular es el nivel medio del mar en Alicante; por eso las cotas de los mapas se expresan como altitud sobre ese nivel."
+    },
+    "ca": {
+      "enunciado": "En la cartografia oficial de la Península, les altituds (cotes) es refereixen a:",
+      "opciones": [
+        "El nivell mitjà del mar a Alacant",
+        "El nivell mitjà del mar a Barcelona",
+        "El nivell mitjà del mar a Santander",
+        "El nivell de la baixamar a Cadis"
+      ],
+      "explicacion": "L'origen d'altituds de la xarxa d'anivellament peninsular és el nivell mitjà del mar a Alacant; per això les cotes dels mapes s'expressen com a altitud sobre aquest nivell."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-018",
+    "tema": 14,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Para seguir con la brújula en el terreno un rumbo medido sobre el mapa (referido al norte geográfico o de cuadrícula), hay que corregirlo con:",
+      "opciones": [
+        "La equidistancia de las curvas de nivel",
+        "La declinación magnética",
+        "La escala del mapa",
+        "La pendiente media del terreno"
+      ],
+      "explicacion": "La aguja de la brújula señala el norte magnético, no el geográfico; el ángulo entre ambos, la declinación magnética, se suma o se resta al rumbo del mapa para obtener el rumbo magnético."
+    },
+    "ca": {
+      "enunciado": "Per seguir amb la brúixola sobre el terreny un rumb mesurat sobre el mapa (referit al nord geogràfic o de quadrícula), cal corregir-lo amb:",
+      "opciones": [
+        "L'equidistància de les corbes de nivell",
+        "La declinació magnètica",
+        "L'escala del mapa",
+        "El pendent mitjà del terreny"
+      ],
+      "explicacion": "L'agulla de la brúixola assenyala el nord magnètic, no el geogràfic; l'angle entre tots dos, la declinació magnètica, se suma o es resta al rumb del mapa per obtenir el rumb magnètic."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-019",
+    "tema": 14,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En el sistema UTM, para evitar coordenadas X negativas, al meridiano central de cada huso se le asigna una coordenada X de:",
+      "opciones": [
+        "0 m",
+        "1.000.000 m",
+        "500.000 m",
+        "10.000.000 m"
+      ],
+      "explicacion": "Es el llamado falso este: el meridiano central vale X = 500.000 m, de modo que los puntos al oeste tienen X menor y los del este, mayor, siempre positiva. Los 10.000.000 m son el falso norte que se aplica en el hemisferio sur."
+    },
+    "ca": {
+      "enunciado": "En el sistema UTM, per evitar coordenades X negatives, al meridià central de cada fus se li assigna una coordenada X de:",
+      "opciones": [
+        "0 m",
+        "1.000.000 m",
+        "500.000 m",
+        "10.000.000 m"
+      ],
+      "explicacion": "És l'anomenat fals est: el meridià central val X = 500.000 m, de manera que els punts a l'oest tenen X menor i els de l'est, major, sempre positiva. Els 10.000.000 m són el fals nord que s'aplica a l'hemisferi sud."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t14-020",
+    "tema": 14,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En un mapa con cuadrícula UTM, el ángulo que forman el norte geográfico y el norte de la cuadrícula se denomina:",
+      "opciones": [
+        "Convergencia de meridianos (o de cuadrícula)",
+        "Declinación magnética",
+        "Azimut inverso",
+        "Variación anual"
+      ],
+      "explicacion": "Las líneas de la cuadrícula UTM solo coinciden con los meridianos en el meridiano central del huso; fuera de él forman un ángulo con el norte geográfico, la convergencia. La declinación es el ángulo entre norte geográfico y magnético."
+    },
+    "ca": {
+      "enunciado": "En un mapa amb quadrícula UTM, l'angle que formen el nord geogràfic i el nord de la quadrícula s'anomena:",
+      "opciones": [
+        "Convergència de meridians (o de quadrícula)",
+        "Declinació magnètica",
+        "Azimut invers",
+        "Variació anual"
+      ],
+      "explicacion": "Les línies de la quadrícula UTM només coincideixen amb els meridians al meridià central del fus; fora d'aquest formen un angle amb el nord geogràfic, la convergència. La declinació és l'angle entre el nord geogràfic i el magnètic."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]
