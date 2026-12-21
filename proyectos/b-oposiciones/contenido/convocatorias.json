@@ -1,12 +1,13 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-12-21",
   "fuentes": [
     "Recopilado el 28/10/2026 solo a partir de los datos ya investigados en oposiciones/*/oposicion.json (campos convocatoria.referencia, notas y verificado), que proceden de resúmenes de buscador de webs oficiales (web.gencat.cat, mossos.gencat.cat, interior.gencat.cat, ICS, bop.diba.cat, boe.es) y de academias, sindicatos y CIDO. En esta sesión no se pudo hacer ninguna búsqueda nueva (límite de WebSearch agotado) y DOGC/BOP/gencat.cat están bloqueados para lectura directa: ningún texto oficial se ha leído completo.",
     "No se incluyen OPO 2026, Educació (docents), Agents Rurals, Guàrdia Urbana/policías locales ni ediciones 2027 porque no hay datos verificados disponibles; quedan pendientes de una búsqueda posterior.",
     "Actualización del 28/10/2026: 21 entradas nuevas y datos añadidos a 9 de las existentes a partir de resúmenes del buscador (WebSearch). WebFetch no pudo abrir ninguna web (redopositor.com y ccoo.cat no resuelven en la red de la sesión) y DOGC/BOE/gencat.cat están bloqueados, así que ningún texto oficial se ha leído completo. Fuentes de los resúmenes: redopositor.com, adams.es, 3cat.cat, naciodigital.cat, diaridetarragona.com, diarimes.com, campuseducacion.com, csif.es, ccoo.cat (presons y generalitat), cido.diba.cat, preparaoposiciones.com, bop.diba.cat (sumarios) y ajuntament.barcelona.cat (Guàrdia Urbana). Solo se marca fuente primaria donde el resumen cita una web oficial o un boletín. Las ofertas (OPO) no llevan plazas para no sumarlas a las convocatorias que salen de ellas.",
     "Comprovació del 02/11/2026: s'han llegit directament el BOPB de 02/07/2026 (bases 128/2026 de l'Ajuntament de Barcelona), el BOE-A-2026-2275 (Figueres), la web oficial de la convocatòria 870 i les fitxes del CIDO de la Diputació de Barcelona. Les dades comprovades són al camp 'comprobado' de cada convocatòria (camps, fonts i dades); són les úniques que es mostren a les pàgines de convocatòries amb font secundària.",
     "Comprovació del 02/11/2026 (segona tanda): s'han llegit les fonts oficials dels 29 processos que no tenien dades comprovades (DOGC, BOE, BOPB, BOPT, BOPG, webs de la Generalitat, d'Interior, d'Educació, de l'ICS i dels ajuntaments, i el CIDO de la Diputació de Barcelona). Tots tenen ara el camp 'comprobado' amb només els camps llegits a la font; s'han corregit les dades que no coincidien (places de Terrassa, L'Hospitalet i Barcelona 127/2026, terminis, dates d'examen, estats resolts, organisme d'Agents Rurals, grup de zelador i TEEI) i el final de la inscripció de la convocatòria 870 (17/02/2026 a les 8.59 h).",
-    "Vigilància setmanal del 23/11/2026: unes 20 cerques (WebSearch) de convocatòries de Catalunya publicades del 15 al 23/11/2026 (DOGC, BOE, BOP, CIDO, Funció Pública, Interior, ICS, Ajuntament de Barcelona, policies locals, docents) i de canvis d'estat des del 02/11/2026 a Mossos 46/26, Bombers 81/26, ICS 100-2025, convocatòria 870, Barcelona 128/2026 i Agents Rurals 01/26. WebFetch no va poder obrir cap web (mossos.gencat.cat, interior.gencat.cat, ics.gencat.cat, tramits.gencat.cat, boe.es i formacion.ninja no resolen a la xarxa de la sessió), així que tot el que s'hi ha afegit surt de resums del buscador i és font secundària: no s'ha modificat cap camp 'comprobado' amb dades noves. Nova entrada: convocatòria docent EDF/4211/2026 (1.140 places, anunci BOE-A-2026-24147 de 18/11/2026). Notes actualitzades de Mossos 46/26 (calendari previst segons acadèmies), Bombers 81/26 (sense llista definitiva), mestres i secundària 2027 (remissió a la nova convocatòria; a secundària s'ha tret 'estado' dels camps comprovats perquè 'prevista' ja no és vàlid). No s'han trobat canvis a la 870, a l'ICS (proves de TCAI, infermeria i auxiliar sense dia, 'a partir de gener'), a Barcelona 128/2026 ni a Agents Rurals. Convocatòries petites vistes i no afegides: policia local de Lloret de Mar (6 places, 18/11/2026) i Torelló (3 places, 17/11/2026), segons agregadors."
+    "Vigilància setmanal del 23/11/2026: unes 20 cerques (WebSearch) de convocatòries de Catalunya publicades del 15 al 23/11/2026 (DOGC, BOE, BOP, CIDO, Funció Pública, Interior, ICS, Ajuntament de Barcelona, policies locals, docents) i de canvis d'estat des del 02/11/2026 a Mossos 46/26, Bombers 81/26, ICS 100-2025, convocatòria 870, Barcelona 128/2026 i Agents Rurals 01/26. WebFetch no va poder obrir cap web (mossos.gencat.cat, interior.gencat.cat, ics.gencat.cat, tramits.gencat.cat, boe.es i formacion.ninja no resolen a la xarxa de la sessió), així que tot el que s'hi ha afegit surt de resums del buscador i és font secundària: no s'ha modificat cap camp 'comprobado' amb dades noves. Nova entrada: convocatòria docent EDF/4211/2026 (1.140 places, anunci BOE-A-2026-24147 de 18/11/2026). Notes actualitzades de Mossos 46/26 (calendari previst segons acadèmies), Bombers 81/26 (sense llista definitiva), mestres i secundària 2027 (remissió a la nova convocatòria; a secundària s'ha tret 'estado' dels camps comprovats perquè 'prevista' ja no és vàlid). No s'han trobat canvis a la 870, a l'ICS (proves de TCAI, infermeria i auxiliar sense dia, 'a partir de gener'), a Barcelona 128/2026 ni a Agents Rurals. Convocatòries petites vistes i no afegides: policia local de Lloret de Mar (6 places, 18/11/2026) i Torelló (3 places, 17/11/2026), segons agregadors.",
+    "Vigilància setmanal del 21/12/2026: unes 25 cerques (WebSearch) de convocatòries de Catalunya publicades del 13 al 21/12/2026 (DOGC, BOE, BOP, CIDO, Funció Pública, Interior, ICS, Educació, ajuntaments grans) i de canvis d'estat des del 02/11/2026. WebFetch no va poder obrir cap web oficial (ics.gencat.cat, mossos.gencat.cat, interior.gencat.cat i web.gencat.cat no resolen a la xarxa de la sessió), així que no s'ha llegit directament cap diari oficial ni cap web d'organisme: tot el que s'hi ha afegit surt de resums del buscador (inclosos fragments de PDF oficials de mossos.gencat.cat que no s'han pogut obrir) i d'acadèmies, és font secundària i no s'ha tocat cap camp 'comprobado'. Notes actualitzades: Mossos 46/26 (resultats de la 1a prova del 17/11/2026 i calendari previst), Bombers 81/26 (modificacions de la llista provisional i prova de coneixements prevista el 30/01/2027), ICS 100-2025 (proves de TCAI, infermeria i auxiliar entre febrer i juny de 2027 segons acadèmies; s'ha buidat 'fechaExamen' = 2027-01) i Agents Rurals 01/26 (llista provisional del 30/11/2026). No s'han trobat convocatòries noves de més de 50 places publicades del 13 al 21/12/2026, ni canvis a la 870, a Barcelona 128/2026, a Badalona ni a la Guàrdia Urbana de Barcelona, ni cap convocatòria de Mossos 2027 ni oferta (OPO) 2027 aprovada. Vista i no afegida: escala de gestió de la Universitat de Barcelona (A2, 16 places, 17/12/2026, només en un agregador)."
   ],
   "convocatorias": [
     {
@@ -251,8 +252,8 @@
       "oposicion": "mossos-esquadra",
       "verificado": "fuente primaria",
       "nota": {
-        "ca": "634 places reservades a dones. 1a prova feta el 17/10/2026 a la UAB (convocada per la Resolució ISP/3282/2026). Segons acadèmies (no confirmat a la web oficial a 23/11/2026), les notes de la 1a prova i la llista de convocats a la prova física estaven previstes per al 17/11/2026 i la prova física, del 23/11 al 21/12/2026; a la física només hi passen les persones amb millor puntuació (unes 8.660 segons aquestes fonts).",
-        "es": "634 plazas reservadas a mujeres. 1.ª prueba celebrada el 17/10/2026 en la UAB (convocada por la Resolución ISP/3282/2026). Según academias (no confirmado en la web oficial a 23/11/2026), las notas de la 1.ª prueba y la lista de convocados a la prueba física estaban previstas para el 17/11/2026 y la prueba física, del 23/11 al 21/12/2026; a la física solo pasan las personas con mejor puntuación (unas 8.660 según estas fuentes)."
+        "ca": "634 places reservades a dones. 1a prova feta el 17/10/2026 a la UAB (convocada per la Resolució ISP/3282/2026). Segons acadèmies (no confirmat a la web oficial a 23/11/2026), les notes de la 1a prova i la llista de convocats a la prova física estaven previstes per al 17/11/2026 i la prova física, del 23/11 al 21/12/2026; a la física només hi passen les persones amb millor puntuació (unes 8.660 segons aquestes fonts). Segons resums del buscador de la diligència 4 del tribunal (17/11/2026; el PDF de mossos.gencat.cat no s'ha pogut obrir), es van publicar els resultats de la 1a prova: a les places no reservades, la nota de tall per anar a la prova física és de 13,785 punts (posició 5.742) i a les reservades a dones van superar la 1a prova 2.922 dones. Una acadèmia parla de 8.666 persones convocades a la prova física, que segons acadèmies es fa del 23/11 al 21/12/2026. El calendari previst del 17/11/2026 (vist només en resum) situa els resultats de la prova física i la convocatòria al test de competències el 15/01/2027, data orientativa.",
+        "es": "634 plazas reservadas a mujeres. 1.ª prueba celebrada el 17/10/2026 en la UAB (convocada por la Resolución ISP/3282/2026). Según academias (no confirmado en la web oficial a 23/11/2026), las notas de la 1.ª prueba y la lista de convocados a la prueba física estaban previstas para el 17/11/2026 y la prueba física, del 23/11 al 21/12/2026; a la física solo pasan las personas con mejor puntuación (unas 8.660 según estas fuentes). Según resúmenes del buscador de la diligencia 4 del tribunal (17/11/2026; el PDF de mossos.gencat.cat no se ha podido abrir), se publicaron los resultados de la 1.ª prueba: en las plazas no reservadas, la nota de corte para ir a la prueba física es de 13,785 puntos (posición 5.742) y en las reservadas a mujeres superaron la 1.ª prueba 2.922 mujeres. Una academia habla de 8.666 personas convocadas a la prueba física, que según academias se hace del 23/11 al 21/12/2026. El calendario previsto del 17/11/2026 (visto solo en resumen) sitúa los resultados de la prueba física y la convocatoria al test de competencias el 15/01/2027, fecha orientativa."
       }
     },
     {
@@ -278,8 +279,8 @@
       "oposicion": "bombers-generalitat",
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "120 places reservades a dones. Llista provisional d'admesos publicada al DOGC 9783 (29/10/2026), amb al·legacions fins al 12/11/2026. A 23/11/2026 no s'ha trobat la llista definitiva, que ha de fixar la data, l'hora i el lloc de la prova de coneixements.",
-        "es": "120 plazas reservadas a mujeres. Lista provisional de admitidos publicada en el DOGC 9783 (29/10/2026), con alegaciones hasta el 12/11/2026. A 23/11/2026 no se ha encontrado la lista definitiva, que debe fijar la fecha, la hora y el lugar de la prueba de conocimientos."
+        "ca": "120 places reservades a dones. Llista provisional d'admesos publicada al DOGC 9783 (29/10/2026), amb al·legacions fins al 12/11/2026. A 23/11/2026 no s'ha trobat la llista definitiva, que ha de fixar la data, l'hora i el lloc de la prova de coneixements. Segons acadèmies (21/12/2026), la llista provisional es va modificar als DOGC 9787 i 9799 i la prova de coneixements està prevista per al 30/01/2027 (diligència del tribunal de 19/10/2026), data provisional: l'hora i el lloc els ha de fixar la llista definitiva, que en la font més recent (28/11/2026) encara no havia sortit. No comprovat al DOGC.",
+        "es": "120 plazas reservadas a mujeres. Lista provisional de admitidos publicada en el DOGC 9783 (29/10/2026), con alegaciones hasta el 12/11/2026. A 23/11/2026 no se ha encontrado la lista definitiva, que debe fijar la fecha, la hora y el lugar de la prueba de conocimientos. Según academias (21/12/2026), la lista provisional se modificó en los DOGC 9787 y 9799 y la prueba de conocimientos está prevista para el 30/01/2027 (diligencia del tribunal de 19/10/2026), fecha provisional: la hora y el lugar los debe fijar la lista definitiva, que en la fuente más reciente (28/11/2026) aún no había salido. No comprobado en el DOGC."
       },
       "comprobado": {
         "fecha": "2026-11-02",
@@ -355,13 +356,13 @@
       "diario": "DOGC",
       "fechaPublicacion": "2025-06-26",
       "plazoHasta": "2025-07-31",
-      "fechaExamen": "2027-01",
+      "fechaExamen": null,
       "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
       "oposicion": "tcai-ics",
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "757 places de torn lliure (75 reservades a persones amb discapacitat; 2 a temps parcial). Segons l'avís de l'ICS del 17/09/2026, la prova serà a partir de gener, sense dia fixat.",
-        "es": "757 plazas de turno libre (75 reservadas a personas con discapacidad; 2 a tiempo parcial). Según el aviso del ICS del 17/09/2026, la prueba será a partir de enero, sin día fijado."
+        "ca": "757 places de torn lliure (75 reservades a persones amb discapacitat; 2 a temps parcial). Segons l'avís de l'ICS del 17/09/2026, la prova serà a partir de gener, sense dia fixat. Segons acadèmies (21/12/2026), la mesa sectorial del 16/09/2026 va informar que la prova serà després del 15/01/2027 i una nota de l'ICS del 26/11/2026 preveu convocar-la entre febrer i juny de 2027, encara sense dia. No comprovat a la web de l'ICS.",
+        "es": "757 plazas de turno libre (75 reservadas a personas con discapacidad; 2 a tiempo parcial). Según el aviso del ICS del 17/09/2026, la prueba será a partir de enero, sin día fijado. Según academias (21/12/2026), la mesa sectorial del 16/09/2026 informó de que la prueba será después del 15/01/2027 y una nota del ICS del 26/11/2026 prevé convocarla entre febrero y junio de 2027, aún sin día. No comprobado en la web del ICS."
       },
       "comprobado": {
         "fecha": "2026-11-02",
@@ -437,13 +438,13 @@
       "diario": "DOGC",
       "fechaPublicacion": "2025-06-26",
       "plazoHasta": "2025-07-31",
-      "fechaExamen": "2027-01",
+      "fechaExamen": null,
       "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
       "oposicion": null,
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "1.371 places de torn lliure i 342 de promoció interna. Les especialitats són categories a part: obstetricoginecològica 47, familiar i comunitària 26, pediàtrica 9, geriàtrica 5, salut mental 4 i del treball 2 (per primera vegada l'ICS convoca especialitats d'infermeria). Prova a partir de gener segons l'avís de l'ICS del 17/09/2026.",
-        "es": "1.371 plazas de turno libre y 342 de promoción interna. Las especialidades son categorías aparte: obstétrico-ginecológica 47, familiar y comunitaria 26, pediátrica 9, geriátrica 5, salud mental 4 y del trabajo 2 (por primera vez el ICS convoca especialidades de enfermería). Prueba a partir de enero según el aviso del ICS del 17/09/2026."
+        "ca": "1.371 places de torn lliure i 342 de promoció interna. Les especialitats són categories a part: obstetricoginecològica 47, familiar i comunitària 26, pediàtrica 9, geriàtrica 5, salut mental 4 i del treball 2 (per primera vegada l'ICS convoca especialitats d'infermeria). Prova a partir de gener segons l'avís de l'ICS del 17/09/2026. Segons acadèmies (21/12/2026), la mesa sectorial del 16/09/2026 va informar que la prova serà després del 15/01/2027 i una nota de l'ICS del 26/11/2026 preveu convocar-la entre febrer i juny de 2027, encara sense dia. No comprovat a la web de l'ICS.",
+        "es": "1.371 plazas de turno libre y 342 de promoción interna. Las especialidades son categorías aparte: obstétrico-ginecológica 47, familiar y comunitaria 26, pediátrica 9, geriátrica 5, salud mental 4 y del trabajo 2 (por primera vez el ICS convoca especialidades de enfermería). Prueba a partir de enero según el aviso del ICS del 17/09/2026. Según academias (21/12/2026), la mesa sectorial del 16/09/2026 informó de que la prueba será después del 15/01/2027 y una nota del ICS del 26/11/2026 prevé convocarla entre febrero y junio de 2027, aún sin día. No comprobado en la web del ICS."
       },
       "comprobado": {
         "fecha": "2026-11-02",
@@ -523,13 +524,13 @@
       "diario": "DOGC",
       "fechaPublicacion": "2025-06-26",
       "plazoHasta": "2025-07-31",
-      "fechaExamen": "2027-01",
+      "fechaExamen": null,
       "url": "https://convocatories.ics.extranet.gencat.cat/convocatoria/25608/",
       "oposicion": null,
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "1.036 places de torn lliure (103 reservades a persones amb discapacitat) i 259 de promoció interna; graduat escolar, ESO o FP de grau mitjà i català C1. Personal estatutari de l'ICS (no és la mateixa oposició que l'auxiliar de la Generalitat); prova a partir de gener segons l'avís del 17/09/2026.",
-        "es": "1.036 plazas de turno libre (103 reservadas a personas con discapacidad) y 259 de promoción interna; graduado escolar, ESO o FP de grado medio y catalán C1. Personal estatutario del ICS (no es la misma oposición que el auxiliar de la Generalitat); prueba a partir de enero según el aviso del 17/09/2026."
+        "ca": "1.036 places de torn lliure (103 reservades a persones amb discapacitat) i 259 de promoció interna; graduat escolar, ESO o FP de grau mitjà i català C1. Personal estatutari de l'ICS (no és la mateixa oposició que l'auxiliar de la Generalitat); prova a partir de gener segons l'avís del 17/09/2026. Segons acadèmies (21/12/2026), la mesa sectorial del 16/09/2026 va informar que la prova serà després del 15/01/2027 i una nota de l'ICS del 26/11/2026 preveu convocar-la entre febrer i juny de 2027, encara sense dia. No comprovat a la web de l'ICS.",
+        "es": "1.036 plazas de turno libre (103 reservadas a personas con discapacidad) y 259 de promoción interna; graduado escolar, ESO o FP de grado medio y catalán C1. Personal estatutario del ICS (no es la misma oposición que el auxiliar de la Generalitat); prueba a partir de enero según el aviso del 17/09/2026. Según academias (21/12/2026), la mesa sectorial del 16/09/2026 informó de que la prueba será después del 15/01/2027 y una nota del ICS del 26/11/2026 prevé convocarla entre febrero y junio de 2027, aún sin día. No comprobado en la web del ICS."
       },
       "comprobado": {
         "fecha": "2026-11-02",
@@ -606,8 +607,8 @@
       "oposicion": null,
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "Les proves es fan per categories: vuit es van examinar el 18/10/2026 a la UPF (Campus Ciutadella) i infermeria, TCAI i auxiliar administratiu s'examinaran a partir de gener de 2027. Les bases preveuen un 20% de places addicionals per a vacants de les ofertes 2025 i 2026.",
-        "es": "Las pruebas se hacen por categorías: ocho se examinaron el 18/10/2026 en la UPF (Campus Ciutadella) y enfermería, TCAI y auxiliar administrativo se examinarán a partir de enero de 2027. Las bases prevén un 20% de plazas adicionales para vacantes de las ofertas 2025 y 2026."
+        "ca": "Les proves es fan per categories: vuit es van examinar el 18/10/2026 a la UPF (Campus Ciutadella) i infermeria, TCAI i auxiliar administratiu s'examinaran a partir de gener de 2027. Les bases preveuen un 20% de places addicionals per a vacants de les ofertes 2025 i 2026. Per a infermeria, TCAI i auxiliar administratiu, una nota de l'ICS del 26/11/2026 citada per acadèmies preveu les proves entre febrer i juny de 2027 (no comprovat a la web de l'ICS).",
+        "es": "Las pruebas se hacen por categorías: ocho se examinaron el 18/10/2026 en la UPF (Campus Ciutadella) y enfermería, TCAI y auxiliar administrativo se examinarán a partir de enero de 2027. Las bases prevén un 20% de plazas adicionales para vacantes de las ofertas 2025 y 2026. Para enfermería, TCAI y auxiliar administrativo, una nota del ICS del 26/11/2026 citada por academias prevé las pruebas entre febrero y junio de 2027 (no comprobado en la web del ICS)."
       },
       "agrupa": true,
       "comprobado": {
@@ -1069,8 +1070,8 @@
       "oposicion": null,
       "verificado": "fuente secundaria",
       "nota": {
-        "ca": "40 places reservades a dones. Termini tancat el 30/10/2026; encara no hi ha llista d'admesos ni data d'examen.",
-        "es": "40 plazas reservadas a mujeres. Plazo cerrado el 30/10/2026; aún no hay lista de admitidos ni fecha de examen."
+        "ca": "40 places reservades a dones. Termini tancat el 30/10/2026; a 02/11/2026 encara no hi havia llista d'admesos ni data d'examen. Segons una acadèmia (21/12/2026), la llista provisional d'admesos es va publicar el 30/11/2026 amb al·legacions de l'1 al 15/12/2026; la data de la 1a prova sortirà amb la llista definitiva. No comprovat al DOGC.",
+        "es": "40 plazas reservadas a mujeres. Plazo cerrado el 30/10/2026; a 02/11/2026 aún no había lista de admitidos ni fecha de examen. Según una academia (21/12/2026), la lista provisional de admitidos se publicó el 30/11/2026 con alegaciones del 1 al 15/12/2026; la fecha de la 1.ª prueba saldrá con la lista definitiva. No comprobado en el DOGC."
       },
       "comprobado": {
         "fecha": "2026-11-02",
