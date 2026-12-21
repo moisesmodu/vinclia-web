@@ -751,16 +751,29 @@
       {
         "fecha": "2026-11-03",
         "texto": "Harvey (agente de ventas B2B) configurado para academias de oposiciones de Cataluña: licencia de grupo 4 €/alumno y mes con 30 días gratis; pendiente de buzón e instalación en el Mac (harvey/instancias/placa)"
+      },
+      {
+        "fecha": "2026-12-21",
+        "texto": "Operador semanal: recuperado del despliegue de producción el trabajo de las semanas del 16/11 y 23/11, que nunca llegó a git (push bloqueado): 250 + 203 preguntas con su revisión"
+      },
+      {
+        "fecha": "2026-12-21",
+        "texto": "250 preguntas nuevas (10 en los 5 temas con menos preguntas de cada oposición) con segunda pasada independiente: 237 ok, 9 corregidas, 4 rechazadas; bomb-t07-011 corregida por la Ley 11/2026 (4 años para cabo)"
+      },
+      {
+        "fecha": "2026-12-21",
+        "texto": "Banco en la app: 2.434 preguntas (1.828 con cita literal comprobada). Vigilancia de convocatorias: ninguna nueva de más de 50 plazas; estados de Mossos 46/26, Bombers 81/26, ICS 100-2025 y Agents Rurals (fuente secundaria: gencat.cat, boe.es y diba.cat no son accesibles desde la sesión)"
+      },
+      {
+        "fecha": "2026-12-21",
+        "texto": "Soporte: 6 mensajes de contacto, todos spam, marcados resueltos; ninguna errata de preguntas. Stripe real: 0 suscripciones (producción sigue en modo prueba)"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Correo de contacto hola@numimates.com y redespliegue",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Abrir la sesión B",
-      "Preparar campaña de búsqueda sin activar"
+      "Activar cobro real (STRIPE_MODO=real) cuando Moisés lo decida, y prueba de pago real",
+      "Permitir en la red del entorno gencat.cat, boe.es, bop.diba.cat y cido.diba.cat para verificar convocatorias en fuente primaria",
+      "Operador semanal del 28/12: 250 preguntas más en los temas con menos preguntas",
+      "Revisar el resultado de la 1.ª prueba de Mossos 46/26 y la prueba de Bombers 81/26 prevista para el 30/01/2027"
     ],
     "paraMoises": [
       "Aprobar y publicar los 5 mensajes de MONETIZACION.md §4 en los grupos de Telegram/WhatsApp",
@@ -984,7 +997,8 @@
           "ok": false
         }
       ]
-    }
+    },
+    "preguntas": 2434
   },
   {
     "clave": "juegos",
