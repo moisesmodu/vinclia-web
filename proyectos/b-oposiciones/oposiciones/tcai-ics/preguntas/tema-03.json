@@ -768,5 +768,705 @@
     },
     "cita": "Serán gratuitas las actuaciones llevadas a cabo por el responsable del tratamiento para atender las solicitudes de ejercicio de estos derechos",
     "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-023",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley catalana 21/2000, ¿cómo debe ser el documento de consentimiento informado?",
+      "opciones": [
+        "Un modelo único y general para todas las intervenciones del centro",
+        "Un documento genérico firmado una sola vez en el momento del ingreso",
+        "Específico para cada supuesto, sin perjuicio de que se adjunten hojas informativas de carácter general",
+        "Un documento verbal del que solo queda constancia en la hoja de enfermería"
+      ],
+      "explicacion": "El artículo 6.3 exige que el documento de consentimiento sea específico para cada supuesto y contenga información suficiente sobre el procedimiento y sus riesgos; se pueden adjuntar hojas y otros medios informativos generales."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei catalana 21/2000, com ha de ser el document de consentiment informat?",
+      "opciones": [
+        "Un model únic i general per a totes les intervencions del centre",
+        "Un document genèric signat una sola vegada en el moment de l'ingrés",
+        "Específic per a cada supòsit, sens perjudici que s'hi adjuntin fulls informatius de caràcter general",
+        "Un document verbal del qual només queda constància en el full d'infermeria"
+      ],
+      "explicacion": "L'article 6.3 exigeix que el document de consentiment sigui específic per a cada supòsit i contingui informació suficient sobre el procediment i els seus riscos; s'hi poden adjuntar fulls i altres mitjans informatius generals."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "6.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a6"
+    },
+    "cita": "El documento de consentimiento debe ser específico para cada supuesto, sin perjuicio de que se puedan adjuntar hojas y otros medios informativos de carácter general.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-024",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley catalana 21/2000, el derecho de la ciudadanía a tener conocimiento adecuado de los problemas de salud de la colectividad que impliquen un riesgo para la salud se denomina derecho a la:",
+      "opciones": [
+        "Información epidemiológica",
+        "Información asistencial",
+        "Intimidad",
+        "Documentación clínica"
+      ],
+      "explicacion": "El artículo 4 formula el derecho a la información epidemiológica, que debe difundirse en términos verídicos, comprensibles y adecuados. La información asistencial se refiere al proceso de cada paciente (arts. 2 y 3)."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei catalana 21/2000, el dret de la ciutadania a tenir coneixement adequat dels problemes de salut de la col·lectivitat que impliquin un risc per a la salut s'anomena dret a la:",
+      "opciones": [
+        "Informació epidemiològica",
+        "Informació assistencial",
+        "Intimitat",
+        "Documentació clínica"
+      ],
+      "explicacion": "L'article 4 formula el dret a la informació epidemiològica, que s'ha de difondre en termes verídics, comprensibles i adequats. La informació assistencial es refereix al procés de cada pacient (arts. 2 i 3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a4"
+    },
+    "cita": "Los ciudadanos tienen derecho a tener conocimiento adecuado de los problemas de salud de la colectividad que impliquen un riesgo para la salud",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-025",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una paciente que ha otorgado un documento de voluntades anticipadas ingresa en un hospital. Según la Ley catalana 21/2000, ¿qué debe hacerse con ese documento?",
+      "opciones": [
+        "Debe custodiarlo la familia y mostrarlo solo si el médico lo pide",
+        "Debe remitirse al juzgado para que lo valide antes de aplicarlo",
+        "Debe quedar en poder del notario, que informará al centro si es necesario",
+        "Debe entregarse al centro sanitario e incorporarse a la historia clínica de la paciente"
+      ],
+      "explicacion": "El artículo 8.4 dispone que la persona otorgante, sus familiares o su representante deben entregar el documento al centro sanitario donde sea atendida, y que debe incorporarse a su historia clínica."
+    },
+    "ca": {
+      "enunciado": "Una pacient que ha atorgat un document de voluntats anticipades ingressa en un hospital. Segons la Llei catalana 21/2000, què s'ha de fer amb aquest document?",
+      "opciones": [
+        "L'ha de custodiar la família i mostrar-lo només si el metge el demana",
+        "S'ha de trametre al jutjat perquè el validi abans d'aplicar-lo",
+        "Ha de quedar en poder del notari, que n'informarà el centre si cal",
+        "S'ha de lliurar al centre sanitari i incorporar a la història clínica de la pacient"
+      ],
+      "explicacion": "L'article 8.4 disposa que la persona atorgant, els seus familiars o el seu representant han de lliurar el document al centre sanitari on sigui atesa, i que s'ha d'incorporar a la seva història clínica."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "8.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a8"
+    },
+    "cita": "debe entregar el documento que las contiene al centro sanitario donde la persona sea atendida. Este documento de voluntades anticipadas debe incorporarse a la historia clínica del paciente.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-026",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley catalana 21/2000, en las historias clínicas hospitalarias, en las que a menudo participan más de un médico o un equipo asistencial:",
+      "opciones": [
+        "Basta con identificar al médico responsable, que firma todas las anotaciones",
+        "Deben constar individualizadas las acciones, intervenciones y prescripciones de cada profesional",
+        "Las anotaciones del personal de enfermería y de los TCAI se archivan fuera de la historia clínica",
+        "Solo deben constar las prescripciones médicas, no las demás intervenciones"
+      ],
+      "explicacion": "El artículo 10.2 exige que en las historias clínicas hospitalarias consten individualizadas las acciones, intervenciones y prescripciones realizadas por cada profesional."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei catalana 21/2000, en les històries clíniques hospitalàries, en què sovint hi participen més d'un metge o un equip assistencial:",
+      "opciones": [
+        "N'hi ha prou d'identificar el metge responsable, que signa totes les anotacions",
+        "Hi han de constar individualitzades les accions, intervencions i prescripcions de cada professional",
+        "Les anotacions del personal d'infermeria i dels TCAI s'arxiven fora de la història clínica",
+        "Només hi han de constar les prescripcions mèdiques, no les altres intervencions"
+      ],
+      "explicacion": "L'article 10.2 exigeix que en les històries clíniques hospitalàries hi constin individualitzades les accions, intervencions i prescripcions fetes per cada professional."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a10"
+    },
+    "cita": "deben constar individualizadas las acciones, intervenciones y prescripciones realizadas por cada profesional.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-027",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 14 de la Ley catalana 21/2000, el paciente tiene derecho a que los centros sanitarios establezcan sobre las historias clínicas un mecanismo de:",
+      "opciones": [
+        "Destrucción automática al año del alta",
+        "Acceso libre para cualquier trabajador del centro",
+        "Publicación anonimizada en el registro del Servicio Catalán de la Salud",
+        "Custodia activa y diligente"
+      ],
+      "explicacion": "El artículo 14 reconoce el derecho a que los centros establezcan un mecanismo de custodia activa y diligente de las historias clínicas, que permita recoger, recuperar, integrar y comunicar la información bajo el principio de confidencialidad."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 14 de la Llei catalana 21/2000, el pacient té dret que els centres sanitaris estableixin sobre les històries clíniques un mecanisme de:",
+      "opciones": [
+        "Destrucció automàtica a l'any de l'alta",
+        "Accés lliure per a qualsevol treballador del centre",
+        "Publicació anonimitzada en el registre del Servei Català de la Salut",
+        "Custòdia activa i diligent"
+      ],
+      "explicacion": "L'article 14 reconeix el dret que els centres estableixin un mecanisme de custòdia activa i diligent de les històries clíniques, que permeti recollir, recuperar, integrar i comunicar la informació sota el principi de confidencialitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "14",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a14"
+    },
+    "cita": "El paciente tiene derecho a que los centros sanitarios establezcan un mecanismo de custodia activa y diligente de las historias clínicas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-028",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, las instrucciones previas pueden revocarse:",
+      "opciones": [
+        "Solo ante notario y con la presencia de dos testigos",
+        "Únicamente durante el primer año desde su otorgamiento",
+        "Libremente en cualquier momento, dejando constancia por escrito",
+        "Solo con autorización del médico responsable del paciente"
+      ],
+      "explicacion": "El artículo 11.4 permite revocar libremente las instrucciones previas en cualquier momento, con la única exigencia de dejar constancia por escrito."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, les instruccions prèvies es poden revocar:",
+      "opciones": [
+        "Només davant de notari i amb la presència de dos testimonis",
+        "Únicament durant el primer any des del seu atorgament",
+        "Lliurement en qualsevol moment, deixant-ne constància per escrit",
+        "Només amb l'autorització del metge responsable del pacient"
+      ],
+      "explicacion": "L'article 11.4 permet revocar lliurement les instruccions prèvies en qualsevol moment, amb l'única exigència de deixar-ne constància per escrit."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "11.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11"
+    },
+    "cita": "Las instrucciones previas podrán revocarse libremente en cualquier momento dejando constancia por escrito.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-029",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Para asegurar la eficacia en todo el territorio nacional de las instrucciones previas, la Ley 41/2002 prevé la creación de un Registro nacional de instrucciones previas en:",
+      "opciones": [
+        "El Ministerio de Sanidad",
+        "El Consejo General del Notariado",
+        "Cada servicio de salud autonómico",
+        "La Agencia Española de Protección de Datos"
+      ],
+      "explicacion": "El artículo 11.5 crea el Registro nacional de instrucciones previas en el Ministerio de Sanidad, previo acuerdo del Consejo Interterritorial. Los servicios de salud autonómicos regulan el procedimiento para garantizar su cumplimiento (art. 11.2)."
+    },
+    "ca": {
+      "enunciado": "Per assegurar l'eficàcia a tot el territori estatal de les instruccions prèvies, la Llei 41/2002 preveu la creació d'un Registre nacional d'instruccions prèvies a:",
+      "opciones": [
+        "El Ministeri de Sanitat",
+        "El Consell General del Notariat",
+        "Cada servei de salut autonòmic",
+        "L'Agència Espanyola de Protecció de Dades"
+      ],
+      "explicacion": "L'article 11.5 crea el Registre nacional d'instruccions prèvies al Ministeri de Sanitat, amb l'acord previ del Consell Interterritorial. Els serveis de salut autonòmics regulen el procediment per garantir-ne el compliment (art. 11.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "11.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11"
+    },
+    "cita": "se creará en el Ministerio de Sanidad y Consumo el Registro nacional de instrucciones previas",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-030",
+    "tema": 3,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, el acceso a la historia clínica con fines epidemiológicos, de investigación o de docencia obliga, como regla general, a:",
+      "opciones": [
+        "Pedir autorización judicial previa para cada consulta",
+        "Facilitar la historia completa, con los datos identificativos, a quien la solicite",
+        "Destruir la historia clínica una vez finalizado el estudio",
+        "Preservar los datos de identificación personal separados de los clinicoasistenciales, para asegurar el anonimato"
+      ],
+      "explicacion": "El artículo 16.3 obliga a preservar los datos de identificación personal separados de los clinicoasistenciales, de modo que quede asegurado el anonimato, salvo que el paciente haya consentido no separarlos."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, l'accés a la història clínica amb finalitats epidemiològiques, de recerca o de docència obliga, com a regla general, a:",
+      "opciones": [
+        "Demanar autorització judicial prèvia per a cada consulta",
+        "Facilitar la història completa, amb les dades identificatives, a qui la sol·liciti",
+        "Destruir la història clínica un cop acabat l'estudi",
+        "Preservar les dades d'identificació personal separades de les clinicoassistencials, per assegurar l'anonimat"
+      ],
+      "explicacion": "L'article 16.3 obliga a preservar les dades d'identificació personal separades de les clinicoassistencials, de manera que quedi assegurat l'anonimat, llevat que el pacient hagi consentit no separar-les."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "16.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16"
+    },
+    "cita": "obliga a preservar los datos de identificación personal del paciente, separados de los de carácter clinicoasistencial, de manera que, como regla general, quede asegurado el anonimato, salvo que el propio paciente haya dado su consentimiento para no separarlos.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-031",
+    "tema": 3,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley Orgánica 3/2018, a efectos del Reglamento (UE) 2016/679, ¿cuándo puede considerarse repetitivo el ejercicio del derecho de acceso, salvo causa legítima?",
+      "opciones": [
+        "Cuando se ejercita más de una vez en el mismo mes",
+        "Cuando se ejercita en más de una ocasión durante el plazo de seis meses",
+        "Cuando se ejercita más de tres veces en un año natural",
+        "Cuando se ejercita en más de una ocasión durante el plazo de dos años"
+      ],
+      "explicacion": "El artículo 13.3 permite considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante un plazo de seis meses, a menos que exista causa legítima."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei orgànica 3/2018, a l'efecte del Reglament (UE) 2016/679, quan es pot considerar repetitiu l'exercici del dret d'accés, llevat de causa legítima?",
+      "opciones": [
+        "Quan s'exerceix més d'una vegada en el mateix mes",
+        "Quan s'exerceix en més d'una ocasió durant el termini de sis mesos",
+        "Quan s'exerceix més de tres vegades en un any natural",
+        "Quan s'exerceix en més d'una ocasió durant el termini de dos anys"
+      ],
+      "explicacion": "L'article 13.3 permet considerar repetitiu l'exercici del dret d'accés en més d'una ocasió durant un termini de sis mesos, tret que hi hagi una causa legítima."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "13.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a13"
+    },
+    "cita": "se podrá considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de seis meses, a menos que exista causa legítima para ello.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-032",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 9 de la Ley Orgánica 3/2018, el solo consentimiento del afectado no basta para levantar la prohibición de tratar datos cuya finalidad principal sea identificar su:",
+      "opciones": [
+        "Domicilio, teléfono y correo electrónico",
+        "Número de la tarjeta sanitaria individual",
+        "Ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico",
+        "Nivel de estudios y profesión"
+      ],
+      "explicacion": "El artículo 9.1, para evitar situaciones discriminatorias, impide que el solo consentimiento del afectado levante la prohibición de tratar datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 9 de la Llei orgànica 3/2018, el sol consentiment de l'afectat no és suficient per aixecar la prohibició de tractar dades la finalitat principal de les quals sigui identificar-ne:",
+      "opciones": [
+        "El domicili, el telèfon i el correu electrònic",
+        "El número de la targeta sanitària individual",
+        "La ideologia, l'afiliació sindical, la religió, l'orientació sexual, les creences o l'origen racial o ètnic",
+        "El nivell d'estudis i la professió"
+      ],
+      "explicacion": "L'article 9.1, per evitar situacions discriminatòries, impedeix que el sol consentiment de l'afectat aixequi la prohibició de tractar dades la finalitat principal de les quals sigui identificar-ne la ideologia, l'afiliació sindical, la religió, l'orientació sexual, les creences o l'origen racial o ètnic."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9"
+    },
+    "cita": "el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-033",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley catalana 21/2000, una vez prestado el consentimiento informado, la persona afectada:",
+      "opciones": [
+        "No puede revocarlo, salvo autorización del médico responsable",
+        "Solo puede revocarlo dentro de las veinticuatro horas siguientes",
+        "Solo puede revocarlo si surge un riesgo no previsto en el documento",
+        "Puede revocarlo libremente en cualquier momento"
+      ],
+      "explicacion": "El artículo 6.4 establece que la persona afectada puede revocar libremente su consentimiento en cualquier momento, sin condicionarlo a plazos ni a autorizaciones."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei catalana 21/2000, un cop prestat el consentiment informat, la persona afectada:",
+      "opciones": [
+        "No el pot revocar, llevat que ho autoritzi el metge responsable",
+        "Només el pot revocar dins les vint-i-quatre hores següents",
+        "Només el pot revocar si sorgeix un risc no previst en el document",
+        "El pot revocar lliurement en qualsevol moment"
+      ],
+      "explicacion": "L'article 6.4 estableix que la persona afectada pot revocar lliurement el seu consentiment en qualsevol moment, sense condicionar-ho a terminis ni a autoritzacions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "6.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a6"
+    },
+    "cita": "En cualquier momento la persona afectada puede revocar libremente su consentimiento.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-034",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley catalana 21/2000, en un centro sanitario, ¿en quién recae la responsabilidad de custodiar la historia clínica?",
+      "opciones": [
+        "En el médico responsable de cada paciente",
+        "En la unidad de atención al usuario del centro",
+        "En la dirección del centro sanitario",
+        "En el Servicio Catalán de la Salud"
+      ],
+      "explicacion": "El artículo 12.1 atribuye la responsabilidad de custodiar la historia clínica a la dirección de los centros sanitarios, o bien a los profesionales sanitarios que ejercen su actividad de forma individual."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei catalana 21/2000, en un centre sanitari, en qui recau la responsabilitat de custodiar la història clínica?",
+      "opciones": [
+        "En el metge responsable de cada pacient",
+        "En la unitat d'atenció a l'usuari del centre",
+        "En la direcció del centre sanitari",
+        "En el Servei Català de la Salut"
+      ],
+      "explicacion": "L'article 12.1 atribueix la responsabilitat de custodiar la història clínica a la direcció dels centres sanitaris, o bé als professionals sanitaris que exerceixen la seva activitat de manera individual."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "12.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a12"
+    },
+    "cita": "La responsabilidad de custodiar la historia clínica recae en la dirección de los centros sanitarios, o bien en los profesionales sanitarios que llevan a cabo su actividad de forma individual.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-035",
+    "tema": 3,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 12.6 de la Ley catalana 21/2000, la documentación de la historia clínica que no figura entre la que debe conservarse un mínimo de quince años puede destruirse una vez transcurridos, desde la fecha de alta de cada proceso asistencial:",
+      "opciones": [
+        "Dos años",
+        "Cinco años",
+        "Diez años",
+        "Doce años"
+      ],
+      "explicacion": "El artículo 12.6 permite destruir la documentación no mencionada en el apartado 4 una vez transcurridos cinco años desde la fecha de alta de cada proceso asistencial; la del apartado 4 (consentimientos, informes de alta, informes quirúrgicos…) se conserva al menos quince años."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 12.6 de la Llei catalana 21/2000, la documentació de la història clínica que no figura entre la que s'ha de conservar un mínim de quinze anys es pot destruir un cop transcorreguts, des de la data d'alta de cada procés assistencial:",
+      "opciones": [
+        "Dos anys",
+        "Cinc anys",
+        "Deu anys",
+        "Dotze anys"
+      ],
+      "explicacion": "L'article 12.6 permet destruir la documentació no esmentada en l'apartat 4 un cop transcorreguts cinc anys des de la data d'alta de cada procés assistencial; la de l'apartat 4 (consentiments, informes d'alta, informes quirúrgics…) es conserva almenys quinze anys."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "12.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a12"
+    },
+    "cita": "La documentación que integra la historia clínica no mencionada por el apartado 4 puede destruirse una vez hayan transcurrido cinco años desde la fecha de alta de cada proceso asistencial.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-036",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 10 de la Ley catalana 21/2000, en las historias clínicas hospitalarias, en las que con frecuencia participa más de un médico o un equipo asistencial:",
+      "opciones": [
+        "Deben constar individualizadas las acciones, intervenciones y prescripciones realizadas por cada profesional",
+        "Basta con que conste la identidad del médico responsable del paciente",
+        "Las anotaciones de cada equipo asistencial se archivan en historias clínicas separadas",
+        "Solo deben identificarse los profesionales que realizan intervenciones quirúrgicas"
+      ],
+      "explicacion": "El artículo 10.2 exige que en las historias clínicas hospitalarias consten individualizadas las acciones, intervenciones y prescripciones realizadas por cada profesional."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 10 de la Llei catalana 21/2000, en les històries clíniques hospitalàries, en què sovint participen més d'un metge o un equip assistencial:",
+      "opciones": [
+        "Hi han de constar individualitzades les accions, les intervencions i les prescripcions fetes per cada professional",
+        "N'hi ha prou que hi consti la identitat del metge responsable del pacient",
+        "Les anotacions de cada equip assistencial s'arxiven en històries clíniques separades",
+        "Només s'hi han d'identificar els professionals que fan intervencions quirúrgiques"
+      ],
+      "explicacion": "L'article 10.2 exigeix que en les històries clíniques hospitalàries hi constin individualitzades les accions, les intervencions i les prescripcions fetes per cada professional."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2001-2353",
+      "norma": "Llei 21/2000, de 29 de desembre, sobre els drets d'informació concernents a la salut i l'autonomia del pacient, i la documentació clínica",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-2353#a10"
+    },
+    "cita": "deben constar individualizadas las acciones, intervenciones y prescripciones realizadas por cada profesional",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-037",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, ¿quién puede otorgar un documento de instrucciones previas?",
+      "opciones": [
+        "Cualquier persona mayor de catorce años, con el consentimiento de sus representantes legales",
+        "Cualquier persona mayor de dieciséis años",
+        "Una persona mayor de edad, capaz y libre",
+        "Solo las personas diagnosticadas de una enfermedad grave e incurable"
+      ],
+      "explicacion": "El artículo 11.1 define el documento de instrucciones previas como aquel por el que una persona mayor de edad, capaz y libre manifiesta anticipadamente su voluntad sobre los cuidados y el tratamiento de su salud o sobre el destino de su cuerpo o de sus órganos."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, qui pot atorgar un document d'instruccions prèvies?",
+      "opciones": [
+        "Qualsevol persona més gran de catorze anys, amb el consentiment dels seus representants legals",
+        "Qualsevol persona més gran de setze anys",
+        "Una persona major d'edat, capaç i lliure",
+        "Només les persones diagnosticades d'una malaltia greu i incurable"
+      ],
+      "explicacion": "L'article 11.1 defineix el document d'instruccions prèvies com aquell pel qual una persona major d'edat, capaç i lliure manifesta anticipadament la seva voluntat sobre les cures i el tractament de la seva salut o sobre la destinació del seu cos o dels seus òrgans."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11"
+    },
+    "cita": "Por el documento de instrucciones previas, una persona mayor de edad, capaz y libre, manifiesta anticipadamente su voluntad",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-038",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 11 de la Ley 41/2002, no serán aplicadas las instrucciones previas:",
+      "opciones": [
+        "Que no hayan sido otorgadas ante notario",
+        "Otorgadas más de cinco años antes de la situación en que deban aplicarse",
+        "Que no hayan sido ratificadas por los familiares del paciente",
+        "Contrarias al ordenamiento jurídico o a la «lex artis», o que no se correspondan con el supuesto de hecho previsto por el interesado"
+      ],
+      "explicacion": "El artículo 11.3 excluye la aplicación de las instrucciones previas contrarias al ordenamiento jurídico, a la «lex artis» o que no se correspondan con el supuesto de hecho previsto por el interesado. La ley solo exige que consten siempre por escrito (art. 11.2)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 11 de la Llei 41/2002, no s'apliquen les instruccions prèvies:",
+      "opciones": [
+        "Que no hagin estat atorgades davant notari",
+        "Atorgades més de cinc anys abans de la situació en què s'hagin d'aplicar",
+        "Que no hagin estat ratificades pels familiars del pacient",
+        "Contràries a l'ordenament jurídic o a la «lex artis», o que no es corresponguin amb el supòsit de fet previst per l'interessat"
+      ],
+      "explicacion": "L'article 11.3 exclou l'aplicació de les instruccions prèvies contràries a l'ordenament jurídic, a la «lex artis» o que no es corresponguin amb el supòsit de fet previst per l'interessat. La llei només exigeix que constin sempre per escrit (art. 11.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "11.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11"
+    },
+    "cita": "No serán aplicadas las instrucciones previas contrarias al ordenamiento jurídico, a la «lex artis», ni las que no se correspondan con el supuesto de hecho que el interesado haya previsto en el momento de manifestarlas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-039",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 10.2 de la Ley 41/2002, el médico responsable debe ponderar en cada caso que el previo consentimiento por escrito del paciente resulta más necesario:",
+      "opciones": [
+        "Cuanto más dudoso sea el resultado de la intervención",
+        "Cuanto mayor sea la edad del paciente",
+        "Cuanto más larga sea la estancia hospitalaria prevista",
+        "Cuanto mayor sea el coste económico de la intervención"
+      ],
+      "explicacion": "El artículo 10.2 dispone que el médico responsable debe ponderar en cada caso que cuanto más dudoso sea el resultado de una intervención, más necesario resulta el previo consentimiento por escrito del paciente."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 10.2 de la Llei 41/2002, el metge responsable ha de ponderar en cada cas que el consentiment previ per escrit del pacient és més necessari:",
+      "opciones": [
+        "Com més dubtós sigui el resultat de la intervenció",
+        "Com més gran sigui l'edat del pacient",
+        "Com més llarga sigui l'estada hospitalària prevista",
+        "Com més gran sigui el cost econòmic de la intervenció"
+      ],
+      "explicacion": "L'article 10.2 disposa que el metge responsable ha de ponderar en cada cas que com més dubtós sigui el resultat d'una intervenció, més necessari és el consentiment previ per escrit del pacient."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a10"
+    },
+    "cita": "El médico responsable deberá ponderar en cada caso que cuanto más dudoso sea el resultado de una intervención más necesario resulta el previo consentimiento por escrito del paciente.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-040",
+    "tema": 3,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 41/2002, los certificados acreditativos del estado de salud a los que tiene derecho todo paciente o usuario son gratuitos:",
+      "opciones": [
+        "En todo caso",
+        "Cuando así lo establezca una disposición legal o reglamentaria",
+        "Solo cuando los solicite una autoridad judicial",
+        "Solo cuando el paciente acredite insuficiencia de recursos económicos"
+      ],
+      "explicacion": "El artículo 22 reconoce el derecho a que se faciliten los certificados acreditativos del estado de salud, que serán gratuitos cuando así lo establezca una disposición legal o reglamentaria."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 41/2002, els certificats acreditatius de l'estat de salut a què té dret tot pacient o usuari són gratuïts:",
+      "opciones": [
+        "En tots els casos",
+        "Quan així ho estableixi una disposició legal o reglamentària",
+        "Només quan els sol·liciti una autoritat judicial",
+        "Només quan el pacient acrediti insuficiència de recursos econòmics"
+      ],
+      "explicacion": "L'article 22 reconeix el dret que es facilitin els certificats acreditatius de l'estat de salut, que són gratuïts quan així ho estableixi una disposició legal o reglamentària."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-22188",
+      "norma": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+      "articulo": "22",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a22"
+    },
+    "cita": "Todo paciente o usuario tiene derecho a que se le faciliten los certificados acreditativos de su estado de salud. Éstos serán gratuitos cuando así lo establezca una disposición legal o reglamentaria.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-041",
+    "tema": 3,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 6 de la Ley Orgánica 3/2018, se entiende por consentimiento del afectado toda manifestación de voluntad:",
+      "opciones": [
+        "Expresa o tácita, siempre que no conste la oposición del afectado",
+        "Escrita y firmada ante el responsable del tratamiento",
+        "Libre, específica, informada e inequívoca",
+        "Libre, genérica y revocable solo por causa justificada"
+      ],
+      "explicacion": "El artículo 6.1 define el consentimiento como toda manifestación de voluntad libre, específica, informada e inequívoca por la que el afectado acepta, mediante una declaración o una clara acción afirmativa, el tratamiento de sus datos personales; no cabe, pues, el consentimiento tácito."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 6 de la Llei orgànica 3/2018, s'entén per consentiment de l'afectat tota manifestació de voluntat:",
+      "opciones": [
+        "Expressa o tàcita, sempre que no consti l'oposició de l'afectat",
+        "Escrita i signada davant el responsable del tractament",
+        "Lliure, específica, informada i inequívoca",
+        "Lliure, genèrica i revocable només per causa justificada"
+      ],
+      "explicacion": "L'article 6.1 defineix el consentiment com tota manifestació de voluntat lliure, específica, informada i inequívoca per la qual l'afectat accepta, mitjançant una declaració o una clara acció afirmativa, el tractament de les seves dades personals; no hi cap, doncs, el consentiment tàcit."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "6.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a6"
+    },
+    "cita": "se entiende por consentimiento del afectado toda manifestación de voluntad libre, específica, informada e inequívoca por la que este acepta",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t03-042",
+    "tema": 3,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 13 de la Ley Orgánica 3/2018, el ejercicio del derecho de acceso se podrá considerar repetitivo cuando se ejerza en más de una ocasión, sin causa legítima para ello, durante el plazo de:",
+      "opciones": [
+        "Un mes",
+        "Dos meses",
+        "Tres meses",
+        "Seis meses"
+      ],
+      "explicacion": "El artículo 13.3 permite considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de seis meses, a menos que exista causa legítima para ello."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 13 de la Llei orgànica 3/2018, l'exercici del dret d'accés es pot considerar repetitiu quan s'exerceixi en més d'una ocasió, sense causa legítima per fer-ho, durant el termini de:",
+      "opciones": [
+        "Un mes",
+        "Dos mesos",
+        "Tres mesos",
+        "Sis mesos"
+      ],
+      "explicacion": "L'article 13.3 permet considerar repetitiu l'exercici del dret d'accés en més d'una ocasió durant el termini de sis mesos, llevat que hi hagi una causa legítima per fer-ho."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "13.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a13"
+    },
+    "cita": "se podrá considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de seis meses, a menos que exista causa legítima para ello",
+    "origen": "ia"
   }
 ]

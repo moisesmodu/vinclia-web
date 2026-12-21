@@ -254,5 +254,613 @@
       "url": "https://support.microsoft.com/es-es/word"
     },
     "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-009",
+    "tema": 24,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En Windows, ¿qué combinación de teclas corta el elemento seleccionado (lo quita de su lugar y lo deja en el portapapeles) en aplicaciones como Word?",
+      "opciones": [
+        "Ctrl+C",
+        "Ctrl+V",
+        "Ctrl+Z",
+        "Ctrl+X"
+      ],
+      "explicacion": "Ctrl+X corta la selección y la deja en el portapapeles. Ctrl+C copia sin quitar el original, Ctrl+V pega y Ctrl+Z deshace."
+    },
+    "ca": {
+      "enunciado": "A Windows, quina combinació de tecles retalla l'element seleccionat (el treu del seu lloc i el deixa al porta-retalls) en aplicacions com el Word?",
+      "opciones": [
+        "Ctrl+C",
+        "Ctrl+V",
+        "Ctrl+Z",
+        "Ctrl+X"
+      ],
+      "explicacion": "Ctrl+X retalla la selecció i la deixa al porta-retalls. Ctrl+C copia sense treure l'original, Ctrl+V enganxa i Ctrl+Z desfà."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-010",
+    "tema": 24,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En una hoja de cálculo, la intersección de una fila y una columna se denomina:",
+      "opciones": [
+        "Rango",
+        "Hoja",
+        "Celda",
+        "Libro"
+      ],
+      "explicacion": "La celda es la intersección de una fila y una columna y se identifica por ambas (por ejemplo, B3). Un rango es un conjunto de celdas, la hoja es la cuadrícula completa y el libro es el archivo que contiene las hojas."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul, la intersecció d'una fila i una columna s'anomena:",
+      "opciones": [
+        "Interval",
+        "Full",
+        "Cel·la",
+        "Llibre"
+      ],
+      "explicacion": "La cel·la és la intersecció d'una fila i una columna i s'identifica per totes dues (per exemple, B3). Un interval és un conjunt de cel·les, el full és la quadrícula completa i el llibre és el fitxer que conté els fulls."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-011",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En Microsoft Excel, mientras se edita una fórmula, ¿qué tecla permite alternar una referencia entre relativa, absoluta y mixta (A1, $A$1, A$1, $A1)?",
+      "opciones": [
+        "F2",
+        "F4",
+        "F5",
+        "F9"
+      ],
+      "explicacion": "En Excel, F4 recorre las combinaciones de referencia relativa, absoluta y mixta de la referencia seleccionada en la fórmula. F2 entra en modo de edición de la celda, F5 abre «Ir a» y F9 recalcula."
+    },
+    "ca": {
+      "enunciado": "Al Microsoft Excel, mentre s'edita una fórmula, quina tecla permet alternar una referència entre relativa, absoluta i mixta (A1, $A$1, A$1, $A1)?",
+      "opciones": [
+        "F2",
+        "F4",
+        "F5",
+        "F9"
+      ],
+      "explicacion": "A l'Excel, F4 recorre les combinacions de referència relativa, absoluta i mixta de la referència seleccionada a la fórmula. F2 entra en mode d'edició de la cel·la, F5 obre «Ves a» i F9 recalcula."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-012",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Qué extensión de archivo utiliza por defecto una hoja de cálculo de LibreOffice Calc (formato OpenDocument)?",
+      "opciones": [
+        ".xlsx",
+        ".odt",
+        ".odp",
+        ".ods"
+      ],
+      "explicacion": "LibreOffice Calc guarda por defecto en formato OpenDocument hoja de cálculo, con extensión .ods. La extensión .odt es de documentos de texto (Writer), .odp de presentaciones (Impress) y .xlsx es el formato de Excel."
+    },
+    "ca": {
+      "enunciado": "Quina extensió de fitxer fa servir per defecte un full de càlcul del LibreOffice Calc (format OpenDocument)?",
+      "opciones": [
+        ".xlsx",
+        ".odt",
+        ".odp",
+        ".ods"
+      ],
+      "explicacion": "El LibreOffice Calc desa per defecte en format OpenDocument full de càlcul, amb extensió .ods. L'extensió .odt és de documents de text (Writer), .odp de presentacions (Impress) i .xlsx és el format de l'Excel."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Ayuda de LibreOffice",
+      "url": "https://help.libreoffice.org/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-013",
+    "tema": 24,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En un programa de correo electrónico, la opción «Reenviar» sirve para:",
+      "opciones": [
+        "Enviar el mensaje recibido, con sus datos adjuntos, a otros destinatarios",
+        "Responder únicamente al remitente del mensaje",
+        "Devolver el mensaje al remitente marcándolo como no entregado",
+        "Programar el envío del mensaje para más tarde"
+      ],
+      "explicacion": "«Reenviar» envía una copia del mensaje recibido, incluidos sus datos adjuntos, a destinatarios que se eligen. «Responder» contesta solo al remitente y, a diferencia de «Reenviar», no incluye los datos adjuntos originales."
+    },
+    "ca": {
+      "enunciado": "En un programa de correu electrònic, l'opció «Reenvia» serveix per:",
+      "opciones": [
+        "Enviar el missatge rebut, amb els fitxers adjunts, a altres destinataris",
+        "Respondre únicament al remitent del missatge",
+        "Retornar el missatge al remitent marcant-lo com a no lliurat",
+        "Programar l'enviament del missatge per a més tard"
+      ],
+      "explicacion": "«Reenvia» envia una còpia del missatge rebut, inclosos els fitxers adjunts, als destinataris que s'escullen. «Respon» contesta només al remitent i, a diferència de «Reenvia», no inclou els fitxers adjunts originals."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Outlook",
+      "url": "https://support.microsoft.com/es-es/outlook"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-014",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En Microsoft Word, ¿qué inserta la combinación de teclas Ctrl+Intro?",
+      "opciones": [
+        "Un salto de línea dentro del mismo párrafo",
+        "Un nuevo párrafo",
+        "Un salto de página",
+        "Una tabulación"
+      ],
+      "explicacion": "Ctrl+Intro inserta un salto de página manual. Mayús+Intro inserta un salto de línea sin crear un párrafo nuevo, e Intro solo crea un nuevo párrafo."
+    },
+    "ca": {
+      "enunciado": "Al Microsoft Word, què insereix la combinació de tecles Ctrl+Retorn?",
+      "opciones": [
+        "Un salt de línia dins el mateix paràgraf",
+        "Un paràgraf nou",
+        "Un salt de pàgina",
+        "Una tabulació"
+      ],
+      "explicacion": "Ctrl+Retorn insereix un salt de pàgina manual. Maj+Retorn insereix un salt de línia sense crear un paràgraf nou, i Retorn només crea un paràgraf nou."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-015",
+    "tema": 24,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En el Explorador de archivos de Windows, ¿qué combinación de teclas elimina el archivo seleccionado de forma permanente, sin enviarlo a la Papelera de reciclaje?",
+      "opciones": [
+        "Ctrl+Supr",
+        "Alt+Supr",
+        "Ctrl+Alt+Supr",
+        "Mayús+Supr"
+      ],
+      "explicacion": "Mayús+Supr borra el elemento sin pasar por la Papelera de reciclaje (pide confirmación). Supr solo lo envía a la Papelera y Ctrl+Alt+Supr abre la pantalla de seguridad de Windows."
+    },
+    "ca": {
+      "enunciado": "A l'Explorador de fitxers de Windows, quina combinació de tecles elimina el fitxer seleccionat de manera permanent, sense enviar-lo a la Paperera de reciclatge?",
+      "opciones": [
+        "Ctrl+Supr",
+        "Alt+Supr",
+        "Ctrl+Alt+Supr",
+        "Maj+Supr"
+      ],
+      "explicacion": "Maj+Supr esborra l'element sense passar per la Paperera de reciclatge (demana confirmació). Supr només l'envia a la Paperera i Ctrl+Alt+Supr obre la pantalla de seguretat de Windows."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Windows",
+      "url": "https://support.microsoft.com/es-es/windows"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-016",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En una hoja de cálculo como Excel o LibreOffice Calc, ¿qué operador se utiliza en una fórmula para elevar un número a una potencia (por ejemplo, 2 al cubo)?",
+      "opciones": [
+        "*",
+        "^",
+        "&",
+        "%"
+      ],
+      "explicacion": "El acento circunflejo (^) es el operador de potencia: =2^3 devuelve 8. El asterisco multiplica, & concatena texto y % convierte en porcentaje."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul com l'Excel o el LibreOffice Calc, quin operador s'utilitza en una fórmula per elevar un nombre a una potència (per exemple, 2 al cub)?",
+      "opciones": [
+        "*",
+        "^",
+        "&",
+        "%"
+      ],
+      "explicacion": "L'accent circumflex (^) és l'operador de potència: =2^3 retorna 8. L'asterisc multiplica, & concatena text i % converteix en percentatge."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-017",
+    "tema": 24,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En una hoja de cálculo, la celda C1 contiene la fórmula =A1*$B$1. Si se copia esa fórmula en la celda C2, ¿qué fórmula quedará en C2?",
+      "opciones": [
+        "=A1*$B$1",
+        "=A2*$B$2",
+        "=A2*$B$1",
+        "=B2*$B$1"
+      ],
+      "explicacion": "Al copiar la fórmula una fila hacia abajo, la referencia relativa A1 se ajusta a A2, mientras que la absoluta $B$1 no cambia; resulta =A2*$B$1. La columna no varía porque la fórmula se copia en la misma columna."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul, la cel·la C1 conté la fórmula =A1*$B$1. Si es copia aquesta fórmula a la cel·la C2, quina fórmula quedarà a C2?",
+      "opciones": [
+        "=A1*$B$1",
+        "=A2*$B$2",
+        "=A2*$B$1",
+        "=B2*$B$1"
+      ],
+      "explicacion": "En copiar la fórmula una fila cap avall, la referència relativa A1 s'ajusta a A2, mentre que l'absoluta $B$1 no canvia; en resulta =A2*$B$1. La columna no varia perquè la fórmula es copia a la mateixa columna."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-018",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En Microsoft Word, la herramienta de combinación de correspondencia sirve para:",
+      "opciones": [
+        "Unir varios documentos de Word en uno solo",
+        "Comparar dos versiones de un mismo documento",
+        "Revisar la ortografía de varios documentos a la vez",
+        "Generar cartas, sobres o etiquetas personalizados a partir de una lista de datos"
+      ],
+      "explicacion": "La combinación de correspondencia toma un documento principal y una lista de datos (por ejemplo, una hoja de Excel con nombres y direcciones) y genera una copia personalizada para cada registro. Comparar versiones es una función distinta de la ficha Revisar."
+    },
+    "ca": {
+      "enunciado": "Al Microsoft Word, l'eina de combinació de correspondència serveix per:",
+      "opciones": [
+        "Unir diversos documents del Word en un de sol",
+        "Comparar dues versions d'un mateix document",
+        "Revisar l'ortografia de diversos documents alhora",
+        "Generar cartes, sobres o etiquetes personalitzats a partir d'una llista de dades"
+      ],
+      "explicacion": "La combinació de correspondència pren un document principal i una llista de dades (per exemple, un full de l'Excel amb noms i adreces) i genera una còpia personalitzada per a cada registre. Comparar versions és una funció diferent de la pestanya Revisió."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-019",
+    "tema": 24,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En una hoja de cálculo como Excel o LibreOffice Calc, ¿qué resultado devuelve la fórmula =SUMA(A1:A3) si A1 contiene 2, A2 contiene 4 y A3 contiene 6?",
+      "opciones": [
+        "3",
+        "4",
+        "6",
+        "12"
+      ],
+      "explicacion": "La función SUMA suma todos los valores del rango indicado: 2 + 4 + 6 = 12. El 4 sería la media y el 3, el número de celdas."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul com l'Excel o el LibreOffice Calc, quin resultat retorna la fórmula =SUMA(A1:A3) si A1 conté 2, A2 conté 4 i A3 conté 6?",
+      "opciones": [
+        "3",
+        "4",
+        "6",
+        "12"
+      ],
+      "explicacion": "La funció SUMA suma tots els valors de l'interval indicat: 2 + 4 + 6 = 12. El 4 seria la mitjana i el 3, el nombre de cel·les."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-020",
+    "tema": 24,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En una hoja de cálculo, ¿qué calcula la función PROMEDIO aplicada a un rango de celdas con números?",
+      "opciones": [
+        "La media aritmética de los valores",
+        "El valor más alto del rango",
+        "La suma de los valores",
+        "El número de celdas que contienen números"
+      ],
+      "explicacion": "PROMEDIO devuelve la media aritmética de los valores del rango. El valor más alto lo da MAX, la suma la da SUMA y el recuento de celdas con números, CONTAR."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul, què calcula la funció PROMEDIO (MITJANA en la versió en català) aplicada a un interval de cel·les amb nombres?",
+      "opciones": [
+        "La mitjana aritmètica dels valors",
+        "El valor més alt de l'interval",
+        "La suma dels valors",
+        "El nombre de cel·les que contenen nombres"
+      ],
+      "explicacion": "PROMEDIO (MITJANA) retorna la mitjana aritmètica dels valors de l'interval. El valor més alt el dona MAX, la suma la dona SUMA i el recompte de cel·les amb nombres, la funció de comptar (CONTAR)."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-021",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En una hoja de cálculo, ¿qué ocurre con la referencia mixta $A1 cuando la fórmula que la contiene se copia a una celda situada en otra fila y en otra columna?",
+      "opciones": [
+        "Se mantienen fijas la columna y la fila",
+        "Se mantiene fija la fila y cambia la columna",
+        "Se mantiene fija la columna y cambia la fila",
+        "Cambian tanto la columna como la fila"
+      ],
+      "explicacion": "El signo $ fija el elemento al que precede: en $A1 queda fija la columna A y la fila es relativa, por lo que cambia al copiar la fórmula a otra fila. A$1 fijaría la fila y $A$1, ambas."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul, què passa amb la referència mixta $A1 quan la fórmula que la conté es copia a una cel·la situada en una altra fila i en una altra columna?",
+      "opciones": [
+        "Es mantenen fixes la columna i la fila",
+        "Es manté fixa la fila i canvia la columna",
+        "Es manté fixa la columna i canvia la fila",
+        "Canvien tant la columna com la fila"
+      ],
+      "explicacion": "El signe $ fixa l'element que precedeix: a $A1 queda fixa la columna A i la fila és relativa, de manera que canvia en copiar la fórmula a una altra fila. A$1 fixaria la fila i $A$1, totes dues."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-022",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En un procesador de textos, ¿para qué sirve la función de combinar correspondencia?",
+      "opciones": [
+        "Para unir varios documentos en un único archivo",
+        "Para enviar un documento como archivo adjunto de correo electrónico",
+        "Para comparar dos versiones de un mismo documento",
+        "Para generar documentos personalizados, como cartas o etiquetas, a partir de un documento principal y un origen de datos"
+      ],
+      "explicacion": "La combinación de correspondencia une un documento principal (carta, sobre, etiqueta) con un origen de datos (lista de destinatarios) para producir un documento personalizado por cada registro."
+    },
+    "ca": {
+      "enunciado": "En un processador de textos, per a què serveix la funció de combinació de correspondència?",
+      "opciones": [
+        "Per unir diversos documents en un únic fitxer",
+        "Per enviar un document com a fitxer adjunt de correu electrònic",
+        "Per comparar dues versions d'un mateix document",
+        "Per generar documents personalitzats, com ara cartes o etiquetes, a partir d'un document principal i un origen de dades"
+      ],
+      "explicacion": "La combinació de correspondència uneix un document principal (carta, sobre, etiqueta) amb un origen de dades (llista de destinataris) per produir un document personalitzat per cada registre."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-023",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En Word, ¿qué combinación de teclas inserta un salto de página en el punto donde se encuentra el cursor?",
+      "opciones": [
+        "Mayús+Intro",
+        "Ctrl+Intro",
+        "Alt+Intro",
+        "Ctrl+Mayús+Intro"
+      ],
+      "explicacion": "Ctrl+Intro inserta un salto de página manual, de modo que el texto siguiente empieza en una página nueva. Mayús+Intro inserta solo un salto de línea dentro del mismo párrafo."
+    },
+    "ca": {
+      "enunciado": "En el Word, quina combinació de tecles insereix un salt de pàgina al punt on es troba el cursor?",
+      "opciones": [
+        "Maj+Retorn",
+        "Ctrl+Retorn",
+        "Alt+Retorn",
+        "Ctrl+Maj+Retorn"
+      ],
+      "explicacion": "Ctrl+Retorn insereix un salt de pàgina manual, de manera que el text següent comença en una pàgina nova. Maj+Retorn insereix només un salt de línia dins del mateix paràgraf."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-024",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿A qué tipo de documento corresponde la extensión de archivo .ods?",
+      "opciones": [
+        "A una hoja de cálculo en formato OpenDocument, como las de LibreOffice Calc",
+        "A un documento de texto en formato OpenDocument, como los de LibreOffice Writer",
+        "A una presentación en formato OpenDocument, como las de LibreOffice Impress",
+        "A un libro de Microsoft Excel en su formato propio"
+      ],
+      "explicacion": "La extensión .ods identifica las hojas de cálculo OpenDocument (LibreOffice Calc). Los documentos de texto usan .odt, las presentaciones .odp y los libros de Excel, .xlsx."
+    },
+    "ca": {
+      "enunciado": "A quin tipus de document correspon l'extensió de fitxer .ods?",
+      "opciones": [
+        "A un full de càlcul en format OpenDocument, com els del LibreOffice Calc",
+        "A un document de text en format OpenDocument, com els del LibreOffice Writer",
+        "A una presentació en format OpenDocument, com les del LibreOffice Impress",
+        "A un llibre del Microsoft Excel en el seu format propi"
+      ],
+      "explicacion": "L'extensió .ods identifica els fulls de càlcul OpenDocument (LibreOffice Calc). Els documents de text fan servir .odt, les presentacions .odp i els llibres de l'Excel, .xlsx."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Ayuda de LibreOffice",
+      "url": "https://help.libreoffice.org/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-025",
+    "tema": 24,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En un procesador de textos, ¿qué permite la opción «Guardar como» sobre un documento que ya estaba guardado?",
+      "opciones": [
+        "Guardar los cambios sobre el mismo archivo sin pedir ningún dato",
+        "Recuperar la última versión guardada del documento y descartar los cambios",
+        "Guardar una copia con otro nombre, en otra ubicación o en otro formato, sin modificar el archivo original",
+        "Proteger el documento con contraseña sin crear ningún archivo nuevo"
+      ],
+      "explicacion": "«Guardar como» crea un archivo nuevo con el nombre, la ubicación o el formato que se elija y deja intacto el original. «Guardar» sobrescribe el archivo existente con los cambios."
+    },
+    "ca": {
+      "enunciado": "En un processador de textos, què permet l'opció «Anomena i desa» sobre un document que ja estava desat?",
+      "opciones": [
+        "Desar els canvis sobre el mateix fitxer sense demanar cap dada",
+        "Recuperar l'última versió desada del document i descartar els canvis",
+        "Desar una còpia amb un altre nom, en una altra ubicació o en un altre format, sense modificar el fitxer original",
+        "Protegir el document amb contrasenya sense crear cap fitxer nou"
+      ],
+      "explicacion": "«Anomena i desa» crea un fitxer nou amb el nom, la ubicació o el format que es triï i deixa intacte l'original. «Desa» sobreescriu el fitxer existent amb els canvis."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Word",
+      "url": "https://support.microsoft.com/es-es/word"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-026",
+    "tema": 24,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En Excel, si la celda A1 contiene el valor 5, ¿qué devuelve la fórmula =SI(A1>=5;\"Apto\";\"No apto\")?",
+      "opciones": [
+        "No apto",
+        "VERDADERO",
+        "Un error, porque 5 no es mayor que 5",
+        "Apto"
+      ],
+      "explicacion": "La función SI devuelve el segundo argumento cuando la condición se cumple y el tercero cuando no. Como 5 es mayor o igual que 5, la condición A1>=5 es verdadera y el resultado es «Apto»."
+    },
+    "ca": {
+      "enunciado": "A l'Excel, si la cel·la A1 conté el valor 5, què retorna la fórmula =SI(A1>=5;\"Apte\";\"No apte\")?",
+      "opciones": [
+        "No apte",
+        "CERT",
+        "Un error, perquè 5 no és més gran que 5",
+        "Apte"
+      ],
+      "explicacion": "La funció SI retorna el segon argument quan la condició es compleix i el tercer quan no. Com que 5 és més gran o igual que 5, la condició A1>=5 és certa i el resultat és «Apte»."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t24-027",
+    "tema": 24,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En una hoja de cálculo, ¿qué resultado devuelve la fórmula =2+3*4^2?",
+      "opciones": [
+        "400",
+        "50",
+        "196",
+        "146"
+      ],
+      "explicacion": "Se aplica la prioridad de operadores: primero la potencia (4^2 = 16), después la multiplicación (3*16 = 48) y por último la suma (2 + 48 = 50). El resultado 400 se obtendría operando de izquierda a derecha sin respetar la prioridad."
+    },
+    "ca": {
+      "enunciado": "En un full de càlcul, quin resultat retorna la fórmula =2+3*4^2?",
+      "opciones": [
+        "400",
+        "50",
+        "196",
+        "146"
+      ],
+      "explicacion": "S'aplica la prioritat d'operadors: primer la potència (4^2 = 16), després la multiplicació (3*16 = 48) i finalment la suma (2 + 48 = 50). El resultat 400 s'obtindria operant d'esquerra a dreta sense respectar la prioritat."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Soporte de Microsoft Excel",
+      "url": "https://support.microsoft.com/es-es/excel"
+    },
+    "origen": "ia"
   }
 ]

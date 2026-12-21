@@ -333,5 +333,355 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-011",
+    "tema": 18,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, la circulación de un vehículo sin autorización administrativa, por no haberla obtenido o por haber sido anulada, dará lugar a:",
+      "opciones": [
+        "La inmovilización del vehículo hasta que se disponga de dicha autorización",
+        "La baja definitiva del vehículo en el Registro Nacional de Vehículos",
+        "El precinto del vehículo durante un plazo fijo de seis meses",
+        "La retirada definitiva del permiso de conducción de su titular"
+      ],
+      "explicacion": "El artículo 1.2 del RGV dispone que circular sin autorización (no obtenida, anulada o que ha perdido vigencia) da lugar a la inmovilización del vehículo hasta que se disponga de ella; no prevé la baja ni un precinto de duración fija."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, la circulació d'un vehicle sense autorització administrativa, perquè no s'ha obtingut o perquè ha estat anul·lada, comportarà:",
+      "opciones": [
+        "La immobilització del vehicle fins que es disposi de l'autorització esmentada",
+        "La baixa definitiva del vehicle al Registre Nacional de Vehicles",
+        "El precinte del vehicle durant un termini fix de sis mesos",
+        "La retirada definitiva del permís de conducció del titular"
+      ],
+      "explicacion": "L'article 1.2 del RGV disposa que circular sense autorització (no obtinguda, anul·lada o que ha perdut la vigència) comporta la immobilització del vehicle fins que es disposi d'aquesta autorització; no preveu la baixa ni un precinte de durada fixa."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "1.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a1"
+    },
+    "cita": "La circulación de un vehículo sin autorización, bien por no haberla obtenido o porque haya sido objeto de anulación o declarada su pérdida de vigencia, dará lugar a la inmovilización del mismo hasta que se disponga de dicha autorización",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-012",
+    "tema": 18,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, el Registro Nacional de Vehículos, de naturaleza administrativa, depende de:",
+      "opciones": [
+        "La Dirección General de la Guardia Civil",
+        "El Ministerio de Industria",
+        "Los órganos de industria de las comunidades autónomas",
+        "El organismo autónomo Jefatura Central de Tráfico"
+      ],
+      "explicacion": "El artículo 2.1 del RGV establece que el Registro Nacional de Vehículos depende del organismo autónomo Jefatura Central de Tráfico, que también lo gestiona. Los órganos de industria intervienen en la homologación, las reformas y la ITV, no en el Registro."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, el Registre Nacional de Vehicles, de naturalesa administrativa, depèn de:",
+      "opciones": [
+        "La Direcció General de la Guàrdia Civil",
+        "El Ministeri d'Indústria",
+        "Els òrgans d'indústria de les comunitats autònomes",
+        "L'organisme autònom Prefectura Central de Trànsit"
+      ],
+      "explicacion": "L'article 2.1 del RGV estableix que el Registre Nacional de Vehicles depèn de l'organisme autònom Prefectura Central de Trànsit, que també el gestiona. Els òrgans d'indústria intervenen en l'homologació, les reformes i la ITV, no en el Registre."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a2"
+    },
+    "cita": "Dicho Registro tendrá naturaleza administrativa, dependiente del organismo autónomo Jefatura Central de Tráfico y gestionado por este",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-013",
+    "tema": 18,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, un remolque con masa máxima autorizada igual o inferior a 1.500 kg que no disponga de un sistema que asegure su frenado si se rompe el acoplamiento debe llevar, además del enganche principal:",
+      "opciones": [
+        "Un sistema de frenado de inercia de doble circuito",
+        "Un dispositivo de acoplamiento secundario, como una cadena o un cable",
+        "Un segundo juego de luces de frenado",
+        "Un dispositivo de protección lateral"
+      ],
+      "explicacion": "El artículo 13.4 del RGV exige a estos remolques un dispositivo de acoplamiento secundario (cadena, cable, etc.) que, si se separa el enganche principal, impida que la barra toque el suelo y asegure una cierta conducción residual del remolque."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, un remolc amb massa màxima autoritzada igual o inferior a 1.500 kg que no disposi d'un sistema que asseguri la frenada si es trenca l'acoblament ha de portar, a més de l'enganxall principal:",
+      "opciones": [
+        "Un sistema de frenada d'inèrcia de doble circuit",
+        "Un dispositiu d'acoblament secundari, com ara una cadena o un cable",
+        "Un segon joc de llums de fre",
+        "Un dispositiu de protecció lateral"
+      ],
+      "explicacion": "L'article 13.4 del RGV exigeix a aquests remolcs un dispositiu d'acoblament secundari (cadena, cable, etc.) que, si se separa l'enganxall principal, impedeixi que la barra toqui a terra i asseguri una certa conducció residual del remolc."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "13.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a13"
+    },
+    "cita": "deberán estar provistos, además del enganche principal, de un dispositivo de acoplamiento secundario (cadena, cable, etcétera)",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-014",
+    "tema": 18,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, las luces antiniebla traseras solo podrán encenderse cuando estén encendidas también:",
+      "opciones": [
+        "Las luces de posición delanteras, aunque no lo esté ninguna otra",
+        "Las luces de emergencia",
+        "Las de carretera, las de cruce o las antiniebla delanteras",
+        "Las luces de marcha atrás"
+      ],
+      "explicacion": "El artículo 15.3 del RGV condiciona el encendido de las antiniebla traseras a que lo estén las de carretera, las de cruce o las antiniebla delanteras; las luces de posición solas no bastan."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, els llums antiboira posteriors només es podran encendre quan també estiguin encesos:",
+      "opciones": [
+        "Els llums de posició davanters, encara que no ho estigui cap altre",
+        "Els llums d'emergència",
+        "Els de carretera, els d'encreuament o els antiboira davanters",
+        "Els llums de marxa enrere"
+      ],
+      "explicacion": "L'article 15.3 del RGV condiciona l'encesa dels antiboira posteriors al fet que ho estiguin els de carretera, els d'encreuament o els antiboira davanters; els llums de posició sols no són suficients."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "15.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a15"
+    },
+    "cita": "Las luces antiniebla traseras sólo podrán encenderse cuando lo estén también las de carretera, las de cruce o las antiniebla delanteras.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-015",
+    "tema": 18,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, la función de frenado que cumple la misma función que el frenado de servicio en caso de fallo de este se denomina:",
+      "opciones": [
+        "Frenado de estacionamiento",
+        "Frenado de inercia",
+        "Frenado automático",
+        "Frenado de socorro"
+      ],
+      "explicacion": "El artículo 12.8 del RGV distingue el frenado de servicio (detener el vehículo de forma rápida, segura y eficaz), el de socorro (la misma función si falla el de servicio) y el de estacionamiento (mantener el vehículo inmóvil)."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, la funció de frenada que compleix la mateixa funció que la frenada de servei en cas que aquesta falli s'anomena:",
+      "opciones": [
+        "Frenada d'estacionament",
+        "Frenada d'inèrcia",
+        "Frenada automàtica",
+        "Frenada de socors"
+      ],
+      "explicacion": "L'article 12.8 del RGV distingeix la frenada de servei (aturar el vehicle de manera ràpida, segura i eficaç), la de socors (la mateixa funció si falla la de servei) i la d'estacionament (mantenir el vehicle immòbil)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12"
+    },
+    "cita": "Frenado de socorro, con la misma función que el frenado de servicio en el caso de fallo de éste.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-016",
+    "tema": 18,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, las autorizaciones especiales para que circulen vehículos que, por la carga indivisible que transportan, superan las masas y dimensiones máximas las concede:",
+      "opciones": [
+        "El órgano competente en materia de tráfico, previo informe vinculante del titular de la vía",
+        "El titular de la vía, previo informe no vinculante del órgano competente en materia de tráfico",
+        "El órgano competente en materia de industria de la comunidad autónoma",
+        "La estación de inspección técnica que haya revisado el vehículo"
+      ],
+      "explicacion": "El artículo 14.2 del RGV atribuye estas autorizaciones especiales, por un número limitado de circulaciones o por un plazo determinado, al órgano competente en materia de tráfico, con informe vinculante del titular de la vía."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, les autoritzacions especials perquè circulin vehicles que, per la càrrega indivisible que transporten, superen les masses i dimensions màximes les concedeix:",
+      "opciones": [
+        "L'òrgan competent en matèria de trànsit, amb l'informe vinculant previ del titular de la via",
+        "El titular de la via, amb l'informe no vinculant previ de l'òrgan competent en matèria de trànsit",
+        "L'òrgan competent en matèria d'indústria de la comunitat autònoma",
+        "L'estació d'inspecció tècnica que hagi revisat el vehicle"
+      ],
+      "explicacion": "L'article 14.2 del RGV atribueix aquestes autoritzacions especials, per a un nombre limitat de circulacions o per a un termini determinat, a l'òrgan competent en matèria de trànsit, amb informe vinculant del titular de la via."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "14.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a14"
+    },
+    "cita": "El órgano competente en materia de tráfico podrá conceder autorizaciones especiales y por un número limitado de circulaciones o por un plazo determinado, previo informe vinculante del titular de la vía",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-017",
+    "tema": 18,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, el titular de un vehículo en el que se haya efectuado una reforma de importancia debe regularizarla ante:",
+      "opciones": [
+        "La Jefatura Provincial de Tráfico",
+        "El órgano de la Administración competente en materia de industria",
+        "El fabricante del vehículo",
+        "La entidad aseguradora del vehículo"
+      ],
+      "explicacion": "El artículo 7.2 del RGV obliga al titular a regularizar la reforma de importancia ante el órgano competente en materia de industria, conforme a la reglamentación del anexo I."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, el titular d'un vehicle en què s'hagi efectuat una reforma d'importància l'ha de regularitzar davant:",
+      "opciones": [
+        "La Prefectura Provincial de Trànsit",
+        "L'òrgan de l'Administració competent en matèria d'indústria",
+        "El fabricant del vehicle",
+        "L'entitat asseguradora del vehicle"
+      ],
+      "explicacion": "L'article 7.2 del RGV obliga el titular a regularitzar la reforma d'importància davant l'òrgan competent en matèria d'indústria, d'acord amb la reglamentació de l'annex I."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "7.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a7"
+    },
+    "cita": "deberá regularizarla ante el órgano de la Administración competente en materia de industria",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-018",
+    "tema": 18,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, la boca o tapón del depósito de combustible de un vehículo de motor debe situarse:",
+      "opciones": [
+        "Dentro del compartimento motor, para protegerla de golpes",
+        "En el habitáculo del conductor, para facilitar su control",
+        "Exteriormente a los recintos destinados a los viajeros, al conductor y al compartimento motor",
+        "Siempre en el lado izquierdo del vehículo"
+      ],
+      "explicacion": "El artículo 11.10 del RGV, para reducir al máximo el riesgo de incendio o explosión, exige que la boca o tapón del depósito quede fuera de los recintos de viajeros, del conductor y del compartimento motor."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, la boca o el tap del dipòsit de combustible d'un vehicle de motor s'ha de situar:",
+      "opciones": [
+        "Dins del compartiment motor, per protegir-la dels cops",
+        "A l'habitacle del conductor, per facilitar-ne el control",
+        "Exteriorment als recintes destinats als viatgers, al conductor i al compartiment motor",
+        "Sempre al costat esquerre del vehicle"
+      ],
+      "explicacion": "L'article 11.10 del RGV, per reduir al màxim el risc d'incendi o d'explosió, exigeix que la boca o el tap del dipòsit quedi fora dels recintes dels viatgers, del conductor i del compartiment motor."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "11.10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a11"
+    },
+    "cita": "La boca o tapón del depósito de combustible debe situarse exteriormente a los recintos destinados para los viajeros, al conductor y al compartimento motor.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-019",
+    "tema": 18,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, cuando sea obligatorio el uso de cadenas u otros dispositivos antideslizantes autorizados, si no se usan neumáticos especiales, deben colocarse:",
+      "opciones": [
+        "En todas las ruedas del vehículo",
+        "Solo en las ruedas delanteras, sean o no motrices",
+        "En las ruedas del eje trasero, sean o no motrices",
+        "Al menos sobre una rueda motriz a cada lado del vehículo"
+      ],
+      "explicacion": "El artículo 12.5.2 del RGV permite colocar las cadenas o dispositivos antideslizantes sobre, al menos, una rueda motriz a cada lado del vehículo, o bien utilizar neumáticos especiales."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, quan sigui obligatori l'ús de cadenes o altres dispositius antilliscants autoritzats, si no s'utilitzen pneumàtics especials, s'han de col·locar:",
+      "opciones": [
+        "A totes les rodes del vehicle",
+        "Només a les rodes davanteres, siguin motrius o no",
+        "A les rodes de l'eix posterior, siguin motrius o no",
+        "Com a mínim sobre una roda motriu a cada costat del vehicle"
+      ],
+      "explicacion": "L'article 12.5.2 del RGV permet col·locar les cadenes o els dispositius antilliscants sobre, com a mínim, una roda motriu a cada costat del vehicle, o bé utilitzar pneumàtics especials."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a12"
+    },
+    "cita": "colocar sobre, al menos, una rueda motriz a cada lado del vehículo dichas cadenas o dispositivos antideslizantes, bien utilizar neumáticos especiales",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t18-020",
+    "tema": 18,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el Reglamento General de Vehículos, respecto de los números de identificación del bastidor de un vehículo:",
+      "opciones": [
+        "Queda prohibido efectuar cambios o retoques en ellos",
+        "Pueden retocarse si el titular lo comunica previamente a Tráfico",
+        "Pueden modificarse libremente cuando se realiza una reforma de importancia",
+        "Solo es obligatorio llevarlos en los vehículos importados"
+      ],
+      "explicacion": "El artículo 8.2 del RGV prohíbe cambiar o retocar los números de identificación del bastidor y las placas e inscripciones reglamentarias; la sustitución del bastidor solo cabe en las condiciones del anexo I y bajo control del órgano de industria."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament general de vehicles, pel que fa als números d'identificació del bastidor d'un vehicle:",
+      "opciones": [
+        "Queda prohibit fer-hi canvis o retocs",
+        "Es poden retocar si el titular ho comunica prèviament a Trànsit",
+        "Es poden modificar lliurement quan es fa una reforma d'importància",
+        "Només és obligatori portar-los en els vehicles importats"
+      ],
+      "explicacion": "L'article 8.2 del RGV prohibeix canviar o retocar els números d'identificació del bastidor i les plaques i inscripcions reglamentàries; la substitució del bastidor només és possible en les condicions de l'annex I i sota el control de l'òrgan d'indústria."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1999-1826",
+      "norma": "Real Decreto 2822/1998, de 23 de diciembre, por el que se aprueba el Reglamento General de Vehículos",
+      "articulo": "8.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826#a8"
+    },
+    "cita": "Queda prohibido efectuar cambios o retoques en los números de identificación del bastidor, así como en las placas e inscripciones reglamentarias.",
+    "origen": "ia"
   }
 ]

@@ -348,5 +348,670 @@
     },
     "cita": "Todas las personas tienen derecho a utilizar las dos lenguas oficiales y los ciudadanos de Cataluña el derecho y el deber de conocerlas.",
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-011",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 2.1 de la Ley 1/1998, de política lingüística, el catalán es la lengua propia de Cataluña y:",
+      "opciones": [
+        "La singulariza como pueblo",
+        "Es la única lengua oficial en su territorio",
+        "Es la lengua oficial exclusiva de la Administración local",
+        "Sustituye al castellano en las relaciones con el Estado"
+      ],
+      "explicacion": "El artículo 2.1 de la Ley 1/1998 dice que el catalán es la lengua propia de Cataluña y la singulariza como pueblo. No es la única oficial: según el artículo 3.1, también lo es el castellano."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 2.1 de la Llei 1/1998, de política lingüística, el català és la llengua pròpia de Catalunya i:",
+      "opciones": [
+        "La singularitza com a poble",
+        "És l'única llengua oficial al seu territori",
+        "És la llengua oficial exclusiva de l'Administració local",
+        "Substitueix el castellà en les relacions amb l'Estat"
+      ],
+      "explicacion": "L'article 2.1 de la Llei 1/1998 diu que el català és la llengua pròpia de Catalunya i la singularitza com a poble. No és l'única oficial: segons l'article 3.1, també ho és el castellà."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a2"
+    },
+    "cita": "El catalán es la lengua propia de Cataluña y la singulariza como pueblo.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-012",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 1/1998, de política lingüística, la autoridad lingüística corresponde a:",
+      "opciones": [
+        "La Dirección General de Política Lingüística",
+        "El Consorcio para la Normalización Lingüística",
+        "El Gobierno de la Generalitat",
+        "El Institut d'Estudis Catalans"
+      ],
+      "explicacion": "El artículo 6.2 de la Ley 1/1998 atribuye la autoridad lingüística al Institut d'Estudis Catalans, de acuerdo con la legislación vigente."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 1/1998, de política lingüística, l'autoritat lingüística correspon a:",
+      "opciones": [
+        "La Direcció General de Política Lingüística",
+        "El Consorci per a la Normalització Lingüística",
+        "El Govern de la Generalitat",
+        "L'Institut d'Estudis Catalans"
+      ],
+      "explicacion": "L'article 6.2 de la Llei 1/1998 atribueix l'autoritat lingüística a l'Institut d'Estudis Catalans, d'acord amb la legislació vigent."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "6.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a6"
+    },
+    "cita": "corresponde al Institut d´Estudis Catalans la autoridad lingüística",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-013",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 1/1998, las leyes que aprueba el Parlamento de Cataluña se publican en ediciones simultáneas en catalán y en castellano en el DOGC. ¿A quién corresponde realizar su versión oficial castellana?",
+      "opciones": [
+        "Al Gobierno de la Generalitat",
+        "Al Parlamento",
+        "Al Departamento de la Presidencia",
+        "Al Consejo de Garantías Estatutarias"
+      ],
+      "explicacion": "El artículo 8.1 de la Ley 1/1998 atribuye al propio Parlamento la versión oficial castellana de las leyes que aprueba."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 1/1998, les lleis que aprova el Parlament de Catalunya es publiquen en edicions simultànies en català i en castellà al DOGC. A qui correspon fer-ne la versió oficial castellana?",
+      "opciones": [
+        "Al Govern de la Generalitat",
+        "Al Parlament",
+        "Al Departament de la Presidència",
+        "Al Consell de Garanties Estatutàries"
+      ],
+      "explicacion": "L'article 8.1 de la Llei 1/1998 atribueix al mateix Parlament la versió oficial castellana de les lleis que aprova."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "8.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a8"
+    },
+    "cita": "Corresponde al Parlamento realizar su versión oficial castellana.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-014",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 1/1998, en los procedimientos administrativos tramitados por la Administración de la Generalitat:",
+      "opciones": [
+        "Debe utilizarse la lengua que elija el órgano instructor en cada caso",
+        "Deben utilizarse siempre las dos lenguas oficiales de forma simultánea",
+        "Debe utilizarse el catalán, sin perjuicio del derecho de los ciudadanos a presentar documentos y, si lo solicitan, recibir notificaciones en castellano",
+        "Debe utilizarse el castellano cuando alguna de las personas interesadas no resida en Cataluña"
+      ],
+      "explicacion": "El artículo 10.1 de la Ley 1/1998 fija el catalán como lengua de los procedimientos, sin perjuicio del derecho a presentar documentos, hacer manifestaciones y, si se solicita, recibir notificaciones en castellano."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 1/1998, en els procediments administratius tramitats per l'Administració de la Generalitat:",
+      "opciones": [
+        "S'ha d'utilitzar la llengua que triï l'òrgan instructor en cada cas",
+        "S'han d'utilitzar sempre les dues llengües oficials de manera simultània",
+        "S'ha d'utilitzar el català, sens perjudici del dret dels ciutadans a presentar documents i, si ho sol·liciten, rebre notificacions en castellà",
+        "S'ha d'utilitzar el castellà quan alguna de les persones interessades no resideixi a Catalunya"
+      ],
+      "explicacion": "L'article 10.1 de la Llei 1/1998 fixa el català com a llengua dels procediments, sens perjudici del dret a presentar documents, fer manifestacions i, si es demana, rebre notificacions en castellà."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "10.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a10"
+    },
+    "cita": "En los procedimientos administrativos tramitados por la Administración de la Generalidad, las Administraciones locales y las demás Corporaciones de Cataluña debe utilizarse el catalán",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-015",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 11.1 de la Ley 1/1998, el personal al servicio de las Administraciones, las corporaciones y las instituciones públicas de Cataluña debe tener un nivel de conocimiento adecuado y suficiente:",
+      "opciones": [
+        "Solo del catalán, en la expresión escrita",
+        "Del catalán, únicamente si ocupa puestos de atención al público",
+        "De la lengua oficial que elija, oral y escrita",
+        "De las dos lenguas oficiales, tanto en la expresión oral como en la escrita"
+      ],
+      "explicacion": "El artículo 11.1 de la Ley 1/1998 exige un conocimiento adecuado y suficiente de las dos lenguas oficiales, oral y escrito, que haga al personal apto para las funciones de su puesto."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 11.1 de la Llei 1/1998, el personal al servei de les administracions, les corporacions i les institucions públiques de Catalunya ha de tenir un nivell de coneixement adequat i suficient:",
+      "opciones": [
+        "Només del català, en l'expressió escrita",
+        "Del català, únicament si ocupa llocs d'atenció al públic",
+        "De la llengua oficial que triï, oral i escrita",
+        "De les dues llengües oficials, tant en l'expressió oral com en l'escrita"
+      ],
+      "explicacion": "L'article 11.1 de la Llei 1/1998 exigeix un coneixement adequat i suficient de les dues llengües oficials, oral i escrit, que faci el personal apte per a les funcions del seu lloc de treball."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a11"
+    },
+    "cita": "debe tener un nivel de conocimiento adecuado y suficiente de las dos lenguas oficiales, tanto en la expresión oral como en la escrita",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-016",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 2.2 de la Ley 1/1998, el catalán es la lengua preferentemente utilizada, en la forma que ella misma determine, por:",
+      "opciones": [
+        "La Administración del Estado en Cataluña",
+        "La Administración de la Generalitat",
+        "La Administración local",
+        "Los medios de comunicación institucionales"
+      ],
+      "explicacion": "El artículo 2.2.b) de la Ley 1/1998 dice que el catalán es la lengua preferentemente utilizada por la Administración del Estado en Cataluña, en la forma que ella misma determine. Para la Generalitat, la Administración local y los medios institucionales, el apartado a) lo define como «la lengua» de esas instituciones."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 2.2 de la Llei 1/1998, el català és la llengua preferentment utilitzada, en la forma que ella mateixa determini, per:",
+      "opciones": [
+        "L'Administració de l'Estat a Catalunya",
+        "L'Administració de la Generalitat",
+        "L'Administració local",
+        "Els mitjans de comunicació institucionals"
+      ],
+      "explicacion": "L'article 2.2.b) de la Llei 1/1998 diu que el català és la llengua preferentment utilitzada per l'Administració de l'Estat a Catalunya, en la forma que ella mateixa determini. Per a la Generalitat, l'Administració local i els mitjans institucionals, l'apartat a) el defineix com «la llengua» d'aquestes institucions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a2"
+    },
+    "cita": "La lengua preferentemente utilizada por la Administración del Estado en Cataluña en la forma que ella misma determine",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-017",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 34 del Estatuto de Autonomía de Cataluña, las entidades, las empresas y los establecimientos abiertos al público en Cataluña quedan sujetos al deber de:",
+      "opciones": [
+        "Rotular exclusivamente en catalán",
+        "Disponibilidad lingüística, en los términos establecidos por ley",
+        "Atender únicamente en la lengua propia de Cataluña",
+        "Traducir toda su documentación al aranés"
+      ],
+      "explicacion": "El artículo 34 del Estatuto reconoce a consumidores y usuarios el derecho a ser atendidos en la lengua oficial que elijan y sujeta a las entidades, empresas y establecimientos abiertos al público al deber de disponibilidad lingüística en los términos que establezca la ley."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 34 de l'Estatut d'autonomia de Catalunya, les entitats, les empreses i els establiments oberts al públic a Catalunya resten subjectes al deure de:",
+      "opciones": [
+        "Retolar exclusivament en català",
+        "Disponibilitat lingüística, en els termes establerts per llei",
+        "Atendre únicament en la llengua pròpia de Catalunya",
+        "Traduir tota la seva documentació a l'aranès"
+      ],
+      "explicacion": "L'article 34 de l'Estatut reconeix als consumidors i usuaris el dret de ser atesos en la llengua oficial que triïn i subjecta les entitats, empreses i establiments oberts al públic al deure de disponibilitat lingüística en els termes que estableixi la llei."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "34",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a34"
+    },
+    "cita": "Las entidades, las empresas y los establecimientos abiertos al público en Cataluña quedan sujetos al deber de disponibilidad lingüística en los términos establecidos por ley.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-018",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 35 del Estatuto de Autonomía de Cataluña, los alumnos tienen derecho a no ser separados en centros ni en grupos de clase distintos por razón de:",
+      "opciones": [
+        "Su lugar de nacimiento",
+        "Su nivel de conocimiento del castellano",
+        "Su lengua habitual",
+        "Su nacionalidad"
+      ],
+      "explicacion": "El artículo 35.3 del Estatuto reconoce a los alumnos el derecho a no ser separados en centros ni en grupos de clase distintos por razón de su lengua habitual."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 35 de l'Estatut d'autonomia de Catalunya, els alumnes tenen dret a no ser separats en centres ni en grups classe diferents per raó de:",
+      "opciones": [
+        "El lloc de naixement",
+        "El nivell de coneixement del castellà",
+        "La llengua habitual",
+        "La nacionalitat"
+      ],
+      "explicacion": "L'article 35.3 de l'Estatut reconeix als alumnes el dret a no ser separats en centres ni en grups classe diferents per raó de la llengua habitual."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "35.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a35"
+    },
+    "cita": "Los alumnos tienen derecho a no ser separados en centros ni en grupos de clase distintos por razón de su lengua habitual.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-019",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 36 del Estatuto de Autonomía de Cataluña, los ciudadanos de Arán tienen el derecho a utilizar el aranés en sus relaciones con:",
+      "opciones": [
+        "Los órganos jurisdiccionales de ámbito estatal",
+        "Las instituciones de la Unión Europea",
+        "Los órganos constitucionales",
+        "La Generalitat"
+      ],
+      "explicacion": "El artículo 36.2 del Estatuto reconoce a los ciudadanos de Arán el derecho a utilizar el aranés en sus relaciones con la Generalitat. El derecho a relacionarse por escrito con los órganos constitucionales y jurisdiccionales estatales (art. 33.5) se refiere al catalán, y el Estatuto no regula el uso del aranés ante las instituciones europeas."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 36 de l'Estatut d'autonomia de Catalunya, els ciutadans d'Aran tenen el dret d'utilitzar l'aranès en les seves relacions amb:",
+      "opciones": [
+        "Els òrgans jurisdiccionals d'àmbit estatal",
+        "Les institucions de la Unió Europea",
+        "Els òrgans constitucionals",
+        "La Generalitat"
+      ],
+      "explicacion": "L'article 36.2 de l'Estatut reconeix als ciutadans d'Aran el dret d'utilitzar l'aranès en les seves relacions amb la Generalitat. El dret de relacionar-se per escrit amb els òrgans constitucionals i jurisdiccionals estatals (art. 33.5) es refereix al català, i l'Estatut no regula l'ús de l'aranès davant les institucions europees."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "36.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a36"
+    },
+    "cita": "Los ciudadanos de Arán tienen el derecho a utilizar el aranés en sus relaciones con la Generalitat.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-020",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 33.2 del Estatuto, las personas que utilizan la lengua oficial que eligen en las actuaciones judiciales, notariales y registrales:",
+      "opciones": [
+        "No pueden sufrir indefensión ni dilaciones indebidas debido a la lengua, ni se les puede exigir ningún tipo de traducción",
+        "Deben aportar una traducción jurada si utilizan el catalán ante órganos de ámbito estatal",
+        "Deben aceptar que la documentación oficial se emita solo en castellano",
+        "Pueden sufrir dilaciones razonables mientras se traduce la documentación"
+      ],
+      "explicacion": "El artículo 33.2 del Estatuto garantiza el uso de la lengua oficial elegida ante la Administración de Justicia, el Ministerio Fiscal, el notariado y los registros públicos, sin indefensión ni dilaciones indebidas y sin que pueda exigirse traducción alguna."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 33.2 de l'Estatut, les persones que utilitzen la llengua oficial que trien en les actuacions judicials, notarials i registrals:",
+      "opciones": [
+        "No poden patir indefensió ni dilacions indegudes a causa de la llengua, ni se'ls pot exigir cap mena de traducció",
+        "Han d'aportar una traducció jurada si utilitzen el català davant òrgans d'àmbit estatal",
+        "Han d'acceptar que la documentació oficial s'emeti només en castellà",
+        "Poden patir dilacions raonables mentre es tradueix la documentació"
+      ],
+      "explicacion": "L'article 33.2 de l'Estatut garanteix l'ús de la llengua oficial triada davant l'Administració de justícia, el Ministeri Fiscal, el notariat i els registres públics, sense indefensió ni dilacions indegudes i sense que es pugui exigir cap traducció."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "33.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a33"
+    },
+    "cita": "sin que puedan sufrir indefensión ni dilaciones indebidas debido a la lengua utilizada, ni se les pueda exigir ningún tipo de traducción.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-021",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 1/1998, de política lingüística, ¿a quién corresponde la autoridad lingüística respecto de la lengua catalana?",
+      "opciones": [
+        "Al Institut d'Estudis Catalans",
+        "Al Gobierno de la Generalitat",
+        "Al Consorcio para la Normalización Lingüística",
+        "Al Parlamento de Cataluña"
+      ],
+      "explicacion": "El artículo 6.2 de la Ley 1/1998 atribuye la autoridad lingüística al Institut d'Estudis Catalans, de acuerdo con la legislación vigente. El Gobierno regula el uso administrativo del catalán, pero no fija la normativa de la lengua."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 1/1998, de política lingüística, a qui correspon l'autoritat lingüística respecte de la llengua catalana?",
+      "opciones": [
+        "A l'Institut d'Estudis Catalans",
+        "Al Govern de la Generalitat",
+        "Al Consorci per a la Normalització Lingüística",
+        "Al Parlament de Catalunya"
+      ],
+      "explicacion": "L'article 6.2 de la Llei 1/1998 atribueix l'autoritat lingüística a l'Institut d'Estudis Catalans, d'acord amb la legislació vigent. El Govern regula l'ús administratiu del català, però no fixa la normativa de la llengua."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "6.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a6"
+    },
+    "cita": "De acuerdo con la legislación vigente, corresponde al Institut d´Estudis Catalans la autoridad lingüística.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-022",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Las leyes que aprueba el Parlamento de Cataluña se publican en el Diari Oficial de la Generalitat de Catalunya en ediciones simultáneas en catalán y en castellano. Según la Ley 1/1998, ¿a quién corresponde realizar su versión oficial castellana?",
+      "opciones": [
+        "Al Gobierno de la Generalitat",
+        "Al Boletín Oficial del Estado",
+        "Al departamento competente en materia de política lingüística",
+        "Al propio Parlamento"
+      ],
+      "explicacion": "El artículo 8.1 de la Ley 1/1998 establece que corresponde al Parlamento realizar la versión oficial castellana de las leyes que aprueba, que se publican en ediciones simultáneas en ambas lenguas."
+    },
+    "ca": {
+      "enunciado": "Les lleis que aprova el Parlament de Catalunya es publiquen al Diari Oficial de la Generalitat de Catalunya en edicions simultànies en català i en castellà. Segons la Llei 1/1998, a qui correspon fer-ne la versió oficial castellana?",
+      "opciones": [
+        "Al Govern de la Generalitat",
+        "Al Butlletí Oficial de l'Estat",
+        "Al departament competent en matèria de política lingüística",
+        "Al mateix Parlament"
+      ],
+      "explicacion": "L'article 8.1 de la Llei 1/1998 estableix que correspon al Parlament fer la versió oficial castellana de les lleis que aprova, que es publiquen en edicions simultànies en totes dues llengües."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "8.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a8"
+    },
+    "cita": "Corresponde al Parlamento realizar su versión oficial castellana.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-023",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 2.2 de la Ley 1/1998, el catalán, como lengua propia, es la lengua preferentemente utilizada por la Administración del Estado en Cataluña:",
+      "opciones": [
+        "En la forma que determine el Gobierno de la Generalitat",
+        "En la forma que establezca por ley el Parlamento de Cataluña",
+        "En la forma que acuerden el Estado y la Generalitat mediante convenio",
+        "En la forma que ella misma determine"
+      ],
+      "explicacion": "El artículo 2.2.b) de la Ley 1/1998 dispone que el catalán es la lengua preferentemente utilizada por la Administración del Estado en Cataluña «en la forma que ella misma determine», es decir, la que fije la propia Administración del Estado."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 2.2 de la Llei 1/1998, el català, com a llengua pròpia, és la llengua preferentment emprada per l'Administració de l'Estat a Catalunya:",
+      "opciones": [
+        "En la forma que determini el Govern de la Generalitat",
+        "En la forma que estableixi per llei el Parlament de Catalunya",
+        "En la forma que acordin l'Estat i la Generalitat mitjançant conveni",
+        "En la forma que ella mateixa determini"
+      ],
+      "explicacion": "L'article 2.2.b) de la Llei 1/1998 disposa que el català és la llengua preferentment emprada per l'Administració de l'Estat a Catalunya «en la forma que ella mateixa determini», és a dir, la que fixi la mateixa Administració de l'Estat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a2"
+    },
+    "cita": "La lengua preferentemente utilizada por la Administración del Estado en Cataluña en la forma que ella misma determine",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-024",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 1/1998, ¿quién ha de regular, mediante disposiciones reglamentarias, el uso del catalán en las actividades administrativas de todos los órganos de su competencia?",
+      "opciones": [
+        "El Parlamento de Cataluña",
+        "El Gobierno de la Generalitat",
+        "El Institut d'Estudis Catalans",
+        "El Síndic de Greuges"
+      ],
+      "explicacion": "El artículo 9.2 de la Ley 1/1998 encomienda esta regulación reglamentaria al Gobierno de la Generalitat. Según el apartado 3, las corporaciones locales y las universidades regulan el uso del catalán en el ámbito de sus competencias respectivas."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 1/1998, qui ha de regular, mitjançant disposicions reglamentàries, l'ús del català en les activitats administratives de tots els òrgans de la seva competència?",
+      "opciones": [
+        "El Parlament de Catalunya",
+        "El Govern de la Generalitat",
+        "L'Institut d'Estudis Catalans",
+        "El Síndic de Greuges"
+      ],
+      "explicacion": "L'article 9.2 de la Llei 1/1998 encomana aquesta regulació reglamentària al Govern de la Generalitat. Segons l'apartat 3, les corporacions locals i les universitats regulen l'ús del català en l'àmbit de les competències respectives."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1998-2989",
+      "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+      "articulo": "9.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a9"
+    },
+    "cita": "El Gobierno de la Generalidad ha de regular, mediante disposiciones reglamentarias, el uso del catalán en las actividades administrativas de todos los órganos de su competencia.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-025",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Estatuto de Autonomía de Cataluña, en el ámbito de la enseñanza y por razón de su lengua habitual, los alumnos tienen derecho a:",
+      "opciones": [
+        "Elegir el centro en función de la lengua vehicular que utilice",
+        "Recibir la enseñanza en grupos de clase diferenciados por lengua",
+        "No ser separados en centros ni en grupos de clase distintos",
+        "Quedar exentos de la evaluación de una de las dos lenguas oficiales"
+      ],
+      "explicacion": "El artículo 35.3 del Estatuto reconoce a los alumnos el derecho a no ser separados en centros ni en grupos de clase distintos por razón de su lengua habitual."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut d'autonomia de Catalunya, en l'àmbit de l'ensenyament i per raó de la seva llengua habitual, els alumnes tenen dret a:",
+      "opciones": [
+        "Triar el centre en funció de la llengua vehicular que utilitzi",
+        "Rebre l'ensenyament en grups classe diferenciats per llengua",
+        "No ésser separats en centres ni en grups classe diferents",
+        "Quedar exempts de l'avaluació d'una de les dues llengües oficials"
+      ],
+      "explicacion": "L'article 35.3 de l'Estatut reconeix als alumnes el dret a no ésser separats en centres ni en grups classe diferents per raó de llur llengua habitual."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "35.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a35"
+    },
+    "cita": "Los alumnos tienen derecho a no ser separados en centros ni en grupos de clase distintos por razón de su lengua habitual.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-026",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 34 del Estatuto de Autonomía de Cataluña, ¿quiénes quedan sujetos al deber de disponibilidad lingüística, en los términos establecidos por ley?",
+      "opciones": [
+        "Las entidades, las empresas y los establecimientos abiertos al público en Cataluña",
+        "Únicamente las Administraciones públicas con sede en Cataluña",
+        "Las personas usuarias o consumidoras de bienes, productos y servicios",
+        "Únicamente las empresas concesionarias de servicios públicos"
+      ],
+      "explicacion": "El artículo 34 del Estatuto reconoce a todas las personas, como usuarias o consumidoras, el derecho a ser atendidas en la lengua oficial que elijan, y sujeta al deber de disponibilidad lingüística a las entidades, las empresas y los establecimientos abiertos al público en Cataluña."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 34 de l'Estatut d'autonomia de Catalunya, qui resta subjecte al deure de disponibilitat lingüística, en els termes establerts per llei?",
+      "opciones": [
+        "Les entitats, les empreses i els establiments oberts al públic a Catalunya",
+        "Únicament les administracions públiques amb seu a Catalunya",
+        "Les persones usuàries o consumidores de béns, productes i serveis",
+        "Únicament les empreses concessionàries de serveis públics"
+      ],
+      "explicacion": "L'article 34 de l'Estatut reconeix a totes les persones, com a usuàries o consumidores, el dret a ésser ateses en la llengua oficial que elegeixin, i subjecta al deure de disponibilitat lingüística les entitats, les empreses i els establiments oberts al públic a Catalunya."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "34",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a34"
+    },
+    "cita": "Las entidades, las empresas y los establecimientos abiertos al público en Cataluña quedan sujetos al deber de disponibilidad lingüística en los términos establecidos por ley.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-027",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 33.2 del Estatuto, en las relaciones con la Administración de Justicia, el Ministerio Fiscal, el notariado y los registros públicos, las personas que utilizan la lengua oficial que han elegido:",
+      "opciones": [
+        "Deben aportar una traducción jurada de los documentos que presenten",
+        "Tienen garantizada esa lengua en las actuaciones judiciales, pero no en las notariales ni en las registrales",
+        "Reciben siempre la documentación oficial en las dos lenguas oficiales",
+        "No pueden sufrir indefensión ni dilaciones indebidas por ello, ni se les puede exigir ningún tipo de traducción"
+      ],
+      "explicacion": "El artículo 33.2 del Estatuto extiende el derecho de opción lingüística a todas las actuaciones judiciales, notariales y registrales, con derecho a recibir la documentación oficial emitida en Cataluña en la lengua solicitada, sin indefensión ni dilaciones indebidas y sin que pueda exigirse traducción alguna."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 33.2 de l'Estatut, en les relacions amb l'Administració de justícia, el Ministeri Fiscal, el notariat i els registres públics, les persones que utilitzen la llengua oficial que han elegit:",
+      "opciones": [
+        "Han d'aportar una traducció jurada dels documents que presentin",
+        "Tenen garantida aquesta llengua en les actuacions judicials, però no en les notarials ni en les registrals",
+        "Reben sempre la documentació oficial en les dues llengües oficials",
+        "No poden patir indefensió ni dilacions indegudes per aquest motiu, ni se'ls pot exigir cap mena de traducció"
+      ],
+      "explicacion": "L'article 33.2 de l'Estatut estén el dret d'opció lingüística a totes les actuacions judicials, notarials i registrals, amb dret a rebre la documentació oficial emesa a Catalunya en la llengua sol·licitada, sense indefensió ni dilacions indegudes i sense que es pugui exigir cap traducció."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "33.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a33"
+    },
+    "cita": "sin que puedan sufrir indefensión ni dilaciones indebidas debido a la lengua utilizada, ni se les pueda exigir ningún tipo de traducción",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-028",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 6.3 del Estatuto de Autonomía de Cataluña, ¿quién debe emprender las acciones necesarias para el reconocimiento de la oficialidad del catalán en la Unión Europea?",
+      "opciones": [
+        "Únicamente la Generalitat",
+        "La Generalitat y el Estado",
+        "Únicamente el Estado",
+        "El Parlamento de Cataluña y las Cortes Generales"
+      ],
+      "explicacion": "El artículo 6.3 del Estatuto impone este mandato conjuntamente a la Generalitat y al Estado, junto con el de procurar la presencia y la utilización del catalán en los organismos internacionales."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 6.3 de l'Estatut d'autonomia de Catalunya, qui ha d'emprendre les accions necessàries per al reconeixement de l'oficialitat del català a la Unió Europea?",
+      "opciones": [
+        "Únicament la Generalitat",
+        "La Generalitat i l'Estat",
+        "Únicament l'Estat",
+        "El Parlament de Catalunya i les Corts Generals"
+      ],
+      "explicacion": "L'article 6.3 de l'Estatut imposa aquest mandat conjuntament a la Generalitat i a l'Estat, juntament amb el de procurar la presència i la utilització del català en els organismes internacionals."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "6.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a6"
+    },
+    "cita": "La Generalitat y el Estado deben emprender las acciones necesarias para el reconocimiento de la oficialidad del catalán en la Unión Europea",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t05-029",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 35.2 del Estatuto, los alumnos tienen el derecho y el deber de conocer con suficiencia oral y escrita el catalán y el castellano:",
+      "opciones": [
+        "Al finalizar la educación primaria",
+        "Al incorporarse al sistema escolar de Cataluña",
+        "Al finalizar la enseñanza obligatoria",
+        "Al finalizar el bachillerato"
+      ],
+      "explicacion": "El artículo 35.2 del Estatuto fija ese derecho y deber al finalizar la enseñanza obligatoria, sea cual sea la lengua habitual del alumno al incorporarse a la enseñanza."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 35.2 de l'Estatut, els alumnes tenen el dret i el deure de conèixer amb suficiència oral i escrita el català i el castellà:",
+      "opciones": [
+        "En finalitzar l'educació primària",
+        "En incorporar-se al sistema escolar de Catalunya",
+        "En finalitzar l'ensenyament obligatori",
+        "En finalitzar el batxillerat"
+      ],
+      "explicacion": "L'article 35.2 de l'Estatut fixa aquest dret i deure en finalitzar l'ensenyament obligatori, sigui quina sigui la llengua habitual de l'alumne en incorporar-se a l'ensenyament."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "35.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a35"
+    },
+    "cita": "Tienen también el derecho y el deber de conocer con suficiencia oral y escrita el catalán y el castellano al finalizar la enseñanza obligatoria, sea cual sea su lengua habitual al incorporarse a la enseñanza.",
+    "origen": "ia"
   }
 ]

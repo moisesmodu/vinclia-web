@@ -318,5 +318,581 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-011",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "La transmisión del calor a través de una pared metálica, de la cara caliente a la fría, sin desplazamiento de materia, se produce por:",
+      "opciones": [
+        "Radiación",
+        "Convección",
+        "Conducción",
+        "Evaporación"
+      ],
+      "explicacion": "La conducción transmite el calor dentro de un cuerpo o entre cuerpos en contacto, de partícula a partícula, sin que la materia se desplace. En la convección sí se mueve el fluido, y la radiación no necesita medio material."
+    },
+    "ca": {
+      "enunciado": "La transmissió de la calor a través d'una paret metàl·lica, de la cara calenta a la freda, sense desplaçament de matèria, es produeix per:",
+      "opciones": [
+        "Radiació",
+        "Convecció",
+        "Conducció",
+        "Evaporació"
+      ],
+      "explicacion": "La conducció transmet la calor dins d'un cos o entre cossos en contacte, de partícula a partícula, sense que la matèria es desplaci. En la convecció sí que es mou el fluid, i la radiació no necessita medi material."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-012",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Un recipiente rígido y cerrado que contiene un gas se calienta. Considerándolo gas ideal, la presión del gas:",
+      "opciones": [
+        "Disminuye",
+        "Se mantiene constante",
+        "Aumenta proporcionalmente a la temperatura absoluta",
+        "Aumenta proporcionalmente a la temperatura en grados Celsius"
+      ],
+      "explicacion": "A volumen constante, la presión de un gas ideal es directamente proporcional a su temperatura absoluta, en kelvin (ley de Gay-Lussac). Por eso los recipientes de gas expuestos al fuego pueden reventar."
+    },
+    "ca": {
+      "enunciado": "Un recipient rígid i tancat que conté un gas s'escalfa. Considerant-lo gas ideal, la pressió del gas:",
+      "opciones": [
+        "Disminueix",
+        "Es manté constant",
+        "Augmenta proporcionalment a la temperatura absoluta",
+        "Augmenta proporcionalment a la temperatura en graus Celsius"
+      ],
+      "explicacion": "A volum constant, la pressió d'un gas ideal és directament proporcional a la temperatura absoluta, en kelvin (llei de Gay-Lussac). Per això els recipients de gas exposats al foc poden rebentar."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-013",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "A presión constante, el volumen de una masa de gas ideal es directamente proporcional a:",
+      "opciones": [
+        "La presión",
+        "La masa molar del gas",
+        "La densidad del gas",
+        "La temperatura absoluta"
+      ],
+      "explicacion": "La ley de Charles establece que, a presión constante, el volumen de un gas ideal es directamente proporcional a su temperatura absoluta. Con la presión, a temperatura constante, la relación es inversa (ley de Boyle)."
+    },
+    "ca": {
+      "enunciado": "A pressió constant, el volum d'una massa de gas ideal és directament proporcional a:",
+      "opciones": [
+        "La pressió",
+        "La massa molar del gas",
+        "La densitat del gas",
+        "La temperatura absoluta"
+      ],
+      "explicacion": "La llei de Charles estableix que, a pressió constant, el volum d'un gas ideal és directament proporcional a la temperatura absoluta. Amb la pressió, a temperatura constant, la relació és inversa (llei de Boyle)."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-014",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿A qué temperatura absoluta equivalen, aproximadamente, 27 °C?",
+      "opciones": [
+        "246 K",
+        "273 K",
+        "300 K",
+        "327 K"
+      ],
+      "explicacion": "La temperatura en kelvin se obtiene sumando 273,15 a la temperatura en grados Celsius: 27 + 273 ≈ 300 K."
+    },
+    "ca": {
+      "enunciado": "A quina temperatura absoluta equivalen, aproximadament, 27 °C?",
+      "opciones": [
+        "246 K",
+        "273 K",
+        "300 K",
+        "327 K"
+      ],
+      "explicacion": "La temperatura en kelvin s'obté sumant 273,15 a la temperatura en graus Celsius: 27 + 273 ≈ 300 K."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-015",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Aproximadamente, ¿qué presión hidrostática (manométrica) ejerce en su base una columna de agua de 10 m de altura?",
+      "opciones": [
+        "0,1 bar",
+        "1 bar",
+        "10 bar",
+        "100 bar"
+      ],
+      "explicacion": "La presión hidrostática es P = ρ·g·h = 1000 kg/m³ × 9,8 m/s² × 10 m ≈ 98 000 Pa, es decir, cerca de 1 bar. Por eso se dice que cada 10 m de desnivel equivalen aproximadamente a 1 bar."
+    },
+    "ca": {
+      "enunciado": "Aproximadament, quina pressió hidrostàtica (manomètrica) exerceix a la base una columna d'aigua de 10 m d'altura?",
+      "opciones": [
+        "0,1 bar",
+        "1 bar",
+        "10 bar",
+        "100 bar"
+      ],
+      "explicacion": "La pressió hidrostàtica és P = ρ·g·h = 1000 kg/m³ × 9,8 m/s² × 10 m ≈ 98 000 Pa, és a dir, prop d'1 bar. Per això es diu que cada 10 m de desnivell equivalen aproximadament a 1 bar."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-016",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el principio de Bernoulli, en una conducción horizontal por la que circula un fluido ideal, en el tramo donde la velocidad del fluido aumenta, la presión:",
+      "opciones": [
+        "Disminuye",
+        "Aumenta",
+        "No varía",
+        "Se duplica"
+      ],
+      "explicacion": "En un fluido ideal en régimen estacionario, la suma de la presión, la energía cinética y la potencial por unidad de volumen se mantiene constante; en un tramo horizontal, si aumenta la velocidad, la presión baja. Es el fundamento del efecto Venturi."
+    },
+    "ca": {
+      "enunciado": "Segons el principi de Bernoulli, en una conducció horitzontal per on circula un fluid ideal, en el tram on la velocitat del fluid augmenta, la pressió:",
+      "opciones": [
+        "Disminueix",
+        "Augmenta",
+        "No varia",
+        "Es duplica"
+      ],
+      "explicacion": "En un fluid ideal en règim estacionari, la suma de la pressió, l'energia cinètica i la potencial per unitat de volum es manté constant; en un tram horitzontal, si augmenta la velocitat, la pressió baixa. És el fonament de l'efecte Venturi."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-017",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En el Sistema Internacional de unidades, la fuerza se mide en:",
+      "opciones": [
+        "Julios",
+        "Pascales",
+        "Vatios",
+        "Newtons"
+      ],
+      "explicacion": "La unidad de fuerza del SI es el newton (N). El julio mide energía o trabajo, el pascal presión y el vatio potencia."
+    },
+    "ca": {
+      "enunciado": "En el Sistema Internacional d'unitats, la força es mesura en:",
+      "opciones": [
+        "Joules",
+        "Pascals",
+        "Watts",
+        "Newtons"
+      ],
+      "explicacion": "La unitat de força del SI és el newton (N). El joule mesura energia o treball, el pascal pressió i el watt potència."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-018",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "La sobrepresión brusca que se produce en una instalación hidráulica al cerrar rápidamente una válvula o una lanza se denomina:",
+      "opciones": [
+        "Cavitación",
+        "Golpe de ariete",
+        "Pérdida de carga",
+        "Efecto Venturi"
+      ],
+      "explicacion": "Al detener de golpe la columna de agua en movimiento, su energía cinética se transforma en una onda de sobrepresión: el golpe de ariete, que puede dañar mangueras, bombas y racores. Por eso las lanzas se cierran lentamente."
+    },
+    "ca": {
+      "enunciado": "La sobrepressió brusca que es produeix en una instal·lació hidràulica quan es tanca ràpidament una vàlvula o una llança s'anomena:",
+      "opciones": [
+        "Cavitació",
+        "Cop d'ariet",
+        "Pèrdua de càrrega",
+        "Efecte Venturi"
+      ],
+      "explicacion": "En aturar de cop la columna d'aigua en moviment, la seva energia cinètica es transforma en una ona de sobrepressió: el cop d'ariet, que pot malmetre mànegues, bombes i racords. Per això les llances es tanquen lentament."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-019",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Para elevar verticalmente una carga de 100 N a una altura de 2 m, ¿qué trabajo mínimo hay que realizar?",
+      "opciones": [
+        "200 J",
+        "50 J",
+        "102 J",
+        "20 J"
+      ],
+      "explicacion": "El trabajo es el producto de la fuerza por el desplazamiento en su dirección: W = F·d = 100 N × 2 m = 200 J."
+    },
+    "ca": {
+      "enunciado": "Per elevar verticalment una càrrega de 100 N a una altura de 2 m, quin treball mínim cal fer?",
+      "opciones": [
+        "200 J",
+        "50 J",
+        "102 J",
+        "20 J"
+      ],
+      "explicacion": "El treball és el producte de la força pel desplaçament en la seva direcció: W = F·d = 100 N × 2 m = 200 J."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-020",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Con una polea móvil simple ideal (sin rozamiento y de peso despreciable), ¿qué fuerza hay que aplicar para elevar una carga de 400 N?",
+      "opciones": [
+        "400 N",
+        "800 N",
+        "100 N",
+        "200 N"
+      ],
+      "explicacion": "En la polea móvil la carga queda repartida entre los dos tramos de cuerda que la sostienen, de modo que la fuerza necesaria es la mitad de la carga: 400 / 2 = 200 N. A cambio, hay que recoger el doble de cuerda."
+    },
+    "ca": {
+      "enunciado": "Amb una politja mòbil simple ideal (sense fregament i de pes negligible), quina força cal aplicar per elevar una càrrega de 400 N?",
+      "opciones": [
+        "400 N",
+        "800 N",
+        "100 N",
+        "200 N"
+      ],
+      "explicacion": "En la politja mòbil la càrrega queda repartida entre els dos trams de corda que la sostenen, de manera que la força necessària és la meitat de la càrrega: 400 / 2 = 200 N. A canvi, cal recollir el doble de corda."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-021",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Cuál es la unidad de fuerza en el Sistema Internacional de Unidades?",
+      "opciones": [
+        "El julio (J)",
+        "El vatio (W)",
+        "El newton (N)",
+        "El pascal (Pa)"
+      ],
+      "explicacion": "La fuerza se mide en newtons (N). El julio es la unidad de energía y de trabajo, el vatio la de potencia y el pascal la de presión."
+    },
+    "ca": {
+      "enunciado": "Quina és la unitat de força en el Sistema Internacional d'Unitats?",
+      "opciones": [
+        "El joule (J)",
+        "El watt (W)",
+        "El newton (N)",
+        "El pascal (Pa)"
+      ],
+      "explicacion": "La força es mesura en newtons (N). El joule és la unitat d'energia i de treball, el watt la de potència i el pascal la de pressió."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-022",
+    "tema": 9,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "La presión se define como:",
+      "opciones": [
+        "El producto de la fuerza por la superficie sobre la que actúa",
+        "La masa por unidad de volumen",
+        "El producto de la fuerza por la distancia recorrida",
+        "La fuerza ejercida perpendicularmente por unidad de superficie"
+      ],
+      "explicacion": "La presión es el cociente entre la fuerza perpendicular y la superficie sobre la que actúa (P = F / S). La masa por unidad de volumen es la densidad, y la fuerza por la distancia, el trabajo."
+    },
+    "ca": {
+      "enunciado": "La pressió es defineix com:",
+      "opciones": [
+        "El producte de la força per la superfície sobre la qual actua",
+        "La massa per unitat de volum",
+        "El producte de la força per la distància recorreguda",
+        "La força exercida perpendicularment per unitat de superfície"
+      ],
+      "explicacion": "La pressió és el quocient entre la força perpendicular i la superfície sobre la qual actua (P = F / S). La massa per unitat de volum és la densitat, i la força per la distància, el treball."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-023",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la segunda ley de Newton, ¿qué fuerza neta hay que aplicar a un cuerpo de 10 kg de masa para comunicarle una aceleración de 2 m/s²?",
+      "opciones": [
+        "5 N",
+        "12 N",
+        "0,2 N",
+        "20 N"
+      ],
+      "explicacion": "F = m · a = 10 kg × 2 m/s² = 20 N. Dividir la masa entre la aceleración (5) o sumarlas (12) son errores de planteamiento."
+    },
+    "ca": {
+      "enunciado": "Segons la segona llei de Newton, quina força neta cal aplicar a un cos de 10 kg de massa per comunicar-li una acceleració de 2 m/s²?",
+      "opciones": [
+        "5 N",
+        "12 N",
+        "0,2 N",
+        "20 N"
+      ],
+      "explicacion": "F = m · a = 10 kg × 2 m/s² = 20 N. Dividir la massa per l'acceleració (5) o sumar-les (12) són errors de plantejament."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-024",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿A qué temperatura de la escala Kelvin equivalen 0 ºC?",
+      "opciones": [
+        "273,15 K",
+        "0 K",
+        "100 K",
+        "−273,15 K"
+      ],
+      "explicacion": "La temperatura en kelvin se obtiene sumando 273,15 a la temperatura en grados Celsius: 0 ºC = 273,15 K. El 0 K es el cero absoluto (−273,15 ºC) y la escala Kelvin no tiene valores negativos."
+    },
+    "ca": {
+      "enunciado": "A quina temperatura de l'escala Kelvin equivalen 0 ºC?",
+      "opciones": [
+        "273,15 K",
+        "0 K",
+        "100 K",
+        "−273,15 K"
+      ],
+      "explicacion": "La temperatura en kelvin s'obté sumant 273,15 a la temperatura en graus Celsius: 0 ºC = 273,15 K. El 0 K és el zero absolut (−273,15 ºC) i l'escala Kelvin no té valors negatius."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-025",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Tomando g = 9,8 m/s², ¿cuánto pesa un cuerpo de 100 kg de masa?",
+      "opciones": [
+        "100 N",
+        "980 N",
+        "9,8 N",
+        "10,2 N"
+      ],
+      "explicacion": "El peso es la fuerza con que la gravedad atrae al cuerpo: P = m · g = 100 kg × 9,8 m/s² = 980 N. La masa (100 kg) no debe confundirse con el peso, que es una fuerza y se mide en newtons."
+    },
+    "ca": {
+      "enunciado": "Prenent g = 9,8 m/s², quant pesa un cos de 100 kg de massa?",
+      "opciones": [
+        "100 N",
+        "980 N",
+        "9,8 N",
+        "10,2 N"
+      ],
+      "explicacion": "El pes és la força amb què la gravetat atreu el cos: P = m · g = 100 kg × 9,8 m/s² = 980 N. La massa (100 kg) no s'ha de confondre amb el pes, que és una força i es mesura en newtons."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-026",
+    "tema": 9,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Se arrastra una carga 5 metros aplicándole una fuerza constante de 200 N en la misma dirección y sentido del desplazamiento. ¿Qué trabajo realiza esa fuerza?",
+      "opciones": [
+        "40 J",
+        "205 J",
+        "100 J",
+        "1 000 J"
+      ],
+      "explicacion": "El trabajo es W = F · d = 200 N × 5 m = 1 000 J. Dividir la fuerza entre la distancia (40) es el error más habitual."
+    },
+    "ca": {
+      "enunciado": "S'arrossega una càrrega 5 metres aplicant-hi una força constant de 200 N en la mateixa direcció i sentit del desplaçament. Quin treball fa aquesta força?",
+      "opciones": [
+        "40 J",
+        "205 J",
+        "100 J",
+        "1 000 J"
+      ],
+      "explicacion": "El treball és W = F · d = 200 N × 5 m = 1 000 J. Dividir la força per la distància (40) és l'error més habitual."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-027",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Por una conducción de 0,01 m² de sección circula agua a una velocidad media de 2 m/s. ¿Cuál es el caudal?",
+      "opciones": [
+        "1 200 litros por minuto",
+        "200 litros por minuto",
+        "20 litros por minuto",
+        "120 litros por minuto"
+      ],
+      "explicacion": "Q = S · v = 0,01 m² × 2 m/s = 0,02 m³/s = 20 litros por segundo, que multiplicados por 60 son 1 200 litros por minuto. La opción de 20 confunde litros por segundo con litros por minuto."
+    },
+    "ca": {
+      "enunciado": "Per una conducció de 0,01 m² de secció circula aigua a una velocitat mitjana de 2 m/s. Quin és el cabal?",
+      "opciones": [
+        "1 200 litres per minut",
+        "200 litres per minut",
+        "20 litres per minut",
+        "120 litres per minut"
+      ],
+      "explicacion": "Q = S · v = 0,01 m² × 2 m/s = 0,02 m³/s = 20 litres per segon, que multiplicats per 60 són 1 200 litres per minut. L'opció de 20 confon litres per segon amb litres per minut."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t09-028",
+    "tema": 9,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Un recipiente rígido y cerrado contiene un gas a 2 bar de presión absoluta y 300 K. Si un incendio lo calienta hasta 600 K, ¿qué presión absoluta alcanzará, considerándolo gas ideal?",
+      "opciones": [
+        "1 bar",
+        "4 bar",
+        "2 bar",
+        "8 bar"
+      ],
+      "explicacion": "A volumen constante, la presión absoluta de un gas ideal es directamente proporcional a su temperatura absoluta (ley de Gay-Lussac): P₂ = P₁ · T₂ / T₁ = 2 × 600 / 300 = 4 bar."
+    },
+    "ca": {
+      "enunciado": "Un recipient rígid i tancat conté un gas a 2 bar de pressió absoluta i 300 K. Si un incendi l'escalfa fins a 600 K, quina pressió absoluta assolirà, considerant-lo gas ideal?",
+      "opciones": [
+        "1 bar",
+        "4 bar",
+        "2 bar",
+        "8 bar"
+      ],
+      "explicacion": "A volum constant, la pressió absoluta d'un gas ideal és directament proporcional a la temperatura absoluta (llei de Gay-Lussac): P₂ = P₁ · T₂ / T₁ = 2 × 600 / 300 = 4 bar."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

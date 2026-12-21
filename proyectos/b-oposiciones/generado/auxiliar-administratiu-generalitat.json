@@ -1593,6 +1593,406 @@
       "gratis": false
     },
     {
+      "id": "agen-t01-025",
+      "tema": 1,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 12 de la Constitución, los españoles son mayores de edad a los:",
+        "opciones": [
+          "Dieciocho años",
+          "Dieciséis años",
+          "Catorce años",
+          "Veintiún años"
+        ],
+        "explicacion": "El artículo 12 de la Constitución fija la mayoría de edad de los españoles en los dieciocho años."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 12 de la Constitució, els espanyols són majors d'edat als:",
+        "opciones": [
+          "Divuit anys",
+          "Setze anys",
+          "Catorze anys",
+          "Vint-i-un anys"
+        ],
+        "explicacion": "L'article 12 de la Constitució fixa la majoria d'edat dels espanyols als divuit anys."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1978-31229",
+        "norma": "Constitución Española de 1978",
+        "articulo": "12",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12"
+      },
+      "cita": "Los españoles son mayores de edad a los dieciocho años.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-026",
+      "tema": 1,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Un formulario de solicitud de una ayuda incluye un campo obligatorio en el que el solicitante debe indicar su religión. Según el artículo 16.2 de la Constitución:",
+        "opciones": [
+          "Es correcto si la ayuda la concede una administración autonómica",
+          "Nadie puede ser obligado a declarar sobre su ideología, religión o creencias, por lo que el campo no puede ser obligatorio",
+          "Es correcto si el dato se trata de forma confidencial",
+          "Solo puede exigirse a las personas extranjeras"
+        ],
+        "explicacion": "El artículo 16.2 de la Constitución garantiza que nadie puede ser obligado a declarar sobre su ideología, religión o creencias, con independencia de la administración o de la confidencialidad del tratamiento."
+      },
+      "ca": {
+        "enunciado": "Un formulari de sol·licitud d'un ajut inclou un camp obligatori en què el sol·licitant ha d'indicar la seva religió. Segons l'article 16.2 de la Constitució:",
+        "opciones": [
+          "És correcte si l'ajut el concedeix una administració autonòmica",
+          "Ningú no pot ser obligat a declarar sobre la seva ideologia, religió o creences, per la qual cosa el camp no pot ser obligatori",
+          "És correcte si la dada es tracta de manera confidencial",
+          "Només es pot exigir a les persones estrangeres"
+        ],
+        "explicacion": "L'article 16.2 de la Constitució garanteix que ningú no pot ser obligat a declarar sobre la seva ideologia, religió o creences, amb independència de l'administració o de la confidencialitat del tractament."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1978-31229",
+        "norma": "Constitución Española de 1978",
+        "articulo": "16.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+      },
+      "cita": "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-027",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 20.5 de la Constitución, el secuestro de publicaciones, grabaciones y otros medios de información solo puede acordarse:",
+        "opciones": [
+          "Por orden del Ministerio del Interior, en caso de urgencia",
+          "Por acuerdo del Gobierno de la comunidad autónoma donde se difunden",
+          "En virtud de resolución judicial",
+          "Por decisión de la autoridad audiovisual competente, con posterior control judicial"
+        ],
+        "explicacion": "El artículo 20.5 reserva exclusivamente a una resolución judicial el secuestro de publicaciones, grabaciones y otros medios de información; ninguna autoridad administrativa puede acordarlo."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 20.5 de la Constitució, el segrest de publicacions, enregistraments i altres mitjans d'informació només es pot acordar:",
+        "opciones": [
+          "Per ordre del Ministeri de l'Interior, en cas d'urgència",
+          "Per acord del Govern de la comunitat autònoma on es difonen",
+          "En virtut d'una resolució judicial",
+          "Per decisió de l'autoritat audiovisual competent, amb control judicial posterior"
+        ],
+        "explicacion": "L'article 20.5 reserva exclusivament a una resolució judicial el segrest de publicacions, enregistraments i altres mitjans d'informació; cap autoritat administrativa no el pot acordar."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1978-31229",
+        "norma": "Constitución Española de 1978",
+        "articulo": "20.5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+      },
+      "cita": "Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-028",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Un grupo de vecinos constituye una asociación cultural y pregunta en la oficina para qué sirve inscribirla en el registro. Según el artículo 22.3 de la Constitución, las asociaciones deben inscribirse en un registro:",
+        "opciones": [
+          "Para adquirir existencia legal, ya que sin inscripción la asociación es ilegal",
+          "Para obtener la autorización administrativa que les permite funcionar",
+          "Solo si quieren recibir subvenciones públicas",
+          "A los solos efectos de publicidad"
+        ],
+        "explicacion": "El artículo 22.3 dispone que la inscripción registral de las asociaciones lo es a los solos efectos de publicidad: no es una autorización ni condiciona su legalidad, que depende de sus fines y medios (art. 22.2)."
+      },
+      "ca": {
+        "enunciado": "Un grup de veïns constitueix una associació cultural i pregunta a l'oficina per a què serveix inscriure-la al registre. Segons l'article 22.3 de la Constitució, les associacions s'han d'inscriure en un registre:",
+        "opciones": [
+          "Per adquirir existència legal, ja que sense inscripció l'associació és il·legal",
+          "Per obtenir l'autorització administrativa que els permet funcionar",
+          "Només si volen rebre subvencions públiques",
+          "Als sols efectes de publicitat"
+        ],
+        "explicacion": "L'article 22.3 disposa que la inscripció registral de les associacions ho és als sols efectes de publicitat: no és una autorització ni en condiciona la legalitat, que depèn de les seves finalitats i mitjans (art. 22.2)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1978-31229",
+        "norma": "Constitución Española de 1978",
+        "articulo": "22.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+      },
+      "cita": "Las asociaciones constituidas al amparo de este artículo deberán inscribirse en un registro a los solos efectos de publicidad.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-029",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Se redacta un proyecto de reglamento que prevé, para el impago de una sanción administrativa, su sustitución por un arresto domiciliario. Según el artículo 25.3 de la Constitución:",
+        "opciones": [
+          "No es posible, porque la Administración civil no puede imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad",
+          "Es posible si la sustitución está prevista en una norma con rango de ley",
+          "Es posible si el arresto no supera las cuarenta y ocho horas",
+          "Es posible si la persona sancionada da su consentimiento"
+        ],
+        "explicacion": "El artículo 25.3 prohíbe a la Administración civil imponer sanciones que impliquen privación de libertad, ni directamente ni de forma subsidiaria, como sería sustituir la multa impagada por un arresto."
+      },
+      "ca": {
+        "enunciado": "Es redacta un projecte de reglament que preveu, per a l'impagament d'una sanció administrativa, que se substitueixi per un arrest domiciliari. Segons l'article 25.3 de la Constitució:",
+        "opciones": [
+          "No és possible, perquè l'Administració civil no pot imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat",
+          "És possible si la substitució està prevista en una norma amb rang de llei",
+          "És possible si l'arrest no supera les quaranta-vuit hores",
+          "És possible si la persona sancionada hi dona el consentiment"
+        ],
+        "explicacion": "L'article 25.3 prohibeix a l'Administració civil imposar sancions que impliquin privació de llibertat, ni directament ni de manera subsidiària, com seria substituir la multa impagada per un arrest."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1978-31229",
+        "norma": "Constitución Española de 1978",
+        "articulo": "25.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+      },
+      "cita": "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-030",
+      "tema": 1,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 111 del Estatuto de Autonomía, en las materias que el Estatuto atribuye a la Generalitat de forma compartida con el Estado, corresponden a la Generalitat:",
+        "opciones": [
+          "Únicamente la función ejecutiva, incluida la potestad reglamentaria de organización",
+          "La potestad legislativa, la potestad reglamentaria y la función ejecutiva, en el marco de las bases que fije el Estado",
+          "De forma íntegra la potestad legislativa, la potestad reglamentaria y la función ejecutiva, sin sujeción a la legislación estatal",
+          "La potestad reglamentaria y la función ejecutiva, mientras que la potestad legislativa corresponde al Estado"
+        ],
+        "explicacion": "En las competencias compartidas (art. 111) la Generalitat ejerce la potestad legislativa, la reglamentaria y la ejecutiva, pero en el marco de las bases estatales; la potestad reglamentaria y la función ejecutiva sin potestad legislativa son propias de las competencias ejecutivas (art. 112), y la plenitud sin bases, de las exclusivas (art. 110)."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 111 de l'Estatut d'autonomia, en les matèries que l'Estatut atribueix a la Generalitat de manera compartida amb l'Estat, corresponen a la Generalitat:",
+        "opciones": [
+          "Únicament la funció executiva, inclosa la potestat reglamentària d'organització",
+          "La potestat legislativa, la potestat reglamentària i la funció executiva, en el marc de les bases que fixi l'Estat",
+          "De manera íntegra la potestat legislativa, la potestat reglamentària i la funció executiva, sense subjecció a la legislació estatal",
+          "La potestat reglamentària i la funció executiva, mentre que la potestat legislativa correspon a l'Estat"
+        ],
+        "explicacion": "En les competències compartides (art. 111) la Generalitat exerceix la potestat legislativa, la reglamentària i l'executiva, però en el marc de les bases estatals; la potestat reglamentària i la funció executiva sense potestat legislativa són pròpies de les competències executives (art. 112), i la plenitud sense bases, de les exclusives (art. 110)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "111",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a111"
+      },
+      "cita": "En las materias que el Estatuto atribuye a la Generalitat de forma compartida con el Estado, corresponden a la Generalitat la potestad legislativa, la potestad reglamentaria y la función ejecutiva, en el marco de las bases que fije el Estado",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "corregida"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-031",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Una persona presenta en una oficina de la Generalitat un contrato privado redactado íntegramente en castellano, y un compañero duda de que sea válido. Según el artículo 32 del Estatuto de Autonomía:",
+        "opciones": [
+          "Solo es válido si se acompaña de una traducción jurada al catalán",
+          "Es válido, pero solo produce efectos fuera de Cataluña",
+          "Tiene, en cuanto a la lengua, plena validez y eficacia, porque está redactado en una de las dos lenguas oficiales",
+          "Es válido únicamente si la persona acredita no conocer el catalán"
+        ],
+        "explicacion": "El artículo 32 del Estatuto establece que los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia, y reconoce el derecho a no ser discriminado por razones lingüísticas."
+      },
+      "ca": {
+        "enunciado": "Una persona presenta en una oficina de la Generalitat un contracte privat redactat íntegrament en castellà, i un company dubta que sigui vàlid. Segons l'article 32 de l'Estatut d'autonomia:",
+        "opciones": [
+          "Només és vàlid si s'acompanya d'una traducció jurada al català",
+          "És vàlid, però només produeix efectes fora de Catalunya",
+          "Té, pel que fa a la llengua, plena validesa i eficàcia, perquè està redactat en una de les dues llengües oficials",
+          "És vàlid únicament si la persona acredita que no coneix el català"
+        ],
+        "explicacion": "L'article 32 de l'Estatut estableix que els actes jurídics fets en qualsevol de les dues llengües oficials tenen, pel que fa a la llengua, plena validesa i eficàcia, i reconeix el dret a no ser discriminat per raons lingüístiques."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2006-13087",
+        "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+        "articulo": "32",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a32"
+      },
+      "cita": "Los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-032",
+      "tema": 1,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "El presidente de la Generalitat es hospitalizado y el vicepresidente del Gobierno ejerce su suplencia. Según el artículo 6.3 de la Ley 13/2008, ¿qué atribución del cargo NO permite ejercer la suplencia?",
+        "opciones": [
+          "Presidir las reuniones del Gobierno",
+          "Firmar los decretos acordados por el Gobierno",
+          "Representar a la Generalitat en un acto oficial",
+          "Disolver anticipadamente la legislatura"
+        ],
+        "explicacion": "El artículo 6.3 excluye de la suplencia y de la sustitución tres atribuciones: plantear una cuestión de confianza, designar y cesar a los consejeros y disolver anticipadamente la legislatura."
+      },
+      "ca": {
+        "enunciado": "El president de la Generalitat és hospitalitzat i el vicepresident del Govern n'exerceix la suplència. Segons l'article 6.3 de la Llei 13/2008, quina atribució del càrrec NO permet exercir la suplència?",
+        "opciones": [
+          "Presidir les reunions del Govern",
+          "Signar els decrets acordats pel Govern",
+          "Representar la Generalitat en un acte oficial",
+          "Dissoldre anticipadament la legislatura"
+        ],
+        "explicacion": "L'article 6.3 exclou de la suplència i de la substitució tres atribucions: plantejar una qüestió de confiança, designar i fer cessar els consellers i dissoldre anticipadament la legislatura."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "6.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a6"
+      },
+      "cita": "Ni la suplencia ni la sustitución del presidente o presidenta de la Generalidad permiten ejercer las atribuciones del cargo relativas al planteamiento de una cuestión de confianza, a la designación y el cese de los consejeros o a la disolución anticipada de la legislatura.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-033",
+      "tema": 1,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "En una reunión del Gobierno de la Generalitat se vota un acuerdo y se produce un empate. Según el artículo 29.1 de la Ley 13/2008:",
+        "opciones": [
+          "Decide el voto del presidente o presidenta de la Generalitat, que es dirimente",
+          "El acuerdo se entiende rechazado",
+          "Debe repetirse la votación en la siguiente reunión",
+          "Decide el voto del consejero o consejera que haya hecho la propuesta"
+        ],
+        "explicacion": "El artículo 29.1 establece que el Gobierno decide por mayoría simple y que, en caso de empate, el voto del presidente o presidenta de la Generalitat es dirimente."
+      },
+      "ca": {
+        "enunciado": "En una reunió del Govern de la Generalitat es vota un acord i es produeix un empat. Segons l'article 29.1 de la Llei 13/2008:",
+        "opciones": [
+          "Decideix el vot del president o presidenta de la Generalitat, que és diriment",
+          "L'acord s'entén rebutjat",
+          "S'ha de repetir la votació a la reunió següent",
+          "Decideix el vot del conseller o consellera que ha fet la proposta"
+        ],
+        "explicacion": "L'article 29.1 estableix que el Govern decideix per majoria simple i que, en cas d'empat, el vot del president o presidenta de la Generalitat és diriment."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "29.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a29"
+      },
+      "cita": "Las decisiones del Gobierno se adoptan por mayoría simple. En caso de empate, el voto del presidente o presidenta de la Generalidad es dirimente.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t01-034",
+      "tema": 1,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 9.1 de la Ley 13/2008, la presidencia de la Generalitat es incompatible con cualquier función pública que no derive del ejercicio del cargo, a excepción de:",
+        "opciones": [
+          "La condición de alcalde o alcaldesa",
+          "La condición de diputado o diputada al Parlamento",
+          "La condición de senador o senadora en representación de la Generalitat",
+          "La condición de miembro del Consejo de Garantías Estatutarias"
+        ],
+        "explicacion": "El artículo 9.1 solo exceptúa de la incompatibilidad la condición de diputado o diputada al Parlamento; cualquier otra función pública que no derive del cargo es incompatible."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 9.1 de la Llei 13/2008, la presidència de la Generalitat és incompatible amb qualsevol funció pública que no derivi de l'exercici del càrrec, llevat de:",
+        "opciones": [
+          "La condició d'alcalde o alcaldessa",
+          "La condició de diputat o diputada al Parlament",
+          "La condició de senador o senadora en representació de la Generalitat",
+          "La condició de membre del Consell de Garanties Estatutàries"
+        ],
+        "explicacion": "L'article 9.1 només exceptua de la incompatibilitat la condició de diputat o diputada al Parlament; qualsevol altra funció pública que no derivi del càrrec és incompatible."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "9.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a9"
+      },
+      "cita": "La presidencia de la Generalidad es incompatible con cualquier función pública que no se derive del ejercicio del cargo, a excepción de la condición de diputado o diputada al Parlamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "agen-t02-001",
       "tema": 2,
       "dificultad": 2,
@@ -2545,6 +2945,406 @@
         "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a17"
       },
       "cita": "El cese de un consejero o consejera surte efecto a partir de la fecha de publicación, salvo que el decreto determine otra cosa",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-025",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 7 de la Ley 13/1989, a efectos de esta ley los órganos administrativos de la Generalitat se clasifican en:",
+        "opciones": [
+          "Superiores e inferiores, y unipersonales y colegiados",
+          "Políticos y técnicos, y permanentes y temporales",
+          "Centrales y territoriales o periféricos, y consultivos y activos",
+          "Decisorios y de control, y generales y sectoriales"
+        ],
+        "explicacion": "El artículo 7 de la Ley 13/1989 clasifica los órganos en centrales y territoriales o periféricos, por un lado, y en consultivos y activos, por otro."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 7 de la Llei 13/1989, als efectes d'aquesta llei els òrgans administratius de la Generalitat es classifiquen en:",
+        "opciones": [
+          "Superiors i inferiors, i unipersonals i col·legiats",
+          "Polítics i tècnics, i permanents i temporals",
+          "Centrals i territorials o perifèrics, i consultius i actius",
+          "Decisoris i de control, i generals i sectorials"
+        ],
+        "explicacion": "L'article 7 de la Llei 13/1989 classifica els òrgans en centrals i territorials o perifèrics, d'una banda, i en consultius i actius, de l'altra."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "7",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a7"
+      },
+      "cita": "A los efectos de la presente Ley, los órganos administrativos se clasifican en centrales y territoriales o periféricos y en consultivos y activos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-026",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Dos direcciones generales del mismo departamento discrepan sobre cuál de ellas es competente para tramitar un expediente. Según el artículo 12 de la Ley 13/1989, ¿a quién corresponde resolver este conflicto de atribuciones?",
+        "opciones": [
+          "Al Gobierno de la Generalitat",
+          "Al secretario general del departamento",
+          "A la Comisión Jurídica Asesora",
+          "Al consejero, como jefe del departamento"
+        ],
+        "explicacion": "El artículo 12.f atribuye al consejero resolver los conflictos de atribuciones entre las autoridades y los órganos de su departamento; los conflictos con otros departamentos, en cambio, los suscita (art. 12.g)."
+      },
+      "ca": {
+        "enunciado": "Dues direccions generals del mateix departament discrepen sobre quina d'elles és competent per tramitar un expedient. Segons l'article 12 de la Llei 13/1989, a qui correspon resoldre aquest conflicte d'atribucions?",
+        "opciones": [
+          "Al Govern de la Generalitat",
+          "Al secretari general del departament",
+          "A la Comissió Jurídica Assessora",
+          "Al conseller, com a cap del departament"
+        ],
+        "explicacion": "L'article 12.f atribueix al conseller resoldre els conflictes d'atribucions entre les autoritats i els òrgans del seu departament; els conflictes amb altres departaments, en canvi, els suscita (art. 12.g)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "12",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a12"
+      },
+      "cita": "f) Resolver los conflictos de atribuciones entre las autoridades y los órganos del Departamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-027",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 12 de la Ley 13/1989, ¿a quién corresponde presentar el anteproyecto de presupuesto de un departamento de la Generalitat?",
+        "opciones": [
+          "Al secretario general del departamento",
+          "Al director de servicios del departamento",
+          "Al consejero del departamento",
+          "Al Parlamento de Cataluña, a propuesta del departamento"
+        ],
+        "explicacion": "Entre las atribuciones del consejero como jefe del departamento, el artículo 12.i incluye presentar el anteproyecto de presupuesto del departamento."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 12 de la Llei 13/1989, a qui correspon presentar l'avantprojecte de pressupost d'un departament de la Generalitat?",
+        "opciones": [
+          "Al secretari general del departament",
+          "Al director de serveis del departament",
+          "Al conseller del departament",
+          "Al Parlament de Catalunya, a proposta del departament"
+        ],
+        "explicacion": "Entre les atribucions del conseller com a cap del departament, l'article 12.i inclou presentar l'avantprojecte de pressupost del departament."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "12",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a12"
+      },
+      "cita": "i) Presentar el anteproyecto de presupuesto del Departamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-028",
+      "tema": 2,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 15 de la Ley 13/1989, el director de servicios, en los departamentos en que se haya creado, ejerce las funciones de administración, régimen interior y gestión de los servicios generales del departamento:",
+        "opciones": [
+          "Con plena autonomía, como alto cargo del departamento",
+          "Bajo la dirección del delegado territorial del Gobierno",
+          "Bajo la dirección directa del Gobierno de la Generalitat",
+          "Bajo la dirección del secretario general"
+        ],
+        "explicacion": "El artículo 15 sitúa al director de servicios bajo la dirección del secretario general y prevé que su creación, modificación y supresión se acuerden por decreto del Gobierno."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 15 de la Llei 13/1989, el director de serveis, en els departaments en què s'hagi creat, exerceix les funcions d'administració, règim interior i gestió dels serveis generals del departament:",
+        "opciones": [
+          "Amb plena autonomia, com a alt càrrec del departament",
+          "Sota la direcció del delegat territorial del Govern",
+          "Sota la direcció directa del Govern de la Generalitat",
+          "Sota la direcció del secretari general"
+        ],
+        "explicacion": "L'article 15 situa el director de serveis sota la direcció del secretari general i preveu que la seva creació, modificació i supressió s'acordin per decret del Govern."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "15",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a15"
+      },
+      "cita": "El Director de Servicios, en los Departamentos en los que se haya creado, ejercerá, bajo la dirección del Secretario general, las funciones de administración, régimen interior y gestión de los servicios generales del Departamento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-029",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 18 de la Ley 13/1989, la Administración territorial de la Generalitat se estructura en:",
+        "opciones": [
+          "Delegaciones territoriales del Gobierno",
+          "Consejos comarcales",
+          "Subdelegaciones del Gobierno",
+          "Oficinas de atención ciudadana"
+        ],
+        "explicacion": "El artículo 18 estructura la Administración territorial de la Generalitat en delegaciones territoriales del Gobierno; los consejos comarcales son entes locales y las subdelegaciones del Gobierno pertenecen a la Administración del Estado."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 18 de la Llei 13/1989, l'Administració territorial de la Generalitat s'estructura en:",
+        "opciones": [
+          "Delegacions territorials del Govern",
+          "Consells comarcals",
+          "Subdelegacions del Govern",
+          "Oficines d'atenció ciutadana"
+        ],
+        "explicacion": "L'article 18 estructura l'Administració territorial de la Generalitat en delegacions territorials del Govern; els consells comarcals són ens locals i les subdelegacions del Govern pertanyen a l'Administració de l'Estat."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "18",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a18"
+      },
+      "cita": "La Administración Territorial de la Generalidad se estructurará en Delegaciones Territoriales del Gobierno, de acuerdo con la delimitación que se establezca legalmente.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-030",
+      "tema": 2,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 20 de la Ley 13/1989, en el ámbito de cada delegación territorial del Gobierno hay un delegado para cada departamento. ¿Qué nivel orgánico tienen estos delegados?",
+        "opciones": [
+          "El de dirección general, en todo caso",
+          "El de subdirección general, en todo caso",
+          "El que determine la relación de puestos de trabajo",
+          "El que fije cada año la ley de presupuestos"
+        ],
+        "explicacion": "El artículo 20.2 remite a la relación de puestos de trabajo para determinar el nivel orgánico de los delegados de cada departamento; la ley no les asigna un rango fijo."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 20 de la Llei 13/1989, en l'àmbit de cada delegació territorial del Govern hi ha un delegat per a cada departament. Quin nivell orgànic tenen aquests delegats?",
+        "opciones": [
+          "El de direcció general, en tot cas",
+          "El de subdirecció general, en tot cas",
+          "El que determini la relació de llocs de treball",
+          "El que fixi cada any la llei de pressupostos"
+        ],
+        "explicacion": "L'article 20.2 remet a la relació de llocs de treball per determinar el nivell orgànic dels delegats de cada departament; la llei no els assigna un rang fix."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "20",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a20"
+      },
+      "cita": "En el ámbito de cada Delegación Territorial del Gobierno habrá un Delegado para cada uno de los Departamentos. … Los Delegados de cada Departamento tendrán el nivel orgánico que determine la relación de puestos de trabajo.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-031",
+      "tema": 2,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 21 de la Ley 13/1989, son órganos consultivos de la Administración de la Generalitat los que tienen asignadas expresamente funciones de:",
+        "opciones": [
+          "Dirección, coordinación y control",
+          "Gestión, ejecución y resolución",
+          "Inspección, auditoría y fiscalización",
+          "Informe, consulta, asesoramiento o propuesta"
+        ],
+        "explicacion": "El artículo 21 define los órganos consultivos por tener asignadas expresamente funciones de informe, consulta, asesoramiento o propuesta; los de gestión y resolución son órganos activos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 21 de la Llei 13/1989, són òrgans consultius de l'Administració de la Generalitat els que tenen assignades expressament funcions de:",
+        "opciones": [
+          "Direcció, coordinació i control",
+          "Gestió, execució i resolució",
+          "Inspecció, auditoria i fiscalització",
+          "Informe, consulta, assessorament o proposta"
+        ],
+        "explicacion": "L'article 21 defineix els òrgans consultius pel fet de tenir assignades expressament funcions d'informe, consulta, assessorament o proposta; els de gestió i resolució són òrgans actius."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "21",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a21"
+      },
+      "cita": "Son Órganos consultivos de la Administración de la Generalidad aquellos que tienen asignada expresamente funciones de informe, consulta, asesoramiento o propuesta.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-032",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Un departamento ha creado un consejo asesor en materia de juventud, y su norma de creación no dice nada sobre el valor de sus informes. El consejo emite un informe desfavorable sobre un plan. Según el artículo 22 de la Ley 13/1989:",
+        "opciones": [
+          "El departamento no puede aprobar el plan, porque el informe es vinculante",
+          "El plan debe someterse al Gobierno para que decida",
+          "El informe no es vinculante, por lo que el departamento puede aprobar el plan",
+          "El informe solo es vinculante si se adoptó por unanimidad"
+        ],
+        "explicacion": "Según el artículo 22, los informes de los consejos asesores tienen carácter no vinculante salvo disposición en sentido contrario; como la norma de creación no dice nada, el informe no obliga."
+      },
+      "ca": {
+        "enunciado": "Un departament ha creat un consell assessor en matèria de joventut, i la seva norma de creació no diu res sobre el valor dels seus informes. El consell emet un informe desfavorable sobre un pla. Segons l'article 22 de la Llei 13/1989:",
+        "opciones": [
+          "El departament no pot aprovar el pla, perquè l'informe és vinculant",
+          "El pla s'ha de sotmetre al Govern perquè decideixi",
+          "L'informe no és vinculant, per la qual cosa el departament pot aprovar el pla",
+          "L'informe només és vinculant si es va adoptar per unanimitat"
+        ],
+        "explicacion": "Segons l'article 22, els informes dels consells assessors tenen caràcter no vinculant llevat de disposició en sentit contrari; com que la norma de creació no diu res, l'informe no obliga."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1990-645",
+        "norma": "Ley 13/1989, de 14 de diciembre, de organización, procedimiento y régimen jurídico de la Administración de la Generalidad de Cataluña",
+        "articulo": "22",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-645#a22"
+      },
+      "cita": "Con carácter interdepartamental o dentro de un Departamento se podrán crear Consejos asesores. La composición y funciones de dichos Consejos se determinará en las normas de creación respectivas, y sus informes tendrán carácter no vinculante, salvo disposición en sentido contrario.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-033",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 18.1 de la Ley 13/2008, cuando cesa en el cargo el presidente o presidenta de la Generalitat, el Gobierno:",
+        "opciones": [
+          "Continúa en plenitud de funciones hasta el final de la legislatura",
+          "Cesa, pero se mantiene en funciones hasta la toma de posesión del nuevo Gobierno",
+          "Cesa y es sustituido por la Mesa del Parlamento hasta la nueva investidura",
+          "Cesa y sus funciones las asume provisionalmente el secretario o secretaria del Gobierno"
+        ],
+        "explicacion": "El artículo 18.1 dispone que el Gobierno cesa cuando cesa el presidente o presidenta, pero se mantiene en funciones hasta la toma de posesión del nuevo Gobierno, con las limitaciones del artículo 27."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 18.1 de la Llei 13/2008, quan cessa en el càrrec el president o presidenta de la Generalitat, el Govern:",
+        "opciones": [
+          "Continua en plenitud de funcions fins al final de la legislatura",
+          "Cessa, però es manté en funcions fins a la presa de possessió del nou Govern",
+          "Cessa i és substituït per la Mesa del Parlament fins a la nova investidura",
+          "Cessa i les seves funcions les assumeix provisionalment el secretari o secretària del Govern"
+        ],
+        "explicacion": "L'article 18.1 disposa que el Govern cessa quan cessa el president o presidenta, però es manté en funcions fins a la presa de possessió del nou Govern, amb les limitacions de l'article 27."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "18.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a18"
+      },
+      "cita": "El Gobierno cesa cuando cesa en el cargo el presidente o presidenta de la Generalidad, pero se mantiene en funciones hasta la toma de posesión del nuevo Gobierno.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t02-034",
+      "tema": 2,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Un departamento necesita cubrir el cargo vacante de director general. Según el artículo 16 de la Ley 13/2008, ¿qué papel corresponde al consejero o consejera del departamento?",
+        "opciones": [
+          "Nombrar directamente al director general mediante orden",
+          "Ninguno, porque el nombramiento lo decide libremente el presidente de la Generalitat",
+          "Proponer el nombramiento al secretario general del departamento",
+          "Proponer al Gobierno el nombramiento, porque se trata de un alto cargo del departamento"
+        ],
+        "explicacion": "El artículo 16.d atribuye a los consejeros proponer al Gobierno el nombramiento y cese de los altos cargos del departamento, como los directores generales, y acordar directamente el de los demás cargos."
+      },
+      "ca": {
+        "enunciado": "Un departament necessita cobrir el càrrec vacant de director general. Segons l'article 16 de la Llei 13/2008, quin paper correspon al conseller o consellera del departament?",
+        "opciones": [
+          "Nomenar directament el director general mitjançant una ordre",
+          "Cap, perquè el nomenament el decideix lliurement el president de la Generalitat",
+          "Proposar el nomenament al secretari general del departament",
+          "Proposar al Govern el nomenament, perquè es tracta d'un alt càrrec del departament"
+        ],
+        "explicacion": "L'article 16.d atribueix als consellers proposar al Govern el nomenament i el cessament dels alts càrrecs del departament, com els directors generals, i acordar directament el dels altres càrrecs."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2008-19526",
+        "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+        "articulo": "16",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a16"
+      },
+      "cita": "d) Proponer al Gobierno el nombramiento y el cese de los altos cargos del departamento, y acordar el nombramiento y el cese de los demás cargos del departamento.",
       "origen": "ia",
       "verificacion": {
         "maquina": "ok",
@@ -3513,6 +4313,406 @@
       "gratis": false
     },
     {
+      "id": "agen-t03-025",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 5.4 de la Ley 19/2014, ¿qué debe incluir el Portal de la Transparencia, además de los canales de participación y los procedimientos participativos en trámite?",
+        "opciones": [
+          "El Registro de grupos de interés",
+          "El Registro electrónico general de la Generalitat",
+          "El Registro de convenios de colaboración y cooperación",
+          "El tablón electrónico de edictos de todas las administraciones catalanas"
+        ],
+        "explicacion": "El artículo 5.4 dispone que el Portal de la Transparencia debe incluir el Registro de grupos de interés, regulado por el título IV de la ley, y los canales y procedimientos de participación en trámite."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 5.4 de la Llei 19/2014, què ha d'incloure el Portal de la Transparència, a més dels canals de participació i els procediments participatius en tràmit?",
+        "opciones": [
+          "El Registre de grups d'interès",
+          "El Registre electrònic general de la Generalitat",
+          "El Registre de convenis de col·laboració i cooperació",
+          "El tauler electrònic d'edictes de totes les administracions catalanes"
+        ],
+        "explicacion": "L'article 5.4 disposa que el Portal de la Transparència ha d'incloure el Registre de grups d'interès, regulat pel títol IV de la llei, i els canals i procediments de participació en tràmit."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "5.4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a5"
+      },
+      "cita": "El Portal de la Transparencia debe incluir el Registro de grupos de interés, regulado por el título IV, y los canales de participación y los procedimientos participativos en trámite.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-026",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Su unidad publica en el portal web una relación de las subvenciones concedidas. Para cumplir el artículo 6.1 de la Ley 19/2014, ¿qué debe indicar expresamente junto con la información?",
+        "opciones": [
+          "El nombre del empleado público que la ha publicado",
+          "La fecha en que se actualizó por última vez y, si es posible, la fecha en que ha de volver a actualizarse",
+          "El número de visitas que ha recibido la página",
+          "La autorización del Síndic de Greuges para su difusión"
+        ],
+        "explicacion": "El artículo 6.1.b exige difundir la información de forma constante y actualizarla permanentemente, indicando expresamente la fecha de la última actualización y, si es posible, la de la siguiente."
+      },
+      "ca": {
+        "enunciado": "La vostra unitat publica al portal web una relació de les subvencions concedides. Per complir l'article 6.1 de la Llei 19/2014, què ha d'indicar expressament juntament amb la informació?",
+        "opciones": [
+          "El nom de l'empleat públic que l'ha publicada",
+          "La data en què es va actualitzar per última vegada i, si és possible, la data en què s'ha de tornar a actualitzar",
+          "El nombre de visites que ha rebut la pàgina",
+          "L'autorització del Síndic de Greuges per difondre-la"
+        ],
+        "explicacion": "L'article 6.1.b exigeix difondre la informació de manera constant i actualitzar-la permanentment, indicant expressament la data de l'última actualització i, si és possible, la de la següent."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "6.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a6"
+      },
+      "cita": "b) Garantizar que la información a la que se refiere la letra a se difunde de forma constante y se actualiza permanentemente, con la indicación expresa de la fecha en que se actualizó por última vez y, si es posible, de la fecha en que ha de volver a actualizarse.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-027",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Una persona solicita acceder a la grabación en vídeo de una jornada pública organizada por un departamento. Un compañero opina que el derecho de acceso solo alcanza documentos escritos. Según el artículo 19.1 de la Ley 19/2014:",
+        "opciones": [
+          "Tiene razón: el derecho de acceso solo comprende documentos en papel o en formato de texto",
+          "La grabación solo es accesible si se ha transcrito previamente",
+          "El derecho de acceso incluye cualquier forma o soporte en que la información haya sido elaborada o se conserve",
+          "Las grabaciones audiovisuales solo pueden consultarse en el Archivo Nacional de Cataluña"
+        ],
+        "explicacion": "El artículo 19.1 extiende el derecho de acceso a la información pública a cualquier forma o soporte en que haya sido elaborada o se conserve, por lo que incluye una grabación en vídeo."
+      },
+      "ca": {
+        "enunciado": "Una persona sol·licita accedir a l'enregistrament en vídeo d'una jornada pública organitzada per un departament. Un company opina que el dret d'accés només abasta documents escrits. Segons l'article 19.1 de la Llei 19/2014:",
+        "opciones": [
+          "Té raó: el dret d'accés només comprèn documents en paper o en format de text",
+          "L'enregistrament només és accessible si s'ha transcrit prèviament",
+          "El dret d'accés inclou qualsevol forma o suport en què la informació hagi estat elaborada o es conservi",
+          "Els enregistraments audiovisuals només es poden consultar a l'Arxiu Nacional de Catalunya"
+        ],
+        "explicacion": "L'article 19.1 estén el dret d'accés a la informació pública a qualsevol forma o suport en què hagi estat elaborada o es conservi, per la qual cosa inclou un enregistrament en vídeo."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "19.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a19"
+      },
+      "cita": "El derecho de acceso a la información pública incluye cualquier forma o soporte en que esta información haya sido elaborada o en que se conserve.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-028",
+      "tema": 3,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Se solicita acceso a un expediente con información sobre menores de edad cuya divulgación puede condicionar el libre desarrollo de su personalidad en el futuro. Según el artículo 21.3 de la Ley 19/2014:",
+        "opciones": [
+          "Debe darse acceso íntegro si el solicitante acredita un interés legítimo",
+          "Solo puede denegarse si los menores tienen menos de catorce años",
+          "Debe darse acceso, porque los límites del artículo 21.1 no se aplican a los menores",
+          "Es información protegida y el acceso puede denegarse, salvo que pueda garantizarse su carácter anónimo"
+        ],
+        "explicacion": "El artículo 21.3 considera protegida, en todos los casos, esa información sobre menores y permite denegar el acceso salvo que pueda garantizarse el anonimato."
+      },
+      "ca": {
+        "enunciado": "Se sol·licita accés a un expedient amb informació sobre menors d'edat la divulgació de la qual pot condicionar el lliure desenvolupament de la seva personalitat en el futur. Segons l'article 21.3 de la Llei 19/2014:",
+        "opciones": [
+          "S'ha de donar accés íntegre si el sol·licitant acredita un interès legítim",
+          "Només es pot denegar si els menors tenen menys de catorze anys",
+          "S'hi ha de donar accés, perquè els límits de l'article 21.1 no s'apliquen als menors",
+          "És informació protegida i l'accés es pot denegar, llevat que se'n pugui garantir el caràcter anònim"
+        ],
+        "explicacion": "L'article 21.3 considera protegida, en tots els casos, aquesta informació sobre menors i permet denegar l'accés llevat que se'n pugui garantir l'anonimat."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "21.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a21"
+      },
+      "cita": "Tiene la condición de protegida, en todos los casos, la información relativa a los menores de edad cuyo conocimiento o divulgación puede condicionar el libre desarrollo de su personalidad en el futuro. El acceso a la información puede ser denegada en este supuesto, salvo que pueda garantizarse su carácter anónimo",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-029",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Un ciudadano pide conocer el nombre y el cargo del funcionario que firmó un informe técnico de un departamento. El informe solo contiene datos meramente identificativos de ese funcionario. Según el artículo 24.1 de la Ley 19/2014:",
+        "opciones": [
+          "Debe darse acceso, salvo que excepcionalmente en el caso concreto deba prevalecer la protección de datos u otros derechos constitucionalmente protegidos",
+          "Debe denegarse siempre, porque el nombre de un empleado público es un dato personal",
+          "Solo puede darse acceso con el consentimiento expreso y por escrito del funcionario",
+          "Solo puede darse acceso si el solicitante acredita ser persona interesada en el procedimiento"
+        ],
+        "explicacion": "El artículo 24.1 obliga a dar acceso a la información relacionada con la organización, el funcionamiento o la actividad pública que contenga datos meramente identificativos, salvo que excepcionalmente prevalezca la protección de datos u otros derechos."
+      },
+      "ca": {
+        "enunciado": "Un ciutadà demana conèixer el nom i el càrrec del funcionari que va signar un informe tècnic d'un departament. L'informe només conté dades merament identificatives d'aquest funcionari. Segons l'article 24.1 de la Llei 19/2014:",
+        "opciones": [
+          "S'hi ha de donar accés, llevat que excepcionalment en el cas concret hagi de prevaler la protecció de dades o altres drets constitucionalment protegits",
+          "S'ha de denegar sempre, perquè el nom d'un empleat públic és una dada personal",
+          "Només s'hi pot donar accés amb el consentiment exprés i per escrit del funcionari",
+          "Només s'hi pot donar accés si el sol·licitant acredita que és persona interessada en el procediment"
+        ],
+        "explicacion": "L'article 24.1 obliga a donar accés a la informació relacionada amb l'organització, el funcionament o l'activitat pública que contingui dades merament identificatives, llevat que excepcionalment prevalgui la protecció de dades o altres drets."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "24.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a24"
+      },
+      "cita": "Se debe dar acceso a la información pública si se trata de información directamente relacionada con la organización, el funcionamiento o la actividad pública de la Administración que contenga datos personales meramente identificativos",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-030",
+      "tema": 3,
+      "dificultad": 3,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Una persona presenta una solicitud de acceso a la información pública en la que solo pide los datos personales que sobre ella misma constan en un departamento. Según el artículo 24.3 de la Ley 19/2014, esta solicitud:",
+        "opciones": [
+          "Debe tramitarse como cualquier otra solicitud de acceso a la información pública",
+          "Debe resolverse de acuerdo con la regulación del derecho de acceso de la legislación de protección de datos personales",
+          "Debe inadmitirse, porque los datos propios no son información pública",
+          "Debe remitirse a la Comisión de Garantía del Derecho de Acceso a la Información Pública"
+        ],
+        "explicacion": "El artículo 24.3 dispone que las solicitudes referidas solamente a datos personales del solicitante se resuelven conforme al derecho de acceso de la legislación de protección de datos, no por el procedimiento general de la Ley 19/2014."
+      },
+      "ca": {
+        "enunciado": "Una persona presenta una sol·licitud d'accés a la informació pública en què només demana les dades personals que sobre ella mateixa consten en un departament. Segons l'article 24.3 de la Llei 19/2014, aquesta sol·licitud:",
+        "opciones": [
+          "S'ha de tramitar com qualsevol altra sol·licitud d'accés a la informació pública",
+          "S'ha de resoldre d'acord amb la regulació del dret d'accés de la legislació de protecció de dades personals",
+          "S'ha d'inadmetre, perquè les dades pròpies no són informació pública",
+          "S'ha de trametre a la Comissió de Garantia del Dret d'Accés a la Informació Pública"
+        ],
+        "explicacion": "L'article 24.3 disposa que les sol·licituds referides només a dades personals del sol·licitant es resolen d'acord amb el dret d'accés de la legislació de protecció de dades, no pel procediment general de la Llei 19/2014."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "24.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a24"
+      },
+      "cita": "Las solicitudes de acceso a la información pública que se refieran solamente a datos personales del solicitante deben resolverse de acuerdo con la regulación del derecho de acceso establecido por la legislación de protección de datos de carácter personal.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-031",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Según el artículo 57.1 de la Ley 19/2014, para dar a conocer los criterios con que se designa a una persona para ocupar un alto cargo, la Administración debe hacer público:",
+        "opciones": [
+          "El resultado de una entrevista personal ante una comisión parlamentaria",
+          "La declaración de la renta de la persona nombrada",
+          "El currículum con los méritos profesionales y técnicos de la persona nombrada",
+          "La lista de todas las personas que optaban al cargo"
+        ],
+        "explicacion": "El artículo 57.1 obliga a hacer público el currículum con los méritos profesionales y técnicos de la persona nombrada, y el 57.2 exige atender a criterios de competencia profesional."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 57.1 de la Llei 19/2014, per donar a conèixer els criteris amb què es designa una persona per ocupar un alt càrrec, l'Administració ha de fer públic:",
+        "opciones": [
+          "El resultat d'una entrevista personal davant d'una comissió parlamentària",
+          "La declaració de la renda de la persona nomenada",
+          "El currículum amb els mèrits professionals i tècnics de la persona nomenada",
+          "La llista de totes les persones que optaven al càrrec"
+        ],
+        "explicacion": "L'article 57.1 obliga a fer públic el currículum amb els mèrits professionals i tècnics de la persona nomenada, i el 57.2 exigeix atendre criteris de competència professional."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-470",
+        "norma": "Ley 19/2014, de 29 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+        "articulo": "57.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-470#a57"
+      },
+      "cita": "A tal efecto, deben hacer público el currículum con los méritos profesionales y técnicos de la persona nombrada.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-032",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 22.1 de la Ley 26/2010, el derecho a una buena administración incluye el derecho a que las decisiones de las administraciones públicas, en los supuestos establecidos legalmente, estén motivadas:",
+        "opciones": [
+          "En lenguaje claro y comprensible, con una sucinta referencia a los hechos y a los fundamentos jurídicos",
+          "Únicamente cuando lo solicite expresamente la persona interesada",
+          "Con la transcripción íntegra de todos los informes que constan en el expediente",
+          "En las dos lenguas oficiales en todo caso"
+        ],
+        "explicacion": "El artículo 22.1.c reconoce el derecho a decisiones motivadas en lenguaje claro y comprensible, con sucinta referencia a hechos y fundamentos jurídicos, identificación de las normas aplicables e indicación del régimen de recursos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 22.1 de la Llei 26/2010, el dret a una bona administració inclou el dret que les decisions de les administracions públiques, en els supòsits establerts legalment, estiguin motivades:",
+        "opciones": [
+          "En llenguatge clar i entenedor, amb una referència succinta als fets i als fonaments jurídics",
+          "Únicament quan ho sol·liciti expressament la persona interessada",
+          "Amb la transcripció íntegra de tots els informes que consten a l'expedient",
+          "En les dues llengües oficials en tot cas"
+        ],
+        "explicacion": "L'article 22.1.c reconeix el dret a decisions motivades en llenguatge clar i entenedor, amb referència succinta als fets i als fonaments jurídics, identificació de les normes aplicables i indicació del règim de recursos."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-13313",
+        "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+        "articulo": "22.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a22"
+      },
+      "cita": "El derecho a que las decisiones de las administraciones públicas estén motivadas en lenguaje claro y comprensible, en los supuestos establecidos legalmente, con una sucinta referencia a los hechos y a los fundamentos jurídicos",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-033",
+      "tema": 3,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 30 de la Ley 26/2010, en sus relaciones con las administraciones públicas de Cataluña y en el uso de los servicios públicos, los ciudadanos deben actuar con:",
+        "opciones": [
+          "Celeridad, eficacia y transparencia",
+          "La diligencia, responsabilidad y respeto debidos a las personas, instituciones y bienes públicos",
+          "Sometimiento pleno a las instrucciones del personal que los atiende",
+          "Lealtad institucional y colaboración con los órganos superiores"
+        ],
+        "explicacion": "El artículo 30 fija como deberes de los ciudadanos actuar con la diligencia, la responsabilidad y el respeto debidos a las personas, instituciones y bienes públicos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 30 de la Llei 26/2010, en les seves relacions amb les administracions públiques de Catalunya i en l'ús dels serveis públics, els ciutadans han d'actuar amb:",
+        "opciones": [
+          "Celeritat, eficàcia i transparència",
+          "La diligència, la responsabilitat i el respecte deguts a les persones, les institucions i els béns públics",
+          "Submissió plena a les instruccions del personal que els atén",
+          "Lleialtat institucional i col·laboració amb els òrgans superiors"
+        ],
+        "explicacion": "L'article 30 fixa com a deures dels ciutadans actuar amb la diligència, la responsabilitat i el respecte deguts a les persones, les institucions i els béns públics."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-13313",
+        "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+        "articulo": "30",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a30"
+      },
+      "cita": "Los ciudadanos, en sus relaciones con las administraciones públicas de Cataluña y en el uso de los servicios públicos, deben actuar con la diligencia, responsabilidad y respeto debidos a las personas, instituciones y bienes públicos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t03-034",
+      "tema": 3,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "En un procedimiento tramitado en catalán por un departamento, una persona interesada pide un testimonio traducido al castellano del documento que le afecta. Según el artículo 10.2 de la Ley 1/1998, de política lingüística:",
+        "opciones": [
+          "Debe abonar la tasa de traducción correspondiente",
+          "La tramitación y los plazos quedan suspendidos hasta que se le entregue la traducción",
+          "Solo tiene derecho a la traducción si acredita no entender el catalán",
+          "Debe entregársele, sin que la solicitud le suponga perjuicio ni gasto ni retrase o suspenda el procedimiento"
+        ],
+        "explicacion": "El artículo 10.2 obliga a entregar el testimonio traducido en la lengua oficial solicitada, sin perjuicio ni gasto para el solicitante y sin retrasos ni suspensión de la tramitación o de los plazos."
+      },
+      "ca": {
+        "enunciado": "En un procediment tramitat en català per un departament, una persona interessada demana un testimoniatge traduït al castellà del document que l'afecta. Segons l'article 10.2 de la Llei 1/1998, de política lingüística:",
+        "opciones": [
+          "Ha de pagar la taxa de traducció corresponent",
+          "La tramitació i els terminis queden suspesos fins que se li lliuri la traducció",
+          "Només té dret a la traducció si acredita que no entén el català",
+          "Se li ha de lliurar, sense que la sol·licitud li comporti perjudici ni despesa ni retardi o suspengui el procediment"
+        ],
+        "explicacion": "L'article 10.2 obliga a lliurar el testimoniatge traduït en la llengua oficial sol·licitada, sense perjudici ni despesa per al sol·licitant i sense retards ni suspensió de la tramitació o dels terminis."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-1998-2989",
+        "norma": "Ley 1/1998, de 7 de enero, de Política Lingüística",
+        "articulo": "10.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-2989#a10"
+      },
+      "cita": "un testimonio traducido de aquello que les afecta. La solicitud de traducción no puede suponer ningún perjuicio o gasto al solicitante ni retrasos en el procedimiento ni suspender su tramitación ni los plazos establecidos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "agen-t04-001",
       "tema": 4,
       "dificultad": 1,
@@ -4468,6 +5668,400 @@
       "origen": "ia",
       "verificacion": {
         "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-025",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "La madre de un niño de diez años se presenta en un departamento para ejercer, en nombre de su hijo, el derecho de acceso a los datos que constan de él en un expediente de becas. Según el artículo 12.6 de la LOPDGDD:",
+        "opciones": [
+          "No es posible: el derecho de acceso es personalísimo y solo puede ejercerlo el propio afectado",
+          "Solo puede hacerlo con una autorización judicial",
+          "Puede hacerlo, porque los titulares de la patria potestad pueden ejercer en nombre y representación de los menores de catorce años estos derechos",
+          "Solo puede hacerlo si el niño firma también la solicitud"
+        ],
+        "explicacion": "El artículo 12.6 permite en cualquier caso a los titulares de la patria potestad ejercer, en nombre y representación de los menores de catorce años, los derechos de acceso, rectificación, oposición y demás."
+      },
+      "ca": {
+        "enunciado": "La mare d'un nen de deu anys es presenta en un departament per exercir, en nom del seu fill, el dret d'accés a les dades que en consten en un expedient de beques. Segons l'article 12.6 de la LOPDGDD:",
+        "opciones": [
+          "No és possible: el dret d'accés és personalíssim i només el pot exercir el mateix afectat",
+          "Només ho pot fer amb una autorització judicial",
+          "Ho pot fer, perquè els titulars de la pàtria potestat poden exercir en nom i representació dels menors de catorze anys aquests drets",
+          "Només ho pot fer si el nen també signa la sol·licitud"
+        ],
+        "explicacion": "L'article 12.6 permet en qualsevol cas als titulars de la pàtria potestat exercir, en nom i representació dels menors de catorze anys, els drets d'accés, rectificació, oposició i altres."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "12.6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+      },
+      "cita": "En cualquier caso, los titulares de la patria potestad podrán ejercitar en nombre y representación de los menores de catorce años los derechos de acceso, rectificación, cancelación, oposición o cualesquiera otros que pudieran corresponderles en el contexto de la presente ley orgánica.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-026",
+      "tema": 4,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 12.7 de la LOPDGDD, las actuaciones del responsable del tratamiento para atender las solicitudes de ejercicio de los derechos de los afectados son, con carácter general:",
+        "opciones": [
+          "De pago, según la tarifa que fije el responsable",
+          "Gratuitas solo para las personas con ingresos inferiores al salario mínimo",
+          "Sujetas a la tasa que establezca cada administración",
+          "Gratuitas"
+        ],
+        "explicacion": "El artículo 12.7 declara gratuitas estas actuaciones, sin perjuicio de los supuestos de solicitudes manifiestamente infundadas o excesivas y de las solicitudes repetitivas de acceso (art. 13.3 y 13.4)."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 12.7 de la LOPDGDD, les actuacions del responsable del tractament per atendre les sol·licituds d'exercici dels drets dels afectats són, amb caràcter general:",
+        "opciones": [
+          "De pagament, segons la tarifa que fixi el responsable",
+          "Gratuïtes només per a les persones amb ingressos inferiors al salari mínim",
+          "Subjectes a la taxa que estableixi cada administració",
+          "Gratuïtes"
+        ],
+        "explicacion": "L'article 12.7 declara gratuïtes aquestes actuacions, sens perjudici dels supòsits de sol·licituds manifestament infundades o excessives i de les sol·licituds repetitives d'accés (art. 13.3 i 13.4)."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "12.7",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+      },
+      "cita": "Serán gratuitas las actuaciones llevadas a cabo por el responsable del tratamiento para atender las solicitudes de ejercicio de estos derechos",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-027",
+      "tema": 4,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Un departamento ha contratado a una empresa que gestiona por cuenta del departamento una base de datos de usuarios. Una persona dirige a esa empresa una solicitud de supresión de sus datos. Según el artículo 12.3 de la LOPDGDD, la empresa encargada:",
+        "opciones": [
+          "Puede tramitar la solicitud por cuenta del responsable si así se establece en el contrato o acto jurídico que les vincula",
+          "Debe tramitarla siempre, porque el encargado responde directamente ante los afectados",
+          "No puede tramitarla en ningún caso y debe devolverla al interesado",
+          "Debe remitirla directamente a la autoridad de protección de datos"
+        ],
+        "explicacion": "El artículo 12.3 permite al encargado tramitar, por cuenta del responsable, las solicitudes de ejercicio de derechos si así se establece en el contrato o acto jurídico que los vincula; no es una obligación general ni está prohibido."
+      },
+      "ca": {
+        "enunciado": "Un departament ha contractat una empresa que gestiona per compte del departament una base de dades d'usuaris. Una persona adreça a aquesta empresa una sol·licitud de supressió de les seves dades. Segons l'article 12.3 de la LOPDGDD, l'empresa encarregada:",
+        "opciones": [
+          "Pot tramitar la sol·licitud per compte del responsable si així s'estableix en el contracte o l'acte jurídic que els vincula",
+          "L'ha de tramitar sempre, perquè l'encarregat respon directament davant dels afectats",
+          "No la pot tramitar en cap cas i l'ha de retornar a l'interessat",
+          "L'ha de trametre directament a l'autoritat de protecció de dades"
+        ],
+        "explicacion": "L'article 12.3 permet a l'encarregat tramitar, per compte del responsable, les sol·licituds d'exercici de drets si així s'estableix en el contracte o l'acte jurídic que els vincula; no és una obligació general ni està prohibit."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "12.3",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+      },
+      "cita": "El encargado podrá tramitar, por cuenta del responsable, las solicitudes de ejercicio formuladas por los afectados de sus derechos si así se estableciere en el contrato o acto jurídico que les vincule.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "corregida"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-028",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Una persona ha ejercido el derecho a la limitación del tratamiento de sus datos en un departamento y este la ha estimado. Según el artículo 16.2 de la LOPDGDD, el departamento debe:",
+        "opciones": [
+          "Suprimir inmediatamente los datos de todos sus sistemas",
+          "Hacer constar claramente en sus sistemas de información que el tratamiento de esos datos está limitado",
+          "Comunicar la limitación a la Agencia Española de Protección de Datos",
+          "Publicar la limitación en el diario oficial"
+        ],
+        "explicacion": "El artículo 16.2 exige que el hecho de que el tratamiento esté limitado conste claramente en los sistemas de información del responsable; la limitación no equivale a la supresión."
+      },
+      "ca": {
+        "enunciado": "Una persona ha exercit el dret a la limitació del tractament de les seves dades en un departament i aquest l'ha estimada. Segons l'article 16.2 de la LOPDGDD, el departament ha de:",
+        "opciones": [
+          "Suprimir immediatament les dades de tots els seus sistemes",
+          "Fer constar clarament en els seus sistemes d'informació que el tractament d'aquestes dades està limitat",
+          "Comunicar la limitació a l'Agència Espanyola de Protecció de Dades",
+          "Publicar la limitació al diari oficial"
+        ],
+        "explicacion": "L'article 16.2 exigeix que el fet que el tractament estigui limitat consti clarament en els sistemes d'informació del responsable; la limitació no equival a la supressió."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "16.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a16"
+      },
+      "cita": "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de información del responsable.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-029",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Una persona presenta una reclamación ante la Autoridad Catalana de Protección de Datos contra un departamento, que tiene designado delegado de protección de datos. La Autoridad remite la reclamación al delegado. Según el artículo 37.2 de la LOPDGDD, ¿en qué plazo debe responder el delegado?",
+        "opciones": [
+          "Diez días",
+          "Quince días hábiles",
+          "Un mes",
+          "Dos meses"
+        ],
+        "explicacion": "Según el artículo 37.2, la autoridad puede remitir la reclamación al delegado para que responda en el plazo de un mes; el plazo de dos meses es el del artículo 37.1, cuando el afectado se dirige primero al delegado."
+      },
+      "ca": {
+        "enunciado": "Una persona presenta una reclamació davant l'Autoritat Catalana de Protecció de Dades contra un departament, que té designat delegat de protecció de dades. L'Autoritat tramet la reclamació al delegat. Segons l'article 37.2 de la LOPDGDD, en quin termini ha de respondre el delegat?",
+        "opciones": [
+          "Deu dies",
+          "Quinze dies hàbils",
+          "Un mes",
+          "Dos mesos"
+        ],
+        "explicacion": "Segons l'article 37.2, l'autoritat pot trametre la reclamació al delegat perquè respongui en el termini d'un mes; el termini de dos mesos és el de l'article 37.1, quan l'afectat s'adreça primer al delegat."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "37.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a37"
+      },
+      "cita": "Cuando el afectado presente una reclamación ante la Agencia Española de Protección de Datos o, en su caso, ante las autoridades autonómicas de protección de datos, aquellas podrán remitir la reclamación al delegado de protección de datos a fin de que este responda en el plazo de un mes.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-030",
+      "tema": 4,
+      "dificultad": 3,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 10.1 de la LOPDGDD, el tratamiento de datos relativos a condenas e infracciones penales para fines distintos de la prevención, investigación, detección o enjuiciamiento de infracciones penales o de la ejecución de sanciones penales solo puede llevarse a cabo cuando esté amparado en:",
+        "opciones": [
+          "El consentimiento expreso del afectado",
+          "Una instrucción del delegado de protección de datos",
+          "Un reglamento aprobado por el Gobierno autonómico competente",
+          "Una norma de Derecho de la Unión, la propia LOPDGDD u otras normas de rango legal"
+        ],
+        "explicacion": "El artículo 10.1 exige para estos tratamientos el amparo de una norma de Derecho de la Unión, de la LOPDGDD o de otras normas de rango legal; no bastan el consentimiento ni una norma reglamentaria."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 10.1 de la LOPDGDD, el tractament de dades relatives a condemnes i infraccions penals per a finalitats diferents de la prevenció, investigació, detecció o enjudiciament d'infraccions penals o de l'execució de sancions penals només es pot dur a terme quan estigui emparat en:",
+        "opciones": [
+          "El consentiment exprés de l'afectat",
+          "Una instrucció del delegat de protecció de dades",
+          "Un reglament aprovat pel govern autonòmic competent",
+          "Una norma de dret de la Unió, la mateixa LOPDGDD o altres normes amb rang de llei"
+        ],
+        "explicacion": "L'article 10.1 exigeix per a aquests tractaments l'empara d'una norma de dret de la Unió, de la LOPDGDD o d'altres normes amb rang de llei; no n'hi ha prou amb el consentiment ni amb una norma reglamentària."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "10.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a10"
+      },
+      "cita": "solo podrá llevarse a cabo cuando se encuentre amparado en una norma de Derecho de la Unión, en esta ley orgánica o en otras normas de rango legal.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-031",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 35 de la LOPDGDD, el cumplimiento de los requisitos de cualificación del delegado de protección de datos puede demostrarse, entre otros medios, a través de:",
+        "opciones": [
+          "Mecanismos voluntarios de certificación, que tienen particularmente en cuenta una titulación universitaria con conocimientos especializados en protección de datos",
+          "Una oposición convocada por la Agencia Española de Protección de Datos",
+          "La inscripción obligatoria en el colegio profesional de abogados",
+          "Una antigüedad mínima de cinco años en la organización del responsable"
+        ],
+        "explicacion": "El artículo 35 prevé que la cualificación del delegado pueda acreditarse, entre otros medios, con mecanismos voluntarios de certificación que valoran especialmente una titulación universitaria con conocimientos especializados en derecho y práctica de protección de datos."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 35 de la LOPDGDD, el compliment dels requisits de qualificació del delegat de protecció de dades es pot demostrar, entre altres mitjans, a través de:",
+        "opciones": [
+          "Mecanismes voluntaris de certificació, que tenen particularment en compte una titulació universitària amb coneixements especialitzats en protecció de dades",
+          "Una oposició convocada per l'Agència Espanyola de Protecció de Dades",
+          "La inscripció obligatòria al col·legi professional d'advocats",
+          "Una antiguitat mínima de cinc anys en l'organització del responsable"
+        ],
+        "explicacion": "L'article 35 preveu que la qualificació del delegat es pugui acreditar, entre altres mitjans, amb mecanismes voluntaris de certificació que valoren especialment una titulació universitària amb coneixements especialitzats en dret i pràctica de protecció de dades."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2018-16673",
+        "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+        "articulo": "35",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a35"
+      },
+      "cita": "podrá demostrarse, entre otros medios, a través de mecanismos voluntarios de certificación que tendrán particularmente en cuenta la obtención de una titulación universitaria que acredite conocimientos especializados en el derecho y la práctica en materia de protección de datos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-032",
+      "tema": 4,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Según el artículo 4 del Reglamento general de protección de datos (RGPD), se entiende por «datos personales»:",
+        "opciones": [
+          "Solo los datos de identificación de una persona, como el nombre y el DNI",
+          "Toda información sobre una persona física identificada o identificable",
+          "Toda información sobre personas físicas o jurídicas que conste en un fichero",
+          "Únicamente la información de carácter íntimo de una persona física"
+        ],
+        "explicacion": "El RGPD define los datos personales como toda información sobre una persona física identificada o identificable; no se limita a los datos identificativos ni protege a las personas jurídicas."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 4 del Reglament general de protecció de dades (RGPD), s'entén per «dades personals»:",
+        "opciones": [
+          "Només les dades d'identificació d'una persona, com el nom i el DNI",
+          "Tota informació sobre una persona física identificada o identificable",
+          "Tota informació sobre persones físiques o jurídiques que consti en un fitxer",
+          "Únicament la informació de caràcter íntim d'una persona física"
+        ],
+        "explicacion": "L'RGPD defineix les dades personals com tota informació sobre una persona física identificada o identificable; no es limita a les dades identificatives ni protegeix les persones jurídiques."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+        "articulo": "4.1",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-033",
+      "tema": 4,
+      "dificultad": 2,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Un ciudadano ejerce el derecho de acceso a sus datos ante un departamento. Según el artículo 12.3 del RGPD, ¿en qué plazo debe facilitarle el responsable la información sobre las actuaciones derivadas de su solicitud?",
+        "opciones": [
+          "Diez días hábiles, sin posibilidad de prórroga",
+          "Tres meses, prorrogables otros tres",
+          "Sin dilación indebida y, a más tardar, en un mes, prorrogable otros dos meses si es necesario",
+          "Quince días naturales, prorrogables otros quince"
+        ],
+        "explicacion": "El artículo 12.3 del RGPD obliga a responder sin dilación indebida y, en todo caso, en el plazo de un mes desde la recepción de la solicitud, prorrogable otros dos meses teniendo en cuenta la complejidad y el número de solicitudes."
+      },
+      "ca": {
+        "enunciado": "Un ciutadà exerceix el dret d'accés a les seves dades davant d'un departament. Segons l'article 12.3 de l'RGPD, en quin termini li ha de facilitar el responsable la informació sobre les actuacions derivades de la seva sol·licitud?",
+        "opciones": [
+          "Deu dies hàbils, sense possibilitat de pròrroga",
+          "Tres mesos, prorrogables tres més",
+          "Sense dilació indeguda i, com a màxim, en un mes, prorrogable dos mesos més si cal",
+          "Quinze dies naturals, prorrogables quinze més"
+        ],
+        "explicacion": "L'article 12.3 de l'RGPD obliga a respondre sense dilació indeguda i, en tot cas, en el termini d'un mes des de la recepció de la sol·licitud, prorrogable dos mesos més tenint en compte la complexitat i el nombre de sol·licituds."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+        "articulo": "12.3",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t04-034",
+      "tema": 4,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Un formulario de solicitud de una ayuda pide los siguientes datos. Según el artículo 9 del RGPD, ¿cuál de ellos pertenece a las categorías especiales de datos personales?",
+        "opciones": [
+          "La dirección postal",
+          "El número de cuenta bancaria",
+          "El nivel de estudios",
+          "Los datos relativos a la salud"
+        ],
+        "explicacion": "El artículo 9 del RGPD incluye entre las categorías especiales, cuyo tratamiento está prohibido salvo excepciones, los datos relativos a la salud, junto con los genéticos, biométricos, el origen étnico o racial, las opiniones políticas o las convicciones religiosas, entre otros."
+      },
+      "ca": {
+        "enunciado": "Un formulari de sol·licitud d'un ajut demana les dades següents. Segons l'article 9 de l'RGPD, quina d'elles pertany a les categories especials de dades personals?",
+        "opciones": [
+          "L'adreça postal",
+          "El número de compte bancari",
+          "El nivell d'estudis",
+          "Les dades relatives a la salut"
+        ],
+        "explicacion": "L'article 9 de l'RGPD inclou entre les categories especials, el tractament de les quals està prohibit llevat d'excepcions, les dades relatives a la salut, juntament amb les genètiques, les biomètriques, l'origen ètnic o racial, les opinions polítiques o les conviccions religioses, entre altres."
+      },
+      "fuente": {
+        "tipo": "web",
+        "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+        "articulo": "9.1",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      },
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "fuente-web-sin-cita",
         "revision": "ok"
       },
       "gratis": false
@@ -13004,6 +14598,406 @@
       "gratis": false
     },
     {
+      "id": "agen-t13-025",
+      "tema": 13,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Un departamento debe notificar a una persona, que está obligada a relacionarse electrónicamente, una resolución que va acompañada de un cheque a su favor. Según el artículo 41.2 de la Ley 39/2015, ¿cómo debe practicarse esta notificación?",
+        "opciones": [
+          "Por medios no electrónicos, porque en ningún caso se notifican electrónicamente las notificaciones que contienen medios de pago a favor de los obligados",
+          "Por medios electrónicos, porque la persona está obligada a relacionarse electrónicamente con la Administración",
+          "Por medios electrónicos, adjuntando una copia digitalizada del cheque a la notificación",
+          "Por el medio que elija la persona interesada en el momento de la puesta a disposición"
+        ],
+        "explicacion": "El artículo 41.2.b excluye en todo caso de la notificación electrónica las notificaciones que contienen medios de pago a favor de los obligados, como cheques, aunque la persona esté obligada a relacionarse por medios electrónicos."
+      },
+      "ca": {
+        "enunciado": "Un departament ha de notificar a una persona, que està obligada a relacionar-se electrònicament, una resolució que va acompanyada d'un xec a favor seu. Segons l'article 41.2 de la Llei 39/2015, com s'ha de practicar aquesta notificació?",
+        "opciones": [
+          "Per mitjans no electrònics, perquè en cap cas no es notifiquen electrònicament les notificacions que contenen mitjans de pagament a favor dels obligats",
+          "Per mitjans electrònics, perquè la persona està obligada a relacionar-se electrònicament amb l'Administració",
+          "Per mitjans electrònics, adjuntant una còpia digitalitzada del xec a la notificació",
+          "Pel mitjà que esculli la persona interessada en el moment de la posada a disposició"
+        ],
+        "explicacion": "L'article 41.2.b exclou en tot cas de la notificació electrònica les notificacions que contenen mitjans de pagament a favor dels obligats, com ara xecs, encara que la persona estigui obligada a relacionar-se per mitjans electrònics."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "41.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+      },
+      "cita": "En ningún caso se efectuarán por medios electrónicos las siguientes notificaciones: … b) Las que contengan medios de pago a favor de los obligados, tales como cheques.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-026",
+      "tema": 13,
+      "dificultad": 1,
+      "correcta": 1,
+      "es": {
+        "enunciado": "Una persona física, no obligada a relacionarse electrónicamente, recibe las notificaciones de la Generalitat en e-NOTUM y ahora quiere volver a recibirlas en papel. Según el artículo 41.1 de la Ley 39/2015:",
+        "opciones": [
+          "No puede cambiar de medio hasta que finalice el procedimiento en curso",
+          "Puede decidirlo y comunicarlo en cualquier momento, mediante los modelos normalizados que se establezcan",
+          "Solo puede hacerlo una vez al año, mediante solicitud motivada",
+          "Necesita la autorización previa del órgano que tramita el procedimiento"
+        ],
+        "explicacion": "El artículo 41.1 permite a los interesados no obligados decidir y comunicar en cualquier momento, con los modelos normalizados, que las notificaciones sucesivas se practiquen o dejen de practicarse por medios electrónicos."
+      },
+      "ca": {
+        "enunciado": "Una persona física, no obligada a relacionar-se electrònicament, rep les notificacions de la Generalitat a e-NOTUM i ara vol tornar a rebre-les en paper. Segons l'article 41.1 de la Llei 39/2015:",
+        "opciones": [
+          "No pot canviar de mitjà fins que no acabi el procediment en curs",
+          "Pot decidir-ho i comunicar-ho en qualsevol moment, mitjançant els models normalitzats que s'estableixin",
+          "Només pot fer-ho una vegada l'any, mitjançant una sol·licitud motivada",
+          "Necessita l'autorització prèvia de l'òrgan que tramita el procediment"
+        ],
+        "explicacion": "L'article 41.1 permet als interessats no obligats decidir i comunicar en qualsevol moment, amb els models normalitzats, que les notificacions successives es practiquin o deixin de practicar-se per mitjans electrònics."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "41.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+      },
+      "cita": "Los interesados que no estén obligados a recibir notificaciones electrónicas, podrán decidir y comunicar en cualquier momento a la Administración Pública, mediante los modelos normalizados que se establezcan al efecto, que las notificaciones sucesivas se practiquen o dejen de practicarse por medios electrónicos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-027",
+      "tema": 13,
+      "dificultad": 1,
+      "correcta": 2,
+      "es": {
+        "enunciado": "Una persona interesada rechaza expresamente la notificación de un acto administrativo. Según el artículo 41.5 de la Ley 39/2015, ¿qué consecuencia tiene?",
+        "opciones": [
+          "La Administración debe repetir la notificación por un medio distinto",
+          "El procedimiento queda suspendido hasta que la persona acepte la notificación",
+          "Se hace constar en el expediente, se da por efectuado el trámite y sigue el procedimiento",
+          "La notificación debe publicarse obligatoriamente en el Boletín Oficial del Estado"
+        ],
+        "explicacion": "Según el artículo 41.5, el rechazo se hace constar en el expediente, con las circunstancias del intento y el medio, y se da por efectuado el trámite, de modo que el procedimiento continúa."
+      },
+      "ca": {
+        "enunciado": "Una persona interessada rebutja expressament la notificació d'un acte administratiu. Segons l'article 41.5 de la Llei 39/2015, quina conseqüència té?",
+        "opciones": [
+          "L'Administració ha de repetir la notificació per un mitjà diferent",
+          "El procediment queda suspès fins que la persona accepti la notificació",
+          "Es fa constar a l'expedient, es dona per efectuat el tràmit i continua el procediment",
+          "La notificació s'ha de publicar obligatòriament al Butlletí Oficial de l'Estat"
+        ],
+        "explicacion": "Segons l'article 41.5, el rebuig es fa constar a l'expedient, amb les circumstàncies de l'intent i el mitjà, i es dona per efectuat el tràmit, de manera que el procediment continua."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "41.5",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+      },
+      "cita": "Cuando el interesado o su representante rechace la notificación de una actuación administrativa, se hará constar en el expediente, especificándose las circunstancias del intento de notificación y el medio, dando por efectuado el trámite y siguiéndose el procedimiento.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-028",
+      "tema": 13,
+      "dificultad": 1,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Una notificación se pone a disposición en la sede electrónica el día 3 y la persona interesada accede a su contenido el día 6. Según el artículo 43.2 de la Ley 39/2015, ¿cuándo se entiende practicada?",
+        "opciones": [
+          "El día 3, fecha de la puesta a disposición",
+          "El día 4, día siguiente a la puesta a disposición",
+          "El día 13, al cumplirse diez días naturales desde la puesta a disposición",
+          "El día 6, momento en que se produce el acceso a su contenido"
+        ],
+        "explicacion": "El artículo 43.2 dispone que las notificaciones electrónicas se entienden practicadas en el momento en que se produce el acceso a su contenido; los diez días naturales solo operan para entenderla rechazada si no se accede."
+      },
+      "ca": {
+        "enunciado": "Una notificació es posa a disposició a la seu electrònica el dia 3 i la persona interessada n'accedeix al contingut el dia 6. Segons l'article 43.2 de la Llei 39/2015, quan s'entén practicada?",
+        "opciones": [
+          "El dia 3, data de la posada a disposició",
+          "El dia 4, l'endemà de la posada a disposició",
+          "El dia 13, en complir-se deu dies naturals des de la posada a disposició",
+          "El dia 6, moment en què es produeix l'accés al contingut"
+        ],
+        "explicacion": "L'article 43.2 disposa que les notificacions electròniques s'entenen practicades en el moment en què es produeix l'accés al contingut; els deu dies naturals només operen per entendre-la rebutjada si no s'hi accedeix."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "43.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+      },
+      "cita": "Las notificaciones por medios electrónicos se entenderán practicadas en el momento en que se produzca el acceso a su contenido.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-029",
+      "tema": 13,
+      "dificultad": 2,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 43.4 de la Ley 39/2015, los interesados pueden acceder a las notificaciones desde:",
+        "opciones": [
+          "El Punto de Acceso General electrónico de la Administración, que funciona como un portal de acceso",
+          "Únicamente el correo electrónico que hayan designado para recibir los avisos",
+          "Únicamente la oficina de asistencia en materia de registro más próxima a su domicilio",
+          "El tablón edictal único del Boletín Oficial del Estado"
+        ],
+        "explicacion": "El artículo 43.4 prevé que el Punto de Acceso General electrónico funcione como portal de acceso a las notificaciones; el correo electrónico designado solo sirve para los avisos, no para practicar notificaciones."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 43.4 de la Llei 39/2015, els interessats poden accedir a les notificacions des de:",
+        "opciones": [
+          "El punt d'accés general electrònic de l'Administració, que funciona com un portal d'accés",
+          "Únicament el correu electrònic que hagin designat per rebre els avisos",
+          "Únicament l'oficina d'assistència en matèria de registres més propera al seu domicili",
+          "El tauler edictal únic del Butlletí Oficial de l'Estat"
+        ],
+        "explicacion": "L'article 43.4 preveu que el punt d'accés general electrònic funcioni com a portal d'accés a les notificacions; el correu electrònic designat només serveix per als avisos, no per practicar notificacions."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "43.4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+      },
+      "cita": "Los interesados podrán acceder a las notificaciones desde el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-030",
+      "tema": 13,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "La convocatoria de un proceso selectivo de la Generalitat indica que las sucesivas publicaciones se harán en la sede electrónica. El tribunal publica la lista de aprobados solo en el tablón físico de la oficina. Según el artículo 45.1 de la Ley 39/2015, esa publicación:",
+        "opciones": [
+          "Es válida, porque el tablón físico garantiza igualmente la publicidad",
+          "Carece de validez, porque se ha hecho en un lugar distinto del indicado en la convocatoria",
+          "Es válida si además se notifica individualmente a cada aspirante",
+          "Es válida, porque en los procedimientos selectivos el tribunal elige libremente el medio de publicación"
+        ],
+        "explicacion": "El artículo 45.1.b exige que la convocatoria de un procedimiento selectivo indique el medio de las sucesivas publicaciones, y declara sin validez las que se hagan en lugares distintos."
+      },
+      "ca": {
+        "enunciado": "La convocatòria d'un procés selectiu de la Generalitat indica que les publicacions successives es faran a la seu electrònica. El tribunal publica la llista d'aprovats només al tauler físic de l'oficina. Segons l'article 45.1 de la Llei 39/2015, aquesta publicació:",
+        "opciones": [
+          "És vàlida, perquè el tauler físic garanteix igualment la publicitat",
+          "No té validesa, perquè s'ha fet en un lloc diferent de l'indicat a la convocatòria",
+          "És vàlida si a més es notifica individualment a cada aspirant",
+          "És vàlida, perquè en els procediments selectius el tribunal tria lliurement el mitjà de publicació"
+        ],
+        "explicacion": "L'article 45.1.b exigeix que la convocatòria d'un procediment selectiu indiqui el mitjà de les publicacions successives, i declara sense validesa les que es facin en llocs diferents."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "45.1",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a45"
+      },
+      "cita": "Cuando se trate de actos integrantes de un procedimiento selectivo o de concurrencia competitiva de cualquier tipo. En este caso, la convocatoria del procedimiento deberá indicar el medio donde se efectuarán las sucesivas publicaciones, careciendo de validez las que se lleven a cabo en lugares distintos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-031",
+      "tema": 13,
+      "dificultad": 3,
+      "correcta": 2,
+      "es": {
+        "enunciado": "El primer intento de notificación en papel en el domicilio de la persona interesada se hace el lunes a las 11:00 y no hay nadie que se haga cargo. Según el artículo 42.2 de la Ley 39/2015, ¿cuál de estos segundos intentos sería correcto?",
+        "opciones": [
+          "El martes a las 13:00",
+          "El martes a las 14:30",
+          "El miércoles a las 16:00",
+          "El lunes de la semana siguiente a las 17:00"
+        ],
+        "explicacion": "El segundo intento debe hacerse dentro de los tres días siguientes y, si el primero fue antes de las quince horas, después de las quince horas, con un margen mínimo de tres horas; el miércoles a las 16:00 cumple todo ello, mientras que el lunes siguiente queda fuera de los tres días."
+      },
+      "ca": {
+        "enunciado": "El primer intent de notificació en paper al domicili de la persona interessada es fa dilluns a les 11.00 i no hi ha ningú que se'n faci càrrec. Segons l'article 42.2 de la Llei 39/2015, quin d'aquests segons intents seria correcte?",
+        "opciones": [
+          "Dimarts a les 13.00",
+          "Dimarts a les 14.30",
+          "Dimecres a les 16.00",
+          "Dilluns de la setmana següent a les 17.00"
+        ],
+        "explicacion": "El segon intent s'ha de fer dins dels tres dies següents i, si el primer va ser abans de les quinze hores, després de les quinze hores, amb un marge mínim de tres hores; dimecres a les 16.00 compleix tot això, mentre que el dilluns següent queda fora dels tres dies."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2015-10565",
+        "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+        "articulo": "42.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+      },
+      "cita": "En caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-032",
+      "tema": 13,
+      "dificultad": 2,
+      "correcta": 3,
+      "es": {
+        "enunciado": "Según el artículo 4 de la Ley 29/2010, ¿qué principio obliga a las entidades del sector público de Cataluña a permitir el uso de los medios electrónicos con independencia de las opciones tecnológicas escogidas por los destinatarios y a promover el uso de estándares abiertos?",
+        "opciones": [
+          "El principio de proximidad",
+          "El principio de accesibilidad",
+          "El principio de proporcionalidad",
+          "El principio de neutralidad tecnológica"
+        ],
+        "explicacion": "El principio séptimo del artículo 4 de la Ley 29/2010, la neutralidad tecnológica, es el que exige no condicionar el uso de medios electrónicos a una tecnología concreta y promover los estándares abiertos; la accesibilidad se refiere a evitar discriminaciones por el medio o por discapacidad."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 4 de la Llei 29/2010, quin principi obliga les entitats del sector públic de Catalunya a permetre l'ús dels mitjans electrònics amb independència de les opcions tecnològiques escollides pels destinataris i a promoure l'ús d'estàndards oberts?",
+        "opciones": [
+          "El principi de proximitat",
+          "El principi d'accessibilitat",
+          "El principi de proporcionalitat",
+          "El principi de neutralitat tecnològica"
+        ],
+        "explicacion": "El principi setè de l'article 4 de la Llei 29/2010, la neutralitat tecnològica, és el que exigeix no condicionar l'ús de mitjans electrònics a una tecnologia concreta i promoure els estàndards oberts; l'accessibilitat es refereix a evitar discriminacions pel mitjà o per discapacitat."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-13843",
+        "norma": "Ley 29/2010, de 3 de agosto, del uso de los medios electrónicos en el sector público de Cataluña",
+        "articulo": "4",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13843#a4"
+      },
+      "cita": "Las entidades del sector público deben permitir el uso de los medios electrónicos independientemente de las opciones tecnológicas escogidas por los destinatarios y deben promover el uso de estándares abiertos.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-033",
+      "tema": 13,
+      "dificultad": 3,
+      "correcta": 0,
+      "es": {
+        "enunciado": "Según el artículo 20 de la Ley 29/2010, el Marco de interoperabilidad del sector público de Cataluña se aprueba:",
+        "opciones": [
+          "Por decreto del Gobierno de la Generalitat, previo informe del órgano de representación local en las instituciones de la Generalitat",
+          "Por resolución del Consorcio Administración Abierta Electrónica de Cataluña, que es quien lo elabora",
+          "Por ley del Parlamento de Cataluña, a propuesta del Gobierno",
+          "Por orden del consejero competente en materia de administración digital, previo informe de la Comisión Jurídica Asesora"
+        ],
+        "explicacion": "El artículo 20 distingue la elaboración, que corresponde al Consorcio AOC con participación de las entidades del sector público, de la aprobación, que se hace por decreto del Gobierno previo informe del órgano de representación local."
+      },
+      "ca": {
+        "enunciado": "Segons l'article 20 de la Llei 29/2010, el Marc d'interoperabilitat del sector públic de Catalunya s'aprova:",
+        "opciones": [
+          "Per decret del Govern de la Generalitat, amb l'informe previ de l'òrgan de representació local a les institucions de la Generalitat",
+          "Per resolució del Consorci Administració Oberta Electrònica de Catalunya, que és qui l'elabora",
+          "Per llei del Parlament de Catalunya, a proposta del Govern",
+          "Per ordre del conseller competent en matèria d'administració digital, amb l'informe previ de la Comissió Jurídica Assessora"
+        ],
+        "explicacion": "L'article 20 distingeix l'elaboració, que correspon al Consorci AOC amb la participació de les entitats del sector públic, de l'aprovació, que es fa per decret del Govern amb l'informe previ de l'òrgan de representació local."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-13843",
+        "norma": "Ley 29/2010, de 3 de agosto, del uso de los medios electrónicos en el sector público de Cataluña",
+        "articulo": "20.2",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13843#a20"
+      },
+      "cita": "El Marco de interoperabilidad del sector público de Cataluña es aprobado por un decreto del Gobierno de la Generalidad, previo informe del órgano de representación local en las instituciones de la Generalidad.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "corregida"
+      },
+      "gratis": false
+    },
+    {
+      "id": "agen-t13-034",
+      "tema": 13,
+      "dificultad": 2,
+      "correcta": 1,
+      "es": {
+        "enunciado": "En un procedimiento de la Generalitat hay tres personas interesadas y solo una de ellas acepta comunicarse por medios electrónicos. Ninguna está obligada a hacerlo. Según el artículo 43.6 de la Ley 26/2010:",
+        "opciones": [
+          "La aceptación de una vincula a las demás, para no duplicar los canales del procedimiento",
+          "La aceptación de una no presupone la de las demás, que pueden comunicarse con la Administración por otros medios",
+          "Las tres deben elegir de común acuerdo un único medio de comunicación",
+          "La Administración puede imponer el medio electrónico a todas si una lo ha aceptado"
+        ],
+        "explicacion": "El artículo 43.6 de la Ley 26/2010 establece que la solicitud o aceptación de medios electrónicos por una de las personas interesadas no presupone la de las demás, que conservan su derecho a usar otros medios."
+      },
+      "ca": {
+        "enunciado": "En un procediment de la Generalitat hi ha tres persones interessades i només una d'elles accepta comunicar-se per mitjans electrònics. Cap no hi està obligada. Segons l'article 43.6 de la Llei 26/2010:",
+        "opciones": [
+          "L'acceptació d'una vincula les altres, per no duplicar els canals del procediment",
+          "L'acceptació d'una no pressuposa la de les altres, que poden comunicar-se amb l'Administració per altres mitjans",
+          "Les tres han de triar de comú acord un únic mitjà de comunicació",
+          "L'Administració pot imposar el mitjà electrònic a totes si una l'ha acceptat"
+        ],
+        "explicacion": "L'article 43.6 de la Llei 26/2010 estableix que la sol·licitud o l'acceptació de mitjans electrònics per una de les persones interessades no pressuposa la de les altres, que conserven el dret a fer servir altres mitjans."
+      },
+      "fuente": {
+        "tipo": "boe",
+        "id": "BOE-A-2010-13313",
+        "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+        "articulo": "43.6",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a43"
+      },
+      "cita": "Si en un mismo procedimiento concurren diversas personas interesadas, la solicitud o la aceptación del uso de medios electrónicos por parte de una de ellas no presupone las del resto de ellas, que pueden ejercer su derecho a comunicarse con la administración por otros medios.",
+      "origen": "ia",
+      "verificacion": {
+        "maquina": "ok",
+        "revision": "ok"
+      },
+      "gratis": false
+    },
+    {
       "id": "agen-t14-001",
       "tema": 14,
       "dificultad": 1,
@@ -14924,14 +16918,14 @@
       "gratis": false
     }
   ],
-  "actualizado": "2026-10-31",
+  "actualizado": "2026-11-23",
   "resumen": {
-    "total": 359,
+    "total": 409,
     "porTema": {
-      "1": 24,
-      "2": 24,
-      "3": 24,
-      "4": 24,
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34,
       "5": 24,
       "6": 24,
       "7": 24,
@@ -14940,11 +16934,11 @@
       "10": 24,
       "11": 24,
       "12": 24,
-      "13": 23,
+      "13": 33,
       "14": 24,
       "15": 24
     },
-    "verificadasLiteral": 336,
+    "verificadasLiteral": 383,
     "examenOficial": 0
   }
 }

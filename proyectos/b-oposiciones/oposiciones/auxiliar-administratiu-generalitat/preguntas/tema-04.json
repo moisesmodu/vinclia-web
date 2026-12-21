@@ -838,5 +838,664 @@
     },
     "cita": "no pudiendo oponer a este acceso el responsable o el encargado del tratamiento la existencia de cualquier deber de confidencialidad o secreto",
     "origen": "ia"
+  },
+  {
+    "id": "agen-t04-025",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "La madre de un niño de diez años se presenta en un departamento para ejercer, en nombre de su hijo, el derecho de acceso a los datos que constan de él en un expediente de becas. Según el artículo 12.6 de la LOPDGDD:",
+      "opciones": [
+        "No es posible: el derecho de acceso es personalísimo y solo puede ejercerlo el propio afectado",
+        "Solo puede hacerlo con una autorización judicial",
+        "Puede hacerlo, porque los titulares de la patria potestad pueden ejercer en nombre y representación de los menores de catorce años estos derechos",
+        "Solo puede hacerlo si el niño firma también la solicitud"
+      ],
+      "explicacion": "El artículo 12.6 permite en cualquier caso a los titulares de la patria potestad ejercer, en nombre y representación de los menores de catorce años, los derechos de acceso, rectificación, oposición y demás."
+    },
+    "ca": {
+      "enunciado": "La mare d'un nen de deu anys es presenta en un departament per exercir, en nom del seu fill, el dret d'accés a les dades que en consten en un expedient de beques. Segons l'article 12.6 de la LOPDGDD:",
+      "opciones": [
+        "No és possible: el dret d'accés és personalíssim i només el pot exercir el mateix afectat",
+        "Només ho pot fer amb una autorització judicial",
+        "Ho pot fer, perquè els titulars de la pàtria potestat poden exercir en nom i representació dels menors de catorze anys aquests drets",
+        "Només ho pot fer si el nen també signa la sol·licitud"
+      ],
+      "explicacion": "L'article 12.6 permet en qualsevol cas als titulars de la pàtria potestat exercir, en nom i representació dels menors de catorze anys, els drets d'accés, rectificació, oposició i altres."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "12.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+    },
+    "cita": "En cualquier caso, los titulares de la patria potestad podrán ejercitar en nombre y representación de los menores de catorce años los derechos de acceso, rectificación, cancelación, oposición o cualesquiera otros que pudieran corresponderles en el contexto de la presente ley orgánica.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-026",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 12.7 de la LOPDGDD, las actuaciones del responsable del tratamiento para atender las solicitudes de ejercicio de los derechos de los afectados son, con carácter general:",
+      "opciones": [
+        "De pago, según la tarifa que fije el responsable",
+        "Gratuitas solo para las personas con ingresos inferiores al salario mínimo",
+        "Sujetas a la tasa que establezca cada administración",
+        "Gratuitas"
+      ],
+      "explicacion": "El artículo 12.7 declara gratuitas estas actuaciones, sin perjuicio de los supuestos de solicitudes manifiestamente infundadas o excesivas y de las solicitudes repetitivas de acceso (art. 13.3 y 13.4)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 12.7 de la LOPDGDD, les actuacions del responsable del tractament per atendre les sol·licituds d'exercici dels drets dels afectats són, amb caràcter general:",
+      "opciones": [
+        "De pagament, segons la tarifa que fixi el responsable",
+        "Gratuïtes només per a les persones amb ingressos inferiors al salari mínim",
+        "Subjectes a la taxa que estableixi cada administració",
+        "Gratuïtes"
+      ],
+      "explicacion": "L'article 12.7 declara gratuïtes aquestes actuacions, sens perjudici dels supòsits de sol·licituds manifestament infundades o excessives i de les sol·licituds repetitives d'accés (art. 13.3 i 13.4)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "12.7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+    },
+    "cita": "Serán gratuitas las actuaciones llevadas a cabo por el responsable del tratamiento para atender las solicitudes de ejercicio de estos derechos",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-027",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un departamento ha contratado a una empresa que gestiona por cuenta del departamento una base de datos de usuarios. Una persona dirige a esa empresa una solicitud de supresión de sus datos. Según el artículo 12.3 de la LOPDGDD, la empresa encargada:",
+      "opciones": [
+        "Puede tramitar la solicitud por cuenta del responsable si así se establece en el contrato o acto jurídico que les vincula",
+        "Debe tramitarla siempre, porque el encargado responde directamente ante los afectados",
+        "No puede tramitarla en ningún caso y debe devolverla al interesado",
+        "Debe remitirla directamente a la autoridad de protección de datos"
+      ],
+      "explicacion": "El artículo 12.3 permite al encargado tramitar, por cuenta del responsable, las solicitudes de ejercicio de derechos si así se establece en el contrato o acto jurídico que los vincula; no es una obligación general ni está prohibido."
+    },
+    "ca": {
+      "enunciado": "Un departament ha contractat una empresa que gestiona per compte del departament una base de dades d'usuaris. Una persona adreça a aquesta empresa una sol·licitud de supressió de les seves dades. Segons l'article 12.3 de la LOPDGDD, l'empresa encarregada:",
+      "opciones": [
+        "Pot tramitar la sol·licitud per compte del responsable si així s'estableix en el contracte o l'acte jurídic que els vincula",
+        "L'ha de tramitar sempre, perquè l'encarregat respon directament davant dels afectats",
+        "No la pot tramitar en cap cas i l'ha de retornar a l'interessat",
+        "L'ha de trametre directament a l'autoritat de protecció de dades"
+      ],
+      "explicacion": "L'article 12.3 permet a l'encarregat tramitar, per compte del responsable, les sol·licituds d'exercici de drets si així s'estableix en el contracte o l'acte jurídic que els vincula; no és una obligació general ni està prohibit."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+    },
+    "cita": "El encargado podrá tramitar, por cuenta del responsable, las solicitudes de ejercicio formuladas por los afectados de sus derechos si así se estableciere en el contrato o acto jurídico que les vincule.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-028",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una persona ha ejercido el derecho a la limitación del tratamiento de sus datos en un departamento y este la ha estimado. Según el artículo 16.2 de la LOPDGDD, el departamento debe:",
+      "opciones": [
+        "Suprimir inmediatamente los datos de todos sus sistemas",
+        "Hacer constar claramente en sus sistemas de información que el tratamiento de esos datos está limitado",
+        "Comunicar la limitación a la Agencia Española de Protección de Datos",
+        "Publicar la limitación en el diario oficial"
+      ],
+      "explicacion": "El artículo 16.2 exige que el hecho de que el tratamiento esté limitado conste claramente en los sistemas de información del responsable; la limitación no equivale a la supresión."
+    },
+    "ca": {
+      "enunciado": "Una persona ha exercit el dret a la limitació del tractament de les seves dades en un departament i aquest l'ha estimada. Segons l'article 16.2 de la LOPDGDD, el departament ha de:",
+      "opciones": [
+        "Suprimir immediatament les dades de tots els seus sistemes",
+        "Fer constar clarament en els seus sistemes d'informació que el tractament d'aquestes dades està limitat",
+        "Comunicar la limitació a l'Agència Espanyola de Protecció de Dades",
+        "Publicar la limitació al diari oficial"
+      ],
+      "explicacion": "L'article 16.2 exigeix que el fet que el tractament estigui limitat consti clarament en els sistemes d'informació del responsable; la limitació no equival a la supressió."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "16.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a16"
+    },
+    "cita": "El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de información del responsable.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-029",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona presenta una reclamación ante la Autoridad Catalana de Protección de Datos contra un departamento, que tiene designado delegado de protección de datos. La Autoridad remite la reclamación al delegado. Según el artículo 37.2 de la LOPDGDD, ¿en qué plazo debe responder el delegado?",
+      "opciones": [
+        "Diez días",
+        "Quince días hábiles",
+        "Un mes",
+        "Dos meses"
+      ],
+      "explicacion": "Según el artículo 37.2, la autoridad puede remitir la reclamación al delegado para que responda en el plazo de un mes; el plazo de dos meses es el del artículo 37.1, cuando el afectado se dirige primero al delegado."
+    },
+    "ca": {
+      "enunciado": "Una persona presenta una reclamació davant l'Autoritat Catalana de Protecció de Dades contra un departament, que té designat delegat de protecció de dades. L'Autoritat tramet la reclamació al delegat. Segons l'article 37.2 de la LOPDGDD, en quin termini ha de respondre el delegat?",
+      "opciones": [
+        "Deu dies",
+        "Quinze dies hàbils",
+        "Un mes",
+        "Dos mesos"
+      ],
+      "explicacion": "Segons l'article 37.2, l'autoritat pot trametre la reclamació al delegat perquè respongui en el termini d'un mes; el termini de dos mesos és el de l'article 37.1, quan l'afectat s'adreça primer al delegat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "37.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a37"
+    },
+    "cita": "Cuando el afectado presente una reclamación ante la Agencia Española de Protección de Datos o, en su caso, ante las autoridades autonómicas de protección de datos, aquellas podrán remitir la reclamación al delegado de protección de datos a fin de que este responda en el plazo de un mes.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-030",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 10.1 de la LOPDGDD, el tratamiento de datos relativos a condenas e infracciones penales para fines distintos de la prevención, investigación, detección o enjuiciamiento de infracciones penales o de la ejecución de sanciones penales solo puede llevarse a cabo cuando esté amparado en:",
+      "opciones": [
+        "El consentimiento expreso del afectado",
+        "Una instrucción del delegado de protección de datos",
+        "Un reglamento aprobado por el Gobierno autonómico competente",
+        "Una norma de Derecho de la Unión, la propia LOPDGDD u otras normas de rango legal"
+      ],
+      "explicacion": "El artículo 10.1 exige para estos tratamientos el amparo de una norma de Derecho de la Unión, de la LOPDGDD o de otras normas de rango legal; no bastan el consentimiento ni una norma reglamentaria."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 10.1 de la LOPDGDD, el tractament de dades relatives a condemnes i infraccions penals per a finalitats diferents de la prevenció, investigació, detecció o enjudiciament d'infraccions penals o de l'execució de sancions penals només es pot dur a terme quan estigui emparat en:",
+      "opciones": [
+        "El consentiment exprés de l'afectat",
+        "Una instrucció del delegat de protecció de dades",
+        "Un reglament aprovat pel govern autonòmic competent",
+        "Una norma de dret de la Unió, la mateixa LOPDGDD o altres normes amb rang de llei"
+      ],
+      "explicacion": "L'article 10.1 exigeix per a aquests tractaments l'empara d'una norma de dret de la Unió, de la LOPDGDD o d'altres normes amb rang de llei; no n'hi ha prou amb el consentiment ni amb una norma reglamentària."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "10.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a10"
+    },
+    "cita": "solo podrá llevarse a cabo cuando se encuentre amparado en una norma de Derecho de la Unión, en esta ley orgánica o en otras normas de rango legal.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-031",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 35 de la LOPDGDD, el cumplimiento de los requisitos de cualificación del delegado de protección de datos puede demostrarse, entre otros medios, a través de:",
+      "opciones": [
+        "Mecanismos voluntarios de certificación, que tienen particularmente en cuenta una titulación universitaria con conocimientos especializados en protección de datos",
+        "Una oposición convocada por la Agencia Española de Protección de Datos",
+        "La inscripción obligatoria en el colegio profesional de abogados",
+        "Una antigüedad mínima de cinco años en la organización del responsable"
+      ],
+      "explicacion": "El artículo 35 prevé que la cualificación del delegado pueda acreditarse, entre otros medios, con mecanismos voluntarios de certificación que valoran especialmente una titulación universitaria con conocimientos especializados en derecho y práctica de protección de datos."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 35 de la LOPDGDD, el compliment dels requisits de qualificació del delegat de protecció de dades es pot demostrar, entre altres mitjans, a través de:",
+      "opciones": [
+        "Mecanismes voluntaris de certificació, que tenen particularment en compte una titulació universitària amb coneixements especialitzats en protecció de dades",
+        "Una oposició convocada per l'Agència Espanyola de Protecció de Dades",
+        "La inscripció obligatòria al col·legi professional d'advocats",
+        "Una antiguitat mínima de cinc anys en l'organització del responsable"
+      ],
+      "explicacion": "L'article 35 preveu que la qualificació del delegat es pugui acreditar, entre altres mitjans, amb mecanismes voluntaris de certificació que valoren especialment una titulació universitària amb coneixements especialitzats en dret i pràctica de protecció de dades."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "35",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a35"
+    },
+    "cita": "podrá demostrarse, entre otros medios, a través de mecanismos voluntarios de certificación que tendrán particularmente en cuenta la obtención de una titulación universitaria que acredite conocimientos especializados en el derecho y la práctica en materia de protección de datos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-032",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 4 del Reglamento general de protección de datos (RGPD), se entiende por «datos personales»:",
+      "opciones": [
+        "Solo los datos de identificación de una persona, como el nombre y el DNI",
+        "Toda información sobre una persona física identificada o identificable",
+        "Toda información sobre personas físicas o jurídicas que conste en un fichero",
+        "Únicamente la información de carácter íntimo de una persona física"
+      ],
+      "explicacion": "El RGPD define los datos personales como toda información sobre una persona física identificada o identificable; no se limita a los datos identificativos ni protege a las personas jurídicas."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 4 del Reglament general de protecció de dades (RGPD), s'entén per «dades personals»:",
+      "opciones": [
+        "Només les dades d'identificació d'una persona, com el nom i el DNI",
+        "Tota informació sobre una persona física identificada o identificable",
+        "Tota informació sobre persones físiques o jurídiques que consti en un fitxer",
+        "Únicament la informació de caràcter íntim d'una persona física"
+      ],
+      "explicacion": "L'RGPD defineix les dades personals com tota informació sobre una persona física identificada o identificable; no es limita a les dades identificatives ni protegeix les persones jurídiques."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+      "articulo": "4.1",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-033",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Un ciudadano ejerce el derecho de acceso a sus datos ante un departamento. Según el artículo 12.3 del RGPD, ¿en qué plazo debe facilitarle el responsable la información sobre las actuaciones derivadas de su solicitud?",
+      "opciones": [
+        "Diez días hábiles, sin posibilidad de prórroga",
+        "Tres meses, prorrogables otros tres",
+        "Sin dilación indebida y, a más tardar, en un mes, prorrogable otros dos meses si es necesario",
+        "Quince días naturales, prorrogables otros quince"
+      ],
+      "explicacion": "El artículo 12.3 del RGPD obliga a responder sin dilación indebida y, en todo caso, en el plazo de un mes desde la recepción de la solicitud, prorrogable otros dos meses teniendo en cuenta la complejidad y el número de solicitudes."
+    },
+    "ca": {
+      "enunciado": "Un ciutadà exerceix el dret d'accés a les seves dades davant d'un departament. Segons l'article 12.3 de l'RGPD, en quin termini li ha de facilitar el responsable la informació sobre les actuacions derivades de la seva sol·licitud?",
+      "opciones": [
+        "Deu dies hàbils, sense possibilitat de pròrroga",
+        "Tres mesos, prorrogables tres més",
+        "Sense dilació indeguda i, com a màxim, en un mes, prorrogable dos mesos més si cal",
+        "Quinze dies naturals, prorrogables quinze més"
+      ],
+      "explicacion": "L'article 12.3 de l'RGPD obliga a respondre sense dilació indeguda i, en tot cas, en el termini d'un mes des de la recepció de la sol·licitud, prorrogable dos mesos més tenint en compte la complexitat i el nombre de sol·licituds."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+      "articulo": "12.3",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-034",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un formulario de solicitud de una ayuda pide los siguientes datos. Según el artículo 9 del RGPD, ¿cuál de ellos pertenece a las categorías especiales de datos personales?",
+      "opciones": [
+        "La dirección postal",
+        "El número de cuenta bancaria",
+        "El nivel de estudios",
+        "Los datos relativos a la salud"
+      ],
+      "explicacion": "El artículo 9 del RGPD incluye entre las categorías especiales, cuyo tratamiento está prohibido salvo excepciones, los datos relativos a la salud, junto con los genéticos, biométricos, el origen étnico o racial, las opiniones políticas o las convicciones religiosas, entre otros."
+    },
+    "ca": {
+      "enunciado": "Un formulari de sol·licitud d'un ajut demana les dades següents. Segons l'article 9 de l'RGPD, quina d'elles pertany a les categories especials de dades personals?",
+      "opciones": [
+        "L'adreça postal",
+        "El número de compte bancari",
+        "El nivell d'estudis",
+        "Les dades relatives a la salut"
+      ],
+      "explicacion": "L'article 9 de l'RGPD inclou entre les categories especials, el tractament de les quals està prohibit llevat d'excepcions, les dades relatives a la salut, juntament amb les genètiques, les biomètriques, l'origen ètnic o racial, les opinions polítiques o les conviccions religioses, entre altres."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Reglamento (UE) 2016/679 (Reglamento general de protección de datos)",
+      "articulo": "9.1",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-035",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una entidad que no está obligada a designar un delegado de protección de datos decide nombrar uno. Según la LOPDGDD:",
+      "opciones": [
+        "No puede hacerlo, porque la designación solo cabe en los supuestos en que es obligatoria",
+        "Puede designarlo de manera voluntaria, y el delegado queda sometido al régimen del RGPD y de la LOPDGDD",
+        "Puede designarlo, pero ese delegado no queda sujeto al régimen legal de los delegados de protección de datos",
+        "Puede designarlo solo con la autorización previa de la autoridad de protección de datos"
+      ],
+      "explicacion": "El artículo 34.2 de la LOPDGDD permite la designación voluntaria de un delegado de protección de datos, que queda sometido al mismo régimen del RGPD y de la ley orgánica. Además, la designación voluntaria también debe comunicarse a la autoridad (art. 34.3)."
+    },
+    "ca": {
+      "enunciado": "Una entitat que no està obligada a designar un delegat de protecció de dades decideix nomenar-ne un. Segons la LOPDGDD:",
+      "opciones": [
+        "No ho pot fer, perquè la designació només és possible en els supòsits en què és obligatòria",
+        "El pot designar de manera voluntària, i el delegat queda sotmès al règim de l'RGPD i de la LOPDGDD",
+        "El pot designar, però aquest delegat no queda subjecte al règim legal dels delegats de protecció de dades",
+        "El pot designar només amb l'autorització prèvia de l'autoritat de protecció de dades"
+      ],
+      "explicacion": "L'article 34.2 de la LOPDGDD permet la designació voluntària d'un delegat de protecció de dades, que queda sotmès al mateix règim de l'RGPD i de la llei orgànica. A més, la designació voluntària també s'ha de comunicar a l'autoritat (art. 34.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "34.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a34"
+    },
+    "cita": "podrán designar de manera voluntaria un delegado de protección de datos, que quedará sometido al régimen establecido en el Reglamento (UE) 2016/679 y en la presente ley orgánica",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-036",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 36.1 de la LOPDGDD, el delegado de protección de datos actúa como interlocutor del responsable o encargado del tratamiento ante:",
+      "opciones": [
+        "La Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos",
+        "Los juzgados y tribunales del orden contencioso-administrativo",
+        "El Defensor del Pueblo y las instituciones autonómicas análogas",
+        "El Ministerio Fiscal"
+      ],
+      "explicacion": "El artículo 36.1 de la LOPDGDD configura al delegado como interlocutor del responsable o encargado ante la Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos; además, puede inspeccionar procedimientos y emitir recomendaciones."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 36.1 de la LOPDGDD, el delegat de protecció de dades actua com a interlocutor del responsable o encarregat del tractament davant:",
+      "opciones": [
+        "L'Agència Espanyola de Protecció de Dades i les autoritats autonòmiques de protecció de dades",
+        "Els jutjats i tribunals de l'ordre contenciós administratiu",
+        "El Defensor del Poble i les institucions autonòmiques anàlogues",
+        "El Ministeri Fiscal"
+      ],
+      "explicacion": "L'article 36.1 de la LOPDGDD configura el delegat com a interlocutor del responsable o encarregat davant l'Agència Espanyola de Protecció de Dades i les autoritats autonòmiques de protecció de dades; a més, pot inspeccionar procediments i emetre recomanacions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "36.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a36"
+    },
+    "cita": "El delegado de protección de datos actuará como interlocutor del responsable o encargado del tratamiento ante la Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-037",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 2.2 de la LOPDGDD, ¿cuál de los siguientes tratamientos queda fuera del ámbito de aplicación de esta ley orgánica?",
+      "opciones": [
+        "El tratamiento no automatizado de datos personales contenidos en un fichero",
+        "El tratamiento de datos realizado por una administración pública en el ejercicio de sus competencias",
+        "El tratamiento sometido a la normativa sobre protección de materias clasificadas",
+        "El tratamiento de datos de menores de catorce años"
+      ],
+      "explicacion": "El artículo 2.2.c) de la LOPDGDD excluye los tratamientos sometidos a la normativa sobre protección de materias clasificadas. El tratamiento no automatizado de datos contenidos en un fichero sí está incluido (art. 2.1)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 2.2 de la LOPDGDD, quin dels tractaments següents queda fora de l'àmbit d'aplicació d'aquesta llei orgànica?",
+      "opciones": [
+        "El tractament no automatitzat de dades personals contingudes en un fitxer",
+        "El tractament de dades fet per una administració pública en l'exercici de les seves competències",
+        "El tractament sotmès a la normativa sobre protecció de matèries classificades",
+        "El tractament de dades de menors de catorze anys"
+      ],
+      "explicacion": "L'article 2.2.c) de la LOPDGDD exclou els tractaments sotmesos a la normativa sobre protecció de matèries classificades. El tractament no automatitzat de dades contingudes en un fitxer sí que hi està inclòs (art. 2.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a2"
+    },
+    "cita": "A los tratamientos sometidos a la normativa sobre protección de materias clasificadas.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-038",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una empresa actúa como encargada del tratamiento por cuenta de un departamento de la Generalitat. Según la LOPDGDD, ¿puede tramitar, por cuenta del responsable, las solicitudes de ejercicio de derechos que formulen los afectados?",
+      "opciones": [
+        "No, porque la tramitación corresponde siempre y exclusivamente al responsable",
+        "Sí, en todo caso, sin necesidad de ninguna previsión específica",
+        "Sí, si lo autoriza previamente la autoridad de protección de datos",
+        "Sí, si así se establece en el contrato o acto jurídico que les vincula"
+      ],
+      "explicacion": "El artículo 12.3 de la LOPDGDD permite al encargado tramitar estas solicitudes por cuenta del responsable solo si así se establece en el contrato o acto jurídico que les vincule."
+    },
+    "ca": {
+      "enunciado": "Una empresa actua com a encarregada del tractament per compte d'un departament de la Generalitat. Segons la LOPDGDD, pot tramitar, per compte del responsable, les sol·licituds d'exercici de drets que formulin els afectats?",
+      "opciones": [
+        "No, perquè la tramitació correspon sempre i exclusivament al responsable",
+        "Sí, en tot cas, sense necessitat de cap previsió específica",
+        "Sí, si ho autoritza prèviament l'autoritat de protecció de dades",
+        "Sí, si així s'estableix en el contracte o acte jurídic que els vincula"
+      ],
+      "explicacion": "L'article 12.3 de la LOPDGDD permet a l'encarregat tramitar aquestes sol·licituds per compte del responsable només si així s'estableix en el contracte o acte jurídic que els vinculi."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a12"
+    },
+    "cita": "El encargado podrá tramitar, por cuenta del responsable, las solicitudes de ejercicio formuladas por los afectados de sus derechos si así se estableciere en el contrato o acto jurídico que les vincule.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-039",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Un organismo trata una gran cantidad de datos relativos a una persona, que ejerce su derecho de acceso sin especificar si se refiere a todos los datos o solo a una parte. Según la LOPDGDD, el responsable:",
+      "opciones": [
+        "Puede denegar la solicitud por falta de concreción",
+        "Puede solicitarle, antes de facilitar la información, que especifique los datos o actividades de tratamiento a los que se refiere",
+        "Debe facilitar únicamente los datos tratados durante los últimos seis meses",
+        "Puede considerar excesiva la solicitud y exigirle el pago de un canon"
+      ],
+      "explicacion": "El artículo 13.1 de la LOPDGDD permite al responsable que trata una gran cantidad de datos pedir al afectado, antes de facilitar la información, que especifique a qué datos o actividades de tratamiento se refiere; no le autoriza a denegar la solicitud."
+    },
+    "ca": {
+      "enunciado": "Un organisme tracta una gran quantitat de dades relatives a una persona, que exerceix el seu dret d'accés sense especificar si es refereix a totes les dades o només a una part. Segons la LOPDGDD, el responsable:",
+      "opciones": [
+        "Pot denegar la sol·licitud per falta de concreció",
+        "Li pot sol·licitar, abans de facilitar la informació, que especifiqui les dades o activitats de tractament a què es refereix",
+        "Ha de facilitar únicament les dades tractades durant els últims sis mesos",
+        "Pot considerar excessiva la sol·licitud i exigir-li el pagament d'un cànon"
+      ],
+      "explicacion": "L'article 13.1 de la LOPDGDD permet al responsable que tracta una gran quantitat de dades demanar a l'afectat, abans de facilitar la informació, que especifiqui a quines dades o activitats de tractament es refereix; no l'autoritza a denegar la sol·licitud."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a13"
+    },
+    "cita": "el responsable podrá solicitarle, antes de facilitar la información, que el afectado especifique los datos o actividades de tratamiento a los que se refiere la solicitud",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-040",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un departamento ofrece atender el derecho de acceso enviando los datos por vía electrónica, pero el afectado exige recibirlos por un medio distinto que supone un coste desproporcionado. Según la LOPDGDD:",
+      "opciones": [
+        "La solicitud se considera excesiva y el afectado asume el exceso de costes que su elección comporte",
+        "El responsable debe asumir todo el coste, porque el ejercicio de los derechos es gratuito sin excepción",
+        "El responsable puede denegar el acceso por el solo motivo de haberse elegido otro medio",
+        "La solicitud se considera repetitiva y no debe atenderse hasta que transcurran seis meses"
+      ],
+      "explicacion": "El artículo 13.4 de la LOPDGDD considera excesiva la solicitud cuando el afectado elige un medio distinto al ofrecido que supone un coste desproporcionado, y le hace asumir el exceso de costes. El derecho no puede denegarse solo por optar por otro medio (art. 12.2)."
+    },
+    "ca": {
+      "enunciado": "Un departament ofereix atendre el dret d'accés enviant les dades per via electrònica, però l'afectat exigeix rebre-les per un mitjà diferent que comporta un cost desproporcionat. Segons la LOPDGDD:",
+      "opciones": [
+        "La sol·licitud es considera excessiva i l'afectat assumeix l'excés de costos que comporti la seva elecció",
+        "El responsable ha d'assumir tot el cost, perquè l'exercici dels drets és gratuït sense excepció",
+        "El responsable pot denegar l'accés pel sol motiu d'haver-se triat un altre mitjà",
+        "La sol·licitud es considera repetitiva i no s'ha d'atendre fins que transcorrin sis mesos"
+      ],
+      "explicacion": "L'article 13.4 de la LOPDGDD considera excessiva la sol·licitud quan l'afectat tria un mitjà diferent de l'ofert que comporta un cost desproporcionat, i li fa assumir l'excés de costos. El dret no es pot denegar només per optar per un altre mitjà (art. 12.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "13.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a13"
+    },
+    "cita": "Cuando el afectado elija un medio distinto al que se le ofrece que suponga un coste desproporcionado, la solicitud será considerada excesiva, por lo que dicho afectado asumirá el exceso de costes que su elección comporte.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-041",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la LOPDGDD, cuando el delegado de protección de datos aprecia la existencia de una vulneración relevante en materia de protección de datos, debe:",
+      "opciones": [
+        "Denunciarla directamente ante el Ministerio Fiscal",
+        "Comunicarla en el plazo de diez días a la autoridad de protección de datos",
+        "Documentarla y comunicarla inmediatamente a los órganos de administración y dirección del responsable o el encargado del tratamiento",
+        "Ordenar por sí mismo la suspensión del tratamiento afectado"
+      ],
+      "explicacion": "El artículo 36.4 de la LOPDGDD obliga al delegado a documentar la vulneración relevante y a comunicarla inmediatamente a los órganos de administración y dirección del responsable o encargado. El plazo de diez días es el de comunicación de su designación o cese (art. 34.3)."
+    },
+    "ca": {
+      "enunciado": "Segons la LOPDGDD, quan el delegat de protecció de dades aprecia l'existència d'una vulneració rellevant en matèria de protecció de dades, ha de:",
+      "opciones": [
+        "Denunciar-la directament davant el Ministeri Fiscal",
+        "Comunicar-la en el termini de deu dies a l'autoritat de protecció de dades",
+        "Documentar-la i comunicar-la immediatament als òrgans d'administració i direcció del responsable o l'encarregat del tractament",
+        "Ordenar per si mateix la suspensió del tractament afectat"
+      ],
+      "explicacion": "L'article 36.4 de la LOPDGDD obliga el delegat a documentar la vulneració rellevant i a comunicar-la immediatament als òrgans d'administració i direcció del responsable o encarregat. El termini de deu dies és el de comunicació de la seva designació o cessament (art. 34.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "36.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a36"
+    },
+    "cita": "lo documentará y lo comunicará inmediatamente a los órganos de administración y dirección del responsable o el encargado del tratamiento",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-042",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una persona presenta directamente ante la autoridad de protección de datos una reclamación contra un departamento que tiene designado un delegado de protección de datos, y la autoridad decide remitírsela a este. Según la LOPDGDD, ¿en qué plazo debe responder el delegado?",
+      "opciones": [
+        "En el plazo de diez días",
+        "En el plazo de un mes",
+        "En el plazo de dos meses",
+        "En el plazo de tres meses"
+      ],
+      "explicacion": "El artículo 37.2 de la LOPDGDD fija un mes cuando es la autoridad la que remite la reclamación al delegado. El plazo de dos meses se aplica cuando el afectado se dirige voluntariamente al delegado antes de reclamar (art. 37.1)."
+    },
+    "ca": {
+      "enunciado": "Una persona presenta directament davant l'autoritat de protecció de dades una reclamació contra un departament que té designat un delegat de protecció de dades, i l'autoritat decideix trametre-la-hi. Segons la LOPDGDD, en quin termini ha de respondre el delegat?",
+      "opciones": [
+        "En el termini de deu dies",
+        "En el termini d'un mes",
+        "En el termini de dos mesos",
+        "En el termini de tres mesos"
+      ],
+      "explicacion": "L'article 37.2 de la LOPDGDD fixa un mes quan és l'autoritat la que tramet la reclamació al delegat. El termini de dos mesos s'aplica quan l'afectat s'adreça voluntàriament al delegat abans de reclamar (art. 37.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "37.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a37"
+    },
+    "cita": "aquellas podrán remitir la reclamación al delegado de protección de datos a fin de que este responda en el plazo de un mes",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t04-043",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 3.3 de la LOPDGDD, en caso de fallecimiento de un menor, las facultades de solicitar el acceso a sus datos personales y, en su caso, su rectificación o supresión pueden ejercerse también:",
+      "opciones": [
+        "Únicamente por sus herederos mayores de edad",
+        "Por la autoridad de protección de datos, que puede actuar de oficio",
+        "Por cualquier persona física o jurídica que acredite un interés legítimo",
+        "Por sus representantes legales o, en el marco de sus competencias, por el Ministerio Fiscal"
+      ],
+      "explicacion": "El artículo 3.3 de la LOPDGDD atribuye estas facultades, en caso de fallecimiento de menores, a sus representantes legales o al Ministerio Fiscal, que puede actuar de oficio o a instancia de cualquier persona interesada; esta última no las ejerce por sí misma."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 3.3 de la LOPDGDD, en cas de defunció d'un menor, les facultats de sol·licitar l'accés a les seves dades personals i, si escau, la rectificació o supressió d'aquestes també les poden exercir:",
+      "opciones": [
+        "Únicament els seus hereus majors d'edat",
+        "L'autoritat de protecció de dades, que pot actuar d'ofici",
+        "Qualsevol persona física o jurídica que acrediti un interès legítim",
+        "Els seus representants legals o, en el marc de les seves competències, el Ministeri Fiscal"
+      ],
+      "explicacion": "L'article 3.3 de la LOPDGDD atribueix aquestes facultats, en cas de defunció de menors, als seus representants legals o al Ministeri Fiscal, que pot actuar d'ofici o a instància de qualsevol persona interessada; aquesta última no les exerceix per si mateixa."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2018-16673",
+      "norma": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "articulo": "3.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a3"
+    },
+    "cita": "En caso de fallecimiento de menores, estas facultades podrán ejercerse también por sus representantes legales o, en el marco de sus competencias, por el Ministerio Fiscal",
+    "origen": "ia"
   }
 ]

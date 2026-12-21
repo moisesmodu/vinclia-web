@@ -768,5 +768,600 @@
     },
     "cita": "el sistema de selección será el de concurso-oposición, con una valoración en la fase de concurso de un cuarenta por ciento de la puntuación total",
     "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-023",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, ¿con qué antelación mínima debe solicitarse la renuncia a la condición de personal estatutario respecto de la fecha en que se desea hacer efectiva?",
+      "opciones": [
+        "Un mes",
+        "Tres meses",
+        "Cinco días",
+        "15 días"
+      ],
+      "explicacion": "El artículo 22.1 exige solicitar la renuncia con una antelación mínima de 15 días; se acepta en ese plazo salvo que la persona esté sujeta a expediente disciplinario o a un auto de procesamiento o de apertura de juicio oral."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, amb quina antelació mínima s'ha de sol·licitar la renúncia a la condició de personal estatutari respecte de la data en què es vol fer efectiva?",
+      "opciones": [
+        "Un mes",
+        "Tres mesos",
+        "Cinc dies",
+        "15 dies"
+      ],
+      "explicacion": "L'article 22.1 exigeix sol·licitar la renúncia amb una antelació mínima de 15 dies; s'accepta en aquest termini llevat que la persona estigui subjecta a un expedient disciplinari o a una interlocutòria de processament o d'obertura de judici oral."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "22.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a22"
+    },
+    "cita": "deberá ser solicitada por el interesado con una antelación mínima de 15 días a la fecha en que se desee hacer efectiva.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-024",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una TCAI (personal sanitario de formación profesional) recibe un nombramiento estatutario temporal sujeto a período de prueba. Según el artículo 33 del Estatuto Marco, ¿qué duración máxima puede tener ese período?",
+      "opciones": [
+        "Un mes de trabajo efectivo",
+        "Dos meses de trabajo efectivo",
+        "Tres meses de trabajo efectivo",
+        "Seis meses de trabajo efectivo"
+      ],
+      "explicacion": "El artículo 33.3 limita el período de prueba a tres meses para el personal de formación universitaria (arts. 6.2.a y 7.2.a) y a dos meses para el resto, como las TCAI; nunca puede exceder de la mitad de la duración del nombramiento."
+    },
+    "ca": {
+      "enunciado": "Una TCAI (personal sanitari de formació professional) rep un nomenament estatutari temporal subjecte a període de prova. Segons l'article 33 de l'Estatut marc, quina durada màxima pot tenir aquest període?",
+      "opciones": [
+        "Un mes de treball efectiu",
+        "Dos mesos de treball efectiu",
+        "Tres mesos de treball efectiu",
+        "Sis mesos de treball efectiu"
+      ],
+      "explicacion": "L'article 33.3 limita el període de prova a tres mesos per al personal de formació universitària (arts. 6.2.a i 7.2.a) i a dos mesos per a la resta, com les TCAI; mai no pot excedir la meitat de la durada del nomenament."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "33.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a33"
+    },
+    "cita": "El período de prueba no podrá superar los tres meses de trabajo efectivo en el caso del personal previsto en los artículos 6.2.a) y 7.2.a) de esta ley y los dos meses para el resto del personal.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-025",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, ¿qué retribución complementaria está destinada a remunerar al personal para atender a los usuarios de los servicios sanitarios de manera permanente y continuada?",
+      "opciones": [
+        "El complemento específico",
+        "El complemento de productividad",
+        "El complemento de atención continuada",
+        "El complemento de carrera"
+      ],
+      "explicacion": "El artículo 43.2.d) define el complemento de atención continuada con esa finalidad. El específico retribuye las condiciones particulares del puesto y el de productividad, el especial rendimiento y los objetivos."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, quina retribució complementària està destinada a remunerar el personal per atendre els usuaris dels serveis sanitaris de manera permanent i continuada?",
+      "opciones": [
+        "El complement específic",
+        "El complement de productivitat",
+        "El complement d'atenció continuada",
+        "El complement de carrera"
+      ],
+      "explicacion": "L'article 43.2.d) defineix el complement d'atenció continuada amb aquesta finalitat. L'específic retribueix les condicions particulars del lloc i el de productivitat, l'especial rendiment i els objectius."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "43.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a43"
+    },
+    "cita": "d) Complemento de atención continuada, destinado a remunerar al personal para atender a los usuarios de los servicios sanitarios de manera permanente y continuada.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-026",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, ¿en cuántas pagas se abona el importe anual del complemento de destino?",
+      "opciones": [
+        "En 14 pagas",
+        "En 12 pagas",
+        "En 2 pagas semestrales",
+        "En una única paga anual"
+      ],
+      "explicacion": "El artículo 43.2.a) dispone que el importe anual del complemento de destino, correspondiente al nivel del puesto que se desempeña, se abona en 14 pagas."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, en quantes pagues s'abona l'import anual del complement de destinació?",
+      "opciones": [
+        "En 14 pagues",
+        "En 12 pagues",
+        "En 2 pagues semestrals",
+        "En una única paga anual"
+      ],
+      "explicacion": "L'article 43.2.a) disposa que l'import anual del complement de destinació, corresponent al nivell del lloc que s'ocupa, s'abona en 14 pagues."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "43.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a43"
+    },
+    "cita": "El importe anual del complemento de destino se abonará en 14 pagas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-027",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, el personal estatutario tiene derecho a un descanso semanal mínimo ininterrumpido con una duración media de:",
+      "opciones": [
+        "12 horas semanales",
+        "36 horas semanales",
+        "24 horas semanales",
+        "48 horas semanales"
+      ],
+      "explicacion": "El artículo 52.1 fija una duración media de 24 horas semanales, que se incrementa con el descanso diario mínimo del artículo 51.2; el período de referencia para el cálculo es de dos meses (art. 52.2)."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, el personal estatutari té dret a un descans setmanal mínim ininterromput amb una durada mitjana de:",
+      "opciones": [
+        "12 hores setmanals",
+        "36 hores setmanals",
+        "24 hores setmanals",
+        "48 hores setmanals"
+      ],
+      "explicacion": "L'article 52.1 fixa una durada mitjana de 24 hores setmanals, que s'incrementa amb el descans diari mínim de l'article 51.2; el període de referència per al càlcul és de dos mesos (art. 52.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "52.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a52"
+    },
+    "cita": "El personal tendrá derecho a un período mínimo de descanso ininterrumpido con una duración media de 24 horas semanales",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-028",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una TCAI con plaza estatutaria fija accede a una plaza de formación sanitaria especializada mediante residencia. Según el Estatuto Marco, ¿en qué situación se la declara?",
+      "opciones": [
+        "Excedencia voluntaria por interés particular",
+        "Servicios bajo otro régimen jurídico",
+        "Excedencia por prestar servicios en el sector público",
+        "Servicios especiales"
+      ],
+      "explicacion": "El artículo 64.1 declara en servicios especiales al personal estatutario que accede a una plaza de formación sanitaria especializada mediante residencia, con cómputo de antigüedad, trienios y reserva de la plaza de origen."
+    },
+    "ca": {
+      "enunciado": "Una TCAI amb plaça estatutària fixa accedeix a una plaça de formació sanitària especialitzada mitjançant residència. Segons l'Estatut marc, en quina situació se la declara?",
+      "opciones": [
+        "Excedència voluntària per interès particular",
+        "Serveis sota un altre règim jurídic",
+        "Excedència per prestar serveis al sector públic",
+        "Serveis especials"
+      ],
+      "explicacion": "L'article 64.1 declara en serveis especials el personal estatutari que accedeix a una plaça de formació sanitària especialitzada mitjançant residència, amb còmput d'antiguitat, triennis i reserva de la plaça d'origen."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "64.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a64"
+    },
+    "cita": "El personal estatutario será declarado en situación de servicios especiales en los supuestos establecidos con carácter general para los funcionarios públicos, así como cuando acceda a plaza de formación sanitaria especializada mediante residencia",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-029",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 68 del Estatuto Marco, la suspensión firme de funciones determina la pérdida del puesto de trabajo cuando:",
+      "opciones": [
+        "Exceda de tres meses",
+        "Exceda de seis meses",
+        "Exceda de un año",
+        "Se imponga por cualquier falta grave, sea cual sea su duración"
+      ],
+      "explicacion": "El artículo 68.2 dispone que la suspensión firme determina la pérdida del puesto de trabajo cuando exceda de seis meses; por debajo de ese límite el interesado conserva su destino."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 68 de l'Estatut marc, la suspensió ferma de funcions determina la pèrdua del lloc de treball quan:",
+      "opciones": [
+        "Excedeixi els tres mesos",
+        "Excedeixi els sis mesos",
+        "Excedeixi un any",
+        "S'imposi per qualsevol falta greu, sigui quina sigui la seva durada"
+      ],
+      "explicacion": "L'article 68.2 disposa que la suspensió ferma determina la pèrdua del lloc de treball quan excedeix els sis mesos; per sota d'aquest límit l'interessat conserva la seva destinació."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "68.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a68"
+    },
+    "cita": "La suspensión firme determinará la pérdida del puesto de trabajo cuando exceda de seis meses.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-030",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, la falta injustificada de asistencia durante más de tres días continuados, cuando no constituya falta muy grave, es una falta:",
+      "opciones": [
+        "Grave",
+        "Leve",
+        "Muy grave en todo caso",
+        "Que no tiene carácter disciplinario y solo comporta la deducción de haberes"
+      ],
+      "explicacion": "El artículo 72.3.k) califica de grave la falta injustificada de asistencia durante más de tres días continuados, o la acumulación de cinco faltas en dos meses, si no constituye falta muy grave. La falta de asistencia que no llega a grave es leve (art. 72.4.b)."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, la falta injustificada d'assistència durant més de tres dies continuats, quan no constitueixi falta molt greu, és una falta:",
+      "opciones": [
+        "Greu",
+        "Lleu",
+        "Molt greu en tot cas",
+        "Que no té caràcter disciplinari i només comporta la deducció d'havers"
+      ],
+      "explicacion": "L'article 72.3.k) qualifica de greu la falta injustificada d'assistència durant més de tres dies continuats, o l'acumulació de cinc faltes en dos mesos, si no constitueix falta molt greu. La falta d'assistència que no arriba a greu és lleu (art. 72.4.b)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "72.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a72"
+    },
+    "cita": "Tendrán consideración de faltas graves: … k) La falta injustificada de asistencia durante más de tres días continuados, o la acumulación de cinco faltas en dos meses, computados desde la primera falta, cuando no constituyan falta muy grave.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-031",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Durante la suspensión provisional de funciones acordada como medida cautelar en un expediente disciplinario, según el Estatuto Marco, la persona interesada:",
+      "opciones": [
+        "Percibe la totalidad de sus retribuciones, básicas y complementarias",
+        "No percibe ninguna retribución hasta que se resuelva el expediente",
+        "Percibe solo el complemento de destino",
+        "Percibe las retribuciones básicas"
+      ],
+      "explicacion": "El artículo 75.2 dispone que durante la suspensión provisional se perciben las retribuciones básicas, que no puede exceder de seis meses salvo paralización imputable al interesado. Si el expediente no acaba en suspensión o separación, se abonan después las retribuciones dejadas de percibir."
+    },
+    "ca": {
+      "enunciado": "Durant la suspensió provisional de funcions acordada com a mesura cautelar en un expedient disciplinari, segons l'Estatut marc, la persona interessada:",
+      "opciones": [
+        "Percep la totalitat de les seves retribucions, bàsiques i complementàries",
+        "No percep cap retribució fins que es resolgui l'expedient",
+        "Percep només el complement de destinació",
+        "Percep les retribucions bàsiques"
+      ],
+      "explicacion": "L'article 75.2 disposa que durant la suspensió provisional es perceben les retribucions bàsiques, que no pot excedir els sis mesos llevat de paralització imputable a l'interessat. Si l'expedient no acaba en suspensió o separació, s'abonen després les retribucions deixades de percebre."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "75.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a75"
+    },
+    "cita": "Durante la suspensión provisional, el interesado percibirá las retribuciones básicas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-032",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Estatuto Marco, es personal estatutario de gestión y servicios quien tiene un nombramiento para:",
+      "opciones": [
+        "El ejercicio de una profesión sanitaria con título universitario",
+        "El ejercicio de una profesión sanitaria con título de formación profesional, como el de TCAI",
+        "El desempeño de funciones de gestión o el desarrollo de profesiones u oficios sin carácter sanitario",
+        "El desempeño exclusivo de cargos directivos de libre designación"
+      ],
+      "explicacion": "El artículo 7.1 define así al personal de gestión y servicios. Las profesiones sanitarias, incluidas las de formación profesional como la de TCAI, corresponden al personal estatutario sanitario (art. 6)."
+    },
+    "ca": {
+      "enunciado": "Segons l'Estatut marc, és personal estatutari de gestió i serveis qui té un nomenament per a:",
+      "opciones": [
+        "L'exercici d'una professió sanitària amb títol universitari",
+        "L'exercici d'una professió sanitària amb títol de formació professional, com el de TCAI",
+        "L'exercici de funcions de gestió o el desenvolupament de professions o oficis sense caràcter sanitari",
+        "L'exercici exclusiu de càrrecs directius de lliure designació"
+      ],
+      "explicacion": "L'article 7.1 defineix així el personal de gestió i serveis. Les professions sanitàries, incloses les de formació professional com la de TCAI, corresponen al personal estatutari sanitari (art. 6)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "7.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a7"
+    },
+    "cita": "Es personal estatutario de gestión y servicios quien ostenta tal condición en virtud de nombramiento expedido para el desempeño de funciones de gestión o para el desarrollo de profesiones u oficios que no tengan carácter sanitario.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-033",
+    "tema": 4,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 30.5 del Estatuto Marco, ¿qué requisito de edad se exige para participar en los procesos de selección de personal estatutario fijo?",
+      "opciones": [
+        "Tener cumplidos 16 años y no exceder de la edad de jubilación forzosa",
+        "Tener cumplidos 16 años, sin límite máximo de edad",
+        "Tener cumplidos 18 años y no haber cumplido los 60",
+        "Tener cumplidos 18 años y no exceder de la edad de jubilación forzosa"
+      ],
+      "explicacion": "El artículo 30.5.d) exige tener cumplidos 18 años y no exceder de la edad de jubilación forzosa. Los 16 años son la edad mínima general del TREBEP (art. 56.1), no la del Estatuto Marco."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 30.5 de l'Estatut marc, quin requisit d'edat s'exigeix per participar en els processos de selecció de personal estatutari fix?",
+      "opciones": [
+        "Haver complert 16 anys i no excedir l'edat de jubilació forçosa",
+        "Haver complert 16 anys, sense límit màxim d'edat",
+        "Haver complert 18 anys i no haver complert els 60",
+        "Haver complert 18 anys i no excedir l'edat de jubilació forçosa"
+      ],
+      "explicacion": "L'article 30.5.d) exigeix haver complert 18 anys i no excedir l'edat de jubilació forçosa. Els 16 anys són l'edat mínima general del TREBEP (art. 56.1), no la de l'Estatut marc."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "30.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a30"
+    },
+    "cita": "d) Tener cumplidos 18 años y no exceder de la edad de jubilación forzosa.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-034",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Una TCAI (personal sanitario de formación profesional) recibe un nombramiento de personal estatutario temporal sujeto a período de prueba. Según el artículo 33 del Estatuto Marco, ese período no puede superar:",
+      "opciones": [
+        "Dos meses de trabajo efectivo, ni la mitad de la duración del nombramiento si esta está precisada",
+        "Tres meses de trabajo efectivo, ni la mitad de la duración del nombramiento si esta está precisada",
+        "Quince días de trabajo efectivo, cualquiera que sea la duración del nombramiento",
+        "Seis meses de trabajo efectivo, ni la duración total del nombramiento"
+      ],
+      "explicacion": "El artículo 33.3 fija un máximo de tres meses para el personal de formación universitaria (arts. 6.2.a y 7.2.a) y de dos meses para el resto del personal, como el de formación profesional; en ningún caso puede exceder de la mitad de la duración del nombramiento, si esta está precisada."
+    },
+    "ca": {
+      "enunciado": "Una TCAI (personal sanitari de formació professional) rep un nomenament de personal estatutari temporal subjecte a període de prova. Segons l'article 33 de l'Estatut marc, aquest període no pot superar:",
+      "opciones": [
+        "Dos mesos de treball efectiu, ni la meitat de la durada del nomenament si aquesta hi està precisada",
+        "Tres mesos de treball efectiu, ni la meitat de la durada del nomenament si aquesta hi està precisada",
+        "Quinze dies de treball efectiu, sigui quina sigui la durada del nomenament",
+        "Sis mesos de treball efectiu, ni la durada total del nomenament"
+      ],
+      "explicacion": "L'article 33.3 fixa un màxim de tres mesos per al personal de formació universitària (arts. 6.2.a i 7.2.a) i de dos mesos per a la resta del personal, com el de formació professional; en cap cas no pot excedir la meitat de la durada del nomenament, si aquesta hi està precisada."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "33.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a33"
+    },
+    "cita": "El período de prueba no podrá superar los tres meses de trabajo efectivo en el caso del personal previsto en los artículos 6.2.a) y 7.2.a) de esta ley y los dos meses para el resto del personal.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-035",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Para participar en los procesos selectivos de promoción interna, el Estatuto Marco exige ostentar la titulación requerida, estar en servicio activo y tener nombramiento como personal estatutario fijo en la categoría de procedencia durante, al menos:",
+      "opciones": [
+        "Seis meses",
+        "Un año",
+        "Dos años",
+        "Cinco años"
+      ],
+      "explicacion": "El artículo 34.4 exige al menos dos años como personal estatutario fijo en la categoría de procedencia. Los cinco años de servicios son los que el artículo 34.5 pide para eximir del requisito de titulación en determinadas categorías."
+    },
+    "ca": {
+      "enunciado": "Per participar en els processos selectius de promoció interna, l'Estatut marc exigeix tenir la titulació requerida, estar en servei actiu i tenir nomenament com a personal estatutari fix en la categoria de procedència durant, almenys:",
+      "opciones": [
+        "Sis mesos",
+        "Un any",
+        "Dos anys",
+        "Cinc anys"
+      ],
+      "explicacion": "L'article 34.4 exigeix almenys dos anys com a personal estatutari fix en la categoria de procedència. Els cinc anys de serveis són els que l'article 34.5 demana per eximir del requisit de titulació en determinades categories."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "34.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a34"
+    },
+    "cita": "será requisito ostentar la titulación requerida y estar en servicio activo, y con nombramiento como personal estatutario fijo durante, al menos, dos años en la categoría de procedencia",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-036",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 55 del Estatuto Marco, y al margen de las jornadas especiales que pueda establecer la programación funcional de los centros, el tiempo de trabajo de la jornada ordinaria del personal nocturno no excederá de:",
+      "opciones": [
+        "8 horas ininterrumpidas",
+        "10 horas ininterrumpidas",
+        "12 horas ininterrumpidas",
+        "14 horas ininterrumpidas"
+      ],
+      "explicacion": "El artículo 55 limita la jornada ordinaria del personal nocturno a 12 horas ininterrumpidas, aunque la programación funcional de los centros puede establecer jornadas de hasta 24 horas en determinados servicios o unidades por razones organizativas o asistenciales."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 55 de l'Estatut marc, i al marge de les jornades especials que pugui establir la programació funcional dels centres, el temps de treball de la jornada ordinària del personal nocturn no ha d'excedir:",
+      "opciones": [
+        "8 hores ininterrompudes",
+        "10 hores ininterrompudes",
+        "12 hores ininterrompudes",
+        "14 hores ininterrompudes"
+      ],
+      "explicacion": "L'article 55 limita la jornada ordinària del personal nocturn a 12 hores ininterrompudes, tot i que la programació funcional dels centres pot establir jornades de fins a 24 hores en determinats serveis o unitats per raons organitzatives o assistencials."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "55",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a55"
+    },
+    "cita": "El tiempo de trabajo correspondiente a la jornada ordinaria del personal nocturno no excederá de 12 horas ininterrumpidas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-037",
+    "tema": 4,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 68 del Estatuto Marco, la suspensión firme de funciones determina la pérdida del puesto de trabajo cuando excede de:",
+      "opciones": [
+        "Seis meses",
+        "Un año",
+        "Dos años",
+        "Tres años"
+      ],
+      "explicacion": "El artículo 68.2 establece que la suspensión firme determina la pérdida del puesto de trabajo cuando exceda de seis meses; en coherencia, el artículo 73.1.c) dispone que si la suspensión no supera los seis meses el interesado no pierde su destino."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 68 de l'Estatut marc, la suspensió ferma de funcions determina la pèrdua del lloc de treball quan excedeix:",
+      "opciones": [
+        "Sis mesos",
+        "Un any",
+        "Dos anys",
+        "Tres anys"
+      ],
+      "explicacion": "L'article 68.2 estableix que la suspensió ferma determina la pèrdua del lloc de treball quan excedeixi sis mesos; en coherència, l'article 73.1.c) disposa que si la suspensió no supera els sis mesos l'interessat no perd la seva destinació."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "68.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a68"
+    },
+    "cita": "La suspensión firme determinará la pérdida del puesto de trabajo cuando exceda de seis meses.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-038",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 9 quater del Estatuto Marco, el incumplimiento del plazo máximo de permanencia como personal estatutario temporal da lugar a una compensación económica equivalente a:",
+      "opciones": [
+        "Doce días de retribuciones fijas por año de servicio, hasta un máximo de seis mensualidades",
+        "Quince días de retribuciones fijas por año de servicio, hasta un máximo de doce mensualidades",
+        "Veinte días de retribuciones fijas por año de servicio, hasta un máximo de veinticuatro mensualidades",
+        "Veinte días de retribuciones fijas por año de servicio, hasta un máximo de doce mensualidades"
+      ],
+      "explicacion": "El artículo 9 quater.4 fija la compensación en veinte días de retribuciones fijas por año de servicio, prorrateándose por meses los períodos inferiores a un año, hasta un máximo de doce mensualidades. No procede si la relación finaliza por causas disciplinarias o por renuncia voluntaria."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 9 quater de l'Estatut marc, l'incompliment del termini màxim de permanència com a personal estatutari temporal dona lloc a una compensació econòmica equivalent a:",
+      "opciones": [
+        "Dotze dies de retribucions fixes per any de servei, fins a un màxim de sis mensualitats",
+        "Quinze dies de retribucions fixes per any de servei, fins a un màxim de dotze mensualitats",
+        "Vint dies de retribucions fixes per any de servei, fins a un màxim de vint-i-quatre mensualitats",
+        "Vint dies de retribucions fixes per any de servei, fins a un màxim de dotze mensualitats"
+      ],
+      "explicacion": "L'article 9 quater.4 fixa la compensació en vint dies de retribucions fixes per any de servei, amb prorrateig per mesos dels períodes inferiors a un any, fins a un màxim de dotze mensualitats. No és procedent si la relació finalitza per causes disciplinàries o per renúncia voluntària."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "9 quater.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101"
+    },
+    "cita": "que será equivalente a veinte días de sus retribuciones fijas por año de servicio, en virtud de la normativa específica que le sea de aplicación, prorrateándose por meses los períodos de tiempo inferiores a un año, hasta un máximo de doce mensualidades",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t04-039",
+    "tema": 4,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 60 del Estatuto Marco, las comunidades autónomas determinan la limitación máxima de la jornada a tiempo parcial respecto a la jornada completa, con el límite máximo, en cómputo anual, del:",
+      "opciones": [
+        "25 por ciento de la jornada ordinaria",
+        "33 por ciento de la jornada ordinaria",
+        "50 por ciento de la jornada ordinaria",
+        "75 por ciento de la jornada ordinaria"
+      ],
+      "explicacion": "El artículo 60.2 fija como límite máximo de la jornada a tiempo parcial el 75 por ciento de la jornada ordinaria, en cómputo anual, o el que proporcionalmente corresponda si se trata de un nombramiento temporal de menor duración."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 60 de l'Estatut marc, les comunitats autònomes determinen la limitació màxima de la jornada a temps parcial respecte a la jornada completa, amb el límit màxim, en còmput anual, del:",
+      "opciones": [
+        "25 per cent de la jornada ordinària",
+        "33 per cent de la jornada ordinària",
+        "50 per cent de la jornada ordinària",
+        "75 per cent de la jornada ordinària"
+      ],
+      "explicacion": "L'article 60.2 fixa com a límit màxim de la jornada a temps parcial el 75 per cent de la jornada ordinària, en còmput anual, o el que proporcionalment correspongui si es tracta d'un nomenament temporal de durada inferior."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-23101",
+      "norma": "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud",
+      "articulo": "60.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23101#a60"
+    },
+    "cita": "con el límite máximo del 75 por ciento de la jornada ordinaria, en cómputo anual",
+    "origen": "ia"
   }
 ]

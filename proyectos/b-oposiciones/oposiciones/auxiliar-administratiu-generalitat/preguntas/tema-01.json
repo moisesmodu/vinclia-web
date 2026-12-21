@@ -838,5 +838,600 @@
     },
     "cita": "La moción de censura debe ser propuesta como mínimo por una quinta parte de los diputados o por dos grupos parlamentarios",
     "origen": "ia"
+  },
+  {
+    "id": "agen-t01-025",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 12 de la Constitución, los españoles son mayores de edad a los:",
+      "opciones": [
+        "Dieciocho años",
+        "Dieciséis años",
+        "Catorce años",
+        "Veintiún años"
+      ],
+      "explicacion": "El artículo 12 de la Constitución fija la mayoría de edad de los españoles en los dieciocho años."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 12 de la Constitució, els espanyols són majors d'edat als:",
+      "opciones": [
+        "Divuit anys",
+        "Setze anys",
+        "Catorze anys",
+        "Vint-i-un anys"
+      ],
+      "explicacion": "L'article 12 de la Constitució fixa la majoria d'edat dels espanyols als divuit anys."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12"
+    },
+    "cita": "Los españoles son mayores de edad a los dieciocho años.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-026",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Un formulario de solicitud de una ayuda incluye un campo obligatorio en el que el solicitante debe indicar su religión. Según el artículo 16.2 de la Constitución:",
+      "opciones": [
+        "Es correcto si la ayuda la concede una administración autonómica",
+        "Nadie puede ser obligado a declarar sobre su ideología, religión o creencias, por lo que el campo no puede ser obligatorio",
+        "Es correcto si el dato se trata de forma confidencial",
+        "Solo puede exigirse a las personas extranjeras"
+      ],
+      "explicacion": "El artículo 16.2 de la Constitución garantiza que nadie puede ser obligado a declarar sobre su ideología, religión o creencias, con independencia de la administración o de la confidencialidad del tratamiento."
+    },
+    "ca": {
+      "enunciado": "Un formulari de sol·licitud d'un ajut inclou un camp obligatori en què el sol·licitant ha d'indicar la seva religió. Segons l'article 16.2 de la Constitució:",
+      "opciones": [
+        "És correcte si l'ajut el concedeix una administració autonòmica",
+        "Ningú no pot ser obligat a declarar sobre la seva ideologia, religió o creences, per la qual cosa el camp no pot ser obligatori",
+        "És correcte si la dada es tracta de manera confidencial",
+        "Només es pot exigir a les persones estrangeres"
+      ],
+      "explicacion": "L'article 16.2 de la Constitució garanteix que ningú no pot ser obligat a declarar sobre la seva ideologia, religió o creences, amb independència de l'administració o de la confidencialitat del tractament."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "16.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+    },
+    "cita": "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-027",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 20.5 de la Constitución, el secuestro de publicaciones, grabaciones y otros medios de información solo puede acordarse:",
+      "opciones": [
+        "Por orden del Ministerio del Interior, en caso de urgencia",
+        "Por acuerdo del Gobierno de la comunidad autónoma donde se difunden",
+        "En virtud de resolución judicial",
+        "Por decisión de la autoridad audiovisual competente, con posterior control judicial"
+      ],
+      "explicacion": "El artículo 20.5 reserva exclusivamente a una resolución judicial el secuestro de publicaciones, grabaciones y otros medios de información; ninguna autoridad administrativa puede acordarlo."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 20.5 de la Constitució, el segrest de publicacions, enregistraments i altres mitjans d'informació només es pot acordar:",
+      "opciones": [
+        "Per ordre del Ministeri de l'Interior, en cas d'urgència",
+        "Per acord del Govern de la comunitat autònoma on es difonen",
+        "En virtut d'una resolució judicial",
+        "Per decisió de l'autoritat audiovisual competent, amb control judicial posterior"
+      ],
+      "explicacion": "L'article 20.5 reserva exclusivament a una resolució judicial el segrest de publicacions, enregistraments i altres mitjans d'informació; cap autoritat administrativa no el pot acordar."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "20.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+    },
+    "cita": "Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-028",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un grupo de vecinos constituye una asociación cultural y pregunta en la oficina para qué sirve inscribirla en el registro. Según el artículo 22.3 de la Constitución, las asociaciones deben inscribirse en un registro:",
+      "opciones": [
+        "Para adquirir existencia legal, ya que sin inscripción la asociación es ilegal",
+        "Para obtener la autorización administrativa que les permite funcionar",
+        "Solo si quieren recibir subvenciones públicas",
+        "A los solos efectos de publicidad"
+      ],
+      "explicacion": "El artículo 22.3 dispone que la inscripción registral de las asociaciones lo es a los solos efectos de publicidad: no es una autorización ni condiciona su legalidad, que depende de sus fines y medios (art. 22.2)."
+    },
+    "ca": {
+      "enunciado": "Un grup de veïns constitueix una associació cultural i pregunta a l'oficina per a què serveix inscriure-la al registre. Segons l'article 22.3 de la Constitució, les associacions s'han d'inscriure en un registre:",
+      "opciones": [
+        "Per adquirir existència legal, ja que sense inscripció l'associació és il·legal",
+        "Per obtenir l'autorització administrativa que els permet funcionar",
+        "Només si volen rebre subvencions públiques",
+        "Als sols efectes de publicitat"
+      ],
+      "explicacion": "L'article 22.3 disposa que la inscripció registral de les associacions ho és als sols efectes de publicitat: no és una autorització ni en condiciona la legalitat, que depèn de les seves finalitats i mitjans (art. 22.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "22.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+    },
+    "cita": "Las asociaciones constituidas al amparo de este artículo deberán inscribirse en un registro a los solos efectos de publicidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-029",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Se redacta un proyecto de reglamento que prevé, para el impago de una sanción administrativa, su sustitución por un arresto domiciliario. Según el artículo 25.3 de la Constitución:",
+      "opciones": [
+        "No es posible, porque la Administración civil no puede imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad",
+        "Es posible si la sustitución está prevista en una norma con rango de ley",
+        "Es posible si el arresto no supera las cuarenta y ocho horas",
+        "Es posible si la persona sancionada da su consentimiento"
+      ],
+      "explicacion": "El artículo 25.3 prohíbe a la Administración civil imponer sanciones que impliquen privación de libertad, ni directamente ni de forma subsidiaria, como sería sustituir la multa impagada por un arresto."
+    },
+    "ca": {
+      "enunciado": "Es redacta un projecte de reglament que preveu, per a l'impagament d'una sanció administrativa, que se substitueixi per un arrest domiciliari. Segons l'article 25.3 de la Constitució:",
+      "opciones": [
+        "No és possible, perquè l'Administració civil no pot imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat",
+        "És possible si la substitució està prevista en una norma amb rang de llei",
+        "És possible si l'arrest no supera les quaranta-vuit hores",
+        "És possible si la persona sancionada hi dona el consentiment"
+      ],
+      "explicacion": "L'article 25.3 prohibeix a l'Administració civil imposar sancions que impliquin privació de llibertat, ni directament ni de manera subsidiària, com seria substituir la multa impagada per un arrest."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "25.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+    },
+    "cita": "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-030",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 111 del Estatuto de Autonomía, en las materias que el Estatuto atribuye a la Generalitat de forma compartida con el Estado, corresponden a la Generalitat:",
+      "opciones": [
+        "Únicamente la función ejecutiva, incluida la potestad reglamentaria de organización",
+        "La potestad legislativa, la potestad reglamentaria y la función ejecutiva, en el marco de las bases que fije el Estado",
+        "De forma íntegra la potestad legislativa, la potestad reglamentaria y la función ejecutiva, sin sujeción a la legislación estatal",
+        "La potestad reglamentaria y la función ejecutiva, mientras que la potestad legislativa corresponde al Estado"
+      ],
+      "explicacion": "En las competencias compartidas (art. 111) la Generalitat ejerce la potestad legislativa, la reglamentaria y la ejecutiva, pero en el marco de las bases estatales; la potestad reglamentaria y la función ejecutiva sin potestad legislativa son propias de las competencias ejecutivas (art. 112), y la plenitud sin bases, de las exclusivas (art. 110)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 111 de l'Estatut d'autonomia, en les matèries que l'Estatut atribueix a la Generalitat de manera compartida amb l'Estat, corresponen a la Generalitat:",
+      "opciones": [
+        "Únicament la funció executiva, inclosa la potestat reglamentària d'organització",
+        "La potestat legislativa, la potestat reglamentària i la funció executiva, en el marc de les bases que fixi l'Estat",
+        "De manera íntegra la potestat legislativa, la potestat reglamentària i la funció executiva, sense subjecció a la legislació estatal",
+        "La potestat reglamentària i la funció executiva, mentre que la potestat legislativa correspon a l'Estat"
+      ],
+      "explicacion": "En les competències compartides (art. 111) la Generalitat exerceix la potestat legislativa, la reglamentària i l'executiva, però en el marc de les bases estatals; la potestat reglamentària i la funció executiva sense potestat legislativa són pròpies de les competències executives (art. 112), i la plenitud sense bases, de les exclusives (art. 110)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "111",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a111"
+    },
+    "cita": "En las materias que el Estatuto atribuye a la Generalitat de forma compartida con el Estado, corresponden a la Generalitat la potestad legislativa, la potestad reglamentaria y la función ejecutiva, en el marco de las bases que fije el Estado",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-031",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona presenta en una oficina de la Generalitat un contrato privado redactado íntegramente en castellano, y un compañero duda de que sea válido. Según el artículo 32 del Estatuto de Autonomía:",
+      "opciones": [
+        "Solo es válido si se acompaña de una traducción jurada al catalán",
+        "Es válido, pero solo produce efectos fuera de Cataluña",
+        "Tiene, en cuanto a la lengua, plena validez y eficacia, porque está redactado en una de las dos lenguas oficiales",
+        "Es válido únicamente si la persona acredita no conocer el catalán"
+      ],
+      "explicacion": "El artículo 32 del Estatuto establece que los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia, y reconoce el derecho a no ser discriminado por razones lingüísticas."
+    },
+    "ca": {
+      "enunciado": "Una persona presenta en una oficina de la Generalitat un contracte privat redactat íntegrament en castellà, i un company dubta que sigui vàlid. Segons l'article 32 de l'Estatut d'autonomia:",
+      "opciones": [
+        "Només és vàlid si s'acompanya d'una traducció jurada al català",
+        "És vàlid, però només produeix efectes fora de Catalunya",
+        "Té, pel que fa a la llengua, plena validesa i eficàcia, perquè està redactat en una de les dues llengües oficials",
+        "És vàlid únicament si la persona acredita que no coneix el català"
+      ],
+      "explicacion": "L'article 32 de l'Estatut estableix que els actes jurídics fets en qualsevol de les dues llengües oficials tenen, pel que fa a la llengua, plena validesa i eficàcia, i reconeix el dret a no ser discriminat per raons lingüístiques."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "32",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a32"
+    },
+    "cita": "Los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-032",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "El presidente de la Generalitat es hospitalizado y el vicepresidente del Gobierno ejerce su suplencia. Según el artículo 6.3 de la Ley 13/2008, ¿qué atribución del cargo NO permite ejercer la suplencia?",
+      "opciones": [
+        "Presidir las reuniones del Gobierno",
+        "Firmar los decretos acordados por el Gobierno",
+        "Representar a la Generalitat en un acto oficial",
+        "Disolver anticipadamente la legislatura"
+      ],
+      "explicacion": "El artículo 6.3 excluye de la suplencia y de la sustitución tres atribuciones: plantear una cuestión de confianza, designar y cesar a los consejeros y disolver anticipadamente la legislatura."
+    },
+    "ca": {
+      "enunciado": "El president de la Generalitat és hospitalitzat i el vicepresident del Govern n'exerceix la suplència. Segons l'article 6.3 de la Llei 13/2008, quina atribució del càrrec NO permet exercir la suplència?",
+      "opciones": [
+        "Presidir les reunions del Govern",
+        "Signar els decrets acordats pel Govern",
+        "Representar la Generalitat en un acte oficial",
+        "Dissoldre anticipadament la legislatura"
+      ],
+      "explicacion": "L'article 6.3 exclou de la suplència i de la substitució tres atribucions: plantejar una qüestió de confiança, designar i fer cessar els consellers i dissoldre anticipadament la legislatura."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2008-19526",
+      "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+      "articulo": "6.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a6"
+    },
+    "cita": "Ni la suplencia ni la sustitución del presidente o presidenta de la Generalidad permiten ejercer las atribuciones del cargo relativas al planteamiento de una cuestión de confianza, a la designación y el cese de los consejeros o a la disolución anticipada de la legislatura.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-033",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En una reunión del Gobierno de la Generalitat se vota un acuerdo y se produce un empate. Según el artículo 29.1 de la Ley 13/2008:",
+      "opciones": [
+        "Decide el voto del presidente o presidenta de la Generalitat, que es dirimente",
+        "El acuerdo se entiende rechazado",
+        "Debe repetirse la votación en la siguiente reunión",
+        "Decide el voto del consejero o consejera que haya hecho la propuesta"
+      ],
+      "explicacion": "El artículo 29.1 establece que el Gobierno decide por mayoría simple y que, en caso de empate, el voto del presidente o presidenta de la Generalitat es dirimente."
+    },
+    "ca": {
+      "enunciado": "En una reunió del Govern de la Generalitat es vota un acord i es produeix un empat. Segons l'article 29.1 de la Llei 13/2008:",
+      "opciones": [
+        "Decideix el vot del president o presidenta de la Generalitat, que és diriment",
+        "L'acord s'entén rebutjat",
+        "S'ha de repetir la votació a la reunió següent",
+        "Decideix el vot del conseller o consellera que ha fet la proposta"
+      ],
+      "explicacion": "L'article 29.1 estableix que el Govern decideix per majoria simple i que, en cas d'empat, el vot del president o presidenta de la Generalitat és diriment."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2008-19526",
+      "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+      "articulo": "29.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a29"
+    },
+    "cita": "Las decisiones del Gobierno se adoptan por mayoría simple. En caso de empate, el voto del presidente o presidenta de la Generalidad es dirimente.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-034",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 9.1 de la Ley 13/2008, la presidencia de la Generalitat es incompatible con cualquier función pública que no derive del ejercicio del cargo, a excepción de:",
+      "opciones": [
+        "La condición de alcalde o alcaldesa",
+        "La condición de diputado o diputada al Parlamento",
+        "La condición de senador o senadora en representación de la Generalitat",
+        "La condición de miembro del Consejo de Garantías Estatutarias"
+      ],
+      "explicacion": "El artículo 9.1 solo exceptúa de la incompatibilidad la condición de diputado o diputada al Parlamento; cualquier otra función pública que no derive del cargo es incompatible."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 9.1 de la Llei 13/2008, la presidència de la Generalitat és incompatible amb qualsevol funció pública que no derivi de l'exercici del càrrec, llevat de:",
+      "opciones": [
+        "La condició d'alcalde o alcaldessa",
+        "La condició de diputat o diputada al Parlament",
+        "La condició de senador o senadora en representació de la Generalitat",
+        "La condició de membre del Consell de Garanties Estatutàries"
+      ],
+      "explicacion": "L'article 9.1 només exceptua de la incompatibilitat la condició de diputat o diputada al Parlament; qualsevol altra funció pública que no derivi del càrrec és incompatible."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2008-19526",
+      "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a9"
+    },
+    "cita": "La presidencia de la Generalidad es incompatible con cualquier función pública que no se derive del ejercicio del cargo, a excepción de la condición de diputado o diputada al Parlamento.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-035",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 16.3 de la Constitución, respecto de las confesiones religiosas:",
+      "opciones": [
+        "Ninguna confesión tiene carácter estatal",
+        "La religión católica es la religión oficial del Estado",
+        "Tienen carácter estatal las confesiones de notorio arraigo",
+        "Los poderes públicos no pueden cooperar con ninguna confesión"
+      ],
+      "explicacion": "El artículo 16.3 de la Constitución dispone que ninguna confesión tendrá carácter estatal. Los poderes públicos, además, mantienen relaciones de cooperación con la Iglesia Católica y las demás confesiones, por lo que la última opción es falsa."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 16.3 de la Constitució, pel que fa a les confessions religioses:",
+      "opciones": [
+        "Cap confessió té caràcter estatal",
+        "La religió catòlica és la religió oficial de l'Estat",
+        "Tenen caràcter estatal les confessions de notori arrelament",
+        "Els poders públics no poden cooperar amb cap confessió"
+      ],
+      "explicacion": "L'article 16.3 de la Constitució disposa que cap confessió tindrà caràcter estatal. Els poders públics, a més, mantenen relacions de cooperació amb l'Església catòlica i les altres confessions, de manera que l'última opció és falsa."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "16.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+    },
+    "cita": "Ninguna confesión tendrá carácter estatal.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-036",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El alcalde de un municipio considera que una revista local ha publicado informaciones falsas y ordena, por decreto, retirar todos los ejemplares de los quioscos. Según el artículo 20.5 de la Constitución:",
+      "opciones": [
+        "Puede hacerlo si motiva la orden en la protección del derecho al honor",
+        "Puede hacerlo, siempre que lo comunique al juez en el plazo de setenta y dos horas",
+        "No puede hacerlo, porque el secuestro de publicaciones solo puede acordarse en virtud de resolución judicial",
+        "No puede hacerlo, porque el secuestro de publicaciones solo puede acordarlo el Gobierno"
+      ],
+      "explicacion": "El artículo 20.5 de la Constitución reserva el secuestro de publicaciones, grabaciones y otros medios de información a la resolución judicial; ninguna autoridad administrativa puede acordarlo, ni siquiera invocando el derecho al honor."
+    },
+    "ca": {
+      "enunciado": "L'alcalde d'un municipi considera que una revista local ha publicat informacions falses i ordena, per decret, retirar tots els exemplars dels quioscos. Segons l'article 20.5 de la Constitució:",
+      "opciones": [
+        "Ho pot fer si motiva l'ordre en la protecció del dret a l'honor",
+        "Ho pot fer, sempre que ho comuniqui al jutge en el termini de setanta-dues hores",
+        "No ho pot fer, perquè el segrest de publicacions només es pot acordar en virtut de resolució judicial",
+        "No ho pot fer, perquè el segrest de publicacions només el pot acordar el Govern"
+      ],
+      "explicacion": "L'article 20.5 de la Constitució reserva el segrest de publicacions, gravacions i altres mitjans d'informació a la resolució judicial; cap autoritat administrativa no el pot acordar, ni tan sols invocant el dret a l'honor."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "20.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+    },
+    "cita": "Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-037",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 27.4 de la Constitución, la enseñanza básica es:",
+      "opciones": [
+        "Obligatoria, y gratuita únicamente en los centros públicos",
+        "Obligatoria y gratuita",
+        "Voluntaria y gratuita",
+        "Obligatoria hasta la mayoría de edad"
+      ],
+      "explicacion": "El artículo 27.4 de la Constitución dice, sin más matices, que la enseñanza básica es obligatoria y gratuita. No limita la gratuidad a los centros públicos ni fija la obligatoriedad hasta la mayoría de edad."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 27.4 de la Constitució, l'ensenyament bàsic és:",
+      "opciones": [
+        "Obligatori, i gratuït únicament als centres públics",
+        "Obligatori i gratuït",
+        "Voluntari i gratuït",
+        "Obligatori fins a la majoria d'edat"
+      ],
+      "explicacion": "L'article 27.4 de la Constitució diu, sense més matisos, que l'ensenyament bàsic és obligatori i gratuït. No limita la gratuïtat als centres públics ni fixa l'obligatorietat fins a la majoria d'edat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "27.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27"
+    },
+    "cita": "La enseñanza básica es obligatoria y gratuita.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-038",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 28.2 de la Constitución, la ley que regule el ejercicio del derecho de huelga debe establecer las garantías precisas para asegurar:",
+      "opciones": [
+        "El mantenimiento de los servicios esenciales de la comunidad",
+        "El funcionamiento normal de todos los servicios públicos",
+        "La continuidad de la actividad productiva de las empresas",
+        "El mantenimiento del orden público protegido por la ley"
+      ],
+      "explicacion": "El artículo 28.2 de la Constitución solo exige garantizar el mantenimiento de los servicios esenciales de la comunidad, no el funcionamiento normal de todos los servicios públicos. El orden público protegido por la ley es el límite de la libertad religiosa (art. 16.1)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 28.2 de la Constitució, la llei que reguli l'exercici del dret de vaga ha d'establir les garanties necessàries per assegurar:",
+      "opciones": [
+        "El manteniment dels serveis essencials de la comunitat",
+        "El funcionament normal de tots els serveis públics",
+        "La continuïtat de l'activitat productiva de les empreses",
+        "El manteniment de l'ordre públic protegit per la llei"
+      ],
+      "explicacion": "L'article 28.2 de la Constitució només exigeix garantir el manteniment dels serveis essencials de la comunitat, no el funcionament normal de tots els serveis públics. L'ordre públic protegit per la llei és el límit de la llibertat religiosa (art. 16.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española de 1978",
+      "articulo": "28.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28"
+    },
+    "cita": "La ley que regule el ejercicio de este derecho establecerá las garantías precisas para asegurar el mantenimiento de los servicios esenciales de la comunidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-039",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Dos particulares firman en Cataluña un contrato redactado únicamente en castellano. Según el artículo 32 del Estatuto de Autonomía, en cuanto a la lengua, ese acto jurídico:",
+      "opciones": [
+        "Solo es válido si se acompaña de una traducción al catalán",
+        "Es válido, pero no tiene eficacia ante las administraciones catalanas hasta que se traduzca",
+        "Tiene plena validez y eficacia",
+        "Solo es válido si ambas partes acreditan que conocen el castellano"
+      ],
+      "explicacion": "El artículo 32 del Estatuto dispone que los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia, sin necesidad de traducción."
+    },
+    "ca": {
+      "enunciado": "Dos particulars signen a Catalunya un contracte redactat únicament en castellà. Segons l'article 32 de l'Estatut d'autonomia, pel que fa a la llengua, aquest acte jurídic:",
+      "opciones": [
+        "Només és vàlid si s'acompanya d'una traducció al català",
+        "És vàlid, però no té eficàcia davant les administracions catalanes fins que es tradueixi",
+        "Té plena validesa i eficàcia",
+        "Només és vàlid si totes dues parts acrediten que coneixen el castellà"
+      ],
+      "explicacion": "L'article 32 de l'Estatut disposa que els actes jurídics fets en qualsevol de les dues llengües oficials tenen, pel que fa a la llengua, plena validesa i eficàcia, sense necessitat de traducció."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "32",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a32"
+    },
+    "cita": "Los actos jurídicos realizados en cualquiera de las dos lenguas oficiales tienen, en cuanto a la lengua, plena validez y eficacia.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-040",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 67.6 del Estatuto, ¿cuál de las siguientes funciones corresponde al presidente o presidenta de la Generalitat como representante ordinario del Estado en Cataluña?",
+      "opciones": [
+        "Nombrar a los consejeros y a las consejeras del Gobierno",
+        "Promulgar, en nombre del Rey, las leyes, los decretos leyes y los decretos legislativos de Cataluña y ordenar su publicación",
+        "Plantear al Parlamento una cuestión de confianza",
+        "Convocar y presidir las reuniones del Gobierno"
+      ],
+      "explicacion": "El artículo 67.6.a) del Estatuto atribuye al presidente, como representante ordinario del Estado en Cataluña, la promulgación de las leyes en nombre del Rey. Las otras opciones son atribuciones que ejerce como director de la acción del Gobierno."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 67.6 de l'Estatut, quina de les funcions següents correspon al president o presidenta de la Generalitat com a representant ordinari de l'Estat a Catalunya?",
+      "opciones": [
+        "Nomenar els consellers i les conselleres del Govern",
+        "Promulgar, en nom del rei, les lleis, els decrets llei i els decrets legislatius de Catalunya i ordenar-ne la publicació",
+        "Plantejar al Parlament una qüestió de confiança",
+        "Convocar i presidir les reunions del Govern"
+      ],
+      "explicacion": "L'article 67.6.a) de l'Estatut atribueix al president, com a representant ordinari de l'Estat a Catalunya, la promulgació de les lleis en nom del rei. Les altres opcions són atribucions que exerceix com a director de l'acció del Govern."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "67.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a67"
+    },
+    "cita": "Promulgar, en nombre del Rey, las leyes, los Decretos leyes y los Decretos Legislativos de Cataluña y ordenar su publicación.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t01-041",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 10 de la Ley 13/2008, el presidente o presidenta de la Generalitat debe convocar la sesión constitutiva de la legislatura en el plazo de:",
+      "opciones": [
+        "Los diez días siguientes a la fecha de las elecciones",
+        "Los quince días siguientes a la fecha de las elecciones",
+        "Los veinte días siguientes a la fecha de las elecciones",
+        "Los treinta días siguientes a la fecha de las elecciones"
+      ],
+      "explicacion": "El artículo 10.d) de la Ley 13/2008 incluye, entre las atribuciones del presidente en representación de la Generalitat, convocar la sesión constitutiva de la legislatura en el plazo de los veinte días siguientes a la fecha de las elecciones."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 10 de la Llei 13/2008, el president o presidenta de la Generalitat ha de convocar la sessió constitutiva de la legislatura en el termini de:",
+      "opciones": [
+        "Els deu dies següents a la data de les eleccions",
+        "Els quinze dies següents a la data de les eleccions",
+        "Els vint dies següents a la data de les eleccions",
+        "Els trenta dies següents a la data de les eleccions"
+      ],
+      "explicacion": "L'article 10.d) de la Llei 13/2008 inclou, entre les atribucions del president en representació de la Generalitat, convocar la sessió constitutiva de la legislatura en el termini dels vint dies següents a la data de les eleccions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2008-19526",
+      "norma": "Ley 13/2008, de 5 de noviembre, de la presidencia de la Generalidad y del Gobierno",
+      "articulo": "10",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-19526#a10"
+    },
+    "cita": "Convocar, en el plazo de los veinte días siguientes a la fecha de las elecciones, la sesión constitutiva de la legislatura.",
+    "origen": "ia"
   }
 ]

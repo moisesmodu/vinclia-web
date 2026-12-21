@@ -187,7 +187,7 @@
         "El Consejo de Dirección y el gerente de cada región sanitaria",
         "La Comisión Ejecutiva y los servicios corporativos"
       ],
-      "explicacion": "El artículo 6.1 señala como órganos de dirección el Consejo de Administración y el director o directora gerente. El Consejo General de Participación es un órgano de participación comunitaria y las gerencias territoriales y los servicios corporativos son órganos de gestión."
+      "explicacion": "El artículo 6.1 señala como órganos de dirección el Consejo de Administración y el director o directora gerente. El Consejo General de Participación es un órgano de participación comunitaria y los servicios corporativos son órganos de gestión (art. 6.6)."
     },
     "ca": {
       "enunciado": "Quins són els òrgans de direcció de l'Institut Català de la Salut?",
@@ -197,7 +197,7 @@
         "El Consell de Direcció i el gerent de cada regió sanitària",
         "La Comissió Executiva i els serveis corporatius"
       ],
-      "explicacion": "L'article 6.1 assenyala com a òrgans de direcció el Consell d'Administració i el director o directora gerent. El Consell General de Participació és un òrgan de participació comunitària, i les gerències territorials i els serveis corporatius són òrgans de gestió."
+      "explicacion": "L'article 6.1 assenyala com a òrgans de direcció el Consell d'Administració i el director o directora gerent. El Consell General de Participació és un òrgan de participació comunitària i els serveis corporatius són òrgans de gestió (art. 6.6)."
     },
     "fuente": {
       "tipo": "boe",
@@ -222,7 +222,7 @@
         "El Consejo General de Participación",
         "La unidad de gestión de atención primaria"
       ],
-      "explicacion": "El artículo 6.2 menciona como órganos de participación comunitaria el Consejo General de Participación y los consejos de participación de los centros, servicios y establecimientos. La gerencia territorial y las unidades de gestión son órganos de gestión (art. 6.6)."
+      "explicacion": "El artículo 6.2 menciona como órganos de participación comunitaria el Consejo General de Participación y los consejos de participación de los centros, servicios y establecimientos. Las unidades de gestión son órganos de gestión (art. 6.6) y la gerencia territorial no es un órgano de participación."
     },
     "ca": {
       "enunciado": "Quin dels següents és un òrgan de participació comunitària de l'Institut Català de la Salut?",
@@ -232,7 +232,7 @@
         "El Consell General de Participació",
         "La unitat de gestió d'atenció primària"
       ],
-      "explicacion": "L'article 6.2 esmenta com a òrgans de participació comunitària el Consell General de Participació i els consells de participació dels centres, serveis i establiments. La gerència territorial i les unitats de gestió són òrgans de gestió (art. 6.6)."
+      "explicacion": "L'article 6.2 esmenta com a òrgans de participació comunitària el Consell General de Participació i els consells de participació dels centres, serveis i establiments. Les unitats de gestió són òrgans de gestió (art. 6.6) i la gerència territorial no és un òrgan de participació."
     },
     "fuente": {
       "tipo": "boe",
@@ -292,7 +292,7 @@
         "Las regiones sanitarias, los sectores sanitarios y las áreas básicas de salud",
         "El Consejo General de Participación y los consejos de participación de los centros"
       ],
-      "explicacion": "El artículo 6.6 (redacción de la Ley 11/2026, que suprimió las gerencias territoriales de esta lista) enumera como órganos de gestión los servicios corporativos y las unidades de gestión de los centros, servicios y establecimientos. Las regiones y sectores sanitarios son demarcaciones del Servicio Catalán de la Salud."
+      "explicacion": "El artículo 6.6 (redacción de la Ley 11/2026) enumera como órganos de gestión los servicios corporativos y las unidades de gestión de los centros, servicios y establecimientos; las gerencias territoriales ya no figuran. Las regiones y sectores sanitarios son demarcaciones del Servicio Catalán de la Salud."
     },
     "ca": {
       "enunciado": "Segons l'article 6 de la Llei 8/2007, són òrgans de gestió de l'ICS:",
@@ -302,7 +302,7 @@
         "Les regions sanitàries, els sectors sanitaris i les àrees bàsiques de salut",
         "El Consell General de Participació i els consells de participació dels centres"
       ],
-      "explicacion": "L'article 6.6 (redacció de la Llei 11/2026, que va suprimir les gerències territorials d'aquesta llista) enumera com a òrgans de gestió els serveis corporatius i les unitats de gestió dels centres, serveis i establiments. Les regions i els sectors sanitaris són demarcacions del Servei Català de la Salut."
+      "explicacion": "L'article 6.6 (redacció de la Llei 11/2026) enumera com a òrgans de gestió els serveis corporatius i les unitats de gestió dels centres, serveis i establiments; les gerències territorials ja no hi figuren. Les regions i els sectors sanitaris són demarcacions del Servei Català de la Salut."
     },
     "fuente": {
       "tipo": "boe",
@@ -767,6 +767,671 @@
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544"
     },
     "cita": "Los certificados de evaluación positiva tienen una validez de cuatro años.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-023",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 2 de la Ley 8/2007, respecto de la Administración de la Generalitat y de los entes que dependen de ella, el Institut Català de la Salut tiene la condición de:",
+      "opciones": [
+        "Organismo autónomo administrativo",
+        "Medio propio instrumental y de servicio técnico",
+        "Entidad colaboradora de la Seguridad Social",
+        "Consorcio sanitario de naturaleza pública"
+      ],
+      "explicacion": "El artículo 2.4 atribuye al ICS la condición de medio propio instrumental y de servicio técnico de la Administración de la Generalitat; por eso sus relaciones con los departamentos se articulan mediante encargos y no tienen naturaleza contractual (art. 2.5)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 2 de la Llei 8/2007, respecte de l'Administració de la Generalitat i dels ens que en depenen, l'Institut Català de la Salut té la condició de:",
+      "opciones": [
+        "Organisme autònom administratiu",
+        "Mitjà propi instrumental i de servei tècnic",
+        "Entitat col·laboradora de la Seguretat Social",
+        "Consorci sanitari de naturalesa pública"
+      ],
+      "explicacion": "L'article 2.4 atribueix a l'ICS la condició de mitjà propi instrumental i de servei tècnic de l'Administració de la Generalitat; per això les seves relacions amb els departaments s'articulen mitjançant encàrrecs i no tenen naturalesa contractual (art. 2.5)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "2.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a2"
+    },
+    "cita": "El Instituto Catalán de la Salud tiene la condición de medio propio instrumental y de servicio técnico de la Administración de la Generalidad y de los entes que dependen de la misma",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-024",
+    "tema": 2,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un departamento de la Generalitat respecto del cual el ICS es medio propio convoca una licitación pública. Según la Ley 8/2007:",
+      "opciones": [
+        "El ICS puede presentarse en igualdad de condiciones con el resto de licitadores",
+        "El ICS puede presentarse solo si lo autoriza previamente el Servicio Catalán de la Salud",
+        "El ICS puede presentarse, pero con una rebaja obligatoria sobre sus tarifas",
+        "El ICS no puede participar, aunque si no concurre ningún licitador se le puede encargar la actividad"
+      ],
+      "explicacion": "El artículo 2.6 prohíbe al ICS participar en las licitaciones de los departamentos de los que es medio propio; no obstante, si no concurre ningún licitador, se le puede encargar la ejecución de la actividad."
+    },
+    "ca": {
+      "enunciado": "Un departament de la Generalitat respecte del qual l'ICS és mitjà propi convoca una licitació pública. Segons la Llei 8/2007:",
+      "opciones": [
+        "L'ICS s'hi pot presentar en igualtat de condicions amb la resta de licitadors",
+        "L'ICS s'hi pot presentar només si ho autoritza prèviament el Servei Català de la Salut",
+        "L'ICS s'hi pot presentar, però amb una rebaixa obligatòria sobre les seves tarifes",
+        "L'ICS no hi pot participar, tot i que si no hi concorre cap licitador se li pot encarregar l'activitat"
+      ],
+      "explicacion": "L'article 2.6 prohibeix a l'ICS participar en les licitacions dels departaments dels quals és mitjà propi; no obstant això, si no hi concorre cap licitador, se li pot encarregar l'execució de l'activitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "2.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a2"
+    },
+    "cita": "El Instituto Catalán de la Salud no puede participar en las licitaciones públicas convocadas por los departamentos de la Administración de la Generalidad respecto a los cuales tiene la consideración de medio propio instrumental y de servicio técnico. No obstante, cuando no concurra ningún licitador",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-025",
+    "tema": 2,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 8/2007, ¿qué debe procurar conseguir la composición del Consejo de Administración del ICS?",
+      "opciones": [
+        "La paridad de género",
+        "La mayoría de representantes sindicales",
+        "La presencia de un vocal por cada región sanitaria",
+        "La igualdad de vocales entre la Generalitat y los entes locales"
+      ],
+      "explicacion": "El artículo 7.6 dispone que la composición del Consejo de Administración debe procurar conseguir la paridad de género. Los representantes sindicales son solo cuatro vocales de los que prevé el artículo 7.2."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 8/2007, què ha de procurar aconseguir la composició del Consell d'Administració de l'ICS?",
+      "opciones": [
+        "La paritat de gènere",
+        "La majoria de representants sindicals",
+        "La presència d'un vocal per cada regió sanitària",
+        "La igualtat de vocals entre la Generalitat i els ens locals"
+      ],
+      "explicacion": "L'article 7.6 disposa que la composició del Consell d'Administració ha de procurar aconseguir la paritat de gènere. Els representants sindicals són només quatre dels vocals que preveu l'article 7.2."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "7.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a7"
+    },
+    "cita": "La composición del Consejo de Administración debe procurar conseguir la paridad de género.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-026",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Qué son los servicios corporativos del Institut Català de la Salut según el artículo 11 de la Ley 8/2007?",
+      "opciones": [
+        "Los órganos de participación de los profesionales del Instituto",
+        "Las unidades de gestión de la atención primaria de cada territorio",
+        "La estructura directiva de apoyo al director o directora gerente y a los centros, servicios y establecimientos del Instituto",
+        "Las empresas externas a las que el Instituto encarga la gestión de sus centros"
+      ],
+      "explicacion": "El artículo 11.1 define los servicios corporativos como la estructura directiva de apoyo al director gerente y a los centros, servicios y establecimientos; organizan su actividad como centros de servicios compartidos (art. 11.3)."
+    },
+    "ca": {
+      "enunciado": "Què són els serveis corporatius de l'Institut Català de la Salut segons l'article 11 de la Llei 8/2007?",
+      "opciones": [
+        "Els òrgans de participació dels professionals de l'Institut",
+        "Les unitats de gestió de l'atenció primària de cada territori",
+        "L'estructura directiva de suport al director o directora gerent i als centres, serveis i establiments de l'Institut",
+        "Les empreses externes a les quals l'Institut encarrega la gestió dels seus centres"
+      ],
+      "explicacion": "L'article 11.1 defineix els serveis corporatius com l'estructura directiva de suport al director gerent i als centres, serveis i establiments; organitzen la seva activitat com a centres de serveis compartits (art. 11.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a11"
+    },
+    "cita": "Los servicios corporativos del Instituto Catalán de la Salud son la estructura directiva de apoyo al director o directora gerente y a los centros, servicios y establecimientos del Instituto, de los que dependen.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-027",
+    "tema": 2,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 8/2007, la creación por el ICS de un consorcio o su participación en uno ya existente requiere, antes de la autorización del Gobierno si procede, el acuerdo:",
+      "opciones": [
+        "Del director o directora gerente, previo informe de la Comisión Ejecutiva",
+        "De la mayoría simple de los miembros de la Comisión Ejecutiva",
+        "De la mayoría de dos tercios del Consejo de Dirección del Servicio Catalán de la Salud",
+        "De una mayoría absoluta de los miembros del Consejo de Administración"
+      ],
+      "explicacion": "El artículo 12.3 exige el acuerdo de una mayoría absoluta de los miembros del Consejo de Administración, previo a la autorización del Gobierno si procede. Es una excepción a la regla general de mayoría simple del artículo 7.9."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 8/2007, la creació per l'ICS d'un consorci o la seva participació en un de ja existent requereix, abans de l'autorització del Govern si escau, l'acord:",
+      "opciones": [
+        "Del director o directora gerent, amb l'informe previ de la Comissió Executiva",
+        "De la majoria simple dels membres de la Comissió Executiva",
+        "De la majoria de dos terços del Consell de Direcció del Servei Català de la Salut",
+        "D'una majoria absoluta dels membres del Consell d'Administració"
+      ],
+      "explicacion": "L'article 12.3 exigeix l'acord d'una majoria absoluta dels membres del Consell d'Administració, previ a l'autorització del Govern si escau. És una excepció a la regla general de majoria simple de l'article 7.9."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a12"
+    },
+    "cita": "así como la participación en consorcios y entidades ya existentes, requieren el acuerdo de una mayoría absoluta de los miembros del Consejo de Administración previo a la autorización del Gobierno, si procede.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-028",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Entre los órganos a través de los que pueden organizarse los centros del ICS, el artículo 13 de la Ley 8/2007 prevé las gerencias territoriales como:",
+      "opciones": [
+        "Unidades de gestión conjunta de la atención primaria, la atención hospitalaria y otros servicios sociosanitarios",
+        "Órganos de participación comunitaria de cada región sanitaria",
+        "Delegaciones del Servicio Catalán de la Salud para la compra de servicios",
+        "Unidades de gestión exclusivamente hospitalarias de alta complejidad"
+      ],
+      "explicacion": "El artículo 13.1.a) configura las gerencias territoriales como unidades de gestión conjunta de la atención primaria, la hospitalaria y otros servicios sociosanitarios; junto a ellas caben unidades de gestión de primaria, de hospitalaria y otras."
+    },
+    "ca": {
+      "enunciado": "Entre els òrgans a través dels quals es poden organitzar els centres de l'ICS, l'article 13 de la Llei 8/2007 preveu les gerències territorials com a:",
+      "opciones": [
+        "Unitats de gestió conjunta de l'atenció primària, l'atenció hospitalària i altres serveis sociosanitaris",
+        "Òrgans de participació comunitària de cada regió sanitària",
+        "Delegacions del Servei Català de la Salut per a la compra de serveis",
+        "Unitats de gestió exclusivament hospitalàries d'alta complexitat"
+      ],
+      "explicacion": "L'article 13.1.a) configura les gerències territorials com a unitats de gestió conjunta de l'atenció primària, l'hospitalària i altres serveis sociosanitaris; al costat d'aquestes hi pot haver unitats de gestió de primària, d'hospitalària i d'altres."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "13.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a13"
+    },
+    "cita": "a) Gerencias territoriales como unidades de gestión conjunta de la atención primaria, la atención hospitalaria y otros servicios sociosanitarios.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-029",
+    "tema": 2,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 8/2007, ¿quién resuelve los procedimientos de responsabilidad patrimonial del Institut Català de la Salud?",
+      "opciones": [
+        "El Consejo de Administración",
+        "El consejero o consejera de Salud",
+        "El director o directora gerente",
+        "El director del Servicio Catalán de la Salud"
+      ],
+      "explicacion": "El artículo 18.2 atribuye al director o directora gerente del ICS la resolución de los procedimientos de responsabilidad patrimonial."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 8/2007, qui resol els procediments de responsabilitat patrimonial de l'Institut Català de la Salut?",
+      "opciones": [
+        "El Consell d'Administració",
+        "El conseller o consellera de Salut",
+        "El director o directora gerent",
+        "El director del Servei Català de la Salut"
+      ],
+      "explicacion": "L'article 18.2 atribueix al director o directora gerent de l'ICS la resolució dels procediments de responsabilitat patrimonial."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "18.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a18"
+    },
+    "cita": "Los procedimientos de responsabilidad patrimonial deben ser resueltos por el director o directora gerente del Instituto Catalán de la Salud.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-030",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 8/2007, ¿cómo se proveen los puestos de trabajo del ICS con funciones de mando que no tienen la consideración de cargos directivos?",
+      "opciones": [
+        "Mediante contrato laboral de alta dirección",
+        "Mediante convocatoria pública",
+        "Por designación directa del consejero o consejera de Salud",
+        "Por antigüedad entre el personal estatutario fijo del centro"
+      ],
+      "explicacion": "El artículo 21.1 dispone que los puestos con funciones de mando se proveen mediante convocatoria pública, con garantía de publicidad, objetividad, mérito y capacidad (art. 21.3). El contrato de alta dirección corresponde a los cargos directivos (art. 20)."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 8/2007, com es proveeixen els llocs de treball de l'ICS amb funcions de comandament que no tenen la consideració de càrrecs directius?",
+      "opciones": [
+        "Mitjançant contracte laboral d'alta direcció",
+        "Mitjançant convocatòria pública",
+        "Per designació directa del conseller o consellera de Salut",
+        "Per antiguitat entre el personal estatutari fix del centre"
+      ],
+      "explicacion": "L'article 21.1 disposa que els llocs amb funcions de comandament es proveeixen mitjançant convocatòria pública, amb garantia de publicitat, objectivitat, mèrit i capacitat (art. 21.3). El contracte d'alta direcció correspon als càrrecs directius (art. 20)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "21.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a21"
+    },
+    "cita": "pero carentes de la consideración de cargos directivos de acuerdo con el artículo 20. Estos puestos de trabajo se proveen mediante convocatoria pública.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-031",
+    "tema": 2,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según los principios de gestión de la Ley 8/2007, el ICS debe respetar la autonomía técnica y científica de sus profesionales sin más limitaciones que las derivadas:",
+      "opciones": [
+        "De las instrucciones del Servicio Catalán de la Salud",
+        "De los objetivos del contrato-programa",
+        "De las disponibilidades presupuestarias de cada centro",
+        "Del ordenamiento jurídico y el código deontológico"
+      ],
+      "explicacion": "El artículo 5.2 obliga al ICS a respetar la autonomía técnica y científica de sus miembros sin más limitaciones que las que se deriven del ordenamiento jurídico y el código deontológico."
+    },
+    "ca": {
+      "enunciado": "Segons els principis de gestió de la Llei 8/2007, l'ICS ha de respectar l'autonomia tècnica i científica dels seus professionals sense més limitacions que les derivades:",
+      "opciones": [
+        "De les instruccions del Servei Català de la Salut",
+        "Dels objectius del contracte programa",
+        "De les disponibilitats pressupostàries de cada centre",
+        "De l'ordenament jurídic i el codi deontològic"
+      ],
+      "explicacion": "L'article 5.2 obliga l'ICS a respectar l'autonomia tècnica i científica dels seus membres sense més limitacions que les que es derivin de l'ordenament jurídic i el codi deontològic."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "5.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a5"
+    },
+    "cita": "debe respetar su autonomía técnica y científica sin más limitaciones que las que se deriven del ordenamiento jurídico y el código deontológico.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-032",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona del personal estatutario del ICS suscribe un contrato laboral de alta dirección para ocupar un cargo directivo. Según la Ley 8/2007, ¿qué conserva?",
+      "opciones": [
+        "El complemento de atención continuada que percibía antes del nombramiento",
+        "El derecho a reingresar en su plaza en el plazo máximo de un mes",
+        "El importe del complemento de carrera profesional del nivel que tiene reconocido",
+        "Su complemento de destino incrementado en un nivel"
+      ],
+      "explicacion": "La disposición adicional octava reconoce a este personal el derecho a continuar percibiendo el importe del complemento de carrera profesional correspondiente al nivel de carrera que tiene reconocido como estatutario."
+    },
+    "ca": {
+      "enunciado": "Una persona del personal estatutari de l'ICS subscriu un contracte laboral d'alta direcció per ocupar un càrrec directiu. Segons la Llei 8/2007, què conserva?",
+      "opciones": [
+        "El complement d'atenció continuada que percebia abans del nomenament",
+        "El dret a reingressar a la seva plaça en el termini màxim d'un mes",
+        "L'import del complement de carrera professional del nivell que té reconegut",
+        "El seu complement de destinació incrementat en un nivell"
+      ],
+      "explicacion": "La disposició addicional vuitena reconeix a aquest personal el dret a continuar percebent l'import del complement de carrera professional corresponent al nivell de carrera que té reconegut com a estatutari."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "adicional octava",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544"
+    },
+    "cita": "tiene derecho a continuar percibiendo el importe del complemento de carrera profesional correspondiente al nivel de carrera que tiene reconocido como personal estatutario.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-033",
+    "tema": 2,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 7 de la Ley 8/2007, ¿quién nombra al presidente o presidenta del Consejo de Administración del Institut Català de la Salut?",
+      "opciones": [
+        "El consejero o consejera competente en materia de salud",
+        "El Parlamento de Cataluña",
+        "El Gobierno de la Generalitat",
+        "El propio Consejo de Administración, de entre sus vocales"
+      ],
+      "explicacion": "El artículo 7.2.a) establece que el presidente o presidenta es nombrado por el Gobierno y puede delegar sus funciones en un vocal. También los vocales son nombrados por el Gobierno (art. 7.3)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 7 de la Llei 8/2007, qui nomena el president o presidenta del Consell d'Administració de l'Institut Català de la Salut?",
+      "opciones": [
+        "El conseller o consellera competent en matèria de salut",
+        "El Parlament de Catalunya",
+        "El Govern de la Generalitat",
+        "El mateix Consell d'Administració, d'entre els seus vocals"
+      ],
+      "explicacion": "L'article 7.2.a) estableix que el president o presidenta és nomenat pel Govern i pot delegar les seves funcions en un vocal. També els vocals són nomenats pel Govern (art. 7.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "7.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a7"
+    },
+    "cita": "a) El presidente o presidenta, nombrado por el Gobierno, que puede delegar las funciones en un vocal o una vocal.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-034",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 7 de la Ley 8/2007, el secretario o secretaria del Consejo de Administración del Institut Català de la Salut:",
+      "opciones": [
+        "Es nombrado por el presidente o presidenta del Consejo entre los profesionales del ICS y tiene voz pero no voto",
+        "Es elegido por los vocales del Consejo de entre ellos mismos y tiene voz y voto",
+        "Es nombrado por el director o directora gerente entre los cargos directivos y tiene voz y voto",
+        "Es nombrado por el Gobierno a propuesta del consejero o consejera de salud y tiene voz pero no voto"
+      ],
+      "explicacion": "El artículo 7.5 dispone que el presidente o presidenta del Consejo de Administración nombra a un secretario o secretaria entre los profesionales del ICS, con voz pero sin voto, que extiende las actas, entrega las certificaciones de los acuerdos y conserva los libros oficiales."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 7 de la Llei 8/2007, el secretari o secretària del Consell d'Administració de l'Institut Català de la Salut:",
+      "opciones": [
+        "És nomenat pel president o presidenta del Consell entre els professionals de l'ICS i té veu però no vot",
+        "És elegit pels vocals del Consell d'entre ells mateixos i té veu i vot",
+        "És nomenat pel director o directora gerent entre els càrrecs directius i té veu i vot",
+        "És nomenat pel Govern a proposta del conseller o consellera de salut i té veu però no vot"
+      ],
+      "explicacion": "L'article 7.5 disposa que el president o presidenta del Consell d'Administració nomena un secretari o secretària entre els professionals de l'ICS, amb veu però sense vot, que estén les actes, lliura les certificacions dels acords i conserva els llibres oficials."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "7.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a7"
+    },
+    "cita": "El presidente o presidenta del Consejo de Administración debe nombrar a un secretario o secretaria entre los profesionales del Instituto Catalán de la Salud, con voz pero sin voto",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-035",
+    "tema": 2,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 8 de la Ley 8/2007, corresponde al Consejo de Administración del ICS aprobar los planes de inversiones relativos a la construcción y remodelación de centros, servicios y establecimientos cuyo contenido económico sea superior a:",
+      "opciones": [
+        "250.000 euros",
+        "500.000 euros",
+        "750.000 euros",
+        "Un millón de euros"
+      ],
+      "explicacion": "El artículo 8.2.n) fija el umbral en un millón de euros. La cifra de 250.000 euros es el umbral para ratificar convenios de colaboración (letra j) o autorizar modificaciones de créditos presupuestarios (letra l)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 8 de la Llei 8/2007, correspon al Consell d'Administració de l'ICS aprovar els plans d'inversions relatius a la construcció i remodelació de centres, serveis i establiments el contingut econòmic dels quals sigui superior a:",
+      "opciones": [
+        "250.000 euros",
+        "500.000 euros",
+        "750.000 euros",
+        "Un milió d'euros"
+      ],
+      "explicacion": "L'article 8.2.n) fixa el llindar en un milió d'euros. La xifra de 250.000 euros és el llindar per ratificar convenis de col·laboració (lletra j) o autoritzar modificacions de crèdits pressupostaris (lletra l)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "8.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a8"
+    },
+    "cita": "n) Aprobar los planes de inversiones relativos a la construcción y remodelación de los centros, servicios y establecimientos del Instituto Catalán de la Salud de contenido económico superior a un millón de euros.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-036",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 12 de la Ley 8/2007, la creación de consorcios por parte del Institut Català de la Salut, o su participación en consorcios ya existentes, requiere:",
+      "opciones": [
+        "La decisión del director o directora gerente, que debe informar de ella al Consejo de Administración",
+        "El acuerdo de una mayoría absoluta de los miembros del Consejo de Administración, previo a la autorización del Gobierno, si procede",
+        "El acuerdo de dos tercios de los miembros del Consejo de Administración y la ratificación del Parlamento",
+        "El acuerdo unánime de la Comisión Ejecutiva y el informe favorable del Servicio Catalán de la Salud"
+      ],
+      "explicacion": "El artículo 12.3 exige el acuerdo de una mayoría absoluta de los miembros del Consejo de Administración, previo a la autorización del Gobierno, si procede, para crear consorcios y entidades o participar en los ya existentes."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 12 de la Llei 8/2007, la creació de consorcis per part de l'Institut Català de la Salut, o la seva participació en consorcis ja existents, requereix:",
+      "opciones": [
+        "La decisió del director o directora gerent, que n'ha d'informar el Consell d'Administració",
+        "L'acord d'una majoria absoluta dels membres del Consell d'Administració, previ a l'autorització del Govern, si escau",
+        "L'acord de dos terços dels membres del Consell d'Administració i la ratificació del Parlament",
+        "L'acord unànime de la Comissió Executiva i l'informe favorable del Servei Català de la Salut"
+      ],
+      "explicacion": "L'article 12.3 exigeix l'acord d'una majoria absoluta dels membres del Consell d'Administració, previ a l'autorització del Govern, si escau, per crear consorcis i entitats o participar en els ja existents."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "12.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a12"
+    },
+    "cita": "requieren el acuerdo de una mayoría absoluta de los miembros del Consejo de Administración previo a la autorización del Gobierno, si procede",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-037",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 17 de la Ley 8/2007, un acto dictado por una gerencia territorial del Institut Català de la Salut:",
+      "opciones": [
+        "Agota la vía administrativa, por lo que solo cabe acudir a la jurisdicción contencioso-administrativa",
+        "No agota la vía administrativa y puede ser objeto de recurso de alzada ante el Consejo de Administración",
+        "No agota la vía administrativa y puede ser objeto de recurso de alzada ante el director o directora gerente",
+        "No agota la vía administrativa y puede ser objeto de recurso de alzada ante el consejero o consejera de salud"
+      ],
+      "explicacion": "El artículo 17.4 establece que los actos de los servicios corporativos, las unidades de gestión y las gerencias territoriales no agotan la vía administrativa y son recurribles en alzada ante el director o directora gerente. Ante el Consejo de Administración se recurren los actos del director gerente que no agotan la vía (art. 17.3)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 17 de la Llei 8/2007, un acte dictat per una gerència territorial de l'Institut Català de la Salut:",
+      "opciones": [
+        "Exhaureix la via administrativa, de manera que només es pot acudir a la jurisdicció contenciosa administrativa",
+        "No exhaureix la via administrativa i pot ésser objecte de recurs d'alçada davant el Consell d'Administració",
+        "No exhaureix la via administrativa i pot ésser objecte de recurs d'alçada davant el director o directora gerent",
+        "No exhaureix la via administrativa i pot ésser objecte de recurs d'alçada davant el conseller o consellera de salut"
+      ],
+      "explicacion": "L'article 17.4 estableix que els actes dels serveis corporatius, les unitats de gestió i les gerències territorials no exhaureixen la via administrativa i es poden recórrer en alçada davant el director o directora gerent. Davant el Consell d'Administració es recorren els actes del director gerent que no exhaureixen la via (art. 17.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "17.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a17"
+    },
+    "cita": "no agotan la vía administrativa y pueden ser objeto de un recurso de alzada ante el director o directora gerente del Instituto",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-038",
+    "tema": 2,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 8/2007, ¿quién resuelve los procedimientos de responsabilidad patrimonial del Institut Català de la Salut?",
+      "opciones": [
+        "El Consejo de Administración del ICS",
+        "El consejero o consejera competente en materia de salud",
+        "El director o directora del Servicio Catalán de la Salud",
+        "El director o directora gerente del ICS"
+      ],
+      "explicacion": "El artículo 18.2 dispone que los procedimientos de responsabilidad patrimonial deben ser resueltos por el director o directora gerente del ICS; estas resoluciones agotan la vía administrativa (art. 17.3)."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 8/2007, qui resol els procediments de responsabilitat patrimonial de l'Institut Català de la Salut?",
+      "opciones": [
+        "El Consell d'Administració de l'ICS",
+        "El conseller o consellera competent en matèria de salut",
+        "El director o directora del Servei Català de la Salut",
+        "El director o directora gerent de l'ICS"
+      ],
+      "explicacion": "L'article 18.2 disposa que els procediments de responsabilitat patrimonial han d'ésser resolts pel director o directora gerent de l'ICS; aquestes resolucions exhaureixen la via administrativa (art. 17.3)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "18.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a18"
+    },
+    "cita": "Los procedimientos de responsabilidad patrimonial deben ser resueltos por el director o directora gerente del Instituto Catalán de la Salud.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-039",
+    "tema": 2,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 20 de la Ley 8/2007, ¿qué ocurre si, transcurridos cuatro años desde que se encomendó la gestión a un cargo directivo del ICS, no se han verificado sus responsabilidades o no ha superado los procesos de verificación?",
+      "opciones": [
+        "Se produce el cese automático en las funciones asignadas",
+        "Se prorroga la gestión encomendada un año más mientras se completa la verificación",
+        "Se le incoa un expediente disciplinario por falta grave",
+        "Pierde la retribución variable, pero continúa en el cargo"
+      ],
+      "explicacion": "El artículo 20.3 establece que, transcurridos cuatro años desde la encomienda de la gestión, la falta de verificación de las responsabilidades o la no superación de los procesos de verificación comporta el cese automático en las funciones asignadas."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 20 de la Llei 8/2007, què passa si, transcorreguts quatre anys des que es va encomanar la gestió a un càrrec directiu de l'ICS, no se n'han verificat les responsabilitats o no ha superat els processos de verificació?",
+      "opciones": [
+        "Es produeix el cessament automàtic en les funcions assignades",
+        "Es prorroga la gestió encomanada un any més mentre es completa la verificació",
+        "Se li incoa un expedient disciplinari per falta greu",
+        "Perd la retribució variable, però continua en el càrrec"
+      ],
+      "explicacion": "L'article 20.3 estableix que, transcorreguts quatre anys des de l'encàrrec de la gestió, la manca de verificació de les responsabilitats o la no-superació dels processos de verificació comporta el cessament automàtic en les funcions assignades."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "20.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544#a20"
+    },
+    "cita": "Transcurridos cuatro años desde que se haya encomendado la gestión, la falta de verificación de las responsabilidades o la no superación de los procesos de verificación comporta el cese automático en las funciones asignadas.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-040",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la disposición adicional sexta de la Ley 8/2007, cuando las funciones de jefe o jefa de servicio de los servicios jerarquizados del ICS se asignan exclusivamente por convocatoria interna entre personal estatutario fijo, se utiliza el sistema de:",
+      "opciones": [
+        "Concurso público",
+        "Libre designación",
+        "Concurso-oposición",
+        "Promoción interna temporal"
+      ],
+      "explicacion": "La disposición adicional sexta prevé la libre designación cuando la asignación se hace exclusivamente por convocatoria interna entre personal estatutario fijo. El concurso público se reserva para cuando hay una vacante en el servicio y se asignan a la vez las funciones mediante una única convocatoria abierta."
+    },
+    "ca": {
+      "enunciado": "Segons la disposició addicional sisena de la Llei 8/2007, quan les funcions de cap de servei dels serveis jerarquitzats de l'ICS s'assignen exclusivament per convocatòria interna entre personal estatutari fix, s'utilitza el sistema de:",
+      "opciones": [
+        "Concurs públic",
+        "Lliure designació",
+        "Concurs oposició",
+        "Promoció interna temporal"
+      ],
+      "explicacion": "La disposició addicional sisena preveu la lliure designació quan l'assignació es fa exclusivament per convocatòria interna entre personal estatutari fix. El concurs públic es reserva per a quan hi ha una vacant al servei i s'assignen alhora les funcions mitjançant una única convocatòria oberta."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "adicional sexta",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544"
+    },
+    "cita": "cuando se asignen exclusivamente por convocatoria interna entre personal estatutario fijo, se hará por el sistema de libre designación",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t02-041",
+    "tema": 2,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la disposición adicional octava de la Ley 8/2007, el personal estatutario del ICS que suscribe un contrato laboral de alta dirección para ocupar un cargo directivo tiene derecho a continuar percibiendo:",
+      "opciones": [
+        "Los trienios y el complemento de destino de su plaza de origen",
+        "El complemento de atención continuada que venía percibiendo",
+        "La totalidad de las retribuciones complementarias de su plaza estatutaria",
+        "El complemento de carrera profesional correspondiente al nivel de carrera que tiene reconocido"
+      ],
+      "explicacion": "La disposición adicional octava reconoce a este personal el derecho a continuar percibiendo el importe del complemento de carrera profesional correspondiente al nivel de carrera que tiene reconocido como personal estatutario."
+    },
+    "ca": {
+      "enunciado": "Segons la disposició addicional vuitena de la Llei 8/2007, el personal estatutari de l'ICS que subscriu un contracte laboral d'alta direcció per ocupar un càrrec directiu té dret a continuar percebent:",
+      "opciones": [
+        "Els triennis i el complement de destinació de la seva plaça d'origen",
+        "El complement d'atenció continuada que percebia",
+        "La totalitat de les retribucions complementàries de la seva plaça estatutària",
+        "El complement de carrera professional corresponent al nivell de carrera que té reconegut"
+      ],
+      "explicacion": "La disposició addicional vuitena reconeix a aquest personal el dret a continuar percebent l'import del complement de carrera professional corresponent al nivell de carrera que té reconegut com a personal estatutari."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2007-15544",
+      "norma": "Llei 8/2007, de 30 de juliol, de l'Institut Català de la Salut",
+      "articulo": "adicional octava",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15544"
+    },
+    "cita": "tiene derecho a continuar percibiendo el importe del complemento de carrera profesional correspondiente al nivel de carrera que tiene reconocido como personal estatutario",
     "origen": "ia"
   }
 ]
