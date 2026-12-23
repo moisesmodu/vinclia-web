@@ -5,6 +5,7 @@ import type { Idioma } from "@/lib/catalogo";
 import { configPais, euros } from "@/lib/config";
 import type { Cuento } from "@/lib/cuento";
 import { db } from "@/lib/db";
+import { visperaReyes } from "@/lib/fechas-campana";
 import { aspectoDe, aspectoPropio } from "@/lib/ilustracion-prompts";
 import { imagenVistaPrevia } from "@/lib/ilustraciones";
 import { BANDAS, bandaDe } from "@/lib/plantillas";
@@ -102,5 +103,6 @@ function avisoFechas(navidad: string, reyes: string, idioma: Idioma): string | u
   const f = (iso: string) => new Intl.DateTimeFormat(idioma === "ca" ? "ca-ES" : "es-ES", { day: "numeric", month: "long" }).format(new Date(`${iso}T12:00:00`));
   if (hoy <= navidad) return idioma === "ca" ? `Per Nadal: demana la tapa dura fins al ${f(navidad)}. El PDF arriba en menys de 2 hores.` : `Para Navidad: pide la tapa dura hasta el ${f(navidad)}. El PDF llega en menos de 2 horas.`;
   if (hoy <= reyes) return idioma === "ca" ? `Per Reis: demana la tapa dura fins al ${f(reyes)}. El PDF arriba en menys de 2 hores.` : `Para Reyes: pide la tapa dura hasta el ${f(reyes)}. El PDF llega en menos de 2 horas.`;
+  if (hoy <= visperaReyes(reyes)) return idioma === "ca" ? "Per a la nit de Reis, tria el PDF: arriba en menys de 2 hores. La tapa dura ja arribaria després de Reis." : "Para la noche de Reyes, elige el PDF: llega en menos de 2 horas. La tapa dura ya llegaría después de Reyes.";
   return undefined;
 }

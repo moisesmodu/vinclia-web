@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { COLECCIONES, type Idioma } from "@/lib/catalogo";
 import { configPais, euros, URL_BASE } from "@/lib/config";
+import { vigente } from "@/lib/fechas-campana";
 import { CUENTOS_MUESTRA } from "@/lib/muestras-contenido";
 import { ofertasLd } from "@/lib/schema-ofertas";
 import { t } from "@/i18n/textos";
@@ -293,7 +294,7 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
             <p className="ojo !text-[#F5C84C] mb-3">{k.fechasOjo}</p>
             <h2 className="text-[2rem] sm:text-5xl mb-8">{k.fechasTitulo}</h2>
             <ol className="grid gap-3">
-              {k.fechas(fecha(c.fechasLimite.navidadTapaDura, idioma), fecha(c.fechasLimite.reyesTapaDura, idioma)).map(([f, d]) => (
+              {k.fechas(fecha(c.fechasLimite.navidadTapaDura, idioma), fecha(c.fechasLimite.reyesTapaDura, idioma)).filter((_, i) => (i === 0 ? vigente(c.fechasLimite.navidadTapaDura) : i === 1 ? vigente(c.fechasLimite.reyesTapaDura) : true)).map(([f, d]) => (
                 <li key={f} className="fecha-tarjeta flex flex-wrap items-baseline gap-x-4 gap-y-1">
                   <p className="titulo text-2xl acento">{f}</p>
                   <p className="opacity-90">{d}</p>

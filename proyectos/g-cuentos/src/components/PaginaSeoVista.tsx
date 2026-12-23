@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Idioma } from "@/lib/catalogo";
 import { configPais, euros, URL_BASE } from "@/lib/config";
+import { vigente } from "@/lib/fechas-campana";
 import { rutaSeo, seo } from "@/lib/contenido";
 import { ofertasLd } from "@/lib/schema-ofertas";
 import { CUENTOS_MUESTRA } from "@/lib/muestras-contenido";
@@ -33,7 +34,7 @@ const L = {
     muestraSub: "Página a página, con las mismas plantillas, protagonistas e imprenta que tendrá el suyo.", muestraCta: "Leer el cuento de muestra",
     regaloTitulo: "Su cuento, listo para regalar",
     regaloSub: "Escribe su nombre y mira la portada, la dedicatoria y 3 páginas. Solo pagas si te gusta.",
-    fechas: (n: string, r: string) => `Tapa dura: pídelo hasta el ${n} para Navidad y hasta el ${r} para Reyes. PDF: siempre a tiempo.`,
+    fechas: (n: string | null, r: string | null) => (n ? `Tapa dura: pídelo hasta el ${n} para Navidad y hasta el ${r} para Reyes. PDF: siempre a tiempo.` : r ? `Tapa dura: pídelo hasta el ${r} para Reyes. PDF: siempre a tiempo.` : "El PDF llega a tu correo en menos de 2 horas."),
     garantia: "Si algo no te gusta, te lo rehacemos gratis una vez.",
     mas: "Más ideas", indiceTitulo: "Ideas de regalo y cuentos para cada momento",
     indiceSub: "Navidad, Reyes, cumpleaños, un hermanito que llega o un miedo que cuesta: cada página explica qué cuento encaja y por qué.",
@@ -45,7 +46,7 @@ const L = {
     muestraSub: "Pàgina a pàgina, amb les mateixes plantilles, protagonistes i impremta que tindrà el seu.", muestraCta: "Llegir el conte de mostra",
     regaloTitulo: "El seu conte, a punt per regalar",
     regaloSub: "Escriu el seu nom i mira la portada, la dedicatòria i 3 pàgines. Només pagues si t'agrada.",
-    fechas: (n: string, r: string) => `Tapa dura: demana'l fins al ${n} per Nadal i fins al ${r} per Reis. PDF: sempre a temps.`,
+    fechas: (n: string | null, r: string | null) => (n ? `Tapa dura: demana'l fins al ${n} per Nadal i fins al ${r} per Reis. PDF: sempre a temps.` : r ? `Tapa dura: demana'l fins al ${r} per Reis. PDF: sempre a temps.` : "El PDF arriba al teu correu en menys de 2 hores."),
     garantia: "Si alguna cosa no t'agrada, te'l refem gratis una vegada.",
     mas: "Més idees", indiceTitulo: "Idees de regal i contes per a cada moment",
     indiceSub: "Nadal, el tió, Reis, aniversaris, un germanet que arriba o una por que costa: cada pàgina explica quin conte hi encaixa i per què.",
@@ -172,7 +173,7 @@ export function PaginaSeoVista({ idioma, slug }: { idioma: Idioma; slug: string 
               <h2 className="text-3xl sm:text-4xl mb-2">{k.regaloTitulo}</h2>
               <p className="opacity-90 mb-5 max-w-xl">{k.regaloSub}</p>
               <Link href={crear} className="boton-luna">{x.hero.cta}</Link>
-              <p className="text-sm opacity-85 mt-5">{k.fechas(fecha(c.fechasLimite.navidadTapaDura, idioma), fecha(c.fechasLimite.reyesTapaDura, idioma))}</p>
+              <p className="text-sm opacity-85 mt-5">{k.fechas(vigente(c.fechasLimite.navidadTapaDura) ? fecha(c.fechasLimite.navidadTapaDura, idioma) : null, vigente(c.fechasLimite.reyesTapaDura) ? fecha(c.fechasLimite.reyesTapaDura, idioma) : null)}</p>
               <p className="text-sm opacity-85 mt-1 flex items-center gap-2"><span className="acento" aria-hidden><Icono.corazon /></span>{k.garantia}</p>
             </div>
           </div>

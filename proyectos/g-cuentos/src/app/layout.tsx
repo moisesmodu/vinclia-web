@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Analytics } from "@vercel/analytics/next";
+import { Medicion } from "@/components/Medicion";
 import "./globals.css";
 
 // Familia Lunilla: Nunito (texto, dos pesos) y Baloo 2 (logotipo), MARCAS.md §3. Archivos estáticos en assets/fuentes
@@ -39,8 +39,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-dvh antialiased">
         {children}
-        {/* Vercel Web Analytics (sin cookies); activado en el proyecto «lunilla» de Vercel. */}
-        <Analytics />
+        {/* Umami propio, sin cookies. */}
+        <Medicion />
       </body>
     </html>
   );
