@@ -3367,16 +3367,17 @@
       {
         "fecha": "2026-11-01",
         "texto": "SEO publicado en producción (commit 68e1eee, incluye 98eb08f y dc76976): netoclaro.app e impuestoclaro.es con canonical, analítica y sitemap del dominio"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "NetoClaro e ImpuestoClaro con las cifras de 2027: salario mínimo en bruto y neto, pensiones, modelo 130 al 19 % y Verifactu aplazado a octubre de 2028. 518 pruebas en verde. Falta la orden de cotización de 2027, aún sin publicar. Commit b7f69b1, pendiente de desplegar"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Correo de contacto hola@numimates.com y redespliegue",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Solicitar AdSense cuando el sitio 1 cargue en su dominio",
-      "Sitio 3 (finanzas EE. UU. en español) en 6–8 semanas"
+      "Desplegar la rama y Umami (sesión del Mac)",
+      "Publicar en AdSense el mensaje RGPD de los dos sitios",
+      "Actualizar bases de cotización y escalas autonómicas cuando se publiquen",
+      "Revisión el 23/1 con las reglas de PLAN-30-DIAS.md"
     ],
     "paraMoises": [
       "Comprar netoclaro.es e impuestoclaro.es (o la siguiente opción libre)",

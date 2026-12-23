@@ -11,7 +11,7 @@
 | 1 | **CCSE Fácil cobra en modo prueba.** Poner `STRIPE_MODO=live`, `STRIPE_SECRET_KEY` con la clave real de Numi Mates y `STRIPE_WEBHOOK_SECRET` con el secreto real del webhook `https://ccsefacil.com/api/stripe/webhook`. Quitar `STRIPE_TEST_SECRET_KEY` de producción | `claude/a-ccse` | `21adc94` | Con una cuenta de prueba, el botón de pagar abre una sesión `cs_live_`. No hace falta pagar |
 | 2 | **Los procesos periódicos.** En Vercel los lanzaba `vercel.json`; en el VPS hay que crearlos. Sin el primero, un cuento pagado no se entrega | `claude/g-cuentos`, `claude/n-nuevo-en-espana`, `claude/m-catala` | | Ver §2 |
 | 3 | **Umami** en Coolify con su propio Postgres, en `stats.vinclia.tech` o el subdominio que ya funcione | | | Ver §3 |
-| 4 | Redesplegar las webs con las variables de Umami | A `claude/a-ccse`, N `claude/n-nuevo-en-espana`, B `claude/proyecto-b-oposiciones`, G `claude/g-cuentos`, P `claude/p-webs-adsense-fabrica` | A `21adc94` · N `cd9ba48` · B `7f7f080` · G `06bba97` · P la punta de la rama | Ver §4 |
+| 4 | Redesplegar las webs con las variables de Umami | A `claude/a-ccse`, N `claude/n-nuevo-en-espana`, B `claude/proyecto-b-oposiciones`, G `claude/g-cuentos`, P `claude/p-webs-adsense-fabrica` | A `21adc94` · N `cd9ba48` · B `7f7f080` · G `06bba97` · P `b7f69b1` | Ver §4 |
 | 5 | **Despliegue automático:** aplicaciones de Coolify conectadas al repositorio con una clave de despliegue de solo lectura y webhook por rama | todas | | Un push a la rama publica solo. Así el Mac deja de hacer falta |
 | 6 | Mover lo que queda en Vercel: panel `cartera`, `aprova-catala` y `juegos-casuales`. QuinaGana al final: antes hay que cachear sus páginas públicas y sustituir Vercel Blob | | | 200 en el dominio nuevo antes de tocar el viejo |
 | 7 | Copia de seguridad diaria de los Postgres del VPS, fuera del VPS | | | Restaurar una vez en una base de datos vacía |
@@ -50,4 +50,7 @@ Comprobación después de desplegar:
 - `https://ccsefacil.com/es/guia/examen-ccse-noviembre-2026` redirige a la guía de enero.
 - `https://ccsefacil.com/es/examen` muestra «Examen: 28 ene · inscripción hasta el 7 ene».
 - `https://oposita.digital` sigue mostrando los precios y abre el pago real.
+- `https://netoclaro.app/calculadora-salario-minimo/` muestra el SMI de 2027 (1.286 €).
 - Una visita propia aparece en Umami.
+
+P: no lanzar `npx vitest run` a la vez que `astro build` con `SITIO=nomina`. Una de las pruebas construye en la misma carpeta y la construcción falla. Primero pruebas, después construcción.
