@@ -31,6 +31,8 @@ export interface DefCalc {
   id: string;
   /** Muestra el selector de año (usa los años con parámetros publicados). */
   anual?: boolean;
+  /** Años que siguen provisionales en params pero cuyas cifras, en esta calculadora, ya son todas oficiales. */
+  oficiales?: number[];
   campos: Campo[];
   calcular: (v: Record<string, any>, ctx: Ctx) => Resultado;
 }

@@ -2,7 +2,7 @@
   "pais": "es",
   "anio": 2026,
   "estado": "vigente",
-  "actualizado": "2026-10-27",
+  "actualizado": "2026-12-23",
   "notas_generales": [
     "Red de la sesión restringida: no se pudieron abrir directamente boe.es, sede.agenciatributaria.gob.es, hacienda.gob.es ni DOGC; los datos se han contrastado mediante resultados de búsqueda que citan esas páginas oficiales (y, para las escalas, comprobando aritméticamente las cuotas acumuladas).",
     "No hay Presupuestos Generales del Estado 2026 (prórroga de los de 2023). Cortes disueltas por RD 806/2026 (BOE 6-10-2026); elecciones generales el 29-11-2026.",
@@ -1153,16 +1153,16 @@
     }
   },
   "verifactu": {
-    "sociedades_desde": "2027-01-01",
-    "resto_desde": "2027-07-01",
-    "estado": "Fechas legalmente vigentes a 27-10-2026 (RDL 15/2025, BOE 3-12-2025, convalidado). El 5-10-2026 Hacienda anunció (nota informativa AEAT del 6-10-2026) un nuevo aplazamiento de todas las obligaciones pendientes a octubre de 2028 para alinearlo con la factura electrónica B2B, pero a mediados de octubre de 2026 no se había publicado norma en el BOE. Puede aprobarse por real decreto (el RDL 15/2025 preservó el rango reglamentario del RD 1007/2023); el Gobierno quedará en funciones tras las elecciones del 29-11-2026.",
-    "norma": "RD 1007/2023 (Reglamento de sistemas informáticos de facturación), modificado por RD 254/2025 y RDL 15/2025; Orden HAC/1177/2024 (especificaciones técnicas)",
+    "sociedades_desde": "2028-10-06",
+    "resto_desde": "2028-10-06",
+    "estado": "El RDL 43/2026 aplaza la adaptación de los sistemas de facturación hasta antes del 6-10-2028 para todos los obligados y la vincula al calendario de la factura electrónica. Sustituye a las fechas del RDL 15/2025 (1-1-2027 y 1-7-2027). Convalidado el 22-12-2026.",
+    "norma": "RD 1007/2023 (Reglamento de sistemas informáticos de facturación), modificado por RD 254/2025, RDL 15/2025 y RDL 43/2026; Orden HAC/1177/2024 (especificaciones técnicas)",
     "excluidos": "Obligados al SII; contribuyentes de los territorios forales (TicketBAI/Batuz en País Vasco, sistema propio en Navarra); quienes no estén obligados a expedir factura; el régimen especial de agricultura, ganadería y pesca y otros supuestos del art. 3 RD 1007/2023.",
     "sancion_euros": "Art. 201 bis LGT: hasta 50.000 € por ejercicio por la tenencia/uso de sistemas no certificados o alterados; hasta 150.000 € por ejercicio a productores y comercializadores de software no conforme.",
     "verificado": true,
     "fuente": {
-      "nombre": "AEAT - Sistemas informáticos de facturación y VERI*FACTU",
-      "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html"
+      "nombre": "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026, BOE-A-2026-24701), convalidado el 22/12/2026",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
     }
   },
   "sociedades": {
@@ -1188,13 +1188,13 @@
     }
   },
   "estimacion_directa_simplificada": {
-    "gastos_dificil_justificacion_pct": 5,
-    "limite_euros": 2000,
-    "nota": "Art. 30 RIRPF: 5 % del rendimiento neto positivo (10 % en Ceuta en 2026), máximo 2.000 €. El 7 % solo se aplicó en 2023.",
+    "gastos_dificil_justificacion_pct": 10,
+    "limite_euros": 3000,
+    "nota": "RDL 43/2026: solo para 2026, el porcentaje del art. 30 RIRPF sube del 5 al 10 % y el máximo, de 2.000 a 3.000 €. Se tiene en cuenta en el pago fraccionado del 4.º trimestre de 2026. Fuente: BOE y nota de la AEAT (extractos por buscador).",
     "verificado": true,
     "fuente": {
-      "nombre": "AEAT - Estimación directa simplificada",
-      "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/empresarios-individuales-profesionales/regimenes-determinar-rendimiento-actividad/estimacion-directa-simplificada.html"
+      "nombre": "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026, BOE-A-2026-24701), convalidado el 22/12/2026",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
     }
   }
 }

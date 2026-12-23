@@ -2,21 +2,20 @@
   "pais": "es",
   "anio": 2027,
   "estado": "provisional",
-  "actualizado": "2026-10-27",
-  "nota_general": "boe.es y seg-social.es no eran accesibles desde el entorno (bloqueo de red); valores contrastados mediante búsqueda web con resúmenes de mutuas, despachos y medios que citan la norma oficial. Bloques con 'provisional': true copian el valor de 2026 hasta que se publique la norma de 2027 (SMI, IPREM, Orden de cotización).",
+  "actualizado": "2026-12-23",
+  "nota_general": "Ya oficiales para 2027: SMI (RD 1013/2026), pensión máxima, MEI y tramos de autónomos (RDL 46/2026, convalidado el 22/12/2026). Pendiente: Orden de cotización de 2027 en el BOE; las bases salen del proyecto de orden que publicó el Ministerio de Inclusión y el bloque sigue 'provisional': true. Contrastado el 23/12/2026 con extractos del BOE obtenidos por buscador y con fuentes secundarias; no se pudo abrir el PDF (red de la sesión).",
   "smi": {
-    "mensual14": 1221.0,
-    "anual": 17094.0,
-    "diario": 40.7,
-    "hora_empleo_hogar": 9.55,
-    "eventuales_temporeros_jornada": 57.82,
-    "verificado": false,
-    "nota": "SMI 2027 no publicado a 27/10/2026. Se copia el valor de 2026 (RD 126/2026).",
+    "mensual14": 1286.0,
+    "anual": 18004.0,
+    "diario": 42.87,
+    "hora_empleo_hogar": 10.06,
+    "eventuales_temporeros_jornada": 60.88,
+    "verificado": true,
+    "nota": "Subida del 5,3 % con efectos del 1/1/2027 al 31/12/2027. Hora de empleo de hogar = régimen externo por horas (art. 4.2). Eventuales y temporeros de hasta 120 días en la misma empresa: por jornada legal, con parte de domingos, festivos y dos pagas (art. 4.1). Contrastado el 23/12/2026 con extractos del BOE obtenidos por buscador y con fuentes secundarias; no se pudo abrir el PDF (red de la sesión).",
     "fuente": {
-      "nombre": "Real Decreto 126/2026, de 18 de febrero (BOE 19/02/2026, BOE-A-2026-3815)",
-      "url": "https://www.boe.es/eli/es/rd/2026/02/18/126/con"
-    },
-    "provisional": true
+      "nombre": "Real Decreto 1013/2026, de 18 de noviembre (BOE 19/11/2026, BOE-A-2026-24189)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189"
+    }
   },
   "iprem": {
     "diario": 20.0,
@@ -24,7 +23,7 @@
     "anual12": 7200.0,
     "anual14": 8400.0,
     "verificado": false,
-    "nota": "IPREM 2027 depende de la LPGE 2027 (no aprobada). Se copia el valor vigente.",
+    "nota": "Sin Presupuestos de 2027 se prorrogan los de 2023 y el IPREM sigue en 600 €/mes. Ninguna norma de 2027 lo cita de forma expresa a 23/12/2026.",
     "fuente": {
       "nombre": "LPGE 2023 (Ley 31/2022, DA 88ª) prorrogada; resumen Asepeyo bases y tipos 2026",
       "url": "https://www.asepeyo.es/wp-content/uploads/Bases-tipos-cotizacion-2026-ES.pdf"
@@ -32,28 +31,28 @@
     "provisional": true
   },
   "cotizacion": {
-    "base_max_mensual": 5101.2,
-    "base_max_diaria": 170.04,
+    "base_max_mensual": 5341.2,
+    "base_max_diaria": 178.04,
     "bases_min_mensual_por_grupo": {
-      "1": 1989.3,
-      "2": 1649.7,
-      "3": 1435.2,
-      "4": 1424.4,
-      "5": 1424.4,
-      "6": 1424.4,
-      "7": 1424.4
+      "1": 2095.2,
+      "2": 1737.6,
+      "3": 1511.7,
+      "4": 1500.3,
+      "5": 1500.3,
+      "6": 1500.3,
+      "7": 1500.3
     },
     "bases_min_diaria_por_grupo": {
-      "8": 47.48,
-      "9": 47.48,
-      "10": 47.48,
-      "11": 47.48
+      "8": 50.01,
+      "9": 50.01,
+      "10": 50.01,
+      "11": 50.01
     },
     "base_min_hora_tiempo_parcial_por_grupo": {
-      "1": 11.98,
-      "2": 9.94,
-      "3": 8.65,
-      "4_a_11": 8.58
+      "1": 12.62,
+      "2": 10.47,
+      "3": 9.11,
+      "4_a_11": 9.04
     },
     "trabajador": {
       "cc": 4.7,
@@ -104,12 +103,12 @@
         "trabajador": 0.29
       }
     ],
-    "contratos_cortos_cotizacion_adicional_euros": 33.62,
+    "contratos_cortos_cotizacion_adicional_euros": 35.41,
     "verificado": false,
-    "nota": "Ya legislado para 2027: MEI 1,00% (0,83 empresa + 0,17 trabajador; art. 127 bis LGSS, RDL 2/2023), confirmado por fuentes secundarias. Solidaridad 2027: calculada aplicando los incrementos anuales legales (+0,23/+0,25/+0,29 puntos; DT 44ª LGSS) a los tipos de 2026 y reparto 5/6–1/6; ninguna fuente publicada lo confirma literalmente. Bases mínimas/máxima, cotización adicional de contratos cortos y resto de tipos: copia de 2026 pendiente de la Orden de cotización 2027 (la base máxima suele subir con la revalorización de pensiones + 1,2 puntos, RDL 2/2023).",
+    "nota": "Oficial: MEI 1,00 % (0,83 empresa + 0,17 trabajador; DT 43ª LGSS, a la que remite el RDL 46/2026) y solidaridad 1,38/1,50/1,75 % (art. 19 bis y DT 42ª LGSS; Cuatrecasas, Garrigues y proyecto de orden). Pendiente de la Orden de cotización de 2027: la base máxima de 5.341,20 € y las mínimas de los grupos 4 a 11 son las del proyecto de orden del Ministerio. Regla legal (RDL 46/2026, art. 3): máxima +4,7 % (3,5 % + 1,2 puntos) y mínimas al ritmo del SMI (1.286/1.221). Grupos 1 a 3: AFINOM, y cuadran con esa regla redondeando la base diaria al céntimo. Mínima por hora de los grupos 4 a 11 (1.500,30/166) y cotización adicional de contratos cortos (3 × 50,01 × 23,6 %): deducidas con la fórmula legal.",
     "fuente": {
-      "nombre": "LGSS art. 127 bis y DT 44ª (RDL 2/2023); valores base de la Orden PJC/297/2026",
-      "url": "https://www.boe.es/eli/es/rdl/2023/03/16/2"
+      "nombre": "Real Decreto-ley 46/2026, de 15 de diciembre, art. 3 (BOE 16/12/2026, BOE-A-2026-26373) y proyecto de Orden de cotización 2027 del Ministerio de Inclusión",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
     },
     "provisional": true
   },
@@ -220,7 +219,7 @@
       "provisional": true
     },
     "verificado": true,
-    "nota": "Estructura legal (duración, 70%/60%, tramos del subsidio 95/90/80) sin cambios previstos. Topes e importes dependen del IPREM 2027 (no publicado): se copian los de 2026. Descuento del trabajador: 4,70 CC + 0,17 MEI 2027 = 4,87 (deducido, no verificado).",
+    "nota": "Estructura legal (duración, 70 %/60 %, tramos del subsidio 95/90/80) sin cambios. Topes e importes ligados al IPREM, que sigue en 600 € por la prórroga presupuestaria. Descuento del trabajador: 4,70 CC + 0,17 MEI 2027 = 4,87.",
     "fuente": {
       "nombre": "LGSS arts. 269-270 (redacción Ley 31/2022) y RDL 2/2024; topes según IPREM 2026",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
@@ -282,14 +281,13 @@
     },
     "anos_para_100_pct": "37 años",
     "anos_base_reguladora": "Sistema dual transitorio (RDL 2/2023): la más favorable entre 25 años (300 meses / 350) y el periodo ampliado (2027: 25 años y 4 meses según fuentes; amplía 4 meses/año descartando los 24 peores meses) hasta el modelo final de 2044 (29 años, se descartan 24 meses: 324/378).",
-    "pension_maxima_mensual": 3359.6,
-    "verificado": false,
-    "nota": "Legislado: desde 2027 edad ordinaria 67 años, o 65 con 38 años y 6 meses cotizados (DT 7ª LGSS); escala definitiva DT 9ª LGSS: 0,19% meses 1-248 y 0,18% los 16 siguientes (100% con 37 años), confirmada por CSIF/actuaris. Pensión máxima 2027 no publicada (revalorización IPC + 0,115 pp adicionales para la máxima, RDL 2/2023): se copia la de 2026.",
+    "pension_maxima_mensual": 3481.0,
+    "verificado": true,
+    "nota": "Edad ordinaria 67 años, o 65 con 38 años y 6 meses cotizados (DT 7ª LGSS); escala definitiva DT 9ª LGSS: 0,19 % meses 1-248 y 0,18 % los 16 siguientes (100 % con 37 años). Revalorización general del 3,5 %; pensión máxima 3.481,00 €/mes en 14 pagas (48.734 €/año). RDL 46/2026, convalidado por la Diputación Permanente el 22/12/2026. Contrastado el 23/12/2026 con extractos del BOE obtenidos por buscador y con fuentes secundarias; no se pudo abrir el PDF (red de la sesión).",
     "fuente": {
-      "nombre": "LGSS DT 7ª y DT 9ª; RDL 2/2023 (DT 40ª LGSS); RDL 3/2026 (revalorización)",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
-    },
-    "provisional": true
+      "nombre": "LGSS DT 7ª y DT 9ª; Real Decreto-ley 46/2026 (BOE-A-2026-26373)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
+    }
   },
   "autonomos": {
     "tramos": [
@@ -388,14 +386,14 @@
         "rend_min": 4050.01,
         "rend_max": 6000.0,
         "base_min": 1732.03,
-        "base_max": 5101.2,
+        "base_max": 5341.2,
         "tabla": "general"
       },
       {
         "rend_min": 6000.01,
         "rend_max": null,
         "base_min": 1928.1,
-        "base_max": 5101.2,
+        "base_max": 5341.2,
         "tabla": "general"
       }
     ],
@@ -412,13 +410,12 @@
     "tarifa_plana_prorroga": "12 meses adicionales si los rendimientos netos previstos son inferiores al SMI (se solicita expresamente). Discapacidad ≥33%, violencia de género o terrorismo: 24 meses + 36 meses si rendimientos < SMI. Algunas fuentes indican cuota efectiva ~88,64 € al sumarse el MEI (no verificado).",
     "deduccion_gastos_genericos_pct": 7,
     "deduccion_gastos_genericos_societarios_pct": 3,
-    "verificado": false,
-    "nota": "Tabla de tramos 2027 NO aprobada ni negociada formalmente a octubre de 2026: se copia la de 2026. Lo único fijado por ley es el MEI de 1,00% (tipo total 31,60% si el resto no cambia). La base máxima de los tramos 11-15 seguirá a la base máxima del Régimen General 2027.",
+    "verificado": true,
+    "nota": "El RDL 46/2026 prorroga para 2027 las tablas general y reducida del RDL 13/2022 y sube la base máxima de los tramos 11 y 12 de la tabla general al tope del Régimen General. Tipo total 31,60 % por el MEI del 1 %. La base máxima de 5.341,20 € es la del proyecto de Orden de cotización 2027 (pendiente del BOE); las cuotas con la base mínima no dependen de ella.",
     "fuente": {
-      "nombre": "Orden PJC/297/2026, de 30 de marzo, normas de cotización 2026 (BOE 31/03/2026, BOE-A-2026-7296); RDL 3/2026 art. 3",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-7296"
-    },
-    "provisional": true
+      "nombre": "Real Decreto-ley 46/2026, de 15 de diciembre, art. 3 (BOE 16/12/2026, BOE-A-2026-26373) y proyecto de Orden de cotización 2027 del Ministerio de Inclusión",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
+    }
   },
   "indemnizacion": {
     "improcedente_dias_por_ano": 33,
@@ -441,12 +438,12 @@
     "dias_naturales_minimos": 30
   },
   "permisos": {
-    "nacimiento_semanas": 19,
+    "nacimiento_semanas": 20,
     "verificado": true,
-    "nota": "Sin cambios legislados para 2027. RDL 9/2025 (convalidado): 19 semanas por progenitor (6 obligatorias tras el parto, 11 hasta los 12 meses, 2 flexibles hasta los 8 años); 32 semanas en familias monoparentales. Retribuido 100% por la Seguridad Social.",
+    "nota": "RDL 42/2026 (BOE 25/11/2026, en vigor desde el 26/11/2026, convalidado el 22/12/2026): 20 semanas por progenitor y 34 en familias monoparentales, para nacimientos desde esa fecha. Antes, 19 y 32 (RDL 9/2025).",
     "fuente": {
-      "nombre": "Real Decreto-ley 9/2025, de 29 de julio (ET art. 48.4 y LGSS)",
-      "url": "https://www.boe.es/eli/es/rdl/2025/07/29/9"
+      "nombre": "Real Decreto-ley 42/2026, de 24 de noviembre (BOE-A-2026-24700)",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700"
     }
   },
   "despido_plazos": {

@@ -2,11 +2,12 @@
   "pais": "es",
   "anio": 2027,
   "estado": "provisional",
-  "actualizado": "2026-10-27",
+  "actualizado": "2026-12-23",
   "notas_generales": [
-    "Ejercicio 2027: solo se han cambiado los valores ya legislados a 27-10-2026; el resto se copia de 2026 y se marca 'provisional': true en el bloque.",
-    "Cortes disueltas (RD 806/2026) y elecciones generales el 29-11-2026: no hay proyecto de PGE 2027 ni reformas estatales del IRPF aprobadas para 2027.",
-    "Red de la sesión restringida: datos contrastados mediante resultados de búsqueda, no por lectura directa de BOE/AEAT."
+    "Ejercicio 2027: aplicados los cambios publicados hasta el 23-12-2026 (RDL 38/2026, deducción y retención de sueldos bajos; RDL 43/2026, modelo 130 y Verifactu). Lo no modificado se copia de 2026 y se marca 'provisional': true.",
+    "Sin Presupuestos de 2027: siguen prorrogados los de 2023. La escala estatal del IRPF no cambia.",
+    "Pendiente de confirmar en los boletines autonómicos: Madrid (-0,5 puntos anunciados), Canarias (deflactación en los presupuestos de 2027), Cantabria, La Rioja, Galicia y Murcia.",
+    "Contrastado el 23/12/2026 con extractos del BOE obtenidos por buscador y con fuentes secundarias; no se pudo abrir el PDF (red de la sesión)."
   ],
   "irpf": {
     "escala_estatal": [
@@ -806,17 +807,17 @@
         "verificado": true
       },
       "deduccion_smi": {
-        "importe_max": 590.89,
-        "umbral_sin_reduccion": 17094,
-        "umbral_fin": 20048.45,
+        "importe_max": 1033.58,
+        "umbral_sin_reduccion": 18004,
+        "umbral_fin": 23171.89,
         "coef_reduccion": 0.2,
         "limite_otras_rentas": 6500,
-        "formula": "RIT<=17.094: 590,89; 17.094<RIT<20.048,45: 590,89-0,2*(RIT-17.094); límite: parte de cuota íntegra (estatal+autonómica) atribuible a rendimientos del trabajo. RIT = rendimientos íntegros del trabajo.",
-        "nota": "Copiado de 2026 (DA 61.ª LIRPF, RDL 5/2026). Ligado al SMI 2026 (17.094 €); la adaptación al SMI 2027 está pendiente de cambio legal no aprobado a 27-10-2026.",
-        "verificado": false,
+        "formula": "RIT<=18.004: 1.033,58; 18.004<RIT<23.171,89: 1.033,58-0,2*(RIT-18.004); límite: parte de cuota íntegra (estatal+autonómica) atribuible a rendimientos del trabajo. RIT = rendimientos íntegros del trabajo.",
+        "nota": "DA 61.ª LIRPF en la redacción del art. 5 del RDL 38/2026, efectos 1-1-2027. Comprobación propia: 1.033,58 € es exactamente la cuota de 18.004 € con un 6,52 % de Seguridad Social. Contrastado el 23/12/2026 con extractos del BOE obtenidos por buscador y con fuentes secundarias; no se pudo abrir el PDF (red de la sesión).",
+        "verificado": true,
         "fuente": {
-          "nombre": "RDL 5/2026 (BOE-A-2026, 19-2-2026) y Resolución de convalidación BOE-A-2026-6483",
-          "url": "https://www.boe.es/boe/dias/2026/03/20/pdfs/BOE-A-2026-6483.pdf"
+          "nombre": "Real Decreto-ley 38/2026, de 17 de noviembre (BOE 18/11/2026, BOE-A-2026-24120), convalidado el 26/11/2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120"
         }
       },
       "obligacion_declarar_un_pagador": 22000,
@@ -876,7 +877,7 @@
         }
       },
       "limite_exento_nota": "Cuadro del art. 81 RIRPF (RD 142/2024), reproducido en el algoritmo AEAT 2026. 'soltero' = situación 1.ª (monoparental; sin hijos no aplica -> null, rige 'otras'). Confirmados en fuente 17.644, 18.694 y 15.876; resto de cifras (17.197, 18.130, 19.262, 16.342, 16.867) de memoria del RD 142/2024, no leídas en esta sesión. Pensionistas/desempleados: +600 € (art. 81.2 RIRPF).",
-      "limite_cuota_43pct": "Art. 85.3 RIRPF: la cuota de retención no puede superar el 43 % de la diferencia positiva entre la cuantía total de las retribuciones y el mínimo excluido de retención aplicable (cuadro art. 81); se aplica en la práctica cuando las retribuciones no superan 35.200 €.",
+      "limite_cuota_43pct": "Art. 85.4 RIRPF (85.3 hasta 2026): la cuota de retención no puede superar el 43 % de la diferencia positiva entre la cuantía total de las retribuciones y el mínimo excluido de retención aplicable (cuadro art. 81); se aplica en la práctica cuando las retribuciones no superan 35.200 €.",
       "algoritmo_nota": "La AEAT publica dos versiones del algoritmo 2026 (1-1 a 9-9 y desde 10-9-2026); el cambio de septiembre deriva del RDL 23/2026 (deducción La Palma), no altera la escala general.",
       "profesionales_pct": 15,
       "profesionales_inicio_pct": 7,
@@ -889,6 +890,18 @@
       "fuente": {
         "nombre": "AEAT - Algoritmo de cálculo de retenciones 2026",
         "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Programas_ayuda/Retenciones/2026/ALGORITMO_2026.pdf"
+      },
+      "minoracion_sueldos_bajos": {
+        "importe_max": 1033.58,
+        "umbral_sin_reduccion": 18004,
+        "umbral_fin": 23171.89,
+        "coef_reduccion": 0.2,
+        "nota": "Nuevo art. 85.3 RIRPF (art. 6 del RDL 38/2026): la cuota de retención se minora con la misma escala que la deducción de la DA 61.ª, sin resultar negativa. El antiguo apartado 3 (límite del 43 %) pasa a ser el 4, por eso se aplica después.",
+        "verificado": true,
+        "fuente": {
+          "nombre": "Real Decreto-ley 38/2026, de 17 de noviembre (BOE 18/11/2026, BOE-A-2026-24120), convalidado el 26/11/2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120"
+        }
       }
     },
     "alquiler_vivienda": {
@@ -907,7 +920,7 @@
       "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2025/ManualRenta2025Parte1_es_es.pdf"
     },
     "provisional": true,
-    "nota_2027": "Escala estatal, mínimos, reducción art. 20 y retenciones copiados de 2026 (sin cambios legislados). Deducción SMI: se mantiene el texto de la DA 61.ª (RDL 5/2026) mientras no se modifique; el Gobierno prevé otra deducción para que el SMI de 2027 no tribute, sin norma aprobada."
+    "nota_2027": "Escala estatal, mínimos y reducción del art. 20 sin cambios. Deducción y retención de sueldos bajos, según el RDL 38/2026. Escalas autonómicas copiadas de 2026 salvo la valenciana: las rebajas anunciadas no están confirmadas en su boletín."
   },
   "iva": {
     "general": 21,
@@ -977,14 +990,14 @@
       "nota": "Trimestral; mensual (1-30 del mes siguiente, enero hasta 30) para grandes empresas, REDEME y grupos. Domiciliación hasta el día 15 (25 de enero en el 4T)."
     },
     "130": {
-      "pct": 20,
+      "pct": 19,
       "plazos": [
         "1-20 abril",
         "1-20 julio",
         "1-20 octubre",
         "1-30 enero"
       ],
-      "nota": "20 % del rendimiento neto acumulado desde el 1 de enero menos pagos y retenciones anteriores. No obligado si >= 70 % de ingresos profesionales tuvieron retención el año anterior.",
+      "nota": "Desde 2027, 19 % del rendimiento neto acumulado si el importe neto de la cifra de negocios fue inferior a 250.000 € (20 % en otro caso), menos pagos y retenciones anteriores. No obligado si >= 70 % de ingresos profesionales tuvieron retención el año anterior, ni si la cifra de negocios fue inferior a 85.000 € y la renta devolvió todos los pagos fraccionados.",
       "minoracion": {
         "tramos": [
           {
@@ -1010,6 +1023,14 @@
           "nombre": "Reglamento del IRPF (RD 439/2007), art. 110.3.c",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820"
         }
+      },
+      "pct_cifra_alta": 20,
+      "cifra_negocios_limite": 250000,
+      "exencion_cifra_negocios": 85000,
+      "verificado": true,
+      "fuente": {
+        "nombre": "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026, BOE-A-2026-24701), convalidado el 22/12/2026",
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
       }
     },
     "111": {
@@ -1174,18 +1195,17 @@
     "provisional": true
   },
   "verifactu": {
-    "sociedades_desde": "2027-01-01",
-    "resto_desde": "2027-07-01",
-    "estado": "A 27-10-2026 siguen legalmente vigentes 1-1-2027 (sociedades) y 1-7-2027 (resto) por el RDL 15/2025. Aplazamiento a octubre de 2028 anunciado por Hacienda el 5-10-2026 sin norma publicada aún. Factura electrónica B2B: Orden HAC/1028/2026 fija 6-10-2027 para empresas > 8 M€ y 6-10-2028 para el resto (dato de fuentes secundarias).",
-    "norma": "RD 1007/2023 (Reglamento de sistemas informáticos de facturación), modificado por RD 254/2025 y RDL 15/2025; Orden HAC/1177/2024 (especificaciones técnicas)",
+    "sociedades_desde": "2028-10-06",
+    "resto_desde": "2028-10-06",
+    "estado": "El RDL 43/2026 aplaza la adaptación de los sistemas de facturación hasta antes del 6-10-2028 para todos los obligados y la vincula al calendario de la factura electrónica. Sustituye a las fechas del RDL 15/2025 (1-1-2027 y 1-7-2027). Convalidado el 22-12-2026.",
+    "norma": "RD 1007/2023 (Reglamento de sistemas informáticos de facturación), modificado por RD 254/2025, RDL 15/2025 y RDL 43/2026; Orden HAC/1177/2024 (especificaciones técnicas)",
     "excluidos": "Obligados al SII; contribuyentes de los territorios forales (TicketBAI/Batuz en País Vasco, sistema propio en Navarra); quienes no estén obligados a expedir factura; el régimen especial de agricultura, ganadería y pesca y otros supuestos del art. 3 RD 1007/2023.",
     "sancion_euros": "Art. 201 bis LGT: hasta 50.000 € por ejercicio por la tenencia/uso de sistemas no certificados o alterados; hasta 150.000 € por ejercicio a productores y comercializadores de software no conforme.",
-    "verificado": false,
+    "verificado": true,
     "fuente": {
-      "nombre": "AEAT - Sistemas informáticos de facturación y VERI*FACTU",
-      "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html"
-    },
-    "provisional": true
+      "nombre": "Real Decreto-ley 43/2026, de 24 de noviembre (BOE 25/11/2026, BOE-A-2026-24701), convalidado el 22/12/2026",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
+    }
   },
   "sociedades": {
     "general": 25,
@@ -1212,13 +1232,12 @@
   "estimacion_directa_simplificada": {
     "gastos_dificil_justificacion_pct": 5,
     "limite_euros": 2000,
-    "nota": "Copia de 2026 (art. 30 RIRPF: 5 %, máx. 2.000 €).",
+    "nota": "Art. 30 RIRPF: 5 %, máximo 2.000 €. El 10 % (máximo 3.000 €) del RDL 43/2026 es solo para 2026.",
     "verificado": true,
     "fuente": {
       "nombre": "AEAT - Estimación directa simplificada",
       "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/empresarios-individuales-profesionales/regimenes-determinar-rendimiento-actividad/estimacion-directa-simplificada.html"
-    },
-    "provisional": true
+    }
   },
   "intereses_provisional": true
 }

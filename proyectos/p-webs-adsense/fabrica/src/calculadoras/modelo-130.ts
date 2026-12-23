@@ -11,9 +11,10 @@ export default def({
     { id: 'retenciones', tipo: 'numero', def: 0, min: 0, paso: 1, sufijo: '€', etiqueta: tt('Retenciones que te han practicado en el año', 'Retencions que t’han practicat en l’any') },
     { id: 'anteriores', tipo: 'numero', def: 2400, min: 0, paso: 1, sufijo: '€', etiqueta: tt('Pagado en los modelos 130 anteriores del año', 'Pagat als models 130 anteriors de l’any') },
     { id: 'rendAnterior', tipo: 'numero', def: 20000, min: 0, paso: 100, sufijo: '€', etiqueta: tt('Rendimientos netos del año pasado', 'Rendiments nets de l’any passat') },
+    { id: 'cifraAlta', tipo: 'casilla', def: false, etiqueta: tt('Mi cifra de negocios fue de 250.000 € o más', 'La meva xifra de negocis va ser de 250.000 € o més') },
   ],
   calcular(v, { P }) {
-    const r = modelo130({ ingresosAcum: v.ingresos, gastosAcum: v.gastos, retencionesAcum: v.retenciones, pagosAnteriores: v.anteriores, trimestre: Number(v.trimestre), rendAnterior: v.rendAnterior }, P.fiscal);
+    const r = modelo130({ ingresosAcum: v.ingresos, gastosAcum: v.gastos, retencionesAcum: v.retenciones, pagosAnteriores: v.anteriores, trimestre: Number(v.trimestre), rendAnterior: v.rendAnterior, cifraAlta: v.cifraAlta }, P.fiscal);
     const plazo = P.fiscal.modelos['130'].plazos[Number(v.trimestre) - 1];
     return {
       destacado: { e: tt('A ingresar este trimestre', 'A ingressar aquest trimestre'), v: r.aIngresar, nota: { es: `Plazo: ${plazo}`, ca: `Termini: ${plazo}` } },
@@ -25,7 +26,10 @@ export default def({
         ...(r.minoracion ? [{ e: tt('Minoración por rendimientos bajos', 'Minoració per rendiments baixos'), v: r.minoracion, signo: '-' as const }] : []),
         { e: tt('Resultado', 'Resultat'), v: r.resultado, fuerte: true },
       ],
-      avisos: [tt('No estás obligado al 130 si el año anterior al menos el 70 % de tus ingresos profesionales llevaron retención. Un resultado negativo no se devuelve: se descuenta en los trimestres siguientes.', 'No estàs obligat al 130 si l’any anterior almenys el 70 % dels teus ingressos professionals van portar retenció. Un resultat negatiu no es retorna: es descompta als trimestres següents.')],
+      avisos: [
+        ...(P.anio >= 2027 ? [tt('Desde 2027 el pago es del 19 % si tu cifra de negocios fue inferior a 250.000 €. Además, no tienes que presentar el 130 si fue inferior a 85.000 € y la renta te devolvió todos los pagos fraccionados.', 'Des del 2027 el pagament és del 19 % si la teva xifra de negocis va ser inferior a 250.000 €. A més, no has de presentar el 130 si va ser inferior a 85.000 € i la renda et va retornar tots els pagaments fraccionats.')] : []),
+        tt('No estás obligado al 130 si el año anterior al menos el 70 % de tus ingresos profesionales llevaron retención. Un resultado negativo no se devuelve: se descuenta en los trimestres siguientes.', 'No estàs obligat al 130 si l’any anterior almenys el 70 % dels teus ingressos professionals van portar retenció. Un resultat negatiu no es retorna: es descompta als trimestres següents.'),
+      ],
     };
   },
 });

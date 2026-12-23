@@ -322,9 +322,9 @@ const etiquetaProg = (x: Pagina) => x.fila![`etiqueta_${lang}`] || x.fila!.etiqu
         <li><Fragment set:html={icono('persona', 15)} /><span>{u.por} <a href={url(sobre.ruta)}>{sitio.autor.nombre}</a></span></li>
         <li><Fragment set:html={icono('escudo', 15)} /><span>{u.revisado}</span></li>
       </ul>
-      {v.d.anual && provisionales.includes(anio) && (
+      {v.d.anual && provisionales.includes(anio) && !v.d.oficiales?.includes(anio) && (
         <details class="aviso-prov plegable">
-          <summary>{lang === 'es' ? `Cifras de ${anio} provisionales; las de ${anio - 1}, oficiales. Elige el año en la calculadora.` : `Xifres del ${anio} provisionals; les del ${anio - 1}, oficials. Tria l’any a la calculadora.`}</summary>
+          <summary>{lang === 'es' ? `Cifras de ${anio}: qué es oficial y qué está pendiente de publicación.` : `Xifres del ${anio}: què és oficial i què està pendent de publicació.`}</summary>
           <p>{u.avisoProvisional(anio)}</p>
         </details>
       )}

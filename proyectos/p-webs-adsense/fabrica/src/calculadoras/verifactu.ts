@@ -4,6 +4,7 @@ import { verifactu } from '../lib/calc/fiscal';
 export default def({
   id: 'verifactu',
   anual: true,
+  oficiales: [2027],
   campos: [
     { id: 'tipo', tipo: 'select', def: 'autonomo', etiqueta: tt('¿Qué eres?', 'Què ets?'), opciones: [{ v: 'autonomo', t: tt('Autónomo (persona física)', 'Autònom (persona física)') }, { v: 'sociedad', t: tt('Sociedad, asociación o fundación (paga Impuesto sobre Sociedades)', 'Societat, associació o fundació (paga Impost sobre societats)') }, { v: 'otros', t: tt('Comunidad de bienes o sociedad civil sin personalidad jurídica', 'Comunitat de béns o societat civil sense personalitat jurídica') }] },
     { id: 'sii', tipo: 'casilla', def: false, etiqueta: tt('Llevo los libros de IVA por el SII', 'Porto els llibres d’IVA pel SII') },
@@ -25,7 +26,7 @@ export default def({
       ],
       avisos: [
         ...(r.obligado ? [] : [M[r.motivo]]),
-        tt('Estado a octubre de 2026: Hacienda ha anunciado otro aplazamiento a 2028, pero todavía no está publicado en el BOE. Mientras no salga, las fechas legales son las de arriba. Esta página se actualiza el mismo día que se publique.', 'Estat a l’octubre del 2026: Hisenda ha anunciat un altre ajornament al 2028, però encara no s’ha publicat al BOE. Mentre no surti, les dates legals són les de dalt. Aquesta pàgina s’actualitza el mateix dia que es publiqui.'),
+        tt('El Real Decreto-ley 43/2026 aplazó la obligación: tu programa debe estar adaptado antes del 6 de octubre de 2028, seas sociedad o autónomo. Las fechas de 2027 ya no se aplican. El Congreso lo convalidó el 22 de diciembre de 2026.', 'El Reial decret llei 43/2026 va ajornar l’obligació: el teu programa ha d’estar adaptat abans del 6 d’octubre del 2028, siguis societat o autònom. Les dates del 2027 ja no s’apliquen. El Congrés el va convalidar el 22 de desembre del 2026.'),
         tt('La Agencia Tributaria ofrece una aplicación gratuita de facturación que cumple el reglamento.', 'L’Agència Tributària ofereix una aplicació gratuïta de facturació que compleix el reglament.'),
       ],
     };

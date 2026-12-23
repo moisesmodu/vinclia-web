@@ -87,7 +87,7 @@ def construir(demo: bool = False):
                        ('Parámetros', 'Cifras oficiales que usan las fórmulas, con su fuente'),
                        ('Escalas IRPF', 'Escala estatal y de cada comunidad')],
             avisos=['Herramienta de cálculo orientativa para autónomos persona física en estimación directa simplificada. No es asesoramiento fiscal ni sustituye a los programas de la AEAT: revisa siempre el borrador oficial antes de presentar.',
-                    ('Los parámetros de 2027 son provisionales: lo que aún no se ha publicado (tramos de cotización, escalas) se copia de 2026 y se indica en «Parámetros». Cuando cambien, descarga de nuevo el kit desde el mismo enlace de tu compra.' if provisional else 'Parámetros oficiales de 2027.'),
+                    ('Los parámetros de 2027 son provisionales: la base máxima de cotización es la del proyecto de orden, pendiente de publicación oficial, y las escalas autonómicas sin publicar se copian de 2026. Cuando cambien, descarga de nuevo el kit desde el mismo enlace de tu compra.' if provisional else 'Parámetros oficiales de 2027.'),
                     'Contenido preparado con ayuda de inteligencia artificial y revisado con las fuentes oficiales citadas (BOE, AEAT, Seguridad Social).',
                     'Funciona en Excel, LibreOffice y Google Sheets (Archivo → Importar). Las hojas de cálculo están protegidas sin contraseña para que no borres una fórmula sin querer: Revisar → Desproteger hoja.'],
             url=url + '/' + P['ruta']['es'] + '/')
@@ -123,12 +123,12 @@ def construir(demo: bool = False):
              {'clave': 'IVA_REDUCIDO', 'concepto': 'Tipo reducido de IVA (%)', 'valor': F['iva']['reducido'], 'fuente': fiva[0], 'url': fiva[1]},
              {'clave': 'IVA_SUPERREDUCIDO', 'concepto': 'Tipo superreducido de IVA (%)', 'valor': F['iva']['superreducido'], 'fuente': fiva[0], 'url': fiva[1]},
              {'seccion': 'Modelo 130'},
-             {'clave': 'PCT_130', 'concepto': 'Pago fraccionado sobre el rendimiento neto acumulado (%)', 'valor': m130['pct'], 'fuente': 'Ley 35/2006 del IRPF, art. 99; RIRPF art. 110', 'url': 'https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820'}]
+             {'clave': 'PCT_130', 'concepto': 'Pago fraccionado sobre el rendimiento neto acumulado (%)', 'valor': m130['pct'], 'fuente': 'RIRPF art. 110; RDL 43/2026 (20 % si tu cifra de negocios es de 250.000 € o más: desprotege la hoja y cámbialo)', 'url': 'https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820'}]
     for k, t in enumerate(mino['tramos'], 1):
         filas.append({'clave': f'MINOR_H{k}', 'concepto': f'Minoración: rendimiento del año anterior hasta (€), tramo {k}', 'valor': t['hasta'], 'fmt': E.fmt_dinero0, 'fuente': fuente_de(mino)[0], 'url': fuente_de(mino)[1]})
         filas.append({'clave': f'MINOR_E{k}', 'concepto': f'Minoración por trimestre (€), tramo {k}', 'valor': t['euros'], 'fmt': E.fmt_dinero0, 'fuente': fuente_de(mino)[0], 'url': fuente_de(mino)[1]})
     filas += [{'seccion': 'Cuota de autónomos (RETA)'},
-              {'clave': 'TIPO_RETA', 'concepto': 'Tipo de cotización total (%)', 'valor': A['tipo_total_pct'], 'fuente': fa[0] + (' · provisional: tabla de 2026' if A.get('provisional') else ''), 'url': fa[1]},
+              {'clave': 'TIPO_RETA', 'concepto': 'Tipo de cotización total (%)', 'valor': A['tipo_total_pct'], 'fuente': fa[0] + (' · provisional' if A.get('provisional') else ''), 'url': fa[1]},
               {'clave': 'TARIFA_PLANA_EUR', 'concepto': 'Tarifa plana (€ al mes)', 'valor': A['tarifa_plana_euros'], 'fmt': E.fmt_dinero, 'fuente': fa[0], 'url': fa[1]},
               {'clave': 'GASTOS_GENERICOS', 'concepto': 'Deducción por gastos genéricos para el tramo (%)', 'valor': A['deduccion_gastos_genericos_pct'], 'fuente': fa[0], 'url': fa[1]},
               {'seccion': 'IRPF: estimación directa simplificada'},
@@ -354,7 +354,7 @@ def construir(demo: bool = False):
     hc.ws.row_dimensions[fila].height = 30
     fila += 3
 
-    hc.seccion(fila, f'4. Tabla de tramos {ANIO}' + (' (provisional: tabla de 2026)' if A.get('provisional') else ''), 'B', 'H'); fila += 1
+    hc.seccion(fila, f'4. Tabla de tramos {ANIO}' + (' (provisional)' if A.get('provisional') else ''), 'B', 'H'); fila += 1
     hc.tabla_cab(fila, 2, ['Tramo', 'Rendimiento mensual desde', 'Rendimiento mensual hasta', 'Base mínima', 'Base máxima', 'Cuota mínima', 'Cuota máxima'])
     fila += 1
     t0 = fila
@@ -455,7 +455,7 @@ def construir(demo: bool = False):
     l1('gas', 'Gastos deducibles acumulados (libro de gastos)', lambda q, c: f'=SUMIFS({GAS("N")},{GAS("O")},"<="&{q},{GAS("P")},ANIO)')
     l1('cuota', 'Cuota de autónomos acumulada', lambda q, c: f'=SUMIFS(CUOTA_MES,CUOTA_TRIM,"<="&{q})')
     l1('rend', 'Rendimiento neto acumulado', lambda q, c: f'={c}{f130["ing"]}-{c}{f130["gas"]}-{c}{f130["cuota"]}', bold=True)
-    l1('pago', 'Pago fraccionado (20 % del rendimiento positivo)', lambda q, c: f'=MAX(0,{c}{f130["rend"]})*PCT_130/100')
+    l1('pago', f'Pago fraccionado ({m130["pct"]} % del rendimiento positivo)', lambda q, c: f'=MAX(0,{c}{f130["rend"]})*PCT_130/100')
     l1('ret', 'Retenciones de tus facturas, acumuladas', lambda q, c: f'=SUMIFS({ING("K")},{ING("M")},"<="&{q},{ING("N")},ANIO)')
     fant = fila; f130['ant'] = fant; fila += 1
     l1('min', 'Minoración por rendimientos bajos en 2026', lambda q, c: f'=IF(REND_ANTERIOR<=MINOR_H1,MINOR_E1,IF(REND_ANTERIOR<=MINOR_H2,MINOR_E2,IF(REND_ANTERIOR<=MINOR_H3,MINOR_E3,IF(REND_ANTERIOR<=MINOR_H4,MINOR_E4,0))))*{q}')
@@ -695,7 +695,7 @@ def guia_html() -> str:
     plz = m['303']['plazos']
     fechas = ''.join(f'<tr><td>{q}T</td><td>{plz[q - 1]}{" " + str(ANIO + 1) if q == 4 else ""}</td><td>{fecha_plazo(plz[q - 1], q).strftime("%d/%m/%Y")}</td></tr>' for q in range(1, 5))
     A = L['autonomos']
-    prov = ' Los parámetros de 2027 son provisionales: los tramos de cotización y algunas escalas se copian de 2026 hasta que se publiquen.' if F.get('estado') == 'provisional' else ''
+    prov = ' Los parámetros de 2027 son provisionales: la base máxima de cotización está pendiente de publicación oficial y algunas escalas autonómicas se copian de 2026.' if F.get('estado') == 'provisional' else ''
     cuerpo = portada_pdf(E, 'Guía del Kit del autónomo 2027', 'Cómo llevar tus libros, preparar el 303 y el 130 de cada trimestre y saber cuánto apartar, en una tarde al trimestre.',
                          ['Libro de ingresos y gastos', 'Modelo 303', 'Modelo 130', 'Cuota por tramos', 'Renta estimada', 'Calendario 2027'],
                          f'{E.nombre} · {url.replace("https://", "")} · hola@numimates.com<br>Herramienta orientativa: no es asesoramiento fiscal. Contenido preparado con ayuda de IA y revisado con fuentes oficiales.')

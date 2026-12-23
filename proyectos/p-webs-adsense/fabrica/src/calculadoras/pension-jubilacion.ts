@@ -5,6 +5,7 @@ import { r2 } from '../lib/calc/base';
 export default def({
   id: 'pension-jubilacion',
   anual: true,
+  oficiales: [2027],
   campos: [
     { id: 'anios', tipo: 'numero', def: 33, min: 0, max: 50, paso: 1, etiqueta: tt('Años cotizados al jubilarte', 'Anys cotitzats en jubilar-te') },
     { id: 'meses', tipo: 'numero', def: 0, min: 0, max: 11, paso: 1, etiqueta: tt('Meses adicionales', 'Mesos addicionals') },
@@ -24,7 +25,7 @@ export default def({
       secundarios: [{ e: tt('Base reguladora', 'Base reguladora'), v: Math.round(br * 100) / 100 }, { e: tt('Porcentaje sobre la base', 'Percentatge sobre la base'), v: pct, f: 'pct' }, { e: tt('Pensión anual', 'Pensió anual'), v: r2(pension * 14) }],
       tablas: [{ titulo: tt('Porcentaje según años cotizados', 'Percentatge segons anys cotitzats'), cab: [tt('Años', 'Anys'), tt('Porcentaje', 'Percentatge')], formatos: ['txt', 'pct'], filas: tabla }],
       avisos: [
-        ...(topada ? [tt(`Se aplica la pensión máxima de ${max} € al mes.`, `S’aplica la pensió màxima de ${max} € al mes.`)] : []),
+        ...(topada ? [tt(`Se aplica la pensión máxima de ${max.toLocaleString('es-ES', { useGrouping: 'always', minimumFractionDigits: 2 })} € al mes.`, `S’aplica la pensió màxima de ${max.toLocaleString('es-ES', { useGrouping: 'always', minimumFractionDigits: 2 })} € al mes.`)] : []),
         ...(pct === 0 ? [tt('Con menos de 15 años cotizados no hay pensión contributiva.', 'Amb menys de 15 anys cotitzats no hi ha pensió contributiva.')] : []),
         tt('Estimación para jubilación a la edad ordinaria, sin coeficientes reductores, complementos por mínimos ni complemento por brecha de género.', 'Estimació per a jubilació a l’edat ordinària, sense coeficients reductors, complements per mínims ni complement per bretxa de gènere.'),
       ],

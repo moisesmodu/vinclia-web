@@ -23,7 +23,7 @@ const familiares = mini ? [] : visibles.filter((c) => FAMILIA.includes(c.id));
 // El primer importe del formulario lleva deslizador
 const principal = principales.find((c) => c.tipo === 'numero')?.id;
 const anioSeg = !mini && anios.length <= 3;
-const etAnio = (a: number) => `${a}${provisionales.includes(a) ? ` (${u.provisional})` : ''}`;
+const etAnio = (a: number) => `${a}${provisionales.includes(a) && !d.oficiales?.includes(a) ? ` (${u.provisional})` : ''}`;
 const ico = (d: string) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 ---
 <section class:list={['calc', { mini }]} data-calc={d.id} data-lang={lang} data-pais={pais} data-anio={anio} aria-labelledby={mini ? undefined : 'calc-t'} aria-label={mini ? u.calculadora : undefined}>

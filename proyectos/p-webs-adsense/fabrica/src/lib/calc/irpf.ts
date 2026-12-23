@@ -67,6 +67,7 @@ export interface ResultadoRetencion {
   gastos: number;
   base: number;
   minimo: number;
+  minoracion: number; // rebaja de la cuota para sueldos bajos (art. 85.3 RIRPF, desde 2027)
   cuota: number;
   tipo: number;
   importe: number;
@@ -85,6 +86,9 @@ export function retencion(e: EntradaRetencion, F: any): ResultadoRetencion {
   const lim = limiteExento(F, e);
   const exento = lim !== null && R <= lim;
   let cuota = exento ? 0 : pos(cuotaEscala(base, escala) - cuotaEscala(mpf, escala));
+  // Desde 2027 la cuota se minora en los sueldos bajos y después se aplica el límite del 43 % (apartados 3 y 4 del art. 85)
+  const minoracion = Math.min(cuota, rebajaSueldosBajos(F.irpf.retenciones.minoracion_sueldos_bajos, R));
+  cuota -= minoracion;
   let limite43 = false;
   if (!exento && lim !== null && R <= 35200) {
     const tope = 0.43 * pos(R - lim);
@@ -93,7 +97,7 @@ export function retencion(e: EntradaRetencion, F: any): ResultadoRetencion {
   let tipo = R > 0 ? Math.round((cuota / R) * 10000) / 100 : 0;
   const minimo = e.contratoInferiorAno ? F.irpf.retenciones.minimo_contratos_inferiores_ano_pct ?? 2 : 0;
   if (!exento && tipo < minimo) tipo = minimo;
-  return { rnPrevio: r2(rnPrevio), reduccion: r2(reduccion), gastos: r2(gastos), base: r2(base), minimo: r2(mpf), cuota: r2(cuota), tipo, importe: r2(R * tipo / 100), exento, limite43 };
+  return { rnPrevio: r2(rnPrevio), reduccion: r2(reduccion), gastos: r2(gastos), base: r2(base), minimo: r2(mpf), minoracion: r2(minoracion), cuota: r2(cuota), tipo, importe: r2(R * tipo / 100), exento, limite43 };
 }
 
 /** Escala autonómica de una comunidad (Ceuta y Melilla usan la estatal con bonificación). */
@@ -104,7 +108,11 @@ export function escalaAutonomica(F: any, ccaa: string): { escala: Tramo[]; minim
 }
 
 export function deduccionSMI(F: any, rendimientosIntegros: number): number {
-  const d = F.irpf.rendimientos_trabajo.deduccion_smi;
+  return rebajaSueldosBajos(F.irpf.rendimientos_trabajo.deduccion_smi, rendimientosIntegros);
+}
+
+/** Importe fijo hasta un umbral que baja de forma lineal hasta desaparecer (DA 61.ª LIRPF y art. 85.3 RIRPF). */
+function rebajaSueldosBajos(d: any, rendimientosIntegros: number): number {
   if (!d || !d.importe_max) return 0;
   if (rendimientosIntegros <= d.umbral_sin_reduccion) return d.importe_max;
   if (rendimientosIntegros >= d.umbral_fin) return 0;

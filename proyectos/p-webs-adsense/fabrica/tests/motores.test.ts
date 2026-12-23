@@ -4,7 +4,7 @@ import { cuotaEscala } from '../src/lib/calc/base';
 import { cotizacion } from '../src/lib/calc/ss';
 import { retencion, cuotaAnual, reduccionTrabajo } from '../src/lib/calc/irpf';
 import { sueldoNeto, indemnizacion, paro, porcentajePension, jubilacion, cuotaAutonomos, finiquito } from '../src/lib/calc/laboral';
-import { recargoExtemporaneo, factura, modelo303 } from '../src/lib/calc/fiscal';
+import { recargoExtemporaneo, factura, modelo303, modelo130 } from '../src/lib/calc/fiscal';
 
 const P = params('es', 2026);
 const P27 = params('es', 2027);
@@ -137,5 +137,57 @@ describe('fiscal', () => {
   it('recargo: 3 meses completos = 4 %', () => {
     const r = recargoExtemporaneo({ cuota: 1000, finPlazo: '2026-01-30', presentacion: '2026-05-15', reduccion: false }, P.fiscal);
     expect(r.pct).toBe(4);
+  });
+});
+
+// Cifras publicadas en el BOE hasta el 23/12/2026 (RD 1013/2026 y RDL 38, 43 y 46/2026)
+describe('parámetros de 2027', () => {
+  const S = P27.laboral.smi;
+  const hacia = (b: number, extra = {}) => sueldoNeto({ brutoAnual: b, pagas: 14, ...extra }, P27);
+  it('SMI: 1.286 × 14 = 18.004 € y sube un 5,3 %', () => {
+    expect(S.mensual14 * 14).toBe(18004);
+    expect(S.anual).toBe(18004);
+    expect((S.mensual14 / P.laboral.smi.mensual14 - 1) * 100).toBeCloseTo(5.32, 2);
+    expect([S.diario, S.hora_empleo_hogar, S.eventuales_temporeros_jornada]).toEqual([42.87, 10.06, 60.88]);
+  });
+  it('el SMI no lleva retención: la rebaja es justo su cuota', () => {
+    const n = hacia(18004);
+    // SS = 18.004 × 6,52 % = 1.173,86; reducción = 7.302 − 1,75 × (16.830,14 − 14.852) = 3.840,26
+    // cuota = (18.004 − 1.173,86 − 2.000 − 3.840,26 − 5.550) × 19 % = 1.033,58
+    expect(n.ret.minoracion).toBeCloseTo(1033.58, 1);
+    expect(n.ret.tipo).toBe(0);
+    expect(n.netoAnual).toBeCloseTo(16830.14, 2);
+    expect(n.netoOrdinaria).toBeCloseTo(1188.18, 2);
+    expect(n.netoExtra).toBe(1286);
+  });
+  it('20.000 €: la rebaja se resta antes del límite del 43 % (7,04 %)', () => {
+    const n = hacia(20000);
+    expect(n.ret.minoracion).toBeCloseTo(1033.58 - 0.2 * (20000 - 18004), 2);
+    expect(n.ret.tipo).toBeCloseTo(7.04, 2);
+    expect(sueldoNeto({ brutoAnual: 20000, pagas: 14 }, P).ret.minoracion).toBe(0);
+  });
+  it('desde 23.171,89 € no hay rebaja, y el temporal conserva el 2 % mínimo', () => {
+    expect(hacia(23172).ret.minoracion).toBe(0);
+    expect(hacia(18004, { contrato: 'temporal' }).ret.tipo).toBe(2);
+  });
+  it('bases del proyecto de orden, tramos de autónomos y pensión máxima', () => {
+    expect(cotizacion({ brutoAnual: 90000 }, P27.laboral).base).toBe(5341.2);
+    expect(cotizacion({ brutoAnual: 10000 }, P27.laboral).base).toBe(1500.3);
+    const t = P27.laboral.autonomos.tramos;
+    expect(t[0].base_min * P27.laboral.autonomos.tipo_total_pct / 100).toBeCloseTo(206.53, 2);
+    expect(t.filter((x: any) => x.base_max === 5341.2)).toHaveLength(2);
+    expect(P27.laboral.jubilacion.pension_maxima_mensual * 14).toBe(48734);
+  });
+  it('modelo 130: 19 % en 2027, 20 % desde 250.000 € de cifra de negocios y en 2026', () => {
+    const e = { ingresosAcum: 30000, gastosAcum: 9000, retencionesAcum: 0, pagosAnteriores: 0, trimestre: 3, rendAnterior: 20000 };
+    expect(modelo130(e, P27.fiscal).pago).toBe(3990);
+    expect(modelo130({ ...e, cifraAlta: true }, P27.fiscal).pago).toBe(4200);
+    expect(modelo130(e, P.fiscal).pago).toBe(4200);
+  });
+  it('Verifactu en 2028 y gastos de difícil justificación: 10 % solo en 2026', () => {
+    for (const F of [P.fiscal, P27.fiscal]) expect([F.verifactu.sociedades_desde, F.verifactu.resto_desde]).toEqual(['2028-10-06', '2028-10-06']);
+    const d = (F: any) => [F.estimacion_directa_simplificada.gastos_dificil_justificacion_pct, F.estimacion_directa_simplificada.limite_euros];
+    expect(d(P.fiscal)).toEqual([10, 3000]);
+    expect(d(P27.fiscal)).toEqual([5, 2000]);
   });
 });

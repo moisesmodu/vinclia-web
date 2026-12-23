@@ -45,8 +45,10 @@ export function minoracion130(rendAnterior: number, F?: any): number {
   return 0;
 }
 
-export function modelo130(e: { ingresosAcum: number; gastosAcum: number; retencionesAcum: number; pagosAnteriores: number; trimestre: number; rendAnterior: number; vivienda?: boolean }, F: any) {
-  const pct = F.modelos?.['130']?.pct ?? 20;
+export function modelo130(e: { ingresosAcum: number; gastosAcum: number; retencionesAcum: number; pagosAnteriores: number; trimestre: number; rendAnterior: number; vivienda?: boolean; cifraAlta?: boolean }, F: any) {
+  const M = F.modelos?.['130'];
+  // Desde 2027, 19 % con cifra de negocios inferior a 250.000 € y 20 % en el resto (RDL 43/2026)
+  const pct = (e.cifraAlta ? M?.pct_cifra_alta : undefined) ?? M?.pct ?? 20;
   const rend = e.ingresosAcum - e.gastosAcum;
   const pago = pos(rend) * pct / 100;
   const minor = minoracion130(e.rendAnterior, F) * e.trimestre;

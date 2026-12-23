@@ -28,6 +28,7 @@ export default def({
         { e: tt('Reducción por rendimientos del trabajo', 'Reducció per rendiments del treball'), v: r.reduccion, signo: '-' },
         { e: tt('Base para calcular el tipo de retención', 'Base per calcular el tipus de retenció'), v: r.base, fuerte: true },
         { e: tt('Mínimo personal y familiar', 'Mínim personal i familiar'), v: r.minimo },
+        ...(r.minoracion ? [{ e: tt('Rebaja para sueldos bajos (desde 2027)', 'Rebaixa per a sous baixos (des del 2027)'), v: r.minoracion, signo: '-' as const }] : []),
         { e: tt('Cuota de retención', 'Quota de retenció'), v: r.cuota, fuerte: true },
         ...(lim ? [{ e: tt('Límite exento de retención para tu situación', 'Límit exempt de retenció per a la teva situació'), v: lim, sub: true }] : []),
       ],
