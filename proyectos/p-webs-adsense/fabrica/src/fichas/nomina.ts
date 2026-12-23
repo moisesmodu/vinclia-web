@@ -10,6 +10,9 @@ import { r2 } from '../lib/calc/base';
 import { tablaComunidades } from '../plantillas/calendario';
 
 const BOE_COT = { nombre: tt('Orden PJC/297/2026 de cotización (BOE)', 'Ordre PJC/297/2026 de cotització (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2026-7296' };
+const RDL46 = { nombre: tt('Real Decreto-ley 46/2026 de pensiones y cotización de 2027 (BOE)', 'Reial decret llei 46/2026 de pensions i cotització del 2027 (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373' };
+const PROY = { nombre: tt('Proyecto de orden de cotización de 2027 (Ministerio de Inclusión)', 'Projecte d’ordre de cotització del 2027 (Ministeri d’Inclusió)'), url: 'https://participacion.inclusion.gob.es/participacion/downloadFile?blob=Texto+Orden+cotizacion+2027.pdf&amp=&norma=2026033' };
+const RDL38 = { nombre: tt('Real Decreto-ley 38/2026: rebaja de la retención en sueldos bajos (BOE)', 'Reial decret llei 38/2026: rebaixa de la retenció en sous baixos (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120' };
 const LGSS = { nombre: tt('Ley General de la Seguridad Social (BOE)', 'Llei general de la Seguretat Social (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724' };
 const ET = { nombre: tt('Estatuto de los Trabajadores (BOE)', 'Estatut dels Treballadors (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430' };
 const RIRPF = { nombre: tt('Reglamento del IRPF (BOE)', 'Reglament de l’IRPF (BOE)'), url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820' };
@@ -19,11 +22,11 @@ export const FICHAS: Ficha[] = [
   {
     id: 'smi-historico',
     slug: tt('salario-minimo-historico', 'salari-minim-historic'),
-    titulo: tt('Salario mínimo en España: evolución 2000–2026', 'Salari mínim a Espanya: evolució 2000–2026'),
-    h1: tt('Evolución del salario mínimo interprofesional (2000–2026)', 'Evolució del salari mínim interprofessional (2000–2026)'),
+    titulo: tt('Salario mínimo en España: evolución 2000–2027', 'Salari mínim a Espanya: evolució 2000–2027'),
+    h1: tt('Evolución del salario mínimo interprofesional (2000–2027)', 'Evolució del salari mínim interprofessional (2000–2027)'),
     descripcion: tt('Tabla del SMI de cada año desde 2000: mensual en 14 pagas, anual y subida respecto al año anterior, con el real decreto que lo fija.', 'Taula del SMI de cada any des del 2000: mensual en 14 pagues, anual i pujada respecte a l’any anterior, amb el reial decret que el fixa.'),
-    intro: tt('<p>El salario mínimo interprofesional (SMI) lo fija cada año el Gobierno por real decreto. Esta tabla recoge el importe mensual en 14 pagas, el anual y la subida porcentual de cada año. Entre 2018 y 2026 el SMI ha subido un 66 %.</p>', '<p>El salari mínim interprofessional (SMI) el fixa cada any el Govern per reial decret. Aquesta taula recull l’import mensual en 14 pagues, l’anual i la pujada percentual de cada any. Entre el 2018 i el 2026 el SMI ha pujat un 66 %.</p>'),
-    fuentes: [{ nombre: tt('Reales decretos anuales del SMI (BOE)', 'Reials decrets anuals del SMI (BOE)'), url: 'https://www.boe.es/buscar/legislacion.php' }, { nombre: 'RD 126/2026 (BOE)', url: 'https://www.boe.es/eli/es/rd/2026/02/18/126/con' }],
+    intro: tt('<p>El salario mínimo interprofesional (SMI) lo fija cada año el Gobierno por real decreto. Esta tabla recoge el importe mensual en 14 pagas, el anual y la subida porcentual de cada año. En 2027 es de 1.286 € al mes, un 5,3 % más que en 2026. Entre 2018 y 2027 el SMI ha subido casi un 75 %.</p>', '<p>El salari mínim interprofessional (SMI) el fixa cada any el Govern per reial decret. Aquesta taula recull l’import mensual en 14 pagues, l’anual i la pujada percentual de cada any. El 2027 és de 1.286 € al mes, un 5,3 % més que el 2026. Entre el 2018 i el 2027 el SMI ha pujat gairebé un 75 %.</p>'),
+    fuentes: [{ nombre: 'RD 1013/2026 (BOE)', url: 'https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189' }, { nombre: tt('Reales decretos anuales del SMI (BOE)', 'Reials decrets anuals del SMI (BOE)'), url: 'https://www.boe.es/buscar/legislacion.php' }, { nombre: 'RD 126/2026 (BOE)', url: 'https://www.boe.es/eli/es/rd/2026/02/18/126/con' }],
     calc: 'salario-minimo',
     tablas: ({ lang }) => {
       const f = leerCSV('nomina', 'datos', 'smi-historico.csv');
@@ -41,10 +44,10 @@ export const FICHAS: Ficha[] = [
     h1: tt('Tabla de sueldo bruto a neto', 'Taula de sou brut a net'),
     descripcion: tt('De 15.000 a 100.000 € brutos: neto mensual en 14 y 12 pagas, retención de IRPF y Seguridad Social, para un soltero sin hijos con contrato indefinido.', 'De 15.000 a 100.000 € bruts: net mensual en 14 i 12 pagues, retenció d’IRPF i Seguretat Social, per a un solter sense fills amb contracte indefinit.'),
     intro: tt('<p>Cada fila es el resultado de nuestra calculadora de sueldo neto para una persona soltera, sin hijos, menor de 65 años y con contrato indefinido. La retención es la misma en toda España; el IRPF real de cada comunidad se ajusta después en la renta.</p>', '<p>Cada fila és el resultat de la nostra calculadora de sou net per a una persona soltera, sense fills, menor de 65 anys i amb contracte indefinit. La retenció és la mateixa a tot Espanya; l’IRPF real de cada comunitat s’ajusta després a la renda.</p>'),
-    fuentes: [RIRPF, BOE_COT],
+    fuentes: [RIRPF, RDL38, BOE_COT, RDL46],
     calc: 'sueldo-neto',
     tablas: ({ P }) => {
-      const brutos = [15000, 16000, 17094, 18000, 20000, 22000, 24000, 25000, 26000, 28000, 30000, 32000, 35000, 38000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 80000, 90000, 100000];
+      const brutos = [15000, 16000, 17000, 18004, 20000, 22000, 24000, 25000, 26000, 28000, 30000, 32000, 35000, 38000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 80000, 90000, 100000];
       return [{
         cab: [tt('Bruto anual', 'Brut anual'), tt('Neto mes (14 pagas)', 'Net mes (14 pagues)'), tt('Neto mes (12 pagas)', 'Net mes (12 pagues)'), tt('Neto anual', 'Net anual'), tt('Retención IRPF', 'Retenció IRPF'), tt('Seg. Social al mes', 'Seg. Social al mes')],
         formatos: ['eur0', 'eur', 'eur', 'eur', 'pct', 'eur'],
@@ -57,9 +60,9 @@ export const FICHAS: Ficha[] = [
     slug: tt('bases-cotizacion', 'bases-cotitzacio'),
     titulo: tt('Bases de cotización 2026 y 2027 por grupo', 'Bases de cotització 2026 i 2027 per grup'),
     h1: tt('Bases mínimas y máxima de cotización por grupo', 'Bases mínimes i màxima de cotització per grup'),
-    descripcion: tt('Bases mínimas por grupo de cotización (1 a 11) y base máxima del Régimen General, mensuales y diarias, de la orden de cotización vigente.', 'Bases mínimes per grup de cotització (1 a 11) i base màxima del Règim General, mensuals i diàries, de l’ordre de cotització vigent.'),
-    intro: tt('<p>La base de cotización es el salario sobre el que se calcula lo que pagas a la Seguridad Social. Nunca puede ser menor que la mínima de tu grupo ni mayor que la máxima. El grupo depende de tu categoría profesional y aparece en la nómina.</p>', '<p>La base de cotització és el salari sobre el qual es calcula el que pagues a la Seguretat Social. Mai no pot ser inferior a la mínima del teu grup ni superior a la màxima. El grup depèn de la teva categoria professional i surt a la nòmina.</p>'),
-    fuentes: [BOE_COT, LGSS],
+    descripcion: tt('Bases mínimas por grupo de cotización (1 a 11) y base máxima del Régimen General, mensuales y diarias, para 2026 y 2027.', 'Bases mínimes per grup de cotització (1 a 11) i base màxima del Règim General, mensuals i diàries, per al 2026 i el 2027.'),
+    intro: tt('<p>La base de cotización es el salario sobre el que se calcula lo que pagas a la Seguridad Social. Nunca puede ser menor que la mínima de tu grupo ni mayor que la máxima. El grupo depende de tu categoría profesional y aparece en la nómina. Las bases de 2027 son las del proyecto de orden de cotización y están pendientes de publicación oficial.</p>', '<p>La base de cotització és el salari sobre el qual es calcula el que pagues a la Seguretat Social. Mai no pot ser inferior a la mínima del teu grup ni superior a la màxima. El grup depèn de la teva categoria professional i surt a la nòmina. Les bases del 2027 són les del projecte d’ordre de cotització i estan pendents de publicació oficial.</p>'),
+    fuentes: [BOE_COT, RDL46, PROY, LGSS],
     calc: 'nomina',
     tablas: ({ P }) => {
       const c = P.laboral.cotizacion;
@@ -75,13 +78,13 @@ export const FICHAS: Ficha[] = [
     h1: tt('Tipos de cotización: trabajador y empresa', 'Tipus de cotització: treballador i empresa'),
     descripcion: tt('Porcentajes de cotización por contingencias comunes, desempleo, FOGASA, formación, MEI y solidaridad, a cargo del trabajador y de la empresa.', 'Percentatges de cotització per contingències comunes, atur, FOGASA, formació, MEI i solidaritat, a càrrec del treballador i de l’empresa.'),
     intro: tt('<p>Estos son los porcentajes que se aplican sobre la base de cotización cada mes. Los dos años se muestran juntos para ver qué cambia: en 2027 sube el MEI y la cotización de solidaridad, según el calendario fijado por ley.</p>', '<p>Aquests són els percentatges que s’apliquen sobre la base de cotització cada mes. Els dos anys es mostren junts per veure què canvia: el 2027 puja el MEI i la cotització de solidaritat, segons el calendari fixat per llei.</p>'),
-    fuentes: [BOE_COT, LGSS],
+    fuentes: [BOE_COT, RDL46, LGSS],
     calc: 'coste-empresa',
     tablas: () => {
       const a = params('es', 2026).laboral.cotizacion, b = params('es', 2027).laboral.cotizacion;
       const fila = (es: string, ca: string, x: (c: any) => number) => [tt(es, ca), x(a), x(b)];
       return [
-        { titulo: tt('Trabajador', 'Treballador'), cab: [tt('Concepto', 'Concepte'), '2026', tt('2027 (provisional)', '2027 (provisional)')], formatos: ['txt', 'pct', 'pct'], filas: [
+        { titulo: tt('Trabajador', 'Treballador'), cab: [tt('Concepto', 'Concepte'), '2026', '2027'], formatos: ['txt', 'pct', 'pct'], filas: [
           fila('Contingencias comunes', 'Contingències comunes', (c) => c.trabajador.cc),
           fila('Desempleo (indefinido)', 'Atur (indefinit)', (c) => c.trabajador.desempleo_indefinido),
           fila('Desempleo (temporal)', 'Atur (temporal)', (c) => c.trabajador.desempleo_temporal),
@@ -89,7 +92,7 @@ export const FICHAS: Ficha[] = [
           fila('MEI', 'MEI', (c) => c.trabajador.mei),
           fila('Total contrato indefinido', 'Total contracte indefinit', (c) => r2(c.trabajador.cc + c.trabajador.desempleo_indefinido + c.trabajador.fp + c.trabajador.mei)),
         ] },
-        { titulo: tt('Empresa', 'Empresa'), cab: [tt('Concepto', 'Concepte'), '2026', tt('2027 (provisional)', '2027 (provisional)')], formatos: ['txt', 'pct', 'pct'], filas: [
+        { titulo: tt('Empresa', 'Empresa'), cab: [tt('Concepto', 'Concepte'), '2026', '2027'], formatos: ['txt', 'pct', 'pct'], filas: [
           fila('Contingencias comunes', 'Contingències comunes', (c) => c.empresa.cc),
           fila('Desempleo (indefinido)', 'Atur (indefinit)', (c) => c.empresa.desempleo_indefinido),
           fila('Desempleo (temporal)', 'Atur (temporal)', (c) => c.empresa.desempleo_temporal),
@@ -97,7 +100,7 @@ export const FICHAS: Ficha[] = [
           fila('Formación profesional', 'Formació professional', (c) => c.empresa.fp),
           fila('MEI', 'MEI', (c) => c.empresa.mei),
         ] },
-        { titulo: tt('Cotización de solidaridad (sobre el salario que supera la base máxima)', 'Cotització de solidaritat (sobre el salari que supera la base màxima)'), cab: [tt('Tramo del exceso', 'Tram de l’excés'), '2026', tt('2027 (provisional)', '2027 (provisional)')], formatos: ['txt', 'pct', 'pct'], filas: a.solidaridad.map((t: any, i: number) => [`${Math.round((t.desde_x_base_max - 1) * 100)} %–${t.hasta_x_base_max ? Math.round((t.hasta_x_base_max - 1) * 100) + ' %' : '∞'}`, t.tipo_total, b.solidaridad[i]?.tipo_total ?? t.tipo_total]) },
+        { titulo: tt('Cotización de solidaridad (sobre el salario que supera la base máxima)', 'Cotització de solidaritat (sobre el salari que supera la base màxima)'), cab: [tt('Tramo del exceso', 'Tram de l’excés'), '2026', '2027'], formatos: ['txt', 'pct', 'pct'], filas: a.solidaridad.map((t: any, i: number) => [`${Math.round((t.desde_x_base_max - 1) * 100)} %–${t.hasta_x_base_max ? Math.round((t.hasta_x_base_max - 1) * 100) + ' %' : '∞'}`, t.tipo_total, b.solidaridad[i]?.tipo_total ?? t.tipo_total]) },
       ];
     },
   },
@@ -107,8 +110,8 @@ export const FICHAS: Ficha[] = [
     titulo: tt('Tramos de la cuota de autónomos 2026 y 2027', 'Trams de la quota d’autònoms 2026 i 2027'),
     h1: tt('Tabla de tramos de la cuota de autónomos', 'Taula de trams de la quota d’autònoms'),
     descripcion: tt('Los 15 tramos por rendimientos netos con base mínima, base máxima y cuota mínima y máxima al mes del sistema de cotización por ingresos reales.', 'Els 15 trams per rendiments nets amb base mínima, base màxima i quota mínima i màxima al mes del sistema de cotització per ingressos reals.'),
-    intro: tt('<p>Desde 2023 los autónomos cotizan según sus rendimientos netos. Cada tramo fija una base mínima y una máxima; la cuota es la base elegida por el tipo de cotización. La tabla de 2027 no está aprobada y se mantiene la vigente con el nuevo MEI.</p>', '<p>Des del 2023 els autònoms cotitzen segons els seus rendiments nets. Cada tram fixa una base mínima i una màxima; la quota és la base triada pel tipus de cotització. La taula del 2027 no està aprovada i es manté la vigent amb el nou MEI.</p>'),
-    fuentes: [LGSS, BOE_COT, { nombre: 'Seguridad Social: importass', url: 'https://importass.seg-social.es' }],
+    intro: tt('<p>Desde 2023 los autónomos cotizan según sus rendimientos netos. Cada tramo fija una base mínima y una máxima; la cuota es la base elegida por el tipo de cotización. En 2027 sigue la misma tabla, prorrogada por el Real Decreto-ley 46/2026, con el nuevo MEI. Solo sube la base máxima de los tramos 11 y 12 a 5.341,20 €, cifra pendiente de publicación oficial.</p>', '<p>Des del 2023 els autònoms cotitzen segons els seus rendiments nets. Cada tram fixa una base mínima i una màxima; la quota és la base triada pel tipus de cotització. El 2027 continua la mateixa taula, prorrogada pel Reial decret llei 46/2026, amb el nou MEI. Només puja la base màxima dels trams 11 i 12 a 5.341,20 €, xifra pendent de publicació oficial.</p>'),
+    fuentes: [LGSS, RDL46, BOE_COT, { nombre: 'Seguridad Social: importass', url: 'https://importass.seg-social.es' }],
     calc: 'cuota-autonomos',
     tablas: ({ P }) => {
       const A = P.laboral.autonomos;
@@ -119,7 +122,7 @@ export const FICHAS: Ficha[] = [
   {
     id: 'paro-cuantias',
     slug: tt('cuantias-paro', 'quanties-atur'),
-    titulo: tt('Cuantías y duración del paro 2026: tabla oficial', 'Quanties i durada de l’atur 2026: taula oficial'),
+    titulo: tt('Cuantías y duración del paro 2026 y 2027: tabla oficial', 'Quanties i durada de l’atur 2026 i 2027: taula oficial'),
     h1: tt('Paro: mínimos, máximos y duración', 'Atur: mínims, màxims i durada'),
     descripcion: tt('Prestación por desempleo: importe mínimo y máximo al mes según hijos, porcentajes sobre la base reguladora y días de paro según lo cotizado.', 'Prestació per atur: import mínim i màxim al mes segons fills, percentatges sobre la base reguladora i dies d’atur segons el que s’ha cotitzat.'),
     intro: tt('<p>El paro contributivo se calcula sobre la base reguladora (la media de tus bases de los últimos 180 días), pero siempre entre un mínimo y un máximo ligados al IPREM y al número de hijos. La duración depende de los días cotizados en los últimos 6 años.</p>', '<p>L’atur contributiu es calcula sobre la base reguladora (la mitjana de les teves bases dels últims 180 dies), però sempre entre un mínim i un màxim lligats a l’IPREM i al nombre de fills. La durada depèn dels dies cotitzats en els últims 6 anys.</p>'),
@@ -138,7 +141,7 @@ export const FICHAS: Ficha[] = [
   {
     id: 'iprem-historico',
     slug: tt('iprem-historico', 'iprem-historic'),
-    titulo: tt('IPREM 2026 y evolución desde 2004', 'IPREM 2026 i evolució des del 2004'),
+    titulo: tt('IPREM 2027 y evolución desde 2004', 'IPREM 2027 i evolució des del 2004'),
     h1: tt('IPREM: valor de cada año', 'IPREM: valor de cada any'),
     descripcion: tt('Indicador Público de Renta de Efectos Múltiples (IPREM) de cada año desde 2004: mensual, anual en 12 y 14 pagas. Sirve para ayudas, becas y el paro.', 'Indicador públic de renda d’efectes múltiples (IPREM) de cada any des del 2004: mensual, anual en 12 i 14 pagues. Serveix per a ajuts, beques i l’atur.'),
     intro: tt('<p>El IPREM sustituyó al SMI como referencia para ayudas públicas, becas, el subsidio por desempleo y los topes del paro. Se fija en los Presupuestos Generales del Estado; sin presupuestos nuevos, se mantiene el del año anterior.</p>', '<p>L’IPREM va substituir el SMI com a referència per a ajuts públics, beques, el subsidi per atur i els límits de l’atur. Es fixa als pressupostos generals de l’Estat; sense pressupostos nous, es manté el de l’any anterior.</p>'),
@@ -186,10 +189,10 @@ export const FICHAS: Ficha[] = [
     h1: tt('Tipo de retención de IRPF según salario e hijos', 'Tipus de retenció d’IRPF segons salari i fills'),
     descripcion: tt('Porcentaje de retención de IRPF en nómina para salarios de 16.000 a 100.000 € con 0, 1, 2 o 3 hijos, calculado con el algoritmo de la Agencia Tributaria.', 'Percentatge de retenció d’IRPF en nòmina per a salaris de 16.000 a 100.000 € amb 0, 1, 2 o 3 fills, calculat amb l’algoritme de l’Agència Tributària.'),
     intro: tt('<p>Retención para un contrato indefinido, situación familiar 3 (soltero o cónyuge con rentas), menor de 65 años y con los hijos computados al 50 %, como es habitual cuando trabajan los dos progenitores.</p>', '<p>Retenció per a un contracte indefinit, situació familiar 3 (solter o cònjuge amb rendes), menor de 65 anys i amb els fills computats al 50 %, com és habitual quan treballen tots dos progenitors.</p>'),
-    fuentes: [RIRPF, { nombre: tt('AEAT: cálculo de retenciones', 'AEAT: càlcul de retencions'), url: 'https://sede.agenciatributaria.gob.es/Sede/irpf.html' }],
+    fuentes: [RIRPF, RDL38, { nombre: tt('AEAT: cálculo de retenciones', 'AEAT: càlcul de retencions'), url: 'https://sede.agenciatributaria.gob.es/Sede/irpf.html' }],
     calc: 'retencion-irpf',
     tablas: ({ P }) => [{ cab: [tt('Bruto anual', 'Brut anual'), tt('Sin hijos', 'Sense fills'), tt('1 hijo', '1 fill'), tt('2 hijos', '2 fills'), tt('3 hijos', '3 fills')], formatos: ['eur0', 'pct', 'pct', 'pct', 'pct'],
-      filas: [16000, 18000, 20000, 22000, 25000, 28000, 30000, 35000, 40000, 45000, 50000, 60000, 70000, 80000, 100000].map((b) => {
+      filas: [16000, 18004, 20000, 22000, 25000, 28000, 30000, 35000, 40000, 45000, 50000, 60000, 70000, 80000, 100000].map((b) => {
         const ss = cotizacion({ brutoAnual: b }, P.laboral).trabajador.anual;
         return [b, ...[0, 1, 2, 3].map((h) => retencion({ brutoAnual: b, ssAnual: ss, hijos: h }, P.fiscal).tipo)];
       }) }],

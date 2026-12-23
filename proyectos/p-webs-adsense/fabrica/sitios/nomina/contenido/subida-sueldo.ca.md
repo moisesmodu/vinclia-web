@@ -5,8 +5,10 @@ h1: "Calculadora de pujada de sou 2026 i 2027"
 descripcion: "Calcula quant net guanyes de debò amb una pujada de sou, en percentatge o en euros bruts: nova retenció d’IRPF, net anual i diferència a cada nòmina ordinària."
 resumen: "Escriu el teu brut actual i la pujada, i veuràs quant més cobraràs en net l’any i a cada nòmina, i quants euros et queden de cada 100 de pujada."
 palabraClave: "calculadora pujada sou 2026 i 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 46/2026: pensions i regles de cotització del 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Llei 35/2006 de l’IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Reglament de l’IRPF, arts. 80 a 87: càlcul de la retenció (BOE)"
@@ -30,7 +32,7 @@ Compara la teva situació abans i després: el tipus de retenció, el net anual 
 ## Com es calcula
 
 1. **Brut nou.** Si la pujada és en percentatge, brut nou = brut × (1 + percentatge ÷ 100). Si és en euros, se sumen al brut anual.
-2. **Net abans i després.** Per a cada brut es calcula el net com a la calculadora de sou net: Seguretat Social del treballador sobre la base mensual (brut ÷ 12, entre 1.424,40 € i 5.101,20 €) i retenció d’IRPF segons la teva situació familiar.
+2. **Net abans i després.** Per a cada brut es calcula el net com a la calculadora de sou net: Seguretat Social del treballador sobre la base mensual (brut ÷ 12, entre 1.424,40 € i 5.101,20 € el 2026, i entre 1.500,30 € i 5.341,20 € el 2027, pendent de publicació oficial) i retenció d’IRPF segons la teva situació familiar.
 3. **Diferències.** Net extra l’any = net nou − net actual. També es mostra quants euros nets et queden de cada 100 € bruts de pujada i la diferència a cada nòmina ordinària.
 
 ## Exemple

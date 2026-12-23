@@ -5,8 +5,10 @@ h1: "Calculadora de sou brut 2026 i 2027"
 descripcion: "Calcula quin salari brut anual necessites per cobrar un net concret cada mes, amb la retenció d’IRPF i la Seguretat Social. 12 o 14 pagues i situació familiar."
 resumen: "Escriu el net que vols cobrar al mes i veuràs el brut anual que has de demanar, el que et retenen i el que li costes a l’empresa."
 palabraClave: "calculadora sou brut 2026 i 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 46/2026: pensions i regles de cotització del 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Reglament de l’IRPF, arts. 80 a 87: càlcul de la retenció (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820"
   - nombre: "Ordre PJC/297/2026 de bases i tipus de cotització (BOE)"
@@ -31,7 +33,7 @@ El càlcul fa servir exactament les mateixes regles que una nòmina real: cotitz
 
 1. **Net anual objectiu.** Si el net que escrius és el de cada paga, es multiplica pel nombre de pagues (12 o 14). Si és una mitjana mensual, es multiplica per 12.
 2. **Cerca del brut.** La calculadora prova sous bruts anuals per aproximacions successives fins que troba el que dona aquest net anual. Per a cada prova resta la Seguretat Social i la retenció d’IRPF igual que la calculadora de sou net.
-3. **Seguretat Social.** La base mensual és el brut anual entre 12, amb un mínim de 1.424,40 € i un màxim de 5.101,20 €. S’aplica el 4,70 % de contingències comunes, l’1,55 % d’atur (1,60 % si el contracte és temporal), el 0,10 % de formació i el MEI: 0,15 % el 2026 i 0,17 % el 2027.
+3. **Seguretat Social.** La base mensual és el brut anual entre 12, amb un mínim de 1.424,40 € i un màxim de 5.101,20 € el 2026 (1.500,30 € i 5.341,20 € el 2027, pendent de publicació oficial). S’aplica el 4,70 % de contingències comunes, l’1,55 % d’atur (1,60 % si el contracte és temporal), el 0,10 % de formació i el MEI: 0,15 % el 2026 i 0,17 % el 2027.
 4. **Retenció d’IRPF.** Es calcula amb l’escala de retencions i el teu mínim personal i familiar, com a la calculadora de retenció.
 5. **Ajust amb 14 pagues.** Si el net és per paga i en cobres 14, s’afina el brut perquè la nòmina ordinària, que sí que descompta Seguretat Social, quedi en la xifra que has posat. La paga extra només porta IRPF i surt una mica més alta.
 

@@ -5,25 +5,27 @@ h1: "Calculadora del subsidio por desempleo 2026 y 2027"
 descripcion: "Calcula cuánto cobrarás de subsidio por desempleo cada mes y en total: tramos del 95 %, 90 % y 80 % del IPREM, mayores de 52 años y tiempo parcial."
 resumen: "Escribe los meses de subsidio que te han reconocido. Verás el importe de cada mes según los tramos de la reforma de 2024 y el total que cobrarás."
 palabraClave: "calculadora subsidio desempleo"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto 1013/2026, salario mínimo interprofesional para 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189"
   - nombre: "Ley General de la Seguridad Social, arts. 274 a 280: subsidio por desempleo (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
   - nombre: "SEPE: subsidios por desempleo"
     url: "https://www.sepe.es"
 faq:
   - p: "¿Cuánto es el subsidio por desempleo en 2026?"
-    r: "Con el IPREM de 600 € al mes, se cobran 570 € los 6 primeros meses, 540 € del mes 7 al 12 y 480 € a partir del mes 13. Para 2027 se mantienen hasta que se publique el nuevo IPREM."
+    r: "Con el IPREM de 600 € al mes, se cobran 570 € los 6 primeros meses, 540 € del mes 7 al 12 y 480 € a partir del mes 13. En 2027 siguen igual, porque el IPREM se mantiene en 600 € con los Presupuestos prorrogados."
   - p: "¿Cuánto cobra el subsidio para mayores de 52 años?"
     r: "El 80 % del IPREM durante todo el periodo, 480 € al mes en 2026, aunque vengas de un trabajo a tiempo parcial. Puede durar hasta que la persona cumpla los requisitos para jubilarse."
   - p: "¿Quién puede cobrar el subsidio?"
-    r: "En general, quien ha agotado el paro o no ha cotizado lo suficiente para cobrarlo, está inscrito como demandante de empleo y no tiene rentas propias superiores al 75 % del SMI, sin contar pagas extra. Cada modalidad tiene requisitos propios."
+    r: "En general, quien ha agotado el paro o no ha cotizado lo suficiente para cobrarlo, está inscrito como demandante de empleo y no tiene rentas propias superiores al 75 % del SMI, sin contar pagas extra: 964,50 € al mes en 2027 (915,75 € en 2026). Cada modalidad tiene requisitos propios."
   - p: "¿Puedo trabajar y cobrar el subsidio a la vez?"
     r: "Sí, mediante el complemento de apoyo al empleo, que permite cobrar una parte del subsidio mientras trabajas. El SEPE calcula su importe."
 ---
 Esta calculadora muestra **cuánto cobrarás de subsidio por desempleo** cada mes y en todo el periodo. El subsidio no depende de tu sueldo anterior: se calcula como un porcentaje del IPREM, que en 2026 es de 600 € al mes.
 
-Desde la reforma de 2024 el importe baja por tramos según los meses que lleves cobrándolo. El subsidio para mayores de 52 años tiene un importe fijo. Para 2027 se usa el mismo IPREM hasta que se apruebe el nuevo.
+Desde la reforma de 2024 el importe baja por tramos según los meses que lleves cobrándolo. El subsidio para mayores de 52 años tiene un importe fijo. En 2027 el IPREM sigue en 600 € al mes por la prórroga de los Presupuestos.
 
 ## Cómo se calcula
 

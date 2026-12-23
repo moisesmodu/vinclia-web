@@ -5,8 +5,10 @@ h1: "Calculadora de reducción de jornada 2026 y 2027"
 descripcion: "Calcula tu nueva nómina neta si reduces la jornada por cuidado de hijos o familiares. Compara bruto, retención de IRPF y neto antes y después."
 resumen: "Escribe tu bruto a jornada completa y el porcentaje que quieres reducir. Verás tu nueva nómina, cuánto pierdes al mes y por qué pierdes menos de lo que reduces."
 palabraClave: "calculadora reducción de jornada"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 46/2026: pensiones y reglas de cotización de 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Estatuto de los Trabajadores, art. 37.6 y 37.7: reducción de jornada por guarda legal (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
   - nombre: "Ley General de la Seguridad Social, art. 237: cotizaciones durante la reducción (BOE)"
@@ -30,7 +32,7 @@ El salario bruto baja en la misma proporción que la jornada, pero el neto baja 
 ## Cómo se calcula
 
 1. **Nuevo bruto.** Bruto anual a jornada completa × (1 − porcentaje de reducción).
-2. **Seguridad Social.** Para cada sueldo, la base mensual es el bruto anual entre 12, con un máximo de 5.101,20 € en 2026. A jornada completa hay además una base mínima de 1.424,40 €. El sueldo reducido cotiza como tiempo parcial, sin esa base mínima. Se aplican el 4,70 % de contingencias comunes, el 1,55 % de desempleo, el 0,10 % de formación y el MEI.
+2. **Seguridad Social.** Para cada sueldo, la base mensual es el bruto anual entre 12, con un máximo de 5.101,20 € en 2026. A jornada completa hay además una base mínima de 1.424,40 €. En 2027 son 5.341,20 € y 1.500,30 €, pendientes de publicación oficial. El sueldo reducido cotiza como tiempo parcial, sin esa base mínima. Se aplican el 4,70 % de contingencias comunes, el 1,55 % de desempleo, el 0,10 % de formación y el MEI.
 3. **Retención de IRPF.** Se calcula el tipo de retención de cada sueldo según tu situación familiar, hijos, edad y discapacidad.
 4. **Neto.** Neto anual = bruto − Seguridad Social − retención. Con 14 pagas, cada nómina ordinaria descuenta la Seguridad Social del mes y el IRPF de esa paga.
 5. **Comparación.** Lo que pierdes al mes es la diferencia entre las dos nóminas ordinarias. La pérdida neta real es la diferencia de neto anual dividida entre el neto anual a jornada completa.

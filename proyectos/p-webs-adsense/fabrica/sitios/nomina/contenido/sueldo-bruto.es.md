@@ -5,8 +5,10 @@ h1: "Calculadora de sueldo bruto 2026 y 2027"
 descripcion: "Calcula qué salario bruto anual necesitas para cobrar un neto concreto cada mes, con la retención de IRPF y la Seguridad Social, en 12 o 14 pagas."
 resumen: "Escribe el neto que quieres cobrar al mes y verás el bruto anual que tienes que pedir, lo que te retienen y lo que le cuestas a la empresa."
 palabraClave: "calculadora sueldo bruto 2026 y 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 46/2026: pensiones y reglas de cotización de 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Reglamento del IRPF, arts. 80 a 87: cálculo de la retención (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6820"
   - nombre: "Orden PJC/297/2026 de bases y tipos de cotización (BOE)"
@@ -31,7 +33,7 @@ El cálculo usa exactamente las mismas reglas que una nómina real: cotización 
 
 1. **Neto anual objetivo.** Si el neto que escribes es el de cada paga, se multiplica por el número de pagas (12 o 14). Si es una media mensual, se multiplica por 12.
 2. **Búsqueda del bruto.** La calculadora prueba brutos anuales por aproximaciones sucesivas hasta dar con el que produce ese neto anual. Para cada prueba resta la Seguridad Social y la retención de IRPF igual que la calculadora de sueldo neto.
-3. **Seguridad Social.** La base mensual es el bruto anual entre 12, con un mínimo de 1.424,40 € y un máximo de 5.101,20 €. Se aplica el 4,70 % de contingencias comunes, el 1,55 % de desempleo (1,60 % si el contrato es temporal), el 0,10 % de formación y el MEI: 0,15 % en 2026 y 0,17 % en 2027.
+3. **Seguridad Social.** La base mensual es el bruto anual entre 12, con un mínimo de 1.424,40 € y un máximo de 5.101,20 € en 2026 (1.500,30 € y 5.341,20 € en 2027, pendiente de publicación oficial). Se aplica el 4,70 % de contingencias comunes, el 1,55 % de desempleo (1,60 % si el contrato es temporal), el 0,10 % de formación y el MEI: 0,15 % en 2026 y 0,17 % en 2027.
 4. **Retención de IRPF.** Se calcula con la escala de retenciones y tu mínimo personal y familiar, como en la calculadora de retención.
 5. **Ajuste con 14 pagas.** Si el neto es por paga y cobras 14, se afina el bruto para que la nómina ordinaria, que sí descuenta Seguridad Social, quede en la cifra que has puesto. La paga extra solo lleva IRPF y sale algo más alta.
 

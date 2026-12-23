@@ -5,8 +5,10 @@ h1: "Calculadora de reducció de jornada 2026 i 2027"
 descripcion: "Calcula la teva nova nòmina neta si redueixes la jornada per cura de fills o familiars. Compara brut, retenció d’IRPF i net abans i després."
 resumen: "Escriu el teu brut a jornada completa i el percentatge que vols reduir. Veuràs la teva nova nòmina, quant perds al mes i per què perds menys del que redueixes."
 palabraClave: "calculadora reducció de jornada"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 46/2026: pensions i regles de cotització del 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Estatut dels Treballadors, art. 37.6 i 37.7: reducció de jornada per guarda legal (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
   - nombre: "Llei general de la Seguretat Social, art. 237: cotitzacions durant la reducció (BOE)"
@@ -30,7 +32,7 @@ El salari brut baixa en la mateixa proporció que la jornada, però el net baixa
 ## Com es calcula
 
 1. **Nou brut.** Brut anual a jornada completa × (1 − percentatge de reducció).
-2. **Seguretat Social.** Per a cada sou, la base mensual és el brut anual entre 12, amb un màxim de 5.101,20 € el 2026. A jornada completa hi ha a més una base mínima de 1.424,40 €. El sou reduït cotitza com a temps parcial, sense aquesta base mínima. S’apliquen el 4,70 % de contingències comunes, l’1,55 % d’atur, el 0,10 % de formació i el MEI.
+2. **Seguretat Social.** Per a cada sou, la base mensual és el brut anual entre 12, amb un màxim de 5.101,20 € el 2026. A jornada completa hi ha a més una base mínima de 1.424,40 €. El 2027 són 5.341,20 € i 1.500,30 €, pendents de publicació oficial. El sou reduït cotitza com a temps parcial, sense aquesta base mínima. S’apliquen el 4,70 % de contingències comunes, l’1,55 % d’atur, el 0,10 % de formació i el MEI.
 3. **Retenció d’IRPF.** Es calcula el tipus de retenció de cada sou segons la teva situació familiar, fills, edat i discapacitat.
 4. **Net.** Net anual = brut − Seguretat Social − retenció. Amb 14 pagues, cada nòmina ordinària descompta la Seguretat Social del mes i l’IRPF d’aquella paga.
 5. **Comparació.** El que perds al mes és la diferència entre les dues nòmines ordinàries. La pèrdua neta real és la diferència de net anual dividida entre el net anual a jornada completa.

@@ -5,8 +5,10 @@ h1: "Calculadora de salario por hora"
 descripcion: "Pasa tu sueldo anual o mensual, en 12 o 14 pagas, a salario bruto por hora efectiva de trabajo, descontando vacaciones y festivos. También al revés."
 resumen: "Escribe tu salario, tus horas semanales, tus días de vacaciones y los festivos. Verás cuánto ganas por hora trabajada, por día y por semana."
 palabraClave: "calculadora salario por hora"
-actualizado: 2026-10-28
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto 1013/2026, salario mínimo interprofesional para 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189"
   - nombre: "Estatuto de los Trabajadores, arts. 34, 37 y 38: jornada, festivos y vacaciones (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
   - nombre: "Real Decreto 126/2026, salario mínimo interprofesional (BOE)"
@@ -19,7 +21,7 @@ faq:
   - p: "¿El salario por hora incluye las pagas extra?"
     r: "Sí. Se parte del salario anual, que suma todas las pagas. Por eso da igual que cobres en 12 o en 14 pagas."
   - p: "¿Cuál es el salario mínimo por hora?"
-    r: "El SMI se fija por mes y por día, no por hora. Con el SMI de 2026, 17.094 € al año, y una jornada de referencia de 1.792 horas sale a unos 9,54 € por hora. Para el empleo de hogar por horas el mínimo es de 9,55 €."
+    r: "El SMI se fija por mes y por día, no por hora. Con el SMI de 2027, 18.004 € al año, y una jornada de referencia de 1.792 horas sale a unos 10,05 € por hora. Para el empleo de hogar por horas el mínimo es de 10,06 €."
 ---
 Esta calculadora convierte tu **sueldo en salario bruto por hora** trabajada. Acepta el salario anual, el mensual en 12 o en 14 pagas, o el precio por hora si quieres hacer la cuenta al revés.
 

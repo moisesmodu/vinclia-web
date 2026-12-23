@@ -5,8 +5,10 @@ h1: "Calculadora de subida de sueldo 2026 y 2027"
 descripcion: "Calcula cuánto neto ganas de verdad con una subida de sueldo, en porcentaje o en euros brutos: nueva retención de IRPF, neto anual y diferencia en cada nómina."
 resumen: "Escribe tu bruto actual y la subida, y verás cuánto más cobrarás en neto al año y en cada nómina, y cuántos euros te quedan de cada 100 de subida."
 palabraClave: "calculadora subida sueldo 2026 y 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 46/2026: pensiones y reglas de cotización de 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373"
   - nombre: "Ley 35/2006 del IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Reglamento del IRPF, arts. 80 a 87: cálculo de la retención (BOE)"
@@ -30,7 +32,7 @@ Compara tu situación antes y después: el tipo de retención, el neto anual y e
 ## Cómo se calcula
 
 1. **Nuevo bruto.** Si la subida es en porcentaje, nuevo bruto = bruto × (1 + porcentaje ÷ 100). Si es en euros, se suman al bruto anual.
-2. **Neto antes y después.** Para cada bruto se calcula el neto como en la calculadora de sueldo neto: Seguridad Social del trabajador sobre la base mensual (bruto ÷ 12, entre 1.424,40 € y 5.101,20 €) y retención de IRPF según tu situación familiar.
+2. **Neto antes y después.** Para cada bruto se calcula el neto como en la calculadora de sueldo neto: Seguridad Social del trabajador sobre la base mensual (bruto ÷ 12, entre 1.424,40 € y 5.101,20 € en 2026, y entre 1.500,30 € y 5.341,20 € en 2027, pendiente de publicación oficial) y retención de IRPF según tu situación familiar.
 3. **Diferencias.** Neto extra al año = neto nuevo − neto actual. También se muestra cuántos euros netos te quedan de cada 100 € brutos de subida y la diferencia en cada nómina ordinaria.
 
 ## Ejemplo
