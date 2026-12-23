@@ -10,7 +10,7 @@ import { marca, urlBase } from '@/lib/datos';
 import Cabecera from '@/components/Cabecera';
 import Pie from '@/components/Pie';
 import RegistroSW from '@/components/RegistroSW';
-import { Analytics } from '@vercel/analytics/next';
+import { Medicion } from '@/components/Medicion';
 import Atribucion from '@/components/Atribucion';
 
 export const generateStaticParams = () => IDIOMAS.map((lang) => ({ lang }));
@@ -48,7 +48,7 @@ export default async function Layout({ children, params }: { children: React.Rea
         <RegistroSW />
         {/* Atribución sin cookies: gclid y utm_* de la URL → almacenamiento local 30 días → metadatos del pago (lib/atribucion.ts). */}
         <Atribucion />
-        <Analytics />
+        <Medicion />
       </body>
     </html>
   );
