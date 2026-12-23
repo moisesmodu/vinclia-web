@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-23",
   "objetivos": [
     {
       "nombre": "Primer objetivo",
@@ -22,56 +22,24 @@
   "inversionAcumulada": 0,
   "decisionesPendientes": [
     {
-      "texto": "0 · Marketing · Moisés aprobó todo el 1/11. Lo que queda es publicar desde tus cuentas (10 min al día según marketing/CALENDARIO.md), crear @lunilla.cuentos, abrir la cuenta de Google Ads y pedir el alta en Xolo. Los 9 correos de marketing/correos/semana-1.json los envías tú desde el panel → Marketing → Correos",
-      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/PARA-MOISES.md"
+      "texto": "1 · Abrir el Mac para que la sesión del VPS ejecute el encargo. Lo primero es que CCSE Fácil cobre de verdad",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/DESPLIEGUE-VPS.md"
     },
     {
-      "texto": "0 bis · Harvey (agente de ventas B2B de ethanplusai, 11 skills) configurado en harvey/ para Plaça, CCSE y Lunilla: elige el buzón (Workspace o Fastmail en un dominio de marca, ≈ 3–7 €/mes) y pide a la sesión del Mac que lo instale con harvey/instalar.sh. Aprobarás cada correo en su Outbox",
-      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/harvey/README.md"
+      "texto": "2 · Aprobar y publicar los mensajes de enero de CCSE Fácil y el de Reyes de Lunilla, antes del 6/1 (10 minutos al día)",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/a-ccse/enero-2027.md"
     },
     {
-      "donde": "~/Desktop/MENSAJES-OPOSITA.html",
-      "texto": "1 · B · Pegar los 5 mensajes en los grupos de oposiciones (Telegram, WhatsApp, Facebook, foros). 10 min"
+      "texto": "3 · Google Ads de enero: la aprobación era para diciembre. Propuesta: 150 € solo para Oposita, cuando ya mida",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/PLAN-30-DIAS.md"
     },
     {
-      "donde": "https://adsense.google.com/adsense/u/0/pub-1805394669180486/privacymessaging/gdpr",
-      "texto": "2 · P · AdSense: crear y publicar el mensaje RGPD (2 sitios, logotipos ya subidos). 3 min"
+      "texto": "4 · Si escribir una disculpa breve a las ocho entidades que recibieron correos repetidos",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/ENVIADOS.md"
     },
     {
-      "donde": "https://www.dondominio.com/",
-      "texto": "3 · Dominios: comprar nuvolet.games (juegos) y aprovacatala.cat (Aprova). 5 min"
-    },
-    {
-      "donde": "~/Desktop/juegos-portales/ACTIVAR-JUEGOS.html",
-      "texto": "4 · Juegos: comprobar si sale «Request activation» en GameMonetize/GameDistribution (Egg Truck primero) y enviar el correo a soporte de GameMonetize si no"
-    },
-    {
-      "donde": "https://play.google.com/console",
-      "texto": "6 · A · Google Play: cuando llegue el correo de verificación del DNI, avisar para crear la app y subir el paquete"
-    },
-    {
-      "donde": "https://www.udemy.com/teaching/",
-      "texto": "7 · J · Cuenta de instructor en Udemy (sin prisa)"
-    },
-    {
-      "donde": "https://vercel.com/account/billing",
-      "texto": "8 · Vercel: NIF-IVA en Billing → Tax ID (si estás en el ROI)"
-    },
-    {
-      "texto": "✔ Panel publicado en Vercel (31/10, proyecto cartera): se vuelve a publicar solo con cada push a la rama base. Protegido con Vercel Authentication: entra con tu cuenta de Vercel",
-      "donde": "https://cartera-moisesmodu-3705s-projects.vercel.app"
-    },
-    {
-      "texto": "✔ Centro de control publicado (01/11, panel → Control): ingresos netos, MRR, usuarios de A, N, B, G y M con búsqueda y CSV, pagos, reembolsos y disputas de Stripe, suscripciones y visitas, en vivo. Bases de datos con el rol de solo lectura panel_ro. Pendiente tuyo: crear en Vercel un token de solo lectura y sustituir VERCEL_TOKEN_PANEL en el proyecto cartera",
-      "donde": "https://cartera-moisesmodu-3705s-projects.vercel.app/control/"
-    },
-    {
-      "texto": "✔ Tarea programada semanal de marketing creada (lunes 06:40, primera el 2/11)",
-      "donde": "marketing/TAREA-PROGRAMADA.md"
-    },
-    {
-      "texto": "✔ Panel de mando publicado (02/11): Hoy, Proyectos, Ventas, Usuarios, Suscripciones, Tareas con botón «Hecho», Marketing con «Copiar», «Publicado» y envío de los 9 correos a entidades (pulsa tú «Enviar»), y Juegos y portales. Desde el iPhone: Safari → Compartir → «Añadir a pantalla de inicio»",
-      "donde": "https://cartera-moisesmodu-3705s-projects.vercel.app/"
+      "texto": "Después del 23/1, sin prisa: AdSense (mensaje RGPD de los dos sitios), Google Play de CCSE Fácil (identidad ya verificada), buzón de Harvey, cuenta de Udemy y dominios nuvolet.games y aprovacatala.cat",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/PLAN-30-DIAS.md"
     }
   ],
   "reglas": [
@@ -116,6 +84,18 @@
     {
       "fecha": "2026-12-19",
       "texto": "QuinaGana (producto Vinclia, fuera de la cartera) desactivado temporalmente por consumir casi todo el uso de Neon y Vercel: proyecto pausado en Vercel y compute de Neon suspendido y bloqueado (407 h activas y 4,5 GB desde el 12/11). Causa probable: páginas públicas force-dynamic que consultan la base de datos en cada visita de los rastreadores. Reactivar solo tras cachear las páginas públicas"
+    },
+    {
+      "fecha": "2026-12-19",
+      "texto": "Moisés: «lo quiero todo en mi VPS». Las webs de marca están ahí desde el 1/12; Vercel queda para los DNS y lo que falte por mover"
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Plan de 30 días (PLAN-30-DIAS.md): solo CCSE Fácil, Oposita, NetoClaro e ImpuestoClaro, y Lunilla hasta Reyes. El resto, aparcado hasta el 23/1"
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Pausada la ronda diaria de Harvey: repitió los mismos correos a ocho entidades, ocho veces como mínimo. El envío ya comprueba el historial antes de salir"
     }
   ]
 }

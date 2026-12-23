@@ -15,13 +15,13 @@
     "clientes": 0,
     "canal": "Google (test CCSE), Google Play, TikTok en 6 idiomas; sin anuncios",
     "enlaces": {
-      "CCSE en tu idioma · web": "https://ccse-en-tu-idioma.vercel.app/es",
+      "CCSE Fácil · web": "https://ccsefacil.com/es",
       "PR #2": "https://github.com/moisesmodu/vinclia-web/pull/2",
       "Marketing · piezas semana 1": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/a-ccse/semana-1.md",
       "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md",
-      "Web (dominio propio)": "https://ccsefacil.com",
       "Marketing · Google Ads diciembre": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/ads/google-ads-diciembre-2026.md",
-      "Harvey · configuración B2B": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/harvey/README.md"
+      "Harvey · configuración B2B": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/harvey/README.md",
+      "Marketing · mensajes de enero": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/a-ccse/enero-2027.md"
     },
     "acciones": [
       {
@@ -115,14 +115,21 @@
       {
         "fecha": "2026-11-03",
         "texto": "Harvey configurado para escuelas de español, centros examinadores y ONG: afiliación al 30 % y accesos gratis para profesorado; pendiente de buzón e instalación en el Mac (harvey/instancias/ccse)"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Aviso: en el servidor nuevo cobra en modo prueba. Encargado a la sesión del Mac como lo primero (DESPLIEGUE-VPS.md)"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Convocatoria de enero al día (inscripción hasta el 7/1) con cuenta atrás en examen y guías; medición propia; webhook de Stripe apuntado a ccsefacil.com. Commit 21adc94, pendiente de desplegar"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Primer pago real verificado"
+      "Pasar el cobro a modo real en el servidor (sesión del Mac)",
+      "Desplegar la rama y Umami",
+      "Publicar los mensajes de enero antes del 6/1",
+      "Revisión el 23/1 con las reglas de PLAN-30-DIAS.md"
     ],
     "paraMoises": [
       "Google Play: crear la app y subir el paquete (prueba interna)",
@@ -349,11 +356,10 @@
     "clientes": 0,
     "canal": "Venta cruzada desde A, búsquedas en árabe y francés, TikTok y WhatsApp",
     "enlaces": {
-      "Nuevo en España · web": "https://nuevo-en-espana.vercel.app/",
+      "Tus Papeles · web": "https://tuspapeles.app/es",
       "PR #3": "https://github.com/moisesmodu/vinclia-web/pull/3",
       "Marketing · piezas semana 1": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/n-nuevo-en-espana/semana-1.md",
-      "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md",
-      "Web (dominio propio)": "https://tuspapeles.app"
+      "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md"
     },
     "acciones": [
       {
@@ -419,15 +425,16 @@
       {
         "fecha": "2026-11-01",
         "texto": "SEO publicado en producción (commit 0335a6c, incluye 97c99e8…c643540 y el nombre de marca en el pago): tuspapeles.app con canonical y sitemap del dominio, checkout responde (400 sin datos)"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Pago comprobado en real (pack y suscripción abren sesión real). Medición propia preparada, commit cd9ba48, pendiente de desplegar"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Correo de contacto hola@numimates.com y redespliegue",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Verificar un pago en producción"
+      "Desplegar la rama y Umami",
+      "Confirmar el recordatorio diario en el servidor",
+      "Sin trabajo propio hasta el 23/1: recibe las visitas de CCSE Fácil"
     ],
     "paraMoises": [
       "Pago real de prueba cuando el Mac active Stripe real",
@@ -667,11 +674,10 @@
     "clientes": 0,
     "canal": "Google por oposición y tema; anuncios de búsqueda desde el mes 2 (100 €/mes)",
     "enlaces": {
-      "Plaça · web": "https://placa-oposicions.vercel.app/",
+      "Oposita · web": "https://oposita.digital/",
       "PR #7": "https://github.com/moisesmodu/vinclia-web/pull/7",
       "Marketing · piezas semana 1": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/b-oposiciones/semana-1.md",
       "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md",
-      "Web (dominio propio)": "https://oposita.digital",
       "Marketing · Google Ads diciembre": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/ads/google-ads-diciembre-2026.md",
       "Harvey · configuración B2B": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/harvey/README.md"
     },
@@ -751,16 +757,17 @@
       {
         "fecha": "2026-11-03",
         "texto": "Harvey (agente de ventas B2B) configurado para academias de oposiciones de Cataluña: licencia de grupo 4 €/alumno y mes con 30 días gratis; pendiente de buzón e instalación en el Mac (harvey/instancias/placa)"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Pago comprobado en real en los tres planes. Recuperadas 703 preguntas de las semanas del 16/11 al 21/12 que no habían llegado a git: 2.434 en la app. Commit 7f7f080, pendiente de desplegar"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Correo de contacto hola@numimates.com y redespliegue",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Abrir la sesión B",
-      "Preparar campaña de búsqueda sin activar"
+      "Desplegar la rama y Umami",
+      "Publicar B-01 a B-04 en la primera quincena de enero",
+      "Decidir el presupuesto de Google Ads de enero",
+      "Revisión el 23/1 con las reglas de PLAN-30-DIAS.md"
     ],
     "paraMoises": [
       "Aprobar y publicar los 5 mensajes de MONETIZACION.md §4 en los grupos de Telegram/WhatsApp",
@@ -1449,6 +1456,10 @@
       {
         "fecha": "2026-11-01",
         "texto": "SEO publicado en producción (commit 3301ad8; 5d732b3 solo cambia DESPLIEGUE.md): aprova-catala.vercel.app con canonical y sitemap"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Aparcado hasta el 23/1: el esfuerzo va a CCSE Fácil, Oposita, NetoClaro y Lunilla (PLAN-30-DIAS.md)"
       }
     ],
     "proximos": [
@@ -1820,11 +1831,10 @@
     "clientes": 0,
     "canal": "TikTok e Instagram, afiliados al 20 %, Navidad; sin anuncios",
     "enlaces": {
-      "Lunilla · tienda": "https://lunilla.vercel.app/",
+      "Lunilla · tienda": "https://lunilla.cat/",
       "PR #5": "https://github.com/moisesmodu/vinclia-web/pull/5",
       "Marketing · piezas semana 1": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/g-cuentos/semana-1.md",
       "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md",
-      "Web (dominio propio)": "https://lunilla.cat",
       "Marketing · campaña de Navidad": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/campanas/lunilla-navidad-2026.md",
       "Harvey · configuración B2B": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/harvey/README.md"
     },
@@ -1916,16 +1926,17 @@
       {
         "fecha": "2026-11-03",
         "texto": "Harvey configurat per a escoles bressol, llibreries i botigues de joguines: conte de regal i afiliació; pendent de bústia i instal·lació al Mac (harvey/instancias/lunilla)"
+      },
+      {
+        "fecha": "2026-12-23",
+        "texto": "Pago comprobado en real (PDF y tapa dura). Campaña de Reyes hasta el 5/1. Falta confirmar en el servidor el proceso que entrega los cuentos cada 5 minutos. Commit 06bba97, pendiente de desplegar"
       }
     ],
     "proximos": [
-      "Redesplegar en Vercel con el commit SEO (sesión del Mac; comandos en marketing/SEO.md §4.2)",
-      "Marketing: publicar las piezas de la semana 1 que Moisés apruebe (marketing/APROBAR.md) y medir el lunes 9/11",
-      "MONETIZACION.md: cobro real activo y plan del primer euro a 14 días",
-      "Correo de contacto hola@numimates.com y redespliegue",
-      "Aplicar la identidad de marca de MARCAS.md",
-      "Pedido de prueba real con Gelato y confirmar el precio de la tapa dura (36,90 € o 34,90 €)",
-      "Apertura el 15/11"
+      "Confirmar el proceso de entrega cada 5 minutos",
+      "Desplegar la rama antes del 28/12",
+      "Publicar el mensaje de Reyes",
+      "Si el 6/1 no hay ventas, aparcar hasta octubre"
     ],
     "paraMoises": [
       "Comprar el dominio (lunilla.es, contelunilla.com o cuentoslunilla.es)",
@@ -3287,11 +3298,10 @@
       "PR #6": "https://github.com/moisesmodu/vinclia-web/pull/6",
       "Vista previa NetoClaro": "https://claude.ai/artifact/F9sSMk1BPYGb7vDcERaAke",
       "Vista previa ImpuestoClaro": "https://claude.ai/artifact/CRiHRQVake6hS3yq23Uxvq",
-      "NetoClaro": "https://netoclaro.vercel.app/",
-      "ImpuestoClaro": "https://impuestoclaro.vercel.app/",
+      "NetoClaro": "https://netoclaro.app/",
+      "ImpuestoClaro": "https://impuestoclaro.es/",
       "Marketing · piezas semana 1": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/p-webs-adsense/semana-1.md",
-      "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md",
-      "Web (dominio propio)": "https://netoclaro.app"
+      "Marketing · aprobar": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/APROBAR.md"
     },
     "acciones": [
       {
