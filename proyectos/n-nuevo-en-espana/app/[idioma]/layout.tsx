@@ -2,7 +2,7 @@ import "../globals.css";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import Script from "next/script";
-import { Analytics } from "@vercel/analytics/next";
+import { Medicion } from "@/components/Medicion";
 import { Outfit, Noto_Sans, Noto_Sans_Arabic, Noto_Sans_SC } from "next/font/google";
 import { IDIOMAS, IDIOMAS_RTL, esIdioma, urlBase } from "@/lib/config";
 import { dicc, LOCALE_BCP47 } from "@/lib/i18n";
@@ -59,7 +59,7 @@ export default async function Layout({ children, params }: { children: React.Rea
         <AvisoRecuperacion idioma={idioma} textos={d.recuperacion} />
         {plausible ? <Script defer data-domain={plausible} src="https://plausible.io/js/script.js" strategy="afterInteractive" /> : null}
         {/* Vercel Web Analytics (sin cookies; activado en el proyecto de Vercel). Captura ruta y utm_* de cada pieza de marketing. */}
-        <Analytics />
+        <Medicion />
       </body>
     </html>
   );

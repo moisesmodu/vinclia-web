@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { track } from "@vercel/analytics";
+import { medir } from "@/lib/medir";
 import type { Dicc } from "@/lib/i18n";
 import type { Guia } from "@/lib/contenido";
 import GuiaCompleta from "./GuiaCompleta";
@@ -52,7 +52,7 @@ export default function CargarGuia({ slug, idioma, d, cuenta }: { slug: string; 
         </dl>
       </div>
       <div className="bg-marca-claro p-5 sm:p-6 flex flex-col gap-2">
-        <Link href={`/${idioma}/precios?guia=${slug}`} onClick={() => track("muro_ver_precios", { guia: slug, idioma })} className="boton boton-marca">{d.guia.verPrecios}</Link>
+        <Link href={`/${idioma}/precios?guia=${slug}`} onClick={() => medir("muro_ver_precios", { guia: slug, idioma })} className="boton boton-marca">{d.guia.verPrecios}</Link>
         <p className="text-sm text-center">{d.oferta.precio}</p>
         <Link href={`/${idioma}/acceso`} className="enlace text-sm text-center">{d.guia.yaTengoAcceso}</Link>
       </div>

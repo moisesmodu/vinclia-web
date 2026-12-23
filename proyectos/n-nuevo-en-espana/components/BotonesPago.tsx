@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { track } from "@vercel/analytics";
+import { medir } from "@/lib/medir";
 
 type Plan = { id: "suscripcion" | "pack"; titulo: string; precio: string; periodo: string; iva: string; nota: string; texto: string; destacado?: boolean };
 type Textos = { eligePlan: string; pagar: string; desistimiento: string; condiciones: string; marcaCasillas: string; errorPago: string; enlaceCondiciones: string };
@@ -30,7 +30,7 @@ export default function BotonesPago({ idioma, planes, textos }: { idioma: string
     const j = r?.ok ? await r.json() : null;
     if (j?.url) {
       try { localStorage.setItem("nee-pago-pendiente", JSON.stringify({ plan, ts: Date.now() })); } catch {}
-      track("checkout_iniciado", { plan, idioma });
+      medir("checkout_iniciado", { plan, idioma });
       (window as unknown as { plausible?: (e: string, o?: object) => void }).plausible?.("checkout", { props: { plan } });
       window.location.href = j.url;
     } else { setError(textos.errorPago); setCargando(false); }
