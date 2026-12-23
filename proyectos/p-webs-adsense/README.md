@@ -172,11 +172,12 @@ servidor sin enlace, ni las bajas automáticas. Versión 2 propuesta en `B2B.md`
 - **Retención en nómina frente a IRPF real.** La retención usa la escala única estatal, que es como la calcula una
   nómina real. La cuota anual usa la escala de cada comunidad. La diferencia, que sale en la renta, es la principal
   ventaja frente a las calculadoras de los bancos.
-- **2027 como año por defecto, marcado provisional.** Ya están aplicados el MEI de 2027, la jubilación a los 67 años,
-  la escala de pensión de 2027, la solidaridad estimada y las cuotas de sociedades. El SMI, las bases y el IPREM de
-  2027 se copian de 2026 hasta que salga el BOE. La página lo avisa.
-- **Verifactu:** la fecha legal sigue siendo el 1/1/2027 para sociedades y el 1/7/2027 para el resto. El aplazamiento
-  a 2028 está anunciado, pero no publicado, y la página lo explica así.
+- **2027 como año por defecto, todavía marcado provisional.** Ya son oficiales el SMI (RD 1013/2026), la rebaja del IRPF
+  de los sueldos bajos (RDL 38/2026), el modelo 130 al 19 % (RDL 43/2026), las pensiones, el MEI y los tramos de
+  autónomos (RDL 46/2026). Falta la Orden de cotización: las bases salen del proyecto del Ministerio y se avisa. Faltan
+  también las rebajas autonómicas del IRPF. Cuando salgan, corrige `params/es/2027` y quita el estado provisional.
+  Una calculadora que no use nada pendiente se marca con `oficiales: [2027]` y deja de mostrar el aviso.
+- **Verifactu:** aplazado al 6/10/2028 para todos por el RDL 43/2026, convalidado el 22/12/2026.
 - **País Vasco y Navarra no se incluyen** porque su IRPF es foral. Se dice en la calculadora.
 - **Autor: Moisés Mora**, titular de los dominios, con una página «Quiénes somos y método». Se declara el uso de IA
   en los borradores y que las cifras salen de la normativa y de pruebas automáticas, con revisión por muestreo.
@@ -197,6 +198,7 @@ servidor sin enlace, ni las bajas automáticas. Versión 2 propuesta en `B2B.md`
 |---|---|
 | 28/10/2026 | Fábrica, sitio 1 (20 calculadoras, 10 fichas, 146 páginas programáticas) y sitio 2 (20 calculadoras, 10 fichas, 92 páginas programáticas), en castellano y catalán. |
 | 28/10/2026 | Sitio 3, ChequeClaro (EE. UU., es-US, USD): 17 calculadoras, 4 fichas, 122 páginas programáticas, parámetros 2026 (IRS Rev. Proc. 2025-32, SSA, DOL y 15 estados). irs.gov y las webs estatales estaban bloqueadas: cifras contrastadas con fuentes secundarias; las dudosas llevan `verificado: false`. Lighthouse móvil 100 en las 7 páginas de muestra. |
+| 23/12/2026 | Cifras de 2027 en NetoClaro e ImpuestoClaro: SMI, rebaja del IRPF en sueldos bajos, pensión máxima, autónomos, modelo 130 y Verifactu. Bases de cotización del proyecto de orden, pendientes del BOE. boe.es estaba bloqueado: normas contrastadas con extractos de buscador y fuentes secundarias. Privacidad: servidor propio en vez de Vercel. |
 
 ## Fichas de los sitios 3 a 7
 
