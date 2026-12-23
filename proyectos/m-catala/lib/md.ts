@@ -19,7 +19,7 @@ export function md(src: string): string {
     if (linies.length > 1 && linies.every((l) => l.includes('|'))) {
       const files = linies.filter((l) => !/^\s*\|?\s*-+/.test(l)).map((l) => l.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map((c) => inline(c.trim())));
       if (!files.length) return '';
-      return `<table class="w-full text-sm"><thead><tr>${files[0].map((c) => `<th class="text-left py-1 pr-2">${c}</th>`).join('')}</tr></thead><tbody>${files.slice(1).map((f) => `<tr>${f.map((c) => `<td class="py-1 pr-2 align-top">${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      return `<table class="w-full text-sm"><thead><tr>${files[0].map((c) => `<th class="text-left py-1 pr-2">${c}</th>`).join('')}</tr></thead><tbody>${files.slice(1).map((f) => `<tr>${f.map((c) => `<td class="py-1 pr-2 align-top">${c.replace(/(\d) (%|€|h|min)(?![\p{L}\d])/gu, '$1&nbsp;$2')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     }
     return `<p>${inline(b).replace(/\n/g, '<br/>')}</p>`;
   }).join('');

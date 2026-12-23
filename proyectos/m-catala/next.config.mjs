@@ -21,7 +21,7 @@ const csp = [
   "media-src 'self' blob: data:",
   "worker-src 'self' blob:",
   "manifest-src 'self'",
-  `connect-src 'self' https://api.stripe.com https://*.vercel-insights.com${origenLT() ? ` ${origenLT()}` : ''}${dev ? ' ws: wss:' : ''}`,
+  `connect-src 'self' https://api.stripe.com${origenLT() ? ` ${origenLT()}` : ''}${dev ? ' ws: wss:' : ''}`,
   'frame-src https://js.stripe.com https://checkout.stripe.com',
 ].join('; ');
 

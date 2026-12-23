@@ -17,17 +17,22 @@ export type Item = {
   id: string; nivell: Nivell; area: Area; tipus: TipusItem; punt: string; regla: string; dificultat: number;
   enunciat?: string; text?: string; textId?: string; opcions?: string[]; resposta: string | string[] | number; error?: string;
   pista?: string; focus?: string[]; variants?: string[]; diagnostic: boolean; gratis: boolean; revisio: 'sessio' | 'ia' | 'huma';
+  /** Exercici de l'àrea 2 del C1 (1–4) que imita l'ítem. */
+  exercici?: 1 | 2 | 3 | 4;
 };
 
 export type Pregunta = { id: string; enunciat: string; opcions: string[]; resposta: number };
 export type TextCL = { id: string; nivell: Nivell; area: 'lectura' | 'co'; titol: string; genere?: string; text: string; paraules?: number; veus?: string[]; preguntes: Pregunta[]; dificultat?: number };
 
 export type Tasca = {
-  id: string; nivell: Nivell; tipus: 'correu' | 'text-informatiu' | 'argumentatiu-3-fonts' | 'nota' | 'carta-formal' | 'argumentatiu';
+  id: string; nivell: Nivell; tipus: 'sintesi' | 'argumentatiu-3-fonts' | 'missatge' | 'carta-personal' | 'carta-formal' | 'argumentatiu' | 'text-descriptiu' | 'correu' | 'text-informatiu' | 'nota';
   titol: string; enunciat: string; fonts?: { titol: string; text: string }[]; paraulesMin: number; paraulesMax: number; minuts: number; registre?: string; guia: { ca: string };
 };
 
-export type Simulacre = { id: string; nivell: Nivell; nom: string; arees: { us?: { items: string[] }; escrit?: { tasca?: string; tasques?: string[] }; co?: { textos: string[] }; lectura?: { textos: string[] } } };
+export type Simulacre = { id: string; nivell: Nivell; nom: string; arees: { us?: { items: string[] }; escrit?: { tasca?: string; tasques?: string[] }; co?: { textos: string[] }; lectura?: { textos: string[] } };
+  /** false si no té encara tot el que demana l'examen (falten ítems, preguntes o el tipus de tasca oficial). `oficial` i `inclou`: quant n'hi ha a l'examen i quant n'hi ha aquí. */
+  complet?: boolean; oficial?: QuantitatsSimulacre; inclou?: QuantitatsSimulacre };
+export type QuantitatsSimulacre = { us: number; tasques: number; co?: number; lectura?: number };
 
 export type So = { id: string; nom: Texto; descripcio: Texto; paraules: string[]; parelles?: (string | string[])[]; pista?: Texto };
 export type LecturaOral = { id: string; nivell: Nivell | 'general'; titol: string; text: string; sons: string[]; paraulesClau: Record<string, string[]> };
@@ -50,7 +55,7 @@ export type Convocatoria = {
 
 export type PaginaSeo = {
   slug: string; nivell?: string; tipus: string; titol: Texto; descripcio: Texto; paraulesClau: Record<Idioma, string[]>;
-  seccions: Record<Idioma, { h2: string; text: string }[]>; faq?: Record<Idioma, { p: string; r: string }[]>; cta?: Texto;
+  seccions: Record<Idioma, { h2: string; text: string }[]>; faq?: Record<Idioma, { p: string; r: string }[]>; cta?: Texto; actualitzat?: string;
 };
 
 export type Banc = {

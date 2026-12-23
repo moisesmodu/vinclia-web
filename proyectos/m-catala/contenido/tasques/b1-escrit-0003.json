@@ -1,13 +1,33 @@
 {
   "id": "b1-escrit-0003",
   "nivell": "B1",
-  "tipus": "correu",
-  "titol": "Queixa a l'Ajuntament per un fanal espatllat",
-  "enunciat": "Al teu carrer hi ha un fanal que fa tres setmanes que no funciona i, a la nit, el tram davant de casa teva queda molt fosc. Escriu un correu electrònic (unes 100 paraules) a l'Ajuntament en què: expliquis quin és el problema i on és exactament; diguis des de quan passa i quines conseqüències té per als veïns; demanis que ho arreglin aviat.",
-  "paraulesMin": 90,
-  "paraulesMax": 120,
+  "tipus": "missatge",
+  "titol": "Proposa als veïns una jornada per plantar arbres",
+  "enunciat": "L'Ajuntament busca grups de veïns per plantar arbres aquest cap de setmana i la gent de la teva escala hi vol participar. A l'edifici hi viuen famílies amb nens i algunes persones grans. Escriu un missatge als teus veïns fent servir la informació dels documents A, B, C i D per proposar-los un dels llocs i donar-los la informació següent: per què has triat aquest lloc; quin dia hi aniríeu i a quina hora sortiríeu i tornaríeu; què ha de dur cadascú i què us han de confirmar. El text ha de tenir entre 120 i 130 paraules.",
+  "fonts": [
+    {
+      "titol": "Document A. Llocs on es pot plantar",
+      "text": "Plaça del Safareig: deu arbres petits, al costat de casa; no hi ha ombra ni bancs. Camí del Riu: trenta arbustos, terreny pla, amb ombra, font i taules per dinar; és a dos quilòmetres del poble. Turó de l'Ermita: cinquanta pins i molt bona vista; cal caminar quaranta minuts de pujada i no hi ha aigua."
+    },
+    {
+      "titol": "Document B. El temps",
+      "text": "Dissabte: sol i 18 graus al matí; tempesta a partir de les quatre de la tarda. Diumenge: cel ennuvolat i vent molt fort durant tot el dia. L'Ajuntament suspendrà l'activitat si plou o si fa vent fort."
+    },
+    {
+      "titol": "Document C. Autobús gratuït",
+      "text": "Sortides de davant del mercat: 9.00 i 10.00 h, els dos dies. Tornada des del Camí del Riu: 13.30 i 15.00 h. Tornada des del Turó de l'Ermita: 17.30 h. A la plaça del Safareig s'hi va a peu; s'hi planta d'11 a 13 h."
+    },
+    {
+      "titol": "Document D. Què cal saber",
+      "text": "Porteu guants, calçat tancat, gorra i aigua. L'Ajuntament hi posa les pales i els arbres. Els nens hi poden participar a partir de sis anys, sempre amb un adult. Cada grup ha de dir abans de dijous quantes persones hi aniran."
+    }
+  ],
+  "paraulesMin": 120,
+  "paraulesMax": 130,
   "minuts": 40,
-  "registre": "formal",
-  "guia": { "ca": "Correu formal a l'administració: salutació i comiat formals (Senyor/Senyora o Benvolguts, Atentament), to respectuós però ferm, tractament de vostè o de vosaltres institucional sense barrejar-los. El corrector espera que el problema estigui ben localitzat (nom del carrer, número, davant de…), que s'indiqui la durada amb l'estructura correcta (fa tres setmanes que… / des de fa tres setmanes), que s'expliquin les conseqüències (foscor, inseguretat, risc de caigudes) i que hi hagi una petició clara (Els demano que… / Us agrairia que…). Es penalitzen les expressions col·loquials, els castellanismes (farola per fanal, acera per vorera, averiat per espatllat, bombilla per bombeta), els errors en les perífrasis d'obligació (haver de, no tenir que) i les faltes d'ortografia. Entre 90 i 120 paraules." },
+  "registre": "informal",
+  "guia": {
+    "ca": "El corrector espera una proposta única i ben justificada segons qui hi participa (nens i persones grans) i segons el temps: dissabte al matí fa bo i a la tarda hi ha tempesta. Han de quedar clars el dia, l'hora de sortida i de tornada, el que cal dur i la petició de confirmació abans de dijous. Valora que la informació estigui triada i reescrita, que hi hagi una salutació i un comiat adequats per a un grup de veïns (Hola, veïns i veïnes; Fins dissabte), l'ús del condicional i del futur per proposar (podríem anar, sortirem, tornarem) i dels connectors (perquè, com que, en canvi, a més). Es penalitzen els castellanismes (guantes per guants, sombra per ombra, tenir que), les incoherències amb els horaris de l'autobús, l'oblit d'algun punt i els textos fora de les 120–130 paraules."
+  },
   "revisio": "sessio"
 }

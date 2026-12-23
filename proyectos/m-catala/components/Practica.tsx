@@ -86,6 +86,7 @@ export default function Practica({ idioma, mode }: { idioma: Idioma; mode: Mode 
   if (!perfil) return <div className="contenedor py-10"><p>{t(idioma).avui.senseDiag}</p><Link className="boton mt-4" href={`/${idioma}/comencar`}>{t(idioma).nav.comencar}</Link></div>;
   if (acces === 'gratis' && mode !== 'mini' && mode !== 'repas') return <div className="contenedor py-10"><div className="flex items-start gap-3"><Volat mida={44} postura="pensa" className="shrink-0" /><p className="max-w-[44ch] text-[17px] leading-relaxed">{t(idioma).nou.nomesPremium}</p></div><div className="mt-5 flex flex-wrap gap-2"><Link className="boton-primari" href={`/${idioma}/preus`}>{t(idioma).avui.veurePreus}</Link><Link className="boton-sec" href={`/${idioma}/practica/mini`}>{t(idioma).avui.mini}</Link><Link className="boton-sec" href={`/${idioma}/practica/repas`}>{t(idioma).avui.repas}</Link></div></div>;
   if (!cua) return <p className="contenedor py-10 text-secundari">{t(idioma).comu.carregant}</p>;
+  if (banc && !banc.items.length) return <div className="contenedor py-10" role="alert"><p className="max-w-[44ch] text-[17px] leading-relaxed">{t(idioma).comu.senseBanc}</p><button type="button" className="boton-primari mt-5" onClick={() => location.reload()}>{t(idioma).comu.reintentar}</button></div>;
   if (!cua.length) return <div className="contenedor py-10"><p className="max-w-[44ch] text-[17px] leading-relaxed">{mode === 'repas' ? d.resAPendent : d.limit}</p><div className="mt-5 flex gap-2"><Link className="boton-sec" href={`/${idioma}/practica`}>{t(idioma).nav.practica}</Link>{!banc?.premium ? <Link className="boton-primari" href={`/${idioma}/preus`}>{t(idioma).avui.veurePreus}</Link> : null}</div></div>;
 
   if (resum) {
@@ -94,7 +95,7 @@ export default function Practica({ idioma, mode }: { idioma: Idioma; mode: Mode 
       <div className="contenedor py-8">
         <h1 className="text-[15px] font-normal text-secundari" style={{ fontStretch: "100%", letterSpacing: 0 }}>{d.resultat} · {d.tipus[mode] ?? (mode === 'mini' ? t(idioma).avui.mini : t(idioma).nou.sessioTitol)}</h1>
         <p className="num mt-1 text-[56px] leading-none">{encerts}<span className="text-[28px] text-terciari">/{cua.length}</span></p>
-        <div className="mt-4 flex max-w-[44ch] items-start gap-3"><Volat mida={44} postura={errors ? 'pensa' : 'content'} aterra className="shrink-0" /><p className="text-[17px] leading-relaxed">{errors ? t(idioma).nou.resumBe : t(idioma).nou.resumCap}</p></div>
+        <div className="mt-4 flex max-w-[44ch] items-start gap-3"><Volat mida={44} postura={errors ? 'pensa' : 'content'} aterra className="shrink-0" /><p className="text-[17px] leading-relaxed">{!errors ? t(idioma).nou.resumCap : encerts * 2 >= cua.length ? t(idioma).nou.resumBe : t(idioma).nou.resumCosta}</p></div>
         <div className="mt-8 grid gap-2">
           <Link className="boton-primari" href={`/${idioma}/avui`}>{t(idioma).nav.avui}</Link>
           <div className="flex gap-4"><Link className="boton-text" href={`/${idioma}/practica`}>{t(idioma).nav.practica}</Link><Link className="boton-text" href={`/${idioma}/mapa`}>{t(idioma).nav.mapa}</Link></div>
@@ -110,7 +111,7 @@ export default function Practica({ idioma, mode }: { idioma: Idioma; mode: Mode 
         <span className="tab">{i + 1} / {cua.length}</span>
       </div>
       <Segments total={cua.length} actual={i} className="mb-5" />
-      {item && banc ? <ItemVista key={item.id} item={item} regles={banc.regles} idioma={idioma} idiomaExpl={idiomaExpl} onResultat={(a) => registrar(a.correcte)} onSeguent={() => startTransition(() => (i + 1 < cua.length ? setI(i + 1) : acabar()))} etiquetaSeguent={i + 1 < cua.length ? d.seguent : d.acabar} /> : null}
+      {item && banc ? <ItemVista key={item.id} pistes item={item} regles={banc.regles} idioma={idioma} idiomaExpl={idiomaExpl} onResultat={(a) => registrar(a.correcte)} onSeguent={() => startTransition(() => (i + 1 < cua.length ? setI(i + 1) : acabar()))} etiquetaSeguent={i + 1 < cua.length ? d.seguent : d.acabar} /> : null}
     </div>
   );
 }

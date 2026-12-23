@@ -39,5 +39,8 @@ export async function GET(req: Request) {
   if (!(NIVELLS as string[]).includes(nivell)) return error('nivell');
   const tot = itemsDe(nivell as Nivell);
   const items = (premium ? tot : tot.filter((i) => i.gratis || i.diagnostic)).map(lleuger);
-  return json({ nivell, premium, total: tot.length, items, regles: BANC.regles, textos: Object.values(BANC.textos).filter((t) => t.nivell === nivell), actualitzat: BANC.actualitzat }, 200);
+  // Les regles porten les explicacions en sis idiomes (uns 190 KB en total): només les que fan servir els ítems enviats.
+  const idsRegla = new Set(items.map((i) => i.regla));
+  const regles = Object.fromEntries(Object.entries(BANC.regles).filter(([id]) => idsRegla.has(id)));
+  return json({ nivell, premium, total: tot.length, items, regles, textos: Object.values(BANC.textos).filter((t) => t.nivell === nivell), actualitzat: BANC.actualitzat }, 200);
 }

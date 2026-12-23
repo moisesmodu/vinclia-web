@@ -8,11 +8,11 @@ import { t } from '@/lib/i18n';
 type Props = {
   item: Item; regles: Record<string, Regla>; idioma: Idioma; idiomaExpl: IdiomaExpl;
   onResultat: (a: Avaluacio, resposta: string | number | null) => void; onSeguent?: () => void;
-  retroaccio?: boolean; textLectura?: string; etiquetaSeguent?: string; numero?: string;
+  retroaccio?: boolean; /** Només a la pràctica: ni el diagnòstic ni el simulacre donen pistes. */ pistes?: boolean; textLectura?: string; etiquetaSeguent?: string; numero?: string;
 };
 
 /** Un ítem com al full de respostes: número, enunciat gran, opcions amb lletra en cercle; correcció al lloc; «Per què?» amb la regla. */
-export default function ItemVista({ item, regles, idioma, idiomaExpl, onResultat, onSeguent, retroaccio = true, textLectura, etiquetaSeguent, numero }: Props) {
+export default function ItemVista({ item, regles, idioma, idiomaExpl, onResultat, onSeguent, retroaccio = true, pistes = false, textLectura, etiquetaSeguent, numero }: Props) {
   const d = t(idioma).practica;
   const [resposta, setResposta] = useState<string | number | null>(null);
   const [aval, setAval] = useState<Avaluacio | null>(null);
@@ -22,11 +22,12 @@ export default function ItemVista({ item, regles, idioma, idiomaExpl, onResultat
   const [veu, setVeu] = useState<'servidor' | 'navegador' | 'cap' | null>(null);
   const [mostrarText, setMostrarText] = useState(false);
   const [escoltes, setEscoltes] = useState(0);
+  const [pista, setPista] = useState(false);
   const camp = useRef<HTMLInputElement | HTMLTextAreaElement>(null);
   const regla = regles[item.regla];
   const conOpc = Array.isArray(item.opcions);
 
-  useEffect(() => { setResposta(null); setAval(null); setPerque(false); setErrata('no'); setMostrarText(false); setEscoltes(0); setVeu(null); aturar(); }, [item.id]);
+  useEffect(() => { setResposta(null); setAval(null); setPerque(false); setErrata('no'); setMostrarText(false); setEscoltes(0); setVeu(null); setPista(false); aturar(); }, [item.id]);
   useEffect(() => () => aturar(), []);
 
   const comprovar = () => {
@@ -64,7 +65,7 @@ export default function ItemVista({ item, regles, idioma, idiomaExpl, onResultat
             {veu === 'cap' ? <span className="text-[14px] text-vermell">{d.senseVeu}</span> : null}
             {!mostrarText && veu === 'cap' ? <button type="button" className="boton-text text-[14px]" onClick={() => setMostrarText(true)}>{d.mostrarText}</button> : null}
             {mostrarText ? <p className="w-full rounded-[6px] bg-paper p-3 text-[16px]">{item.text}</p> : null}
-            {item.focus?.length ? <p className="w-full text-[13px] text-terciari">{d.pista}: {item.focus.join(', ')}</p> : null}
+            {aval && item.focus?.length ? <p className="w-full text-[14px] text-secundari">{t(idioma).nou.treballa}: {item.focus.join(', ')}</p> : null}
           </div>
         ) : enunciat}
       </div>
@@ -82,19 +83,20 @@ export default function ItemVista({ item, regles, idioma, idiomaExpl, onResultat
       ) : (
         <input ref={camp as React.RefObject<HTMLInputElement>} className="campo mt-4" placeholder={`${d.escriuAqui}…`} value={typeof resposta === 'string' ? resposta : ''} onChange={(e) => setResposta(e.target.value)} disabled={!!aval} lang="ca" autoCapitalize="none" autoComplete="off" spellCheck={false} aria-label={d.escriuAqui} onKeyDown={(e) => { if (e.key === 'Enter') comprovar(); }} />
       )}
-      {item.pista && !aval ? <p className="mt-2 text-[13px] text-terciari">{d.pista}: {item.pista}</p> : null}
+      {pistes && item.pista && !aval ? (pista ? <p className="mt-3 text-[15px] text-secundari">{d.pista}: {item.pista}</p> : <button type="button" className="boton-text mt-2 text-[15px]" onClick={() => setPista(true)}>{t(idioma).nou.veurePista}</button>) : null}
 
       {!aval ? (
-        <button type="button" className="boton mt-5 w-full" onClick={comprovar} disabled={resposta === null || resposta === ''}>{d.comprovar}</button>
+        <button type="button" className="boton mt-5 w-full" onClick={comprovar} disabled={resposta === null || resposta === ''}>{!retroaccio && onSeguent ? d.seguent : d.comprovar}</button>
       ) : retroaccio ? (
         <div className="mt-5" aria-live="polite">
-          <p className={`text-[17px] font-semibold ${aval.correcte ? 'text-apte' : 'text-vermell'}`}>{aval.correcte ? d.correcte : d.incorrecte}{aval.quasi ? ` · ${t(idioma).nou.nomesAccents}` : ''}{aval.precisio !== undefined ? ` · ${Math.round(aval.precisio * 100)} %` : ''}</p>
+          <p className={`text-[17px] font-semibold ${aval.correcte ? 'text-apte' : 'text-vermell'}`}>{aval.correcte ? d.correcte : d.incorrecte}{aval.quasi ? ` · ${t(idioma).nou.nomesAccents}` : ''}{aval.errades ? ` · ${t(idioma).nou.errades(aval.errades)}` : ''}</p>
           {!aval.correcte || item.tipus === 'dictat' ? (
             <div className="mt-1 text-[16px]">
               {item.tipus === 'dictat' && aval.detall ? <p className="leading-relaxed">{aval.detall.map((w, i) => <span key={i} className={w.ok ? '' : 'rounded bg-vermell-tenue px-0.5 font-semibold text-vermell'}>{w.paraula} </span>)}</p>
                 : <p><span className="text-secundari">{d.respostaCorrecta}:</span> <strong>{item.tipus === 'buits' && item.enunciat && !conOpc ? ompleBuit(item.enunciat, aval.esperada[0]) : aval.esperada[0]}</strong>{aval.esperada.length > 1 && !conOpc ? <span className="block text-[14px] text-terciari">{d.acceptades}: {aval.esperada.slice(1, 4).join(' / ')}</span> : null}</p>}
             </div>
           ) : null}
+          {item.pista && item.tipus !== 'dictat' ? <p className="mt-2 text-[15px] leading-relaxed text-secundari" lang="ca">{item.pista}</p> : null}
           <div className="mt-4 flex gap-2">
             {regla ? <button type="button" className="boton-sec" onClick={() => setPerque((v) => !v)} aria-expanded={perque}>{d.perque}</button> : null}
             {onSeguent ? <button type="button" className="boton-primari flex-1" onClick={onSeguent} autoFocus>{etiquetaSeguent ?? d.seguent}</button> : null}

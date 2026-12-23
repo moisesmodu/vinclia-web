@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic';
 export async function GET() {
   const u = await usuariActual();
   return json({
-    usuari: u ? { email: u.email, premium: esPremium(u), acces: estatAcces(u), provaFins: u.provaFins, estat: u.subscripcioEstat, fins: u.subscripcioFins, pla: u.pla, cancelaAlFinal: u.cancelaAlFinal, nivell: u.nivell, convocatoria: u.convocatoria } : null,
+    usuari: u ? { email: u.email, premium: esPremium(u), acces: estatAcces(u), provaFins: u.provaFins, passiFins: u.passiFins, estat: u.subscripcioEstat, fins: u.subscripcioFins, pla: u.pla, cancelaAlFinal: u.cancelaAlFinal, nivell: u.nivell, convocatoria: u.convocatoria } : null,
     pagaments: modoPago(), prova: esModoPrueba(), db: hayDb(),
   });
 }

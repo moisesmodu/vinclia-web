@@ -10,5 +10,5 @@ export async function GET() {
   const u = await usuariActual();
   const clau = clauUs(u?.id, await anonId());
   const us = hayDb() ? await db.us.findUnique({ where: { clau } }) : null;
-  return json({ premium: esPremium(u), limits: pais.gratis, us: { correccions: us?.correccions ?? 0, simulacres: us?.simulacres ?? 0, oralSegons: us?.oralSegons ?? 0, diagnostics: us?.diagnostics ?? 0 } });
+  return json({ premium: esPremium(u), veuServidor: !!process.env.WHISPER_URL, limits: pais.gratis, us: { correccions: us?.correccions ?? 0, simulacres: us?.simulacres ?? 0, oralSegons: us?.oralSegons ?? 0, diagnostics: us?.diagnostics ?? 0 } });
 }

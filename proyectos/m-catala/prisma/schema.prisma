@@ -25,6 +25,8 @@ model Usuari {
   pla              String? // mensual, anual, pase
   cancelaAlFinal   Boolean     @default(false)
   sincronitzat     DateTime?
+  passiFins        DateTime? // accés complet fins aquesta data per passi de convocatòria o codi de regal; independent de la subscripció
+  avisRenovacio    DateTime? // final del període del qual ja s'ha avisat la renovació per correu
   provaFins        DateTime? // final dels 7 dies de prova completa (sense targeta) que comencen en crear el compte
   correuProva5     DateTime? // avís «et queden 2 dies» enviat
   correuProva8     DateTime? // avís «la prova ha acabat» enviat
@@ -33,6 +35,7 @@ model Usuari {
   simulacres       Simulacre[]
   correccions      Correccio[]
   pagaments        Pagament[]
+  regals           RegalUs[]
 }
 
 /// Progreso de un usuario por nivel: diagnóstico, plan, tarjetas FSRS, mapa de dominio, racha (JSON). Permanente y exportable.
@@ -106,15 +109,40 @@ model Limit {
   compte   Int    @default(0)
 }
 
-/// Pagaments processats (id de sessió de Checkout o d'esdeveniment de Stripe): cada un s'aplica una sola vegada.
+/// Compres aplicades (id de sessió de Checkout): cada una s'aplica una sola vegada, en la mateixa transacció que el seu efecte.
 model Pagament {
   id       String   @id
   usuariId String?
-  tipus    String // checkout.passi, checkout.subscripcio, refund, dispute, subscription.deleted…
+  tipus    String // checkout.passi, checkout.subscripcio
   data     DateTime @default(now())
+  intent   String?  @unique // payment_intent: lliga una devolució o disputa amb el passi que va pagar
+  dies     Int?
+  revocat  DateTime?
   usuari   Usuari?  @relation(fields: [usuariId], references: [id], onDelete: Cascade)
 
   @@index([usuariId])
+}
+
+/// Codis de regal: dies d'accés complet sense pagar (alumnes de centres, prova de validesa, garantia). Es creen amb scripts/regals.mjs.
+model Regal {
+  codi   String    @id
+  dies   Int
+  maxim  Int // persones que el poden fer servir
+  usos   Int       @default(0)
+  caduca DateTime?
+  nota   String? // per a qui és
+  creat  DateTime  @default(now())
+  fets   RegalUs[]
+}
+
+model RegalUs {
+  codi     String
+  usuariId String
+  data     DateTime @default(now())
+  regal    Regal    @relation(fields: [codi], references: [codi], onDelete: Cascade)
+  usuari   Usuari   @relation(fields: [usuariId], references: [id], onDelete: Cascade)
+
+  @@id([codi, usuariId])
 }
 
 /// Alertas de convocatoria por correo (calendario 2027).
@@ -124,7 +152,8 @@ model Alerta {
   nivell String
   idioma String    @default("ca")
   creat  DateTime  @default(now())
-  enviat DateTime?
+  enviat DateTime? // último aviso enviado
+  avisos String[]  @default([]) // avisos ya enviados: "<convocatoria>:oberta", "<convocatoria>:tanca" (lib/alertes.ts)
 
   @@unique([email, nivell])
 }

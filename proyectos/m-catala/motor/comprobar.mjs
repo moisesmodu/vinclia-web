@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Comprueba la forma de todo el contenido (motor/ESQUEMA.md). Sale con 1 si hay errores. Uso: node motor/comprobar.mjs [--resumen]
-import { cargarTodo, NIVELLS, AREES, TIPUS, IDIOMES_EXPL, punts } from './comun.mjs';
+import path from 'node:path';
+import { cargarTodo, NIVELLS, AREES, TIPUS, IDIOMES_EXPL, punts, leerJson, RAIZ } from './comun.mjs';
+import { BLOCS, totalUs } from './muntar.mjs';
 
 const errores = [];
 const avisos = [];
@@ -8,6 +10,7 @@ const err = (d, m) => errores.push(`${d}: ${m}`);
 const aviso = (d, m) => avisos.push(`${d}: ${m}`);
 const esTexto = (s, min = 1) => typeof s === 'string' && s.trim().length >= min;
 const { regles, items, textos, tasques, simulacres, oral, seo } = cargarTodo();
+const examens = leerJson(path.join(RAIZ, 'config', 'examens.json')).nivells;
 const puntIds = new Set(punts().map((p) => p.id));
 
 // Reglas
@@ -39,6 +42,11 @@ for (const it of items) {
   if (!['sessio', 'ia', 'huma'].includes(it.revisio)) err(d, 'revisio inválida');
   if (typeof it.gratis !== 'boolean' || typeof it.diagnostic !== 'boolean') err(d, 'gratis y diagnostic deben ser booleanos');
   const conOpc = Array.isArray(it.opcions);
+  if (it.exercici !== undefined) {
+    if (it.nivell !== 'C1' || ![1, 2, 3, 4].includes(it.exercici)) err(d, 'exercici: 1–4 y solo en C1');
+    else if (it.exercici === 1 ? it.tipus !== 'buits' || conOpc : it.exercici === 2 ? it.tipus !== 'buits' || !conOpc : it.tipus !== 'lexic' || !conOpc) err(d, `exercici ${it.exercici}: tipus u opcions incoherentes (1 buits abierto, 2 buits con opciones, 3 y 4 lexic con opciones)`);
+    if (it.exercici === 4 && conOpc && !it.opcions.every((o) => String(o).includes('___'))) aviso(d, 'exercici 4: cada opción debería ser un contexto con ___');
+  }
   if (conOpc) {
     if (it.opcions.length < 3 || it.opcions.length > 4) err(d, 'opcions: 3 o 4');
     // Opciones repetidas (sin distinguir mayúsculas), salvo en el punto «puntuacio», donde las mayúsculas son precisamente lo que se evalúa.
@@ -101,13 +109,20 @@ for (const t of Object.values(textos)) {
   if (!['sessio', 'ia', 'huma'].includes(t.revisio)) err(d, 'revisio');
 }
 
-// Tareas
+// Tareas. Extensión [mín, máx, minutos] según el examen de la DPL (B2: ±10 palabras sobre la cifra orientativa oficial).
+const TIPUS_TASCA = ['sintesi', 'argumentatiu-3-fonts', 'missatge', 'carta-personal', 'carta-formal', 'argumentatiu', 'text-descriptiu', 'correu', 'text-informatiu', 'nota'];
+const FONTS_TASCA = { sintesi: { n: 3, min: 200 }, 'argumentatiu-3-fonts': { n: 3, min: 200 }, missatge: { n: 4, min: 40 } };
+const EXTENSIO = { 'C1 sintesi': [180, 200, 60], 'C1 argumentatiu-3-fonts': [240, 260, 75], 'B1 missatge': [120, 130, 40], 'B2 carta-personal': [140, 160, 40], 'B2 argumentatiu': [170, 190, 50], 'B2 text-descriptiu': [170, 190, 50], 'B2 carta-formal': [170, 190, 50] };
 for (const t of Object.values(tasques)) {
   const d = `${t._f} · ${t.id}`;
   if (!NIVELLS.includes(t.nivell)) err(d, 'nivell');
-  if (!['correu', 'text-informatiu', 'argumentatiu-3-fonts', 'nota', 'carta-formal', 'argumentatiu'].includes(t.tipus)) err(d, `tipus ${t.tipus}`);
+  if (!TIPUS_TASCA.includes(t.tipus)) err(d, `tipus ${t.tipus}`);
   if (!esTexto(t.enunciat, 30)) err(d, 'enunciat');
-  if (t.tipus === 'argumentatiu-3-fonts' && (!Array.isArray(t.fonts) || t.fonts.length !== 3 || !t.fonts.every((f) => esTexto(f.titol) && esTexto(f.text, 200)))) err(d, '3 fonts con titol y text');
+  const fonts = FONTS_TASCA[t.tipus];
+  if (fonts && (!Array.isArray(t.fonts) || t.fonts.length !== fonts.n || !t.fonts.every((f) => esTexto(f.titol) && esTexto(f.text, fonts.min)))) err(d, `${fonts.n} fonts con titol y text (mínimo ${fonts.min} caracteres)`);
+  const of = EXTENSIO[`${t.nivell} ${t.tipus}`];
+  if (of && (t.paraulesMin !== of[0] || t.paraulesMax !== of[1])) aviso(d, `${t.paraulesMin}–${t.paraulesMax} palabras; el examen pide ${of[0]}–${of[1]}`);
+  if (of && t.minuts !== of[2]) aviso(d, `${t.minuts} minutos; se esperan ${of[2]}`);
   if (!(t.paraulesMin > 0 && t.paraulesMax > t.paraulesMin && t.minuts > 0)) err(d, 'paraulesMin, paraulesMax, minuts');
   if (!esTexto(t.guia?.ca, 20)) err(d, 'guia.ca');
 }
@@ -119,12 +134,12 @@ for (const s of simulacres) {
   const a = s.arees ?? {};
   if (!a.us?.items?.length) err(d, 'arees.us.items');
   else for (const id of a.us.items) if (!ids.has(id)) err(d, `item desconocido ${id}`);
-  const esperados = { B1: 30, B2: 40, C1: 45 }[s.nivell];
+  const esperados = BLOCS[s.nivell] ? totalUs(s.nivell) : 0;
   if (esperados && a.us?.items && a.us.items.length !== esperados) aviso(d, `us tiene ${a.us.items.length} ítems; el examen tiene ${esperados}`);
   if (!a.escrit?.tasca && !a.escrit?.tasques) err(d, 'arees.escrit.tasca');
   for (const tid of [a.escrit?.tasca, ...(a.escrit?.tasques ?? [])].filter(Boolean)) if (!tasques[tid]) err(d, `tasca desconocida ${tid}`);
-  if (['B1', 'B2'].includes(s.nivell)) {
-    for (const k of ['co', 'lectura']) {
+  {
+    for (const k of ['co', 'lectura'].filter((id) => examens[s.nivell]?.arees.some((x) => x.id === id))) {
       if (!a[k]?.textos?.length) err(d, `arees.${k}.textos`);
       else for (const tid of a[k].textos) { if (!textos[tid]) err(d, `text desconocido ${tid}`); else if (textos[tid].area !== k) err(d, `${tid} no es de area ${k}`); }
     }
@@ -141,6 +156,25 @@ if (oral.lectures) {
     if (!Array.isArray(l.sons) || !l.sons.every((s) => sonIds.has(s))) err(d, 'sons desconocidos');
     for (const [w, ss] of Object.entries(l.paraulesClau ?? {})) { if (!l.text.toLowerCase().includes(w.toLowerCase())) err(d, `paraula clau "${w}" no está en el text`); if (!ss.every((s) => sonIds.has(s))) err(d, `sons de "${w}" desconocidos`); }
   }
+}
+
+// Pruebas orales (config/oral-proves.json)
+const idsOral = new Set();
+for (const p of leerJson(path.join(RAIZ, 'config', 'oral-proves.json')).proves) {
+  const d = `prueba oral ${p.id}`;
+  if (!p.id || idsOral.has(p.id)) err(d, 'id repetido o ausente'); idsOral.add(p.id);
+  if (!NIVELLS.includes(p.nivell)) err(d, 'nivell');
+  if (!['monoleg', 'dialeg'].includes(p.tipus)) err(d, `tipus ${p.tipus}`);
+  if (!esTexto(p.titol, 3) || !esTexto(p.consigna, 30) || !(p.segons > 0)) err(d, 'titol, consigna y segons');
+  if (p.tipus === 'dialeg' && (!Array.isArray(p.torns) || p.torns.length < 2 || !p.torns.every((x) => esTexto(x)))) err(d, 'torns: mínimo 2');
+  if (p.tipus === 'monoleg' && !(p.preparacio > 0)) err(d, 'preparacio');
+  if (p.font !== undefined) {
+    if (!['audio', 'lectura'].includes(p.font?.tipus) || !esTexto(p.font.titol, 3) || !esTexto(p.font.text, 200)) err(d, 'font: { tipus: audio | lectura, titol, text }');
+    else {
+      const n = p.font.text.split(/\s+/).length, lim = p.font.tipus === 'audio' ? [350, 500] : [150, 220];
+      if (n < lim[0] || n > lim[1]) aviso(d, `font de ${n} palabras (esperado ${lim[0]}–${lim[1]})`);
+    }
+  } else if (p.tipus === 'monoleg' && ['B1', 'C1'].includes(p.nivell)) aviso(d, `sin font: el monólogo del ${p.nivell} parte de ${p.nivell === 'C1' ? 'un audio' : 'una lectura'}`);
 }
 
 // SEO

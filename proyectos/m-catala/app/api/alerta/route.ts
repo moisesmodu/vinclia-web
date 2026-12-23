@@ -1,7 +1,7 @@
 import { db, hayDb } from '@/lib/db';
 import { json, error, limitar } from '@/lib/http';
 export const dynamic = 'force-dynamic';
-/** Alerta per correu de la finestra d'inscripció (calendari 2027). La tasca setmanal envia els avisos; cada correu porta l'enllaç de baixa
+/** Alerta per correu de la finestra d'inscripció (calendari 2027). El cron diari envia els avisos (lib/alertes.ts); cada correu porta l'enllaç de baixa
  *  signat (`enllacBaixa()` de lib/auth.ts → /api/alerta/baixa). */
 export async function POST(req: Request) {
   if (!(await limitar(req, 'alerta', 5))) return error('massa peticions', 429);

@@ -11,19 +11,20 @@ import { generarPla } from '@/lib/motor/pla';
 import { novaTargeta, revisar } from '@/lib/motor/repas';
 import { registrarDia, avuiISO } from '@/lib/motor/ratxa';
 import { barrejar } from '@/lib/motor/avaluar';
-import { notaOralDesDePronuncia, type ResultatOral } from '@/lib/oral';
+import type { ResultatOral } from '@/lib/oral';
+import { TASQUES_DIAGNOSTIC } from '@/lib/correccio/tasques-diagnostic';
 import ItemVista from './ItemVista';
 import Oral from './Oral';
 import ResultatDiag from './ResultatDiag';
 import Segments from './ui/Segments';
 
-type Props = { idioma: Idioma; examens: Record<string, Examen>; convocatories: Convocatoria[]; punts: Punt[]; tasques: Tasca[]; sons: So[]; lectures: LecturaOral[] };
+type Props = { idioma: Idioma; examens: Record<string, Examen>; convocatories: Convocatoria[]; punts: Punt[]; sons: So[]; lectures: LecturaOral[] };
 type Bloc = 'us' | 'lectura' | 'co' | 'escrit' | 'oral' | 'resultat';
 const N_US = 12;
 
 /** Diagnòstic adaptatiu de 12 a 15 minuts: ús de la llengua (adaptatiu), lectura, comprensió oral (B1/B2), text breu corregit per criteris
  *  i lectura en veu alta opcional. Sortida: probabilitat d'aprovar, nota per àrea, 3 punts febles i 3 sons. */
-export default function Diagnostic({ idioma, examens, convocatories, punts, tasques, sons, lectures }: Props) {
+export default function Diagnostic({ idioma, examens, convocatories, punts, sons, lectures }: Props) {
   const d = t(idioma).diag;
   const router = useRouter();
   const [estat, actualitzar] = useEstat();
@@ -58,11 +59,9 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
   const textCo: TextCL | undefined = textosCo[0];
   const preguntesL = textL?.preguntes.slice(0, 5) ?? [];
   const preguntesCo = textCo?.preguntes.slice(0, 4) ?? [];
-  // Text breu del diagnòstic (uns 4 minuts): la tasca del nivell més curta a B1; a B2 i C1 una consigna pròpia de 70–100 paraules.
-  const tascaDiag = useMemo(() => (nivell === 'B1' ? tasques.filter((x) => x.nivell === 'B1').sort((a, b) => a.paraulesMin - b.paraulesMin)[0] : undefined), [tasques, nivell]);
-  const consignaDiag = nivell === 'B2'
-    ? { ca: 'Escriu una nota informativa de 70 a 100 paraules per als veïns de la teva escala: hi haurà obres a l\'ascensor la setmana vinent. Digues quins dies, què cal fer amb les escombraries i a qui s\'ha de trucar si hi ha cap problema.', es: 'Escribe una nota informativa de 70 a 100 palabras para los vecinos de tu escalera: habrá obras en el ascensor la semana que viene. Di qué días, qué hay que hacer con la basura y a quién hay que llamar si hay algún problema.' }
-    : { ca: 'Escriu un paràgraf d\'opinió de 80 a 110 paraules, en registre formal, sobre aquesta afirmació: «Les administracions haurien d\'oferir tots els tràmits en línia i tancar l\'atenció presencial». Pren posició i dona dos arguments.', es: 'Escribe un párrafo de opinión de 80 a 110 palabras, en registro formal, sobre esta afirmación: «Les administracions haurien d\'oferir tots els tràmits en línia i tancar l\'atenció presencial». Toma posición y da dos argumentos.' };
+  // Text breu propi del diagnòstic (uns 4 minuts): les tasques de l'examen, amb documents i més de 120 paraules, no hi caben.
+  const tascaDiag = nivell ? TASQUES_DIAGNOSTIC[`diag-${nivell === 'B1' ? 'b1' : nivell === 'B2' ? 'b2' : 'c1'}`] : undefined;
+  const consigna = tascaDiag?.consigna[idioma] ?? '';
   const lecturaOral = useMemo(() => lectures.find((l) => l.nivell === nivell) ?? lectures[0], [lectures, nivell]);
 
   const respondreUs = (correcte: boolean) => {
@@ -84,8 +83,8 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
     try {
       const r = await fetch('/api/corregir', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, nivell, tascaId: tascaDiag?.id, idiomaExpl: perfil?.idiomaExpl, context: 'diagnostic' }) });
       const j = await r.json();
-      setNotaEscrit(typeof j?.nota?.percent === 'number' ? j.nota.percent : 50);
-    } catch { setNotaEscrit(50); }
+      setNotaEscrit(typeof j?.nota?.percent === 'number' ? j.nota.percent : null);
+    } catch { setNotaEscrit(null); } // sense nota, l'àrea queda sense mesurar: no s'inventa cap número
     setCorregint(false);
     setBloc('oral');
   };
@@ -96,14 +95,14 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
     if (textL && lecturaOk.length) notes.lectura = Math.round((100 * lecturaOk.filter(Boolean).length) / lecturaOk.length);
     if (textCo && coOk.length) notes.co = Math.round((100 * coOk.filter(Boolean).length) / coOk.length);
     if (notaEscrit !== null) notes.escrit = notaEscrit;
-    if (oral) notes.oral = notaOralDesDePronuncia(oral.global);
+    // La lectura en veu alta només diu com pronuncies: no és una nota de la prova oral i no entra a la probabilitat.
     const p = probabilitatAprovar(ex, notes);
     const sonsIds = sons.map((s) => s.id);
-    const res: ResultatDiagnostic = { data: new Date().toISOString(), nivell, theta, ...p, febles: puntsFebles(resp, punts.filter((x) => x.nivells.includes(nivell))), sons: oral && oral.pitjors.length ? oral.pitjors : sonsPerDefecte(perfil?.l1 ?? 'es', sonsIds), respostes: resp, escritNota: notaEscrit ?? undefined, oralNota: oral ? notes.oral : null };
+    const res: ResultatDiagnostic = { data: new Date().toISOString(), nivell, theta, ...p, febles: puntsFebles(resp, punts.filter((x) => x.nivells.includes(nivell))), sons: oral && oral.pitjors.length ? oral.pitjors : sonsPerDefecte(perfil?.l1 ?? 'es', sonsIds), respostes: resp, escritNota: notaEscrit ?? undefined, oralNota: oral ? oral.global : null };
     setResultat(res);
     actualitzar((e) => {
       const targetes = { ...e.targetes };
-      for (const r of resp) if (!r.correcte) targetes[r.itemId] = revisar(novaTargeta(r.itemId, r.punt), false);
+      for (const r of resp) if (!r.correcte) targetes[r.itemId] = revisar(targetes[r.itemId] ?? novaTargeta(r.itemId, r.punt), false);
       const conv = convocatories.find((c) => c.id === e.perfil?.convocatoria);
       const pla = generarPla(ex, nivell, conv, e.perfil?.minuts ?? 15, res);
       return { ...e, diagnostic: res, diagnostics: [...e.diagnostics.slice(-11), res], targetes, pla, ratxa: registrarDia(e.ratxa), respostes: [...e.respostes, ...resp.map((r) => ({ itemId: r.itemId, punt: r.punt, area: 'us' as const, correcte: r.correcte, data: res.data, dificultat: r.dificultat }))], oral: oral ? [...e.oral, { data: res.data, lecturaId: lecturaOral?.id ?? '', global: oral.global, pitjors: oral.pitjors }] : e.oral };
@@ -112,7 +111,7 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
   };
 
   if (!estat || !perfil || !banc || !ex) return <p className="contenedor py-10 text-secundari">{t(idioma).comu.carregant}</p>;
-  if (!pool.length) return <div className="contenedor py-10"><p>{t(idioma).simulacre.incomplet}</p><Link className="boton-primari mt-4" href={`/${idioma}/avui`}>{t(idioma).nav.avui}</Link></div>;
+  if (!pool.length) return <div className="contenedor py-10" role="alert"><p className="max-w-[44ch] text-[17px] leading-relaxed">{t(idioma).comu.senseBanc}</p><button type="button" className="boton-primari mt-5" onClick={() => location.reload()}>{t(idioma).comu.reintentar}</button></div>;
 
   const Cap = ({ actual }: { actual: Bloc }) => {
     const blocs: Bloc[] = ['us', ...(textL ? ['lectura' as Bloc] : []), ...(textCo ? ['co' as Bloc] : []), 'escrit', 'oral'];
@@ -123,7 +122,7 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
   };
 
   const paraules = text.trim().split(/\s+/).filter(Boolean).length;
-  const minEscrit = tascaDiag ? Math.max(40, Math.round(tascaDiag.paraulesMin * 0.6)) : 50;
+  const minEscrit = Math.max(40, Math.round((tascaDiag?.paraulesMin ?? 80) * 0.6));
 
   return (
     <div className="contenedor py-6">
@@ -139,10 +138,10 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, tasq
 
       {bloc === 'escrit' ? (
         <div className="full">
-          <p className="full-cap">{tascaDiag?.titol ?? d.bloc.escrit}</p>
-          <p className="mt-3 text-[18px] leading-relaxed">{tascaDiag?.enunciat ?? consignaDiag[idioma]}</p>
-          <p className="mt-2 text-[13px] text-terciari">{t(idioma).escriure.minimParaules(minEscrit)} · {idioma === 'ca' ? 'uns 4 minuts' : 'unos 4 minutos'}</p>
-          <textarea className="campo mt-4 min-h-44" value={text} onChange={(e) => setText(e.target.value)} lang="ca" placeholder={`${d.escriu}…`} aria-label={d.bloc.escrit} />
+          <p className="full-cap">{tascaDiag?.titol || d.bloc.escrit}</p>
+          <p className="mt-3 text-[18px] leading-relaxed">{consigna}</p>
+          <p className="mt-2 text-[13px] text-terciari">{idioma === 'ca' ? 'uns 4 minuts' : 'unos 4 minutos'}</p>
+          <textarea className="campo mt-4 min-h-44" value={text} onChange={(e) => setText(e.target.value)} lang="ca" spellCheck={false} placeholder={`${d.escriu}…`} aria-label={d.bloc.escrit} />
           <div className="mt-2 flex items-center justify-between text-[14px] text-secundari"><span className="tab">{paraules} {d.paraules}</span><span className="tab">{idioma === 'ca' ? 'mínim' : 'mínimo'} {minEscrit}</span></div>
           <div className="mt-4 flex gap-2"><button type="button" className="boton-sec" onClick={() => setBloc('oral')}>{d.saltar}</button><button type="button" className="boton-primari flex-1" disabled={paraules < minEscrit || corregint} onClick={enviarEscrit}>{corregint ? d.corregint : d.enviar}</button></div>
         </div>

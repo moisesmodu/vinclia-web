@@ -4,7 +4,8 @@ import examensJson from '@/config/examens.json';
 import convocatoriesJson from '@/config/convocatories.json';
 import puntsJson from '@/config/punts.json';
 import banc from '@/generado/banc.json';
-import type { Banc, Convocatoria, Examen, Nivell, Punt } from './tipos';
+import { TASQUES_DIAGNOSTIC } from './correccio/tasques-diagnostic';
+import type { Banc, Convocatoria, Examen, Nivell, Punt, Tasca } from './tipos';
 
 export const marca = marcaJson;
 export const pais = paisJson;
@@ -23,8 +24,13 @@ export const BANC = banc as unknown as Banc;
 export const itemsDe = (n: Nivell) => BANC.items.filter((i) => i.nivell === n);
 export const regla = (id: string) => BANC.regles[id];
 export const text = (id: string) => BANC.textos[id];
-export const tasca = (id: string) => BANC.tasques[id];
+export const tasca = (id: string): Tasca | undefined => BANC.tasques[id] ?? TASQUES_DIAGNOSTIC[id];
 export const simulacresDe = (n: Nivell) => BANC.simulacres.filter((s) => s.nivell === n);
 export const paginaSeo = (slug: string) => BANC.seo.find((p) => p.slug === slug);
+
+/** Guia de l'examen d'un nivell («/guia/…»), si existeix. */
+export const guiaExamen = (n: Nivell) => { const p = BANC.seo.find((x) => x.tipus === 'examen' && x.nivell === n); return p ? `/guia/${p.slug}` : '/guia'; };
+export const guiaActualitzada = (p: { actualitzat?: string }) => p.actualitzat ?? BANC.actualitzat;
+export const convocatoriesActualitzades = convocatoriesJson.actualitzat;
 
 export const preu = (centims: number) => `${(centims / 100).toFixed(2).replace('.', ',')} €`;

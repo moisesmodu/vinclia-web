@@ -4,10 +4,14 @@ import { cookies } from 'next/headers';
 import crypto from 'node:crypto';
 import { Prisma } from '@prisma/client';
 import { db, hayDb } from './db';
-import { secreto } from './auth';
+import { igualSegur, secreto } from './auth';
+import { urlBase } from './datos';
 
 export const json = (data: unknown, status = 200) => NextResponse.json(data, { status, headers: { 'Cache-Control': 'no-store' } });
 export const error = (mensaje: string, status = 400) => json({ error: mensaje }, status);
+
+/** Origen públic per construir enllaços. En producció l'app és darrere d'un proxy i `req.url` porta l'adreça interna del contenidor. */
+export const origen = (req: Request) => (process.env.NODE_ENV === 'production' ? urlBase().replace(/\/$/, '') : new URL(req.url).origin);
 
 export const ipDe = (req: Request) => req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || req.headers.get('x-real-ip') || 'local';
 
@@ -27,7 +31,8 @@ export async function limitar(req: Request, clave: string, max = 10, ventanaMs =
           "finestra" = ${finestra}
         RETURNING "compte"`;
       const n = filas[0]?.compte ?? 1;
-      if (n === 1 && Math.random() < 0.01) db.limit.deleteMany({ where: { finestra: { lt: finestra - 2 } } }).catch(() => {});
+      // Solo las filas de este mismo límite: el índice de ventana depende de su duración y uno por minuto borraría los de 15 minutos y los diarios.
+      if (n === 1 && Math.random() < 0.01) db.limit.deleteMany({ where: { clau: { startsWith: `${clave}:` }, finestra: { lt: finestra - 2 } } }).catch(() => {});
       return n <= max;
     } catch (e) {
       console.error('limitar: fallo de base de datos, se usa memoria', e);
@@ -47,8 +52,7 @@ function leerAnon(valor: string | undefined): string | null {
   if (!valor) return null;
   const [id, mac] = valor.split('.');
   if (!id || !mac || !/^[a-f0-9]{24}$/.test(id) || mac.length !== 24) return null;
-  const esperado = firmaAnon(id);
-  return crypto.timingSafeEqual(Buffer.from(esperado), Buffer.from(mac)) ? id : null;
+  return igualSegur(firmaAnon(id), mac) ? id : null;
 }
 export async function anonId(): Promise<string> {
   const c = await cookies();
@@ -81,6 +85,10 @@ export async function consumirQuota(clau: string, camp: CampUs, limit: number, q
     WHERE "Us".${col} < ${limit}
     RETURNING ${col} AS v`;
   return filas.length > 0;
+}
+/** Devuelve una cuota consumida cuando el servicio no ha podido dar lo que se pedía (p. ej. una corrección sin nota). */
+export async function tornarQuota(clau: string, camp: CampUs, quant = 1): Promise<void> {
+  await db.us.updateMany({ where: { clau, [camp]: { gte: quant } }, data: { [camp]: { decrement: quant } } });
 }
 /** Consumo sin tope (solo contabiliza), p. ej. para premium. */
 export async function sumarUs(clau: string, camp: CampUs | 'ttsCaracters' | 'sttSegons', quant = 1): Promise<void> {

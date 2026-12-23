@@ -8,5 +8,5 @@ export default function CambioIdioma({ idioma }: { idioma: Idioma }) {
   const ruta = usePathname() || `/${idioma}`;
   const o = otro(idioma);
   const destino = ruta.replace(new RegExp(`^/${idioma}(?=/|$)`), `/${o}`);
-  return <Link href={destino} className="rounded-lg px-2 py-2 text-sm text-secundari no-underline hover:text-tinta" hrefLang={o} lang={o}>{t(idioma).comu.idioma}</Link>;
+  return <Link href={destino} className="inline-flex min-h-11 items-center rounded-[6px] px-2 text-[14px] text-secundari no-underline hover:text-tinta" hrefLang={o} lang={o}>{t(idioma).comu.idioma}</Link>;
 }

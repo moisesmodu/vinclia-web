@@ -1,13 +1,33 @@
 {
   "id": "b1-escrit-0002",
   "nivell": "B1",
-  "tipus": "correu",
-  "titol": "Demana informació sobre un curs de natació",
-  "enunciat": "Has vist al web de la piscina municipal que ofereixen cursos de natació per a adults, però la informació és incompleta. Escriu un correu electrònic (unes 100 paraules) a la piscina en què: et presentis i diguis per què t'interessa el curs; demanis informació sobre els horaris, el preu i el nivell necessari; preguntis com t'hi pots inscriure.",
-  "paraulesMin": 90,
-  "paraulesMax": 120,
+  "tipus": "missatge",
+  "titol": "Proposa als companys de feina una activitat a la piscina",
+  "enunciat": "Amb els companys de feina heu decidit fer esport junts en plegar i tu has buscat informació a la piscina municipal. Escriu un missatge als teus companys fent servir la informació dels documents A, B, C i D per proposar-los una activitat i donar-los la informació següent: per què creus que és la millor per a tots; quins dies i a quina hora es fa i què costa; què cal dur el primer dia, i com i fins quan us hi podeu apuntar. El text ha de tenir entre 120 i 130 paraules.",
+  "fonts": [
+    {
+      "titol": "Document A. Activitats per a adults",
+      "text": "Natació: per aprendre'n o millorar, en grups de deu persones; cal saber nedar una mica. Aiguagim: exercici suau amb música a la piscina petita; no cal saber nedar. Waterpolo: partits en equip a la piscina gran; cal nedar bé i tenir resistència."
+    },
+    {
+      "titol": "Document B. Horaris, preus i inscripcions",
+      "text": "Natació: dimarts i dijous, de 19 a 20 h, 32 € al mes. Aiguagim: dilluns i dimecres, de 19 a 19.45 h, 28 € al mes. Waterpolo: divendres, de 21 a 22.30 h, 25 € al mes. Inscripcions al web de la piscina o a la recepció, fins al dia 25. El curs comença el dia 1 del mes que ve."
+    },
+    {
+      "titol": "Document C. Missatges dels companys",
+      "text": "Nàdia: «Jo no sé nedar gaire, eh?» Pol: «Els dimarts tinc classe d'anglès.» Irene: «Els divendres al vespre, no, si us plau.» Nàdia: «Pleguem a les sis i la piscina és a vint minuts a peu: hi podem anar caminant.»"
+    },
+    {
+      "titol": "Document D. Què cal dur",
+      "text": "És obligatori portar casquet i xancletes. Porta també banyador, tovallola i una moneda d'un euro per a l'armariet. El primer dia ensenya el DNI a la recepció i arriba un quart d'hora abans. No es pot entrar a la piscina amb menjar."
+    }
+  ],
+  "paraulesMin": 120,
+  "paraulesMax": 130,
   "minuts": 40,
-  "registre": "semiformal",
-  "guia": { "ca": "Correu semiformal adreçat a un servei municipal: salutació (Bon dia / Benvolguts) i comiat (Cordialment / Atentament) adequats, i tractament de vostè o de vosaltres mantingut en tot el text. El corrector espera una presentació breu, les tres peticions d'informació formulades amb claredat (Voldria saber si…, Em podrien dir…, M'agradaria saber…) i un agraïment final. Es penalitza barrejar tu i vostè, fer servir «quería» o «me gustaria» en lloc de voldria / m'agradaria, posar el signe d'interrogació inicial a la castellana, i les faltes en lèxic bàsic del tema (horari, preu, inscripció, nivell, curs). Entre 90 i 120 paraules." },
+  "registre": "informal",
+  "guia": {
+    "ca": "El missatge ha de proposar una sola activitat i justificar-la amb la situació del grup: hi ha qui no sap nedar gaire, qui té classe els dimarts i qui no pot els divendres. El corrector comprova que hi hagi els dies, l'horari, el preu, el que cal dur i el termini per apuntar-s'hi, i que les dades coincideixin amb els documents. Valora la selecció de la informació, l'ordre (proposta, motiu, dades pràctiques, comiat), els connectors senzills (com que, per això, a més, també) i les expressions d'obligació correctes (cal, hem de, heu de portar). El to és informal, entre companys. Es penalitzen «tenir que», els castellanismes del tema (toalla per tovallola, gorro per casquet, chancles per xancletes), les confusions en les hores i els dies, copiar frases senceres dels documents i no respectar les 120–130 paraules."
+  },
   "revisio": "sessio"
 }

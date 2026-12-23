@@ -4,11 +4,10 @@ import '@fontsource-variable/archivo/wdth.css';
 import '../globals.css';
 import { esIdioma } from '@/lib/i18n';
 import { IDIOMAS } from '@/lib/tipos';
-import { marca, urlBase } from '@/lib/datos';
+import { guiaExamen, marca, nivellsActius, urlBase } from '@/lib/datos';
 import Cabecera from '@/components/Cabecera';
 import Pie from '@/components/Pie';
 import RegistroSW from '@/components/RegistroSW';
-import { Analytics } from '@vercel/analytics/next';
 
 export const generateStaticParams = () => IDIOMAS.map((lang) => ({ lang }));
 export const dynamicParams = false;
@@ -37,9 +36,8 @@ export default async function Layout({ children, params }: { children: React.Rea
       <body className="flex min-h-dvh flex-col">
         <Cabecera idioma={lang} />
         <main id="contingut" className="flex-1">{children}</main>
-        <Pie idioma={lang} email={process.env.LEGAL_EMAIL || 'hola@numimates.com'} />
+        <Pie idioma={lang} examens={nivellsActius().map((nivell) => ({ nivell, cami: guiaExamen(nivell) }))} email={process.env.LEGAL_EMAIL || 'hola@numimates.com'} />
         <RegistroSW />
-        <Analytics />
       </body>
     </html>
   );

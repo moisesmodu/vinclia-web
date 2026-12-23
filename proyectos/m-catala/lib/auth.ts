@@ -24,6 +24,12 @@ export function secreto(): string {
   return crypto.createHash('sha256').update(base).digest('hex');
 }
 
+/** Comparació en temps constant que no peta: `timingSafeEqual` llança si els bytes no fan la mateixa llargada, i «é» en fa dos. */
+export function igualSegur(a: string, b: string): boolean {
+  const x = Buffer.from(a), y = Buffer.from(b);
+  return x.length === y.length && crypto.timingSafeEqual(x, y);
+}
+
 export function hashClave(clave: string): string {
   const sal = crypto.randomBytes(16);
   const h = crypto.scryptSync(clave, sal, 64);
@@ -57,7 +63,7 @@ function leerFirmado(token: string | undefined): { id: string; versio: number } 
   if (i < 0) return null;
   const valor = token.slice(0, i);
   const esperado = firmar(valor);
-  if (esperado.length !== token.length || !crypto.timingSafeEqual(Buffer.from(esperado), Buffer.from(token))) return null;
+  if (!igualSegur(esperado, token)) return null;
   const [id, caduca, versio] = valor.split(':');
   if (!id || Number(caduca) < Date.now() || versio === undefined) return null;
   return { id, versio: Number(versio) };
@@ -95,13 +101,15 @@ export async function usuariActual() {
 
 export type UsuariSessio = NonNullable<Awaited<ReturnType<typeof usuariActual>>>;
 
-/** Accés complet: subscripció o passi vigents, o els 7 dies de prova del compte (sense targeta). */
-export function esPremium(u: { subscripcioEstat: string | null; subscripcioFins: Date | null; provaFins?: Date | null } | null): boolean {
+type Acces = { subscripcioEstat: string | null; subscripcioFins: Date | null; passiFins?: Date | null; provaFins?: Date | null };
+const futur = (d?: Date | null) => !!d && d.getTime() > Date.now();
+
+/** Accés complet: la prova de 7 dies del compte, un passi o regal vigent, o una subscripció viva. */
+export function esPremium(u: Acces | null): boolean {
   if (!u) return false;
-  if (enProva(u)) return true;
-  if (!u.subscripcioEstat) return false;
-  const viu = ['active', 'trialing', 'past_due', 'demo', 'passi'].includes(u.subscripcioEstat) || (u.subscripcioEstat === 'canceled' && !!u.subscripcioFins);
-  return viu && (!u.subscripcioFins || u.subscripcioFins.getTime() > Date.now());
+  if (futur(u.provaFins) || futur(u.passiFins)) return true;
+  const viu = ['active', 'trialing', 'past_due', 'demo'].includes(u.subscripcioEstat ?? '');
+  return (viu && (!u.subscripcioFins || futur(u.subscripcioFins))) || (u.subscripcioEstat === 'canceled' && futur(u.subscripcioFins));
 }
 
 /** Enlace de recuperación de contraseña: caduca en 1 hora y deja de valer en cuanto cambia la contraseña. */
@@ -118,7 +126,7 @@ export async function usuariDeToken(token: string) {
     const u = await db.usuari.findUnique({ where: { id } });
     if (!u) return null;
     const esperado = crypto.createHmac('sha256', secreto()).update(`rec|${u.id}|${caduca}|${u.hash.slice(-16)}`).digest('base64url');
-    return esperado.length === mac.length && crypto.timingSafeEqual(Buffer.from(esperado), Buffer.from(mac)) ? u : null;
+    return igualSegur(esperado, mac) ? u : null;
   } catch {
     return null;
   }
@@ -129,10 +137,9 @@ export function firmaBaixa(email: string): string {
   return crypto.createHmac('sha256', secreto()).update(`baixa|${email.trim().toLowerCase()}`).digest('base64url').slice(0, 32);
 }
 export function comprovarFirmaBaixa(email: string, t: string): boolean {
-  const esperado = firmaBaixa(email);
-  return esperado.length === t.length && crypto.timingSafeEqual(Buffer.from(esperado), Buffer.from(t));
+  return igualSegur(firmaBaixa(email), t);
 }
-/** URL completa de baja para incluir en cada correo de alerta (la tarea semanal la usa). */
+/** URL completa de baja para incluir en cada correo de alerta (cron diario, lib/alertes.ts). */
 export const enllacBaixa = (base: string, email: string) => `${base.replace(/\/$/, '')}/api/alerta/baixa?e=${encodeURIComponent(email.trim().toLowerCase())}&t=${firmaBaixa(email)}`;
 
 /** Prova de 7 dies vigent (només si no hi ha subscripció ni passi actius). */
@@ -140,7 +147,7 @@ export function enProva(u: { provaFins?: Date | null } | null): boolean {
   return !!u?.provaFins && u.provaFins.getTime() > Date.now();
 }
 /** Estat d'accés per a la interfície: 'prova' (amb dies restants), 'premium', 'gratis' (prova acabada: minisessió i repàs). */
-export function estatAcces(u: { subscripcioEstat: string | null; subscripcioFins: Date | null; provaFins?: Date | null } | null): { tipus: 'prova' | 'premium' | 'gratis'; diesProva: number } {
+export function estatAcces(u: Acces | null): { tipus: 'prova' | 'premium' | 'gratis'; diesProva: number } {
   if (!u) return { tipus: 'gratis', diesProva: 0 };
   const pagat = esPremium({ ...u, provaFins: null });
   if (pagat) return { tipus: 'premium', diesProva: 0 };

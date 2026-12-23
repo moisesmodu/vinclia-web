@@ -18,6 +18,7 @@ export default function FormValidesa({ idioma, tasques }: { idioma: Idioma; tasq
     dades: ca ? 'Revisa el codi, la tasca i la llargada (mínim 60 paraules).' : 'Revisa el código, la tarea y la longitud (mínimo 60 palabras).',
     llarg: ca ? `El text supera els ${MAX} caràcters.` : `El texto supera los ${MAX} caracteres.`,
     clau: ca ? 'La clau de professor no és correcta.' : 'La clave de profesor no es correcta.',
+    'sense nota': ca ? 'Ara mateix no podem posar la nota. No s\'ha guardat res: torna-ho a provar d\'aquí a uns minuts.' : 'Ahora mismo no podemos poner la nota. No se ha guardado nada: vuelve a intentarlo en unos minutos.',
     'massa peticions': ca ? 'Massa enviaments seguits: espera un minut.' : 'Demasiados envíos seguidos: espera un minuto.',
   })[codi] ?? (ca ? 'Hi ha hagut un error. Torna-ho a provar.' : 'Ha habido un error. Vuelve a intentarlo.');
   const enviar = async (e: React.FormEvent) => {

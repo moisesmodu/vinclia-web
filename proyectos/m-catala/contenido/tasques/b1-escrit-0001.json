@@ -1,13 +1,33 @@
 {
   "id": "b1-escrit-0001",
   "nivell": "B1",
-  "tipus": "correu",
-  "titol": "Disculpa a una amiga per no haver anat a l'aniversari",
-  "enunciat": "La teva amiga Clara et va convidar a la festa del seu aniversari dissabte passat i no hi vas poder anar ni la vas avisar. Escriu-li un correu electrònic (unes 100 paraules) en què: li demanis disculpes i li expliquis què va passar; li preguntis com va anar la festa; li proposis quedar un dia per celebrar-ho amb ella.",
-  "paraulesMin": 90,
-  "paraulesMax": 120,
+  "tipus": "missatge",
+  "titol": "Proposa als amics com celebrar l'aniversari de la Clara",
+  "enunciat": "La vostra amiga Clara fa anys i, amb la colla, li voleu preparar una sorpresa aquest cap de setmana. Tu t'encarregues de fer la proposta. Escriu un missatge als teus amics fent servir la informació dels documents A, B, C i D per proposar-los un lloc i donar-los la informació següent: per què has triat aquest lloc; quin dia i a quina hora quedeu, i com hi aneu i en torneu; què ha de dur o preparar cadascú. El text ha de tenir entre 120 i 130 paraules.",
+  "fonts": [
+    {
+      "titol": "Document A. Tres llocs per a la festa",
+      "text": "Pista de bitlles La Bitlla: partida i berenar per a grups, 14 € per persona; oberta cada tarda de 17 a 22 h. Parc de la Riera: taules de pícnic a l'ombra, entrada gratuïta; tanca a les 21 h i no s'hi pot encendre foc. Restaurant Can Mingo, a la plaça Major: menú de grup, 24 € per persona; només sopars, a partir de les 20.30 h."
+    },
+    {
+      "titol": "Document B. Missatges de la colla",
+      "text": "Marc: «La Clara divendres treballa fins a les deu del vespre.» Aina: «Dissabte a la tarda està lliure, però diumenge és a casa dels seus pares.» Marc: «Recordeu que no menja carn i que li encanta estar a l'aire lliure.» Aina: «Que no sigui gaire car! Jo puc gastar 15 euros com a molt.»"
+    },
+    {
+      "titol": "Document C. El temps i l'autobús de dissabte",
+      "text": "Previsió: sol tot el dia, 22 graus a la tarda i fresca a partir de les vuit. Autobús de la línia 4 (plaça Major – La Bitlla – parc de la Riera), 15 minuts de trajecte. Sortides de la plaça Major: 16.10, 16.50 i 17.30 h. Tornades des del parc i la pista de bitlles: 19.40, 20.20 i 21.00 h."
+    },
+    {
+      "titol": "Document D. Coses per preparar",
+      "text": "Pastís i espelmes. Alguna cosa per picar i begudes. Estovalles, plats i gots que es puguin rentar. Un altaveu petit per posar música. Una jaqueta per al vespre. Regal: la Clara vol una motxilla nova; si hi posem 5 euros cadascú, la podem comprar."
+    }
+  ],
+  "paraulesMin": 120,
+  "paraulesMax": 130,
   "minuts": 40,
   "registre": "informal",
-  "guia": { "ca": "El corrector valora que el correu tingui salutació i comiat informals adequats (Hola, Clara / Una abraçada), que es tractin els tres punts de l'enunciat i que el to sigui proper i sincer. Cal que el text tingui entre 90 i 120 paraules, estigui organitzat en dos o tres paràgrafs i faci servir connectors senzills (perquè, després, també, però, al final). Es penalitzen els castellanismes freqüents (bueno, vale, pues, tenir que, donar-se compte), les faltes d'ortografia bàsiques (accents, apòstrofs, l·l) i els errors en el passat perifràstic (vaig anar, no «vaig anat»; no vaig poder, no «no vaig podé»). També es penalitza no respondre algun dels tres punts, escriure menys de 80 paraules o fer una proposta sense dia ni lloc." },
+  "guia": {
+    "ca": "El corrector mira primer si el missatge fa el que es demana: una proposta clara (un sol lloc), el motiu de la tria, el dia i les hores d'anada i de tornada, i què ha de dur cadascú. Les dades han de ser coherents amb els documents: la Clara només està lliure dissabte a la tarda, no menja carn i algú no pot gastar més de 15 euros. Cal seleccionar la informació útil i dir-la amb paraules pròpies, no copiar els documents sencers. S'espera un to informal i engrescador, salutació i comiat propers (Hola a tothom, Fins dissabte), connectors senzills (perquè, així, a més, però, per això) i formes per proposar i repartir feina (podríem, us sembla bé…?, qui pot portar…?). Es penalitzen els castellanismes freqüents (bueno, vale, tenir que, quedar a les 5 en la plaça), els errors en les hores, els oblits i els textos fora de les 120–130 paraules."
+  },
   "revisio": "sessio"
 }

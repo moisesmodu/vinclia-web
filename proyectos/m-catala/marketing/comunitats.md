@@ -41,7 +41,7 @@ Bon dia, [nom],
 
 Em dic Moisés Mora i soc de Lleida. Estic acabant **Aprova**, una app per preparar els certificats oficials de català (B1, B2, C1 i C2) que corregeix redaccions i simula la prova oral amb intel·ligència artificial, i abans de publicar-la vull comprovar una cosa amb professors de debò.
 
-**La prova és senzilla.** Demano 20 persones que estiguin preparant el C1. Cadascuna escriu un text argumentatiu amb l'enunciat i el temps de l'examen (una hora i mitja, tres fonts, 250 paraules). El text el corregeix la seva professora o professor amb la rúbrica habitual, i també el corregeix l'app. Després comparem nota per nota: adequació, coherència, correcció i riquesa. Si l'app no coincideix amb el professor en 8 de cada 10 casos, no la publico. Així de clar.
+**La prova és senzilla.** Demano 20 persones que estiguin preparant el C1. Cadascuna escriu l'article d'opinió de la tasca 2 amb l'enunciat i el temps de l'examen (una hora i quart, de 240 a 260 paraules a partir de documents). El text el corregeix la seva professora o professor amb la rúbrica habitual, i també el corregeix l'app. Després comparem nota per nota: adequació, coherència, correcció i riquesa. Si l'app no coincideix amb el professor en 8 de cada 10 casos, no la publico. Així de clar.
 
 **Què hi guanyen els alumnes.** Tres mesos de Premium gratis (val 24,99 €): simulacres il·limitats amb l'estructura oficial, correcció de totes les redaccions que vulguin, simulacre oral amb examinador de veu catalana i un pla cap a la data de la prova de maig. I, abans de res, un diagnòstic de 12 minuts que els diu la probabilitat d'aprovar avui. La part gratuïta es queda gratuïta per sempre.
 

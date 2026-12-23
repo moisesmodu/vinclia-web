@@ -16,19 +16,25 @@ export default function Correccio({ idioma, r, text, regles, onReescriure }: { i
     parts.push({ t: text.slice(pos) });
     return parts;
   }, [r, text]);
-  const orientativa = Object.values(r.criteris).some((c) => c.orientativa);
+  const minim = r.nota?.minim ?? 60;
+  const num = (x: number) => String(x).replace('.', ',');
+  const topall = r.avisos.some((a) => a.sostre !== undefined);
   return (
     <div className="grid gap-6">
       <div aria-live="polite">
-        <p className="text-[15px] text-secundari">{d.nota}</p>
-        <p className="num text-[56px] leading-none">{r.nota.punts}<span className="text-[26px] text-terciari">/{r.nota.max}</span></p>
-        <p className="mt-2 text-[13px] text-terciari">{r.motor.includes('lt') ? d.motor.lt : d.motor.regles}{r.motor.includes('llm') ? ` + ${d.motor.llm}` : ''} · {(r.ms / 1000).toFixed(1)} s</p>
-        {orientativa ? <p className="mt-3 rounded-[6px] bg-boli-tenue p-3 text-[14px] text-boli">{d.senseLlm}</p> : null}
+        {r.nota ? <>
+          <p className="text-[15px] text-secundari">{d.nota}</p>
+          <p className="num text-[56px] leading-none">{num(r.nota.punts)}<span className="text-[26px] text-terciari">/{r.nota.max}</span></p>
+          <p className={`mt-2 text-[15px] font-semibold ${r.nota.percent >= minim ? 'text-apte' : 'text-vermell'}`}>{r.nota.percent >= minim ? t(idioma).simulacre.apte : t(idioma).simulacre.noApte}<span className="font-normal text-terciari"> · {d.minimPunts(num((minim * r.nota.max) / 100))}</span></p>
+        </> : <><h2>{d.senseNota}</h2><p className="mt-2 text-[16px] text-secundari">{d.senseNotaText}</p></>}
+        {r.avisos.length ? <div className="mt-4 rounded-[8px] bg-marcador-tenue p-4 text-[16px]">{r.avisos.map((a) => <p key={a.tipus} className="font-semibold">{d.avis[a.tipus](a.dada ?? 0)}</p>)}{r.temaMotiu ? <p className="mt-1">{r.temaMotiu}</p> : null}{topall && r.nota ? <p className="mt-1 text-secundari">{d.avisSostre}</p> : null}</div> : null}
       </div>
-      {(r as { fiable?: boolean }).fiable === false ? <p className="mb-4 rounded-[8px] bg-marcador-tenue px-3 py-2 text-[14px]">{t(idioma).nou.senseLT}</p> : null}
-      <div className="grid gap-4">
-        {(Object.keys(r.criteris) as (keyof typeof r.criteris)[]).map((k) => <div key={k}><div className="flex items-baseline justify-between text-[15px]"><span className="font-semibold">{d.criteris[k]}{r.criteris[k].orientativa ? <span className="xip ml-2">{d.orientativa}</span> : null}</span><span className="num">{r.criteris[k].nota}<span className="text-terciari">/10</span></span></div><div className="barra mt-1.5"><span style={{ width: `${r.criteris[k].nota * 10}%`, background: r.criteris[k].nota < 5 ? '#B9342E' : r.criteris[k].nota < 7 ? '#E0B23A' : '#7A8F3C' }} /></div>{r.criteris[k].comentari ? <p className="mt-1 text-[14px] text-secundari">{r.criteris[k].comentari}</p> : null}</div>)}
-      </div>
+      {r.resum ? <p className="text-[17px] leading-relaxed">{r.resum}</p> : null}
+      {!r.ltOk ? <p className="mb-4 rounded-[8px] bg-marcador-tenue px-3 py-2 text-[14px]">{t(idioma).nou.senseLT}</p> : null}
+      {r.criteris ? <div className="grid gap-4">
+        {Object.entries(r.criteris).map(([k, c]) => <div key={k}><div className="flex items-baseline justify-between text-[15px]"><span className="font-semibold">{d.criteris[k]}</span><span className="num">{c.nota}<span className="text-terciari">/10</span></span></div><div className="barra mt-1.5"><span style={{ width: `${c.nota * 10}%`, background: c.nota * 10 < minim ? '#E03A2F' : '#138A5C' }} /></div>{c.comentari ? <p className="mt-1 text-[14px] text-secundari">{c.comentari}</p> : null}</div>)}
+      </div> : null}
+      {r.parts.length ? <div><p className="font-semibold">{d.parts}</p><ul className="mt-2 divide-y divide-linia border-y border-linia text-[15px]">{r.parts.map((p, i) => <li key={i} className="flex items-baseline justify-between gap-4 py-2"><span>{p.part}</span><span className={`shrink-0 font-semibold ${p.complerta ? 'text-apte' : 'text-vermell'}`}>{p.complerta ? d.hiEs : d.falta}</span></li>)}</ul></div> : null}
       {r.prioritaris.length ? (
         <div className="regla">
           <p className="font-semibold">{d.errorsPrioritaris}</p>
@@ -37,7 +43,7 @@ export default function Correccio({ idioma, r, text, regles, onReescriure }: { i
         </div>
       ) : null}
       {r.possibles.length ? <div><p className="font-semibold">{d.possibles}</p><ul className="mt-2 space-y-1 text-[15px]">{r.possibles.map((p, i) => <li key={i}><span className="rounded bg-boli-tenue px-1">{p.fragment}</span> <span className="text-secundari">{p.dubte}</span></li>)}</ul></div> : null}
-      <div className="full"><p className="full-cap">{t(idioma).nou.toqueixParaula}</p><p className="mt-3 text-[16px] leading-relaxed whitespace-pre-wrap">{marcat.map((p, i) => p.e ? <span key={i} className="rounded bg-vermell-tenue text-vermell underline decoration-vermell decoration-2 underline-offset-2" title={`${p.e.forma}`} tabIndex={0}>{p.t}</span> : p.p ? <span key={i} className="rounded bg-boli-tenue" title="?">{p.t}</span> : <span key={i}>{p.t}</span>)}</p>{r.resum ? <p className="linia mt-4 pt-3 text-[15px]">{r.resum}</p> : null}</div>
+      <div className="full"><p className="full-cap">{t(idioma).nou.toqueixParaula}</p><p className="mt-3 text-[16px] leading-relaxed whitespace-pre-wrap">{marcat.map((p, i) => p.e ? <span key={i} className="rounded bg-vermell-tenue text-vermell underline decoration-vermell decoration-2 underline-offset-2" title={`${p.e.forma}`} tabIndex={0}>{p.t}</span> : p.p ? <span key={i} className="rounded bg-boli-tenue" title="?">{p.t}</span> : <span key={i}>{p.t}</span>)}</p>{r.reescriptura ? <div className="linia mt-4 pt-3 text-[15px]"><p className="font-semibold">{d.reescriptura}</p><p className="mt-1 text-apte" lang="ca">{r.reescriptura}</p></div> : null}</div>
     </div>
   );
 }

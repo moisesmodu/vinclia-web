@@ -10,11 +10,11 @@ const ICONES: Record<string, React.ReactNode> = {
   oral: <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M6 11a6 6 0 0 0 12 0 M12 17v4 M9 21h6" />,
 };
 
-/** Barra inferior al mòbil: cinc llocs, el lloc actual marcat amb una línia ocre, no amb color de text cridaner. */
+/** Barra inferior al mòbil: cinc llocs, el lloc actual marcat amb una línia de boli. */
 export default function BarraMovil({ idioma, etiquetas }: { idioma: string; etiquetas: Record<string, string> }) {
   const ruta = usePathname() || '';
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-linia bg-paper pb-[env(safe-area-inset-bottom)] sm:hidden" aria-label="Menú">
+    <nav className="barra-mobil fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-linia bg-paper pb-[env(safe-area-inset-bottom)] md:hidden" aria-label="Menú">
       {Object.entries(etiquetas).map(([k, v]) => {
         const actiu = ruta.startsWith(`/${idioma}/${k}`);
         return (

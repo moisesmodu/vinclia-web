@@ -2,31 +2,59 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { esIdioma, t } from '@/lib/i18n';
-import { BANC, paginaSeo, urlBase } from '@/lib/datos';
+import { BANC, guiaActualitzada, marca, paginaSeo, urlBase } from '@/lib/datos';
 import type { Idioma } from '@/lib/tipos';
 import { md } from '@/lib/md';
+import { meta } from '@/lib/meta';
+import { jsonLd, molles } from '@/lib/seo';
+import Molles from '@/components/Molles';
+
+type P = { params: Promise<{ lang: string; slug: string }> };
 export const generateStaticParams = () => ['ca', 'es'].flatMap((lang) => BANC.seo.map((p) => ({ lang, slug: p.slug })));
 export const dynamicParams = false;
-export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { lang, slug } = await params; const l = (esIdioma(lang) ? lang : 'ca') as Idioma; const p = paginaSeo(slug); if (!p) return {};
-  return { title: p.titol[l], description: p.descripcio[l], keywords: p.paraulesClau[l], alternates: { canonical: `${urlBase()}/${l}/guia/${slug}`, languages: { ca: `${urlBase()}/ca/guia/${slug}`, es: `${urlBase()}/es/guia/${slug}`, 'x-default': `${urlBase()}/ca/guia/${slug}` } }, openGraph: { title: p.titol[l], description: p.descripcio[l], locale: l === 'ca' ? 'ca_ES' : 'es_ES', type: 'article' } };
+  return { ...meta(l, `/guia/${slug}`, p.titol[l], p.descripcio[l], { article: { modificat: guiaActualitzada(p) } }), keywords: p.paraulesClau[l] };
 }
-export default async function Pagina({ params }: { params: Promise<{ lang: string; slug: string }> }) {
+
+const ancora = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f·]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+export default async function Pagina({ params }: P) {
   const { lang, slug } = await params; const idioma = (esIdioma(lang) ? lang : 'ca') as Idioma; const p = paginaSeo(slug); if (!p) notFound();
-  const faq = p.faq?.[idioma] ?? [];
-  const jsonLd = faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })) } : null;
-  const relacionades = BANC.seo.filter((x) => x.slug !== slug && (x.nivell === p.nivell || x.tipus === p.tipus)).slice(0, 6);
+  const ca = idioma === 'ca'; const base = urlBase(); const url = `${base}/${idioma}/guia/${slug}`;
+  const faq = p.faq?.[idioma] ?? []; const seccions = p.seccions[idioma]; const modificat = guiaActualitzada(p);
+  const passos: [string, string][] = [[t(idioma).pie.guies, '/guia'], [p.titol[idioma], `/guia/${slug}`]];
+  const dades = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Article', '@id': `${url}#article`, headline: p.titol[idioma], description: p.descripcio[idioma], inLanguage: idioma, dateModified: modificat, mainEntityOfPage: url, image: `${base}/og/aprova-${idioma}.png`, author: { '@type': 'Organization', name: marca.nombre, url: base }, publisher: { '@type': 'Organization', '@id': `${base}/#org`, name: marca.nombre, logo: { '@type': 'ImageObject', url: `${base}/icons/icon-512.png` } } },
+    molles(idioma, passos),
+    ...(faq.length ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })) }] : []),
+  ] };
+  // Primer les del mateix nivell i tipus, després les del mateix nivell, després les del mateix tipus.
+  const pes = (x: typeof p) => (x.nivell === p.nivell && p.nivell !== 'tots' ? 2 : 0) + (x.tipus === p.tipus ? 1 : 0);
+  const relacionades = BANC.seo.filter((x) => x.slug !== slug && pes(x) > 0).sort((a, b) => pes(b) - pes(a)).slice(0, 6);
   return (
-    <article className="contenedor prosa max-w-2xl py-8">
-      {jsonLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} /> : null}
-      
+    <article className="contenedor py-6 sm:py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(dades)} />
+      <Molles idioma={idioma} passos={passos} dades={false} />
       <h1>{p.titol[idioma]}</h1>
-      <p className="mt-3 text-[19px] leading-relaxed text-secundari">{p.descripcio[idioma]}</p>
-      <div className="regla my-6"><p className="font-semibold">{p.cta?.[idioma]}</p><Link href={`/${idioma}/comencar`} className="boton-primari mt-3">{t(idioma).hero.cta}</Link></div>
-      {p.seccions[idioma].map((s, i) => <section key={i}><h2>{s.h2}</h2><div dangerouslySetInnerHTML={{ __html: md(s.text) }} /></section>)}
-      {faq.length ? <section><h2>FAQ</h2>{faq.map((f, i) => <details key={i} className="mb-2 rounded-[6px] border border-linia bg-paper p-3"><summary className="cursor-pointer font-semibold">{f.p}</summary><p className="mt-2">{f.r}</p></details>)}</section> : null}
-      {relacionades.length ? <section><h2>{idioma === 'ca' ? 'Relacionat' : 'Relacionado'}</h2><ul>{relacionades.map((r) => <li key={r.slug}><Link href={`/${idioma}/guia/${r.slug}`}>{r.titol[idioma]}</Link></li>)}</ul></section> : null}
-      <p className="mt-8 text-[13px] text-terciari">{idioma === 'ca' ? 'Dates previstes pendents de la resolució oficial al DOGC; es revisen cada setmana.' : 'Fechas previstas pendientes de la resolución oficial en el DOGC; se revisan cada semana.'}</p>
+      <p className="mt-4 text-[19px] leading-relaxed text-secundari">{p.descripcio[idioma]}</p>
+      <p className="mt-3 text-[14px] text-secundari">{ca ? 'Actualitzat el' : 'Actualizado el'} <time dateTime={modificat}>{new Intl.DateTimeFormat(ca ? 'ca-ES' : 'es-ES', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${modificat}T12:00:00`))}</time></p>
+      {seccions.length > 2 ? (
+        <nav className="mt-6 border-y border-linia py-4" aria-label={ca ? 'En aquesta guia' : 'En esta guía'}>
+          <p className="font-semibold">{ca ? 'En aquesta guia' : 'En esta guía'}</p>
+          <ol className="mt-1 text-[16px]">
+            {seccions.map((s) => <li key={s.h2}><a className="inline-flex min-h-9 items-center py-1 text-secundari no-underline hover:text-boli hover:underline" href={`#${ancora(s.h2)}`}>{s.h2}</a></li>)}
+            {faq.length ? <li><a className="inline-flex min-h-9 items-center py-1 text-secundari no-underline hover:text-boli hover:underline" href="#preguntes">{ca ? 'Preguntes freqüents' : 'Preguntas frecuentes'}</a></li> : null}
+          </ol>
+        </nav>
+      ) : null}
+      <div className="prosa">
+        {seccions.map((s) => <section key={s.h2}><h2 id={ancora(s.h2)} className="scroll-mt-20">{s.h2}</h2><div dangerouslySetInnerHTML={{ __html: md(s.text) }} /></section>)}
+        {faq.length ? <section><h2 id="preguntes" className="scroll-mt-20">{ca ? 'Preguntes freqüents' : 'Preguntas frecuentes'}</h2><div className="divide-y divide-linia border-y border-linia">{faq.map((f) => <details key={f.p} className="group"><summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 py-3 font-semibold [&::-webkit-details-marker]:hidden">{f.p}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true" className="shrink-0 text-boli transition-transform duration-150 group-open:rotate-45"><path d="M12 5v14 M5 12h14" /></svg></summary><div className="pb-2" dangerouslySetInnerHTML={{ __html: md(f.r) }} /></details>)}</div></section> : null}
+      </div>
+      <div className="regla my-10"><p className="text-[18px] font-semibold">{p.cta?.[idioma]}</p><p className="mt-1 text-[15px] text-secundari">{t(idioma).hero.ctaSub}</p><Link href={`/${idioma}/comencar`} className="boton-primari mt-4">{t(idioma).hero.cta}</Link></div>
+      {relacionades.length ? <section><h2>{ca ? 'Guies relacionades' : 'Guías relacionadas'}</h2><ul className="mt-3 divide-y divide-linia border-y border-linia">{relacionades.map((r) => <li key={r.slug}><Link className="flex min-h-12 items-center py-2.5 font-semibold no-underline hover:text-boli" href={`/${idioma}/guia/${r.slug}`}>{r.titol[idioma]}</Link></li>)}</ul></section> : null}
+      <p className="mt-6 text-[14px] text-terciari">{ca ? 'Aprova no és cap administració pública. Abans d\'inscriure\'t, comprova les dates i les taxes a la convocatòria oficial.' : 'Aprova no es ninguna administración pública. Antes de inscribirte, comprueba las fechas y las tasas en la convocatoria oficial.'}</p>
     </article>
   );
 }

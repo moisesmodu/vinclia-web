@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { BANC, urlBase } from '@/lib/datos';
+import { BANC, urlBase, guiaActualitzada, convocatoriesActualitzades } from '@/lib/datos';
 import { DOCS } from '@/lib/legal';
 
 /** Sitemap: només rutes públiques indexables; lastModified és la data de compilació del banc, no «ara». */
@@ -13,7 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...Object.keys(BANC.tasques).map((id): [string, number, 'weekly' | 'monthly'] => [`/escriure/${id}`, 0.4, 'monthly']),
     ...DOCS.map((d): [string, number, 'weekly' | 'monthly'] => [`/legal/${d}`, 0.2, 'monthly']),
   ];
+  const dates = new Map<string, Date>([['/convocatories', new Date(`${convocatoriesActualitzades}T00:00:00Z`)], ...BANC.seo.map((p): [string, Date] => [`/guia/${p.slug}`, new Date(`${guiaActualitzada(p)}T00:00:00Z`)])]);
   const out: MetadataRoute.Sitemap = [];
-  for (const l of ['ca', 'es']) for (const [r, priority, changeFrequency] of rutes) out.push({ url: `${base}/${l}${r}`, lastModified: data, changeFrequency, priority, alternates: alt(r) });
+  for (const l of ['ca', 'es']) for (const [r, priority, changeFrequency] of rutes) out.push({ url: `${base}/${l}${r}`, lastModified: dates.get(r) ?? data, changeFrequency, priority, alternates: alt(r) });
   return out;
 }

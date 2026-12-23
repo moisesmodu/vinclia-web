@@ -4,20 +4,30 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import type { Idioma } from '@/lib/tipos';
 import { t } from '@/lib/i18n';
-import { pais } from '@/lib/datos';
+import pais from '@/config/paises/es.json'; // no de lib/datos: hi arrossegaria tot el banc d'exercicis al navegador
 import Volat from './Volat';
 
 type Yo = { usuari: { acces?: { tipus: 'prova' | 'premium' | 'gratis'; diesProva: number } } | null; db?: boolean };
 
 /** Porta d'entrada: el diagnòstic és obert; per guardar el pla i fer servir l'app cal un compte (7 dies de tot gratis, sense targeta).
  *  Sense base de dades (demo local) no hi ha porta. Mentre no se sap, mostra els fills perquè la pantalla no salti. */
-export default function RequereixCompte({ idioma, children }: { idioma: Idioma; children: React.ReactNode }) {
+export default function RequereixCompte({ idioma, children, compacte }: { idioma: Idioma; children: React.ReactNode; compacte?: string }) {
   const [yo, setYo] = useState<Yo | null>(null);
   const ruta = usePathname() || `/${idioma}/avui`;
   useEffect(() => { fetch('/api/yo').then((r) => r.json()).then(setYo).catch(() => setYo({ usuari: null, db: false })); }, []);
   if (!yo || yo.usuari || !yo.db) return <>{children}</>;
-  const n = t(idioma).nou; const dies = (pais as { provaDies?: number }).provaDies ?? 7;
+  const n = t(idioma).nou; const dies = pais.provaDies;
   const seguent = encodeURIComponent(ruta);
+  // Pàgines públiques (enunciats, temes d'oral): el contingut es veu i només es demana compte per a l'acció.
+  if (compacte) return (
+    <div className="regla">
+      <p className="text-[18px] font-semibold">{compacte}</p>
+      <div className="mt-4 flex flex-wrap gap-2">
+        <Link href={`/${idioma}/entrar?mode=crear&seguent=${seguent}`} className="boton-primari">{n.portaCrear}</Link>
+        <Link href={`/${idioma}/entrar?seguent=${seguent}`} className="boton-sec">{n.portaEntrar}</Link>
+      </div>
+    </div>
+  );
   return (
     <div className="contenedor py-10">
       <div className="flex items-start gap-4">

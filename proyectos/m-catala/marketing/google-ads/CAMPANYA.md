@@ -17,7 +17,7 @@
 | Anuncis | 1 anunci de cerca responsiu per grup i idioma (6 en total): 10 títols ≤ 30 i 4 descripcions ≤ 90, estat Paused |
 | Negatives | A nivell de campanya (`negativas.csv`): PDF gratis, inscripció CPNL, traductors, diccionaris, altres llengües, valencià, nens i ESO, feina i sou, llibres, temari |
 | Extensions | Enllaços de lloc: «Diagnòstic gratuït», «Calendari 2027», «Preus», «Quin nivell demanen». Fragments: «Nivells: B1, B2, C1, C2». Preu: Premium 9,99 €/mes · Anual 59,99 € · Passi 3 mesos 24,99 € |
-| URL final | Provisional `https://aprova-catala.vercel.app` (config/marca.json). Canviar a `https://aprova.cat` quan Moisés compri el domini |
+| URL final | Provisional `https://aprova.vinclia.tech` (config/marca.json). Canviar a `https://aprova.cat` quan Moisés compri el domini |
 
 ## Fitxers
 

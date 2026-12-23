@@ -13,11 +13,11 @@ else {
   await db.$disconnect();
 }
 const CRIT = ['adequacio', 'coherencia', 'correccio', 'riquesa'];
-const area = (c) => ((c.adequacio + c.coherencia + c.correccio * 1.5 + c.riquesa) / 4.5) * 4;
+const area = (c) => ((c.adequacio + c.coherencia + c.correccio * 1.5 + c.riquesa) / 4.5) * 5;
 const rows = files.map((f) => {
   const a = f.notaApp.criteris ?? f.notaApp, p = f.notaProfe;
   const coinc = CRIT.map((k) => Math.abs((a[k] ?? 0) - (p[k] ?? 0)) <= 1.5);
-  const apteA = area(a) >= 25, apteP = area(p) >= 25;
+  const apteA = area(a) >= 31.5, apteP = area(p) >= 31.5;
   return { codi: f.codi, coinc, n: coinc.filter(Boolean).length, apteA, apteP, ok: coinc.filter(Boolean).length >= 3 && apteA === apteP, areaA: area(a), areaP: area(p) };
 });
 const n = rows.length;
@@ -33,7 +33,7 @@ ${CRIT.map((k, i) => `| ${k} | ${pct(rows.filter((r) => r.coinc[i]).length)} % |
 
 Acord apte/no apte: ${pct(rows.filter((r) => r.apteA === r.apteP).length)} %. Correlació de la nota d'àrea (app vs professor): ${n > 2 ? corr(rows.map((r) => r.areaA), rows.map((r) => r.areaP)).toFixed(2) : 'n/d'}.
 
-| Codi | App (/40) | Professor (/40) | Criteris coincidents | Coincideix |
+| Codi | App (/50) | Professor (/50) | Criteris coincidents | Coincideix |
 |---|---|---|---|---|
 ${rows.map((r) => `| ${r.codi} | ${r.areaA.toFixed(1)} | ${r.areaP.toFixed(1)} | ${r.n}/4 | ${r.ok ? 'sí' : 'no'} |`).join('\n')}
 `;

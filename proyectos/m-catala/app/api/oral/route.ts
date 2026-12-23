@@ -23,7 +23,8 @@ export async function POST(req: Request) {
   let lecturaId = '', transcripcio = '', segons = 5, metode: 'whisper' | 'navegador' = 'navegador';
   let audio: Blob | null = null;
   if (ct.includes('multipart/form-data')) {
-    const fd = await req.formData();
+    const fd = await req.formData().catch(() => null);
+    if (!fd) return error('dades');
     lecturaId = String(fd.get('lecturaId') ?? '');
     segons = segonsValids(fd.get('segons'));
     const a = fd.get('audio');

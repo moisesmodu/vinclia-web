@@ -1,4 +1,5 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card } from 'ts-fsrs';
+import { avuiISO } from './ratxa';
 
 /** Repàs espaiat amb FSRS (ts-fsrs): cada error d'ús de la llengua es converteix en targeta. */
 export type Targeta = { itemId: string; punt: string; card: Card; historial: { data: string; correcte: boolean }[] };
@@ -19,8 +20,17 @@ export function revisar(t: Targeta, correcte: boolean, ara = new Date()): Target
   return { ...t, card: r.card, historial: [...t.historial.slice(-19), { data: ara.toISOString(), correcte }] };
 }
 
+/** Targetes per repassar. En revisió compta el dia, no l'hora: la repassada ahir a les 20 h amb un dia d'interval ja surt avui al matí. Les que
+ *  s'estan aprenent (minuts) van per hora exacta. */
 export function pendents(targetes: Record<string, Targeta>, ara = new Date()): Targeta[] {
-  return Object.values(targetes).filter((t) => new Date(t.card.due).getTime() <= ara.getTime() && t.card.state !== State.New || (t.card.state === State.New && t.historial.length > 0)).sort((a, b) => new Date(a.card.due).getTime() - new Date(b.card.due).getTime());
+  const avui = avuiISO(ara);
+  const toca = ({ card, historial }: Targeta) => {
+    if (card.state === State.New) return historial.length > 0;
+    const due = new Date(card.due);
+    if (Number.isNaN(due.getTime())) return true;
+    return card.state === State.Review ? avuiISO(due) <= avui : due.getTime() <= ara.getTime();
+  };
+  return Object.values(targetes).filter(toca).sort((a, b) => new Date(a.card.due).getTime() - new Date(b.card.due).getTime());
 }
 
 /** Probabilitat de recordar ara (retrievability), 0–1. */

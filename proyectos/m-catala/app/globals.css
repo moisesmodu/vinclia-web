@@ -30,9 +30,12 @@ body { @apply bg-paper text-tinta antialiased; font-size: 17px; line-height: 1.5
 * { touch-action: manipulation; }
 
 /* Tipografia: una família, dues amplades. Titulars i números amples i pesants (cartell); text normal. */
+/* Els títols van a la capa base: així les mides que posa cada pantalla (text-[42px]…) hi manen. */
+@layer base {
 h1, h2, h3, .titol { font-weight: 800; font-stretch: 118%; letter-spacing: -0.02em; line-height: 1.02; text-wrap: balance; }
 h1 { font-size: 32px; } h2 { font-size: 24px; } h3 { font-size: 19px; font-stretch: 106%; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
 @media (min-width: 640px) { h1 { font-size: 44px; } h2 { font-size: 28px; } }
+}
 .display { font-weight: 800; font-stretch: 125%; letter-spacing: -0.025em; line-height: 0.98; text-wrap: balance; }
 .num { font-weight: 800; font-stretch: 125%; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
 .tab { font-variant-numeric: tabular-nums; }
@@ -59,6 +62,9 @@ a { @apply underline-offset-2; }
 .full::after { bottom: 8px; right: 8px; }
 .full-cap { @apply flex items-center justify-between text-[13px] font-semibold text-secundari; }
 .tarjeta { background: #FFFFFF; border: 1px solid #D9DEEC; border-radius: var(--radius-full); padding: 20px; }
+
+/* La barra inferior del mòbil és fixa: el peu li deixa lloc */
+@media (max-width: 767px) { body:has(.barra-mobil) > footer { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom)); } }
 
 /* Botons: primari boli; secundari amb vora de tinta; text subratllat amb boli */
 .boton, .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-[8px] bg-tinta px-5 py-3 font-bold text-white no-underline transition-[background-color,transform] duration-150 hover:bg-boli active:translate-y-px disabled:cursor-not-allowed disabled:opacity-40; }

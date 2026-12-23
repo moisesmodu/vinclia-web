@@ -24,7 +24,7 @@ export default function Avui({ idioma, examens, convocatories, punts }: Props) {
     if (!estat?.perfil || !estat.diagnostic) return;
     const ex = examens[estat.perfil.nivell];
     const conv = convocatories.find((c) => c.id === estat.perfil!.convocatoria);
-    if (!estat.pla || estat.pla.convocatoria !== (conv?.id ?? null)) actualitzar((e) => ({ ...e, pla: generarPla(ex, e.perfil!.nivell, conv, e.perfil!.minuts, e.diagnostic) }));
+    if (!estat.pla || estat.pla.convocatoria !== (conv?.id ?? null) || estat.pla.dataProva !== (conv && conv.prova >= avuiISO() ? conv.prova : null)) actualitzar((e) => ({ ...e, pla: generarPla(ex, e.perfil!.nivell, conv, e.perfil!.minuts, e.diagnostic) }));
     else {
       const recents = estat.respostes.slice(-60);
       const notes = recents.length >= 10 ? { us: Math.round((100 * recents.filter((r) => r.correcte).length) / recents.length) } : {};
@@ -34,8 +34,8 @@ export default function Avui({ idioma, examens, convocatories, punts }: Props) {
   }, [estat, examens, convocatories, actualitzar]);
 
   if (!estat) return <p className="text-terciari">{t(idioma).comu.carregant}</p>;
-  if (!estat.perfil) return <div className="full"><p className="text-[17px]">{d.senseDiag}</p><Link className="boton-primari mt-4" href={`/${idioma}/comencar`}>{t(idioma).nav.comencar}</Link></div>;
-  if (!estat.diagnostic) return <div className="full"><p className="text-[17px]">{d.senseDiag}</p><Link className="boton-primari mt-4" href={`/${idioma}/diagnostic`}>{t(idioma).diag.titol}</Link></div>;
+  if (!estat.perfil) return <div className="max-w-[56ch]"><h1>{d.titol}</h1><p className="mt-3 text-[17px] leading-relaxed text-secundari">{d.senseDiag}</p><Link className="boton-primari mt-4" href={`/${idioma}/comencar`}>{t(idioma).nav.comencar}</Link></div>;
+  if (!estat.diagnostic) return <div className="max-w-[56ch]"><h1>{d.titol}</h1><p className="mt-3 text-[17px] leading-relaxed text-secundari">{d.senseDiag}</p><Link className="boton-primari mt-4" href={`/${idioma}/diagnostic`}>{t(idioma).diag.titol}</Link></div>;
 
   const perfil = estat.perfil;
   const ex = examens[perfil.nivell];
@@ -62,6 +62,9 @@ export default function Avui({ idioma, examens, convocatories, punts }: Props) {
     </div>
   );
 
+  // Sense errors per repassar, els minuts del repàs passen a l'àrea feble.
+  const tots = sessio?.blocs ?? []; const repas = tots.find((b) => b.tipus === 'repas');
+  const blocs = nPendents || !repas || !tots.some((b) => b.tipus === 'feble') ? tots : tots.filter((b) => b !== repas).map((b) => (b.tipus === 'feble' ? { ...b, minuts: b.minuts + repas.minuts } : b));
   const blocNom = (b: { tipus: string; area: string }) => b.tipus === 'repas' ? (nPendents ? `${d.repas} · ${nPendents}` : n.repasBuit) : b.tipus === 'feble' ? (pFeble ? nomPunt(pFeble.punt) : ex.arees.find((a) => a.id === b.area)?.nom[idioma] ?? b.area) : (b.area === 'escrit' ? t(idioma).nav.escriure : t(idioma).nav.oral);
   const titolSessio = sessio?.tipus === 'minisimulacre' ? d.minisimulacre : sessio?.tipus === 'simulacre' ? t(idioma).simulacre.titol : n.sessioTitol;
   const hrefPrimari = sessio?.tipus === 'minisimulacre' || sessio?.tipus === 'simulacre' ? `/${idioma}/simulacre` : premium ? `/${idioma}/practica/sessio` : `/${idioma}/practica/mini`;
@@ -84,10 +87,10 @@ export default function Avui({ idioma, examens, convocatories, punts }: Props) {
       <div className="full mt-6">
         <div className="full-cap"><span>{titolSessio}</span><span className="tab">{sessio?.minuts ?? perfil.minuts} {t(idioma).comu.minuts}{feta ? ` · ✓ ${d.feta}` : ''}</span></div>
         {sessio?.tipus === 'normal' || !sessio ? (
-          <div className="mt-3 flex h-3 w-full gap-1 overflow-hidden rounded-full" aria-hidden="true">{(sessio?.blocs ?? []).map((b, i) => <span key={i} className={b.tipus === 'repas' ? 'bg-tinta' : b.tipus === 'feble' ? 'bg-boli' : 'bg-apte'} style={{ flex: b.minuts }} />)}</div>
+          <div className="mt-3 flex h-3 w-full gap-1 overflow-hidden rounded-full" aria-hidden="true">{blocs.map((b, i) => <span key={i} className={b.tipus === 'repas' ? 'bg-tinta' : b.tipus === 'feble' ? 'bg-boli' : 'bg-apte'} style={{ flex: b.minuts }} />)}</div>
         ) : null}
         <ul className="mt-3 space-y-1.5 text-[16px]">
-          {(sessio?.blocs ?? []).map((b, i) => <li key={i} className="flex items-baseline gap-3"><span className={`mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full ${b.tipus === 'repas' ? 'bg-tinta' : b.tipus === 'feble' ? 'bg-boli' : 'bg-apte'}`} aria-hidden="true" /><span className="min-w-0 flex-1">{blocNom(b)}</span><span className="tab text-[14px] text-terciari">{b.minuts}′</span></li>)}
+          {blocs.map((b, i) => <li key={i} className="flex items-baseline gap-3"><span className={`mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full ${b.tipus === 'repas' ? 'bg-tinta' : b.tipus === 'feble' ? 'bg-boli' : 'bg-apte'}`} aria-hidden="true" /><span className="min-w-0 flex-1">{blocNom(b)}</span><span className="tab text-[14px] text-terciari">{b.minuts}′</span></li>)}
         </ul>
         {premium === false && sessio?.tipus === 'normal' ? <p className="mt-4 text-[14px] leading-relaxed text-secundari">{d.bloquejat} {conv ? n.passiFins(fmt(conv.prova, idioma, { day: 'numeric', month: 'long' })) : ''} <Link className="font-semibold text-tinta underline decoration-boli decoration-2" href={`/${idioma}/preus`}>{d.veurePreus}</Link></p> : null}
         <Link className="boton-primari mt-5 w-full text-[18px]" href={hrefPrimari}>{sessio?.tipus === 'minisimulacre' || sessio?.tipus === 'simulacre' ? d.comencar : premium ? d.comencar : d.mini}</Link>
@@ -100,7 +103,7 @@ export default function Avui({ idioma, examens, convocatories, punts }: Props) {
         <Link className="boton-text" href={`/${idioma}/oral`}>{t(idioma).nav.oral}</Link>
         <Link className="boton-text" href={`/${idioma}/mapa`}>{t(idioma).nav.mapa}</Link>
       </div>
-      {compromis ? <div className="mt-8"><div className="flex items-baseline justify-between text-[14px] text-secundari"><span>{d.compromis.replace('?', '')}: {compromis.total} {d.dies}</span><span className="tab">{(compromis as { acabat?: boolean }).acabat ? n.compromisAcabat : `${compromis.fets}/${compromis.total}`}</span></div><div className="barra mt-2"><span style={{ width: `${(100 * compromis.fets) / compromis.total}%` }} /></div></div> : null}
+      {compromis ? <div className="mt-8"><div className="flex items-baseline justify-between text-[14px] text-secundari"><span>{idioma === 'ca' ? `Compromís de ${compromis.total} dies` : `Compromiso de ${compromis.total} días`}</span><span className="tab">{(compromis as { acabat?: boolean }).acabat ? n.compromisAcabat : `${compromis.fets}/${compromis.total}`}</span></div><div className="barra mt-2"><span style={{ width: `${(100 * compromis.fets) / compromis.total}%` }} /></div></div> : null}
     </div>
   );
 }

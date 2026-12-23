@@ -1,5 +1,5 @@
 import type { LecturaOral, So } from './tipos';
-import { alinearParaules, normalitzar } from './motor/avaluar';
+import { alinearParaules, paraulesDe } from './motor/avaluar';
 
 /** Puntuació de pronúncia per so a partir del reconeixement de veu: per cada paraula clau del text, si el reconeixedor l'ha entès bé,
  *  els sons que treballa compten com a encert. És una aproximació (el que no s'entén, sol ser el so marcat); l'alineament forçat
@@ -13,13 +13,14 @@ export type ResultatOral = {
 export function puntuarLectura(lectura: LecturaOral, transcripcio: string, sons: So[], metode: ResultatOral['metode']): ResultatOral {
   const alineat = alinearParaules(lectura.text, transcripcio);
   const okPer = new Map<string, boolean[]>();
-  for (const a of alineat) okPer.set(a.paraula, [...(okPer.get(a.paraula) ?? []), a.ok]);
+  // «l'escola» compta també com a «escola»: les paraules clau hi són sense l'article ni el pronom apostrofats.
+  for (const a of alineat) for (const p of new Set([a.paraula, ...a.paraula.split("'").filter((x) => x.length > 2)])) okPer.set(p, [...(okPer.get(p) ?? []), a.ok]);
   const perSo = new Map<string, { paraula: string; ok: boolean }[]>();
   let okTot = 0, tot = 0;
   for (const [paraula, ids] of Object.entries(lectura.paraulesClau)) {
-    const p = normalitzar(paraula);
-    const estats = okPer.get(p) ?? [];
-    const ok = estats.length ? estats.some(Boolean) : false;
+    // Amb les mateixes regles que l'alineament («al·lèrgia» → «allèrgia»); si la clau són dues paraules («els avis»), s'han d'entendre totes.
+    const trossos = paraulesDe(paraula);
+    const ok = trossos.length > 0 && trossos.every((p) => (okPer.get(p) ?? []).some(Boolean));
     tot++; if (ok) okTot++;
     for (const id of ids) perSo.set(id, [...(perSo.get(id) ?? []), { paraula, ok }]);
   }

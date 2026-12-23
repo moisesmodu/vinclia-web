@@ -4,7 +4,7 @@
 las universidades (CIFALC), el CPNL y Salut. No enseña catalán «en general»: entrena exactamente las partes de cada examen con sus pesos,
 tiempos y mínimos (`config/examens.json`) y dice cada día la probabilidad de aprobar. Producto definido en `M-CATALA-PRODUCTE.md` (raíz).
 
-**Demo:** https://aprova-catala.vercel.app (móvil primero; PWA instalable). Interfaz en catalán (por defecto) y castellano; explicaciones de las
+**Web:** https://aprova.vinclia.tech (móvil primero; PWA instalable). Interfaz en catalán (por defecto) y castellano; explicaciones de las
 reglas en catalán, castellano, inglés, árabe, rumano y francés.
 
 ## Qué hace (sesión 1)
@@ -15,16 +15,19 @@ reglas en catalán, castellano, inglés, árabe, rumano y francés.
 | **Plan hacia la convocatoria** | sesiones de 10–20 min con 40 % repaso de errores, 40 % área más débil ponderada por su peso en el examen, 20 % producción; minisimulacro semanal; simulacro la semana antes; recalibración semanal; aviso de la ventana de inscripción (14 días antes y durante) | `lib/motor/pla.ts`, `components/Avui.tsx`, `PlaVista.tsx` |
 | **Práctica diaria** | huecos normativos, transformación, detección de castellanismos, dictados con audio, léxico; botón **«Per què?»** con la regla citada (Optimot/GIEC/DIEC2) y ejemplos; cada error entra en el **repaso espaciado FSRS** (`ts-fsrs`) | `components/ItemVista.tsx`, `Practica.tsx`, `lib/motor/repas.ts` |
 | **Mapa de dominio** | confianza 0–100 % por punto del programa oficial (respuestas + retención FSRS), ordenado por peso en el examen | `components/Mapa.tsx`, `config/punts.json` |
-| **Corrección escrita por criterios (< 60 s)** | (1) reglas propias de calcos, (2) **LanguageTool con las reglas de Softcatalà** para lo seguro, (3) modelo de lenguaje (Salamandra/ALIA del BSC vía `BSC_API_URL`, o Anthropic) para adecuación, coherencia y riqueza y los 3 errores prioritarios; **«posible error»** cuando duda. Nota en la escala del examen (C1: x/40). Sin modelo, heurísticas marcadas como orientativas | `lib/correccio/`, `components/Editor.tsx`, `Correccio.tsx`, `/api/corregir` |
-| **Simulacro escrito completo B1, B2 y C1** | áreas en el orden oficial con reloj real por área, comprensión oral con audio (máximo 2 escuchas), lectura, expresión escrita corregida, uso de la lengua (30/40/45 ítems); resultado **apto/no apto estimado** con mínimos por parte y global, comparación con la cohorte de la misma convocatoria; los errores entran en el plan | `components/Simulacre.tsx`, `/api/simulacre`, `motor/compilar.mjs` (monta los simulacros) |
+| **Corrección escrita por criterios (< 60 s)** | (1) reglas propias de calcos, (2) **LanguageTool con las reglas de Softcatalà** para lo seguro, (3) modelo de lenguaje (Salamandra/ALIA del BSC vía `BSC_API_URL`, o Anthropic) para adecuación, coherencia y riqueza y los 3 errores prioritarios; **«posible error»** cuando duda. Nota en la escala del examen (C1: x/50 en el área 1). Sin modelo, heurísticas marcadas como orientativas | `lib/correccio/`, `components/Editor.tsx`, `Correccio.tsx`, `/api/corregir` |
+| **Simulacro escrito completo B1, B2 y C1** | áreas en el orden oficial con reloj real por área, comprensión oral con audio (máximo 2 escuchas), lectura, expresión escrita corregida, uso de la lengua (B1 32, B2 40 de los 77 oficiales, C1 50 ítems); resultado **apto/no apto estimado** con mínimos por parte y global, comparación con la cohorte de la misma convocatoria; los errores entran en el plan | `components/Simulacre.tsx`, `/api/simulacre`, `motor/compilar.mjs` (monta los simulacros) |
 | **Oral básica** | lectura en voz alta con puntuación por sonido sobre el catálogo de 15 sonidos difíciles para castellanohablantes (vocal neutra, e/o abiertas, essa sonora, l·l, xeix…); reconocimiento con **Whisper catalán de AINA** si hay `WHISPER_URL`, si no el del navegador (ca-ES) | `components/Oral.tsx`, `lib/oral.ts`, `/api/oral`, `contenido/oral/` |
 | **Racha desacoplada** | se mantiene con la minisesión de 2 minutos; 2 congelaciones al mes automáticas; pantalla de compromiso (7/14/30 días, sin opción preseleccionada) | `lib/motor/ratxa.ts` |
-| **Gratis / Premium** | gratis: diagnóstico, 1 simulacro/mes, minisesiones, 3 correcciones y 10 min de oral al mes; premium 9,99 €/mes, 59,99 €/año (7 días de prueba) o pase de convocatoria 24,99 € (Stripe Checkout, modo prueba); aviso 7 días antes de renovar, cancelación en un clic, 14 días de devolución | `config/paises/es.json`, `lib/pagos.ts`, `/api/checkout` |
+| **Gratis / Premium** | gratis: diagnóstico; al registrarse, 7 días con todo abierto y sin tarjeta; después, minisesión y repaso; premium 9,99 €/mes, 59,99 €/año o pase de convocatoria 24,99 € (Stripe Checkout, modo prueba); aviso 7 días antes de renovar, cancelación en un clic, 14 días de devolución | `config/paises/es.json`, `lib/pagos.ts`, `/api/checkout` |
 | **Voz** | TTS barato configurable (`TTS_PROVEIDOR`: navegador, google, azure, matxa); ElevenLabs solo en la demo de la landing | `lib/veu.ts`, `/api/tts`, `lib/client/veu.ts` |
 | **Calendario 2027 con alertas**, 30 páginas SEO ca/es, legales (RGPD, LSSI, desistimiento), contacto, PWA | `config/convocatories.json`, `contenido/seo/`, `lib/legal.ts` |
 
 **Lo que no se hace (a propósito):** corazones que castigan, avatares, itinerarios rígidos, gamificación por encima del aprendizaje.
 **Sesión 2:** simulacro oral completo con examinador de voz, C2, liga por convocatoria, reto de 60 días, Android (TWA).
+
+## Modelo de examen (corregido el 23/12/2026)
+`config/examens.json` sigue la estructura publicada en llengua.gencat.cat y los modelos oficiales: C1 50/20/30 con 31,5 de 50 en el área 1 y 65 % global; B1 15/25/20/40 con 60 % global; B2 5 × 20 % con 60 % en el oral y 60 % en el resto. Hasta esa fecha la app usaba un C1 40/30/30 y un B1 75/25 que no eran los de la DPL. Revisar cada enero, cuando sale la resolución en el DOGC (`config/convocatories.json`: poner `verificat: true`).
 
 ## Contenido (28/10/2026)
 | | Cantidad |
@@ -69,6 +72,7 @@ integración de Vercel, Stripe Numi Mates en modo prueba (`scripts/stripe-prepar
 npm install && npm run check && npm run build          # prisma generate + db push (si hay DATABASE_URL) + compilar contenido + next build
 env -u DATABASE_URL -u STRIPE_TEST_SECRET_KEY -u STRIPE_SECRET_KEY PAGO_DEMO=1 npx next start -p 3100   # sin claves: todo funciona, pago simulado
 BASE=http://localhost:3100 node scripts/e2e.mjs        # prueba de punta a punta en Pixel 7 emulado
+BASE=http://localhost:3100 node scripts/rastreig.mjs   # SEO: títulos, descripciones, canónicas y enlaces de todo el sitemap
 node motor/comprobar.mjs --resumen && LANGUAGETOOL_URL=http://localhost:8081/v2 node motor/validar-lt.mjs --resumen   # contenido
 ```
 LanguageTool en local sin descargar de languagetool.org (bloqueado): `apache-maven` desde Maven Central y `mvn dependency:copy-dependencies`
@@ -85,7 +89,7 @@ En producción se usa la API pública (`LANGUAGETOOL_URL=https://api.languagetoo
 - Auditoría completa en `AUDITORIA.md` (técnica, código, mercado, visual) con el estado de cada hallazgo en su sección 8.
 - `scripts/e2e.mjs` en Pixel 7 emulado **en local (modo demo, sin claves)** y **en producción** (https://aprova-catala.vercel.app, Neon y Stripe
   de prueba): entrada en 3 pantallas, diagnóstico completo con «Per què?», resultado con probabilidad, Hoy con compromiso y racha, minisesión,
-  mapa, **simulacro de C1 completo** (redacción corregida + 45 ítems) con resultado, escribir, oral, convocatorias, precios, guía SEO, castellano,
+  mapa, **simulacro de C1 completo** (redacción corregida + 50 ítems) con resultado, escribir, oral, convocatorias, precios, guía SEO, castellano,
   registro en Neon y sesión real de Stripe Checkout (`cs_test_…`). Sin errores de JavaScript.
 - LanguageTool sobre 1.349 textos del banco: 25 avisos restantes, todos revisados (falsos positivos documentados en `motor/validar-lt.mjs` o
   ejemplos de error citados a propósito).
@@ -131,7 +135,6 @@ En producción se usa la API pública (`LANGUAGETOOL_URL=https://api.languagetoo
 
 ## SEO (31/10/2026)
 
-31 guías SEO en `contenido/seo/` (ca/es, Markdown mínimo con enlaces internos y externos); analítica sin cookies con
-`@vercel/analytics`; verificación de Search Console por variable `GOOGLE_SITE_VERIFICATION`. Venta cruzada con Plaça
+31 guías SEO en `contenido/seo/` (ca/es, Markdown mínimo con enlaces internos y externos); sin analítica de terceros; verificación de Search Console por variable `GOOGLE_SITE_VERIFICATION`. Venta cruzada con Plaça
 (tests de oposiciones) desde las guías de cuerpos. Ver DESPLIEGUE.md, «SEO y medición».
 

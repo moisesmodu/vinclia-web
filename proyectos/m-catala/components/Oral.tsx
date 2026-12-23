@@ -19,14 +19,14 @@ export default function Oral({ idioma, lectures, sons, nivell, compacte, onResul
   const [estat, setEstat] = useState<'idle' | 'gravant' | 'analitzant' | 'fet'>('idle');
   const [res, setRes] = useState<ResultatOral | null>(null);
   const [err, setErr] = useState('');
-  const [quota, setQuota] = useState<{ premium: boolean; segons: number; limit: number } | null>(null);
+  const [quota, setQuota] = useState<{ premium: boolean; segons: number; limit: number; veuServidor: boolean } | null>(null);
   const rec = useRef<MediaRecorder | null>(null);
   const sr = useRef<SR | null>(null);
   const transcripcio = useRef('');
   const trossos = useRef<Blob[]>([]);
   const inici = useRef(0);
 
-  useEffect(() => { fetch('/api/us').then((r) => r.json()).then((j) => setQuota({ premium: !!j.premium, segons: j.us?.oralSegons ?? 0, limit: (j.limits?.oralMinutsMes ?? 10) * 60 })).catch(() => {}); }, []);
+  useEffect(() => { fetch('/api/us').then((r) => r.json()).then((j) => setQuota({ veuServidor: !!j.veuServidor, premium: !!j.premium, segons: j.us?.oralSegons ?? 0, limit: (j.limits?.oralMinutsMes ?? 0) * 60 })).catch(() => {}); }, []);
   useEffect(() => { setRes(null); setEstat('idle'); setErr(''); }, [lectura?.id]);
 
   const gravar = async () => {
@@ -49,12 +49,15 @@ export default function Oral({ idioma, lectures, sons, nivell, compacte, onResul
     await new Promise((r) => setTimeout(r, 600)); // deixa acabar el reconeixedor
     let r: ResultatOral | null = null;
     try {
-      const fd = new FormData();
-      fd.append('audio', new Blob(trossos.current, { type: 'audio/webm' }), 'lectura.webm');
-      fd.append('lecturaId', lectura.id); fd.append('segons', String(segons));
-      const x = await fetch('/api/oral', { method: 'POST', body: fd });
-      if (x.status === 402) { setErr(d.quotaEsgotada); setEstat('idle'); return; }
-      const j = await x.json();
+      let j: Partial<ResultatOral> | null = null;
+      if (quota?.veuServidor) { // l'àudio només surt del navegador si el servidor el transcriu
+        const fd = new FormData();
+        fd.append('audio', new Blob(trossos.current, { type: 'audio/webm' }), 'lectura.webm');
+        fd.append('lecturaId', lectura.id); fd.append('segons', String(segons));
+        const x = await fetch('/api/oral', { method: 'POST', body: fd });
+        if (x.status === 402) { setErr(d.quotaEsgotada); setEstat('idle'); return; }
+        j = await x.json();
+      }
       if (j?.metode === 'whisper' && j?.sons) r = j as ResultatOral;
       else {
         if (!Reconeixedor() && !transcripcio.current) { setErr(d.senseReconeixement); setEstat('idle'); return; }
@@ -91,7 +94,7 @@ export default function Oral({ idioma, lectures, sons, nivell, compacte, onResul
           <div className="flex items-baseline justify-between"><p className="text-[15px] text-secundari">{d.resultat}</p><p className="num text-[40px] leading-none">{res.global}<span className="text-[20px] text-terciari">%</span></p></div>
           <p className="text-[13px] text-terciari">{d.paraulesBe(res.paraulesOk, res.paraulesTotal)} · {d.metode[res.metode]}</p>
           {res.transcripcio ? <p className="mt-3 rounded-[6px] bg-paper p-3 text-[15px] italic">{d.transcripcio}: «{res.transcripcio.trim()}»</p> : null}
-          <div className="mt-5 grid gap-4">{res.sons.map((s) => { const def = sons.find((x) => x.id === s.id); return <div key={s.id}><div className="flex items-baseline justify-between text-[15px]"><span className="font-semibold">{def?.nom[idioma] ?? s.id}</span><span className="num">{s.puntuacio} %</span></div><div className="barra mt-1.5"><span style={{ width: `${s.puntuacio}%`, background: s.puntuacio < 50 ? '#B9342E' : s.puntuacio < 80 ? '#E0B23A' : '#7A8F3C' }} /></div><p className="mt-1 text-[14px] text-secundari">{s.paraules.map((p) => <span key={p.paraula} className={p.ok ? 'mr-2' : 'mr-2 text-vermell line-through'}>{p.paraula}</span>)}</p>{def && s.puntuacio < 80 ? <p className="regla mt-2 text-[14px]"><strong>{d.pista}:</strong> {def.pista?.[idioma] ?? def.descripcio[idioma]}</p> : null}</div>; })}</div>
+          <div className="mt-5 grid gap-4">{res.sons.map((s) => { const def = sons.find((x) => x.id === s.id); return <div key={s.id}><div className="flex items-baseline justify-between text-[15px]"><span className="font-semibold">{def?.nom[idioma] ?? s.id}</span><span className="num">{s.puntuacio} %</span></div><div className="barra mt-1.5"><span style={{ width: `${s.puntuacio}%`, background: s.puntuacio < 80 ? '#E03A2F' : '#138A5C' }} /></div><p className="mt-1 text-[14px] text-secundari">{s.paraules.map((p) => <span key={p.paraula} className={p.ok ? 'mr-2' : 'mr-2 text-vermell line-through'}>{p.paraula}</span>)}</p>{def && s.puntuacio < 80 ? <p className="regla mt-2 text-[14px]"><strong>{d.pista}:</strong> {def.pista?.[idioma] ?? def.descripcio[idioma]}</p> : null}</div>; })}</div>
           <p className="mt-4 text-[13px] text-terciari">{d.aproximat}</p>
         </div>
       ) : null}

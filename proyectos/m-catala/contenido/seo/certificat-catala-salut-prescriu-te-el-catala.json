@@ -3,12 +3,12 @@
   "nivell": "tots",
   "tipus": "guia",
   "titol": {
-    "ca": "Certificat de català de Salut: Prescriu-te el català",
-    "es": "Certificado de catalán de Salut: Prescriu-te el català"
+    "ca": "Prescriu-te el català: el certificat de català de Salut",
+    "es": "Prescriu-te el català: el certificado de catalán de Salut"
   },
   "descripcio": {
-    "ca": "Què és Prescriu-te el català, el programa de Salut que forma i examina el personal sanitari i emet certificats oficials de B1, B2 i C1 des del 2025.",
-    "es": "Qué es Prescriu-te el català, el programa de Salut que forma y examina al personal sanitario y emite certificados oficiales de B1, B2 y C1 desde 2025."
+    "ca": "Prescriu-te el català, el programa del Departament de Salut: qui s'hi pot examinar, com canvia la prova respecte de la DPL, resultats i per a què serveix.",
+    "es": "Prescriu-te el català, el programa del Departament de Salut: quién se puede examinar, en qué cambia la prueba respecto a la DPL y para qué sirve."
   },
   "paraulesClau": {
     "ca": [
@@ -29,82 +29,91 @@
   "seccions": {
     "ca": [
       {
-        "h2": "Què és Prescriu-te el català",
-        "text": "***Prescriu-te el català*** és el programa del **Departament de Salut** de la Generalitat per garantir que el personal del sistema sanitari pot atendre en català. Va néixer el 2024 davant d'una realitat incòmoda: una part significativa dels professionals incorporats els darrers anys (molts formats fora de Catalunya) no podia acreditar el nivell que les seves categories exigeixen, i els pacients ho notaven.\n\nEl programa té dues potes: **formació** (cursos de català adaptats als horaris sanitaris, en col·laboració amb el CPNL i amb formació en línia) i **acreditació** (proves pròpies de nivell que, des del 2025, donen lloc a un **certificat oficial** del Departament de Salut, equivalent als de la DPL). A la primera edició s'hi van examinar 1.071 professionals; a la segona edició, els inscrits van ser **1.640**.\n\nEls resultats del 2025 mostren la necessitat: al B1 van aprovar el 84 %, al B2 el 76 % i al C1 el 75 %. És a dir, **un de cada cinc sanitaris va suspendre**. Per saber quin nivell et demana la teva categoria, mira [infermeria (C1)](/ca/guia/catala-ics-infermeria-c1), [administratius (C1)](/ca/guia/catala-administratiu-ics-c1) i [TCAI i zelador (B1)](/ca/guia/catala-ics-tcai-zelador-b1)."
+        "h2": "Què és i qui s'hi pot presentar",
+        "text": "*Prescriu-te el català* és el programa del **Departament de Salut** per al personal del sistema sanitari públic. Fa dues coses: formació en català adaptada a la feina i **proves pròpies que donen un certificat oficial**. El certificat val igual que el de la DPL, també fora de la sanitat.\n\nS'adreça a professionals de l'ICS i de les altres entitats del sistema públic, de totes les categories. Les bases de cada edició diuen qui hi té accés i quins nivells s'examinen. Es publiquen al web de professionals del Departament de Salut, i el teu centre també te'n pot informar.\n\nSi no treballes a la sanitat, la via és la [DPL](/ca/guia/inscripcio-dpl-catala-gener-2027)."
       },
       {
-        "h2": "Qui s'hi pot acollir i com funciona la prova",
-        "text": "El programa s'adreça al **personal del sistema sanitari públic de Catalunya**: ICS, empreses públiques, consorcis i entitats del SISCAT, tant personal fix com temporal, i inclou totes les categories (facultatius, infermeria, tècnics, administratius, zeladors). La inscripció es fa a través de la mateixa entitat o dels canals que publica el Departament de Salut a cada edició.\n\nLa **prova d'acreditació** segueix l'estructura de les proves oficials del nivell corresponent (B1, B2 o C1): comprensió, expressió escrita, ús de la llengua i expressió oral, amb els mateixos mínims. La diferència és logística: es convoca en dates pròpies, sovint en horaris i seus pensats per al personal sanitari, i els resultats arriben abans que els de la DPL.\n\nEl certificat que s'obté és **oficial** i serveix per a les oposicions i borses de l'ICS i per a qualsevol altre tràmit, igual que el de la DPL o el del CPNL. En tens el quadre complet d'equivalències a [certificats i equivalències](/ca/guia/certificat-catala-cpnl-equivalencies)."
+        "h2": "La prova de Salut no és la mateixa que la de la DPL",
+        "text": "És la confusió més freqüent. El certificat és equivalent, però l'examen s'organitza d'una altra manera. Al **B1**, per exemple:\n\n| | Departament de Salut | DPL |\n|---|---|---|\n| Part escrita | 75 % | 60 %, comptant-hi la comprensió oral |\n| Oral | 25 % | 40 % |\n| Dates | pròpies de cada edició | 17 d'abril de 2027 |\n\nPer tant, abans de preparar-te, mira **a quina de les dues t'has inscrit**. Els pesos i els mínims de la prova de Salut són a les bases de l'edició. Els de la DPL, a les guies del [B1](/ca/guia/examen-b1-catala-2027), el [B2](/ca/guia/examen-b2-catala-2027-prova) i el [C1](/ca/guia/examen-c1-catala-2027-model)."
       },
       {
-        "h2": "Per què els sanitaris suspenen (i com evitar-ho)",
-        "text": "El personal sanitari que suspèn no és gent que no parli català: és gent que **el parla a planta, però no l'escriu amb normativa**, o que té el lèxic del dia a dia però no el registre formal del text argumentatiu del C1. Els errors que més es repeteixen a les proves:\n\n- Lèxic sanitari calcat: *enfermera* (cal *infermera*), *jeringuilla* (*xeringa*), *hinchat* (*inflat*), *tobillo* (*turmell*), *muñeca* (*canell*), *rodilla* (*genoll*), *codo* (*colze*).\n- Castellanismes generals: *tenir que*, *lo que*, *algo*, *a nivell de*, *donar-se compte*, *bueno*, *vale*.\n- Pronoms *en* i *hi*: «*n'hi* ha tres a urgències», «*hi* he passat aquest matí».\n- Accents diacrítics i *per/per a* en els textos escrits.\n- A l'oral del C1: discurs sense estructura i pronúncia (vocal neutra, vocals obertes, ela geminada).\n\nCap d'aquests punts és difícil amb pràctica guiada. Les guies de [castellanismes freqüents](/ca/guia/castellanismes-mes-frequents-examen-catala), [pronoms en i hi](/ca/guia/pronoms-febles-en-hi-examen-catala) i [la prova oral](/ca/guia/prova-oral-c1-catala) els cobreixen amb exemples."
+        "h2": "Quin nivell demanen a cada categoria de l'ICS",
+        "text": "Segons els darrers processos de l'ICS:\n\n- **C1**: [infermeria](/ca/guia/catala-ics-infermeria-c1), facultatius, [administratius i auxiliars administratius](/ca/guia/catala-administratiu-ics-c1).\n- **B2**: tècnics superiors sanitaris.\n- **B1**: [TCAI i zeladors](/ca/guia/catala-ics-tcai-zelador-b1).\n- **A2**: auxiliars d'hoteleria.\n\nEn una entitat concertada, el nivell el fixa cada convocatòria."
       },
       {
-        "h2": "Preparar la prova de Salut amb Aprova",
-        "text": "Aprova està dissenyada per a persones que treballen a torns i no poden seguir un curs presencial: **sessions de 10 a 20 minuts**, al mòbil, a l'hora que sigui.\n\n- **Diagnòstic gratuït de 12 minuts**, sense registre: probabilitat d'aprovar el B1, el B2 o el C1 avui, nota per àrea i els tres punts febles (i els tres sons que et delaten).\n- **Pla cap a la data** de la prova de Salut, de la DPL o de la universitat que triïs.\n- **Corrector per criteris** amb la forma normativa i la regla citada, incloent-hi el lèxic sanitari.\n- **Simulacre oral** amb examinador de veu catalana (accent central o nord-occidental) i informe per criteris.\n- Un **simulacre complet gratis** al mes, il·limitats amb Premium.\n\nPreus: gratis el diagnòstic, un simulacre al mes, tres correccions i 10 minuts d'oral; Premium per 9,99 €/mes, 59,99 €/any o 24,99 € el passi de convocatòria de tres mesos. Per a hospitals i equips, hi ha llicències de grup amb panell per al responsable de formació. Totes les dates de l'any, al [calendari del 2027](/ca/guia/calendari-convocatories-catala-2027)."
+        "h2": "Quanta gent aprova la prova de Salut",
+        "text": "A les primeres proves, el 2025, s'hi van examinar **1.071 professionals** i en va aprovar el **79 %**. Per nivells, van ser aptes el 84 % al B1, el 76 % al B2 i el 75 % al C1, segons dades del Departament de Salut recollides per la premsa.\n\nNo comparis aquestes xifres amb les de la DPL: són proves i públics diferents. Qui s'hi presenta ja treballa en català o fa els cursos del programa."
+      },
+      {
+        "h2": "Què has de repassar si treballes en un centre",
+        "text": "Parlar amb pacients et dona fluïdesa, però a l'examen has d'escriure. Aquests són els punts que més convé revisar:\n\n- **Lèxic**: *infermera* (no *enfermera*), *xeringa* (no *jeringuilla*), *turmell* (no *tobillo*), *canell* (no *muñeca*), *genoll*, *colze*, *inflor*, *mareig*, *nafra*, *bena*.\n- **Frases de cada dia**: *Li hem de fer una anàlisi* (no *tenim que fer*), *Es troba malament?*, *Agafi aire*, *Aixequi's a poc a poc*.\n- **[Pronoms «en» i «hi»](/ca/guia/pronoms-febles-en-hi-examen-catala)**: *Que n'ha pres, avui?*, *Hi té al·lèrgia?*\n- **[Castellanismes](/ca/guia/castellanismes-mes-frequents-examen-catala)**: *vale*, *bueno*, *algo*.\n\nAprova et pot ajudar amb la llengua i l'escriptura del B1, el B2 i el C1, en sessions de 10 a 20 minuts. Els simulacres segueixen el format de la DPL, no el de Salut: fes servir també el model que publiqui el Departament.\n\nEl diagnòstic és gratuït i no cal registre. Si crees un compte, tens set dies amb tot obert i sense targeta; després tries entre la versió gratuïta i Premium. Els preus són a [aquesta pàgina](/ca/preus)."
       }
     ],
     "es": [
       {
-        "h2": "Qué es Prescriu-te el català",
-        "text": "***Prescriu-te el català*** es el programa del **Departament de Salut** de la Generalitat para garantizar que el personal del sistema sanitario puede atender en catalán. Nació en 2024 ante una realidad incómoda: una parte significativa de los profesionales incorporados en los últimos años (muchos formados fuera de Cataluña) no podía acreditar el nivel que sus categorías exigen, y los pacientes lo notaban.\n\nEl programa tiene dos patas: **formación** (cursos de catalán adaptados a los horarios sanitarios, en colaboración con el CPNL y con formación en línea) y **acreditación** (pruebas propias de nivel que, desde 2025, dan lugar a un **certificado oficial** del Departament de Salut, equivalente a los de la DPL). En la primera edición se examinaron 1.071 profesionales; en la segunda, se inscribieron **1.640**.\n\nLos resultados de 2025 muestran la necesidad: en el B1 aprobaron el 84 %, en el B2 el 76 % y en el C1 el 75 %. Es decir, **uno de cada cinco sanitarios suspendió**. Para saber qué nivel te pide tu categoría, mira [enfermería (C1)](/es/guia/catala-ics-infermeria-c1), [administrativos (C1)](/es/guia/catala-administratiu-ics-c1) y [TCAI y celador (B1)](/es/guia/catala-ics-tcai-zelador-b1)."
+        "h2": "Qué es y quién se puede presentar",
+        "text": "*Prescriu-te el català* es el programa del **Departament de Salut** para el personal del sistema sanitario público. Hace dos cosas: formación en catalán adaptada al trabajo y **pruebas propias que dan un certificado oficial**. El certificado vale igual que el de la DPL, también fuera de la sanidad.\n\nSe dirige a profesionales del ICS y de las otras entidades del sistema público, de todas las categorías. Las bases de cada edición dicen quién tiene acceso y qué niveles se examinan. Se publican en la web de profesionales del Departament de Salut, y tu centro también te puede informar.\n\nSi no trabajas en la sanidad, la vía es la [DPL](/es/guia/inscripcio-dpl-catala-gener-2027)."
       },
       {
-        "h2": "Quién puede acogerse y cómo funciona la prueba",
-        "text": "El programa se dirige al **personal del sistema sanitario público de Cataluña**: ICS, empresas públicas, consorcios y entidades del SISCAT, tanto personal fijo como temporal, e incluye todas las categorías (facultativos, enfermería, técnicos, administrativos, celadores). La inscripción se hace a través de la propia entidad o de los canales que publica el Departament de Salut en cada edición.\n\nLa **prueba de acreditación** sigue la estructura de las pruebas oficiales del nivel correspondiente (B1, B2 o C1): comprensión, expresión escrita, uso de la lengua y expresión oral, con los mismos mínimos. La diferencia es logística: se convoca en fechas propias, a menudo en horarios y sedes pensados para el personal sanitario, y los resultados llegan antes que los de la DPL.\n\nEl certificado que se obtiene es **oficial** y sirve para las oposiciones y bolsas del ICS y para cualquier otro trámite, igual que el de la DPL o el del CPNL. Tienes el cuadro completo de equivalencias en [certificados y equivalencias](/es/guia/certificat-catala-cpnl-equivalencies)."
+        "h2": "La prueba de Salut no es la misma que la de la DPL",
+        "text": "Es la confusión más frecuente. El certificado es equivalente, pero el examen se organiza de otra manera. En el **B1**, por ejemplo:\n\n| | Departament de Salut | DPL |\n|---|---|---|\n| Parte escrita | 75 % | 60 %, contando la comprensión oral |\n| Oral | 25 % | 40 % |\n| Fechas | propias de cada edición | 17 de abril de 2027 |\n\nPor tanto, antes de prepararte, mira **en cuál de las dos te has inscrito**. Los pesos y los mínimos de la prueba de Salut están en las bases de la edición. Los de la DPL, en las guías del [B1](/es/guia/examen-b1-catala-2027), el [B2](/es/guia/examen-b2-catala-2027-prova) y el [C1](/es/guia/examen-c1-catala-2027-model)."
       },
       {
-        "h2": "Por qué los sanitarios suspenden (y cómo evitarlo)",
-        "text": "El personal sanitario que suspende no es gente que no hable catalán: es gente que **lo habla en planta pero no lo escribe con normativa**, o que tiene el léxico del día a día pero no el registro formal del texto argumentativo del C1. Los errores que más se repiten en las pruebas:\n\n- Léxico sanitario calcado: *enfermera* (hay que decir *infermera*), *jeringuilla* (*xeringa*), *hinchat* (*inflat*), *tobillo* (*turmell*), *muñeca* (*canell*), *rodilla* (*genoll*), *codo* (*colze*).\n- Castellanismos generales: *tenir que*, *lo que*, *algo*, *a nivell de*, *donar-se compte*, *bueno*, *vale*.\n- Pronombres *en* e *hi*: «*n'hi* ha tres a urgències», «*hi* he passat aquest matí».\n- Acentos diacríticos y *per/per a* en los textos escritos.\n- En la oral del C1: discurso sin estructura y pronunciación (vocal neutra, vocales abiertas, ele geminada).\n\nNinguno de estos puntos es difícil con práctica guiada. Las guías de [castellanismos frecuentes](/es/guia/castellanismes-mes-frequents-examen-catala), [pronombres en e hi](/es/guia/pronoms-febles-en-hi-examen-catala) y [la prueba oral](/es/guia/prova-oral-c1-catala) los cubren con ejemplos."
+        "h2": "Qué nivel piden en cada categoría del ICS",
+        "text": "Según los últimos procesos del ICS:\n\n- **C1**: [enfermería](/es/guia/catala-ics-infermeria-c1), facultativos, [administrativos y auxiliares administrativos](/es/guia/catala-administratiu-ics-c1).\n- **B2**: técnicos superiores sanitarios.\n- **B1**: [TCAI y celadores](/es/guia/catala-ics-tcai-zelador-b1).\n- **A2**: auxiliares de hostelería.\n\nEn una entidad concertada, el nivel lo fija cada convocatoria."
       },
       {
-        "h2": "Preparar la prueba de Salut con Aprova",
-        "text": "Aprova está diseñada para personas que trabajan a turnos y no pueden seguir un curso presencial: **sesiones de 10 a 20 minutos**, en el móvil, a la hora que sea.\n\n- **Diagnóstico gratuito de 12 minutos**, sin registro: probabilidad de aprobar el B1, el B2 o el C1 hoy, nota por área y los tres puntos débiles (y los tres sonidos que te delatan).\n- **Plan hacia la fecha** de la prueba de Salut, de la DPL o de la universidad que elijas.\n- **Corrector por criterios** con la forma normativa y la regla citada, incluyendo el léxico sanitario.\n- **Simulacro oral** con examinador de voz catalana (acento central o noroccidental) e informe por criterios.\n- Un **simulacro completo gratis** al mes, ilimitados con Premium.\n\nPrecios: gratis el diagnóstico, un simulacro al mes, tres correcciones y 10 minutos de oral; Premium por 9,99 €/mes, 59,99 €/año o 24,99 € el pase de convocatoria de tres meses. Para hospitales y equipos, hay licencias de grupo con panel para el responsable de formación. Todas las fechas del año, en el [calendario de 2027](/es/guia/calendari-convocatories-catala-2027)."
+        "h2": "Cuánta gente aprueba la prueba de Salut",
+        "text": "En las primeras pruebas, en 2025, se examinaron **1.071 profesionales** y aprobó el **79 %**. Por niveles, fueron aptos el 84 % en el B1, el 76 % en el B2 y el 75 % en el C1, según datos del Departament de Salut recogidos por la prensa.\n\nNo compares estas cifras con las de la DPL: son pruebas y públicos distintos. Quien se presenta ya trabaja en catalán o hace los cursos del programa."
+      },
+      {
+        "h2": "Qué tienes que repasar si trabajas en un centro",
+        "text": "Hablar con pacientes te da fluidez, pero en el examen tienes que escribir. Estos son los puntos que más conviene revisar:\n\n- **Léxico**: *infermera* (no *enfermera*), *xeringa* (no *jeringuilla*), *turmell* (no *tobillo*), *canell* (no *muñeca*), *genoll*, *colze*, *inflor*, *mareig*, *nafra*, *bena*.\n- **Frases de cada día**: *Li hem de fer una anàlisi* (no *tenim que fer*), *Es troba malament?*, *Agafi aire*, *Aixequi's a poc a poc*.\n- **[Pronombres «en» e «hi»](/es/guia/pronoms-febles-en-hi-examen-catala)**: *Que n'ha pres, avui?*, *Hi té al·lèrgia?*\n- **[Castellanismos](/es/guia/castellanismes-mes-frequents-examen-catala)**: *vale*, *bueno*, *algo*.\n\nAprova te puede ayudar con la lengua y la escritura del B1, el B2 y el C1, en sesiones de 10 a 20 minutos. Los simulacros siguen el formato de la DPL, no el de Salut: usa también el modelo que publique el Departament.\n\nEl diagnóstico es gratuito y no hace falta registro. Si creas una cuenta, tienes siete días con todo abierto y sin tarjeta; después eliges entre la versión gratuita y Premium. Los precios están en [esta página](/es/preus)."
       }
     ]
   },
   "faq": {
     "ca": [
       {
-        "p": "El certificat de Prescriu-te el català és oficial?",
-        "r": "Sí. Des del 2025 el Departament de Salut emet certificats oficials equivalents als de la DPL, vàlids per a oposicions, borses i qualsevol tràmit."
+        "p": "El certificat de Salut serveix per a oposicions que no són de sanitat?",
+        "r": "Sí. És un certificat oficial i equival al de la DPL per a qualsevol administració."
       },
       {
-        "p": "Qui pot fer la prova de català de Salut?",
-        "r": "El personal del sistema sanitari públic de Catalunya (ICS, empreses públiques, consorcis i entitats del SISCAT), fix o temporal, de totes les categories."
+        "p": "Puc fer la prova de Salut i la de la DPL el mateix any?",
+        "r": "Sí. Són convocatòries independents. Si aproves la de Salut, ja no et cal l'altra."
       },
       {
-        "p": "Quin percentatge de sanitaris aprova?",
-        "r": "El 2025: 84 % al B1, 76 % al B2 i 75 % al C1. Un de cada cinc va suspendre."
+        "p": "Els cursos de Prescriu-te el català donen el certificat?",
+        "r": "El curs prepara, però el que acredita el nivell és superar la prova. Llegeix a les bases què inclou cada activitat."
       },
       {
-        "p": "Com puc saber si estic a punt per a la prova de Salut?",
-        "r": "Fes el diagnòstic gratuït d'Aprova: 12 minuts, sense registre, i et dona la probabilitat d'aprovar el teu nivell per àrees."
+        "p": "Treballo en una residència privada. M'hi puc presentar?",
+        "r": "Depèn de si l'entitat forma part del sistema públic. Consulta les bases de l'edició o pregunta-ho a recursos humans."
       }
     ],
     "es": [
       {
-        "p": "¿El certificado de Prescriu-te el català es oficial?",
-        "r": "Sí. Desde 2025 el Departament de Salut emite certificados oficiales equivalentes a los de la DPL, válidos para oposiciones, bolsas y cualquier trámite."
+        "p": "¿El certificado de Salut sirve para oposiciones que no son de sanidad?",
+        "r": "Sí. Es un certificado oficial y equivale al de la DPL para cualquier administración."
       },
       {
-        "p": "¿Quién puede hacer la prueba de catalán de Salut?",
-        "r": "El personal del sistema sanitario público de Cataluña (ICS, empresas públicas, consorcios y entidades del SISCAT), fijo o temporal, de todas las categorías."
+        "p": "¿Puedo hacer la prueba de Salut y la de la DPL el mismo año?",
+        "r": "Sí. Son convocatorias independientes. Si apruebas la de Salut, ya no necesitas la otra."
       },
       {
-        "p": "¿Qué porcentaje de sanitarios aprueba?",
-        "r": "En 2025: 84 % en el B1, 76 % en el B2 y 75 % en el C1. Uno de cada cinco suspendió."
+        "p": "¿Los cursos de Prescriu-te el català dan el certificado?",
+        "r": "El curso prepara, pero lo que acredita el nivel es superar la prueba. Lee en las bases qué incluye cada actividad."
       },
       {
-        "p": "¿Cómo puedo saber si estoy a punto para la prueba de Salut?",
-        "r": "Haz el diagnóstico gratuito de Aprova: 12 minutos, sin registro, y te da la probabilidad de aprobar tu nivel por áreas."
+        "p": "Trabajo en una residencia privada. ¿Me puedo presentar?",
+        "r": "Depende de si la entidad forma parte del sistema público. Consulta las bases de la edición o pregúntalo en recursos humanos."
       }
     ]
   },
   "cta": {
-    "ca": "Fes el diagnòstic gratuït: en 12 minuts saps la teva probabilitat d'aprovar.",
-    "es": "Haz el diagnóstico gratuito: en 12 minutos sabes tu probabilidad de aprobar."
+    "ca": "Fes el diagnòstic gratuït: en 12 minuts saps la teva probabilitat d'aprovar la part escrita.",
+    "es": "Haz el diagnóstico gratuito: en 12 minutos sabes tu probabilidad de aprobar la parte escrita."
   },
-  "revisio": "sessio"
+  "revisio": "sessio",
+  "actualitzat": "2026-12-23"
 }

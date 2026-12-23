@@ -3,7 +3,7 @@ import marca from '@/config/marca.json';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${marca.nombre} · Certificats de català B1 a C2`,
+    name: `${marca.nombre} · Certificats de català B1 a C1`,
     short_name: marca.nombre,
     description: marca.lema.ca,
     start_url: '/ca/avui',

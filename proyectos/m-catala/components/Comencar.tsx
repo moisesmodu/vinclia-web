@@ -44,7 +44,7 @@ export default function Comencar({ idioma, examens, convocatories }: Props) {
         <>
           <h1>{d.quin}</h1>
           <div className="mt-5 grid gap-2" role="radiogroup" aria-label={d.quin}>
-            {(Object.keys(examens) as Nivell[]).map((n) => <Opcio key={n} sel={nivell === n} dis={!examens[n].actiu} onClick={() => { setNivell(n); setConv(null); }}><span className="num w-9 shrink-0 text-[22px]">{n}</span><span className="min-w-0"><span className="block font-semibold">{examens[n].nom[idioma].replace(/^\w\d · /, '')}</span><span className="block text-[14px] text-secundari">{examens[n].usos[idioma]}{!examens[n].actiu ? ` · ${d.proximament}` : ''}</span></span></Opcio>)}
+            {(Object.keys(examens) as Nivell[]).filter((n) => examens[n].actiu).map((n) => <Opcio key={n} sel={nivell === n} onClick={() => { setNivell(n); setConv(null); }}><span className="num w-9 shrink-0 text-[22px]">{n}</span><span className="min-w-0"><span className="block font-semibold">{examens[n].nom[idioma].replace(/^\w\d · /, '')}</span><span className="block text-[14px] text-secundari">{examens[n].usos[idioma]}</span></span></Opcio>)}
           </div>
           {nivell ? (
             <>
@@ -62,7 +62,7 @@ export default function Comencar({ idioma, examens, convocatories }: Props) {
           <h1>{d.motiu}</h1>
           <div className="mt-5 grid grid-cols-2 gap-2" role="radiogroup" aria-label={d.motiu}>{(Object.keys(d.motius) as Motiu[]).map((m) => <Opcio key={m} sel={motiu === m} onClick={() => setMotiu(m)}><span>{d.motius[m]}</span></Opcio>)}</div>
           <h2 className="mt-8">{d.l1}</h2>
-          <div className="mt-4 grid grid-cols-2 gap-2" role="radiogroup" aria-label={d.l1}>{Object.keys(d.llengues).map((l) => <Opcio key={l} sel={l1 === l} onClick={() => { setL1(l); if (['es', 'en', 'ar', 'ro', 'fr'].includes(l)) setExpl(l as IdiomaExpl); }}><span>{d.llengues[l]}</span></Opcio>)}</div>
+          <div className="mt-4 grid grid-cols-2 gap-2" role="radiogroup" aria-label={d.l1}>{Object.keys(d.llengues).map((l) => <Opcio key={l} sel={l1 === l} onClick={() => { setL1(l); setExpl((['en', 'ar', 'ro', 'fr'].includes(l) ? l : idioma) as IdiomaExpl); }}><span>{d.llengues[l]}</span></Opcio>)}</div>
           <div className="mt-8 flex gap-2"><button type="button" className="boton-sec" onClick={() => setPas(1)}>{d.enrere}</button><button type="button" className="boton flex-1" disabled={!motiu || !l1} onClick={() => setPas(3)}>{d.seguent}</button></div>
         </>
       ) : (

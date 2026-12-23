@@ -3,12 +3,12 @@
   "nivell": "C1",
   "tipus": "guia",
   "titol": {
-    "ca": "Ús de la llengua del C1: els errors més freqüents",
-    "es": "Uso de la lengua del C1: los errores más frecuentes"
+    "ca": "Ús de la llengua del C1: exercicis i errors freqüents",
+    "es": "Uso de la lengua del C1: ejercicios y errores frecuentes"
   },
   "descripcio": {
-    "ca": "L'àrea 2 del C1 de català (ús de la llengua, 30 %, 45 ítems): com són els exercicis de buits, morfosintaxi i lèxic, i els deu errors que més resten.",
-    "es": "El área 2 del C1 de catalán (uso de la lengua, 30 %, 45 ítems): ejercicios de huecos, morfosintaxis y léxico, y los diez errores que más restan."
+    "ca": "L'ús de la llengua del C1 de català: 50 ítems en 45 minuts, quatre exercicis de gramàtica i lèxic, com repartir el temps i els deu errors més comuns.",
+    "es": "El uso de la lengua del C1 de catalán: 50 ítems en 45 minutos, cuatro ejercicios de gramática y léxico, cómo repartir el tiempo y los diez errores típicos."
   },
   "paraulesClau": {
     "ca": [
@@ -29,90 +29,91 @@
   "seccions": {
     "ca": [
       {
-        "h2": "Com és l'àrea 2 del C1: 45 ítems en una hora",
-        "text": "L'**ús de la llengua** és l'àrea 2 del C1 i val el **30 % de la nota**. Dura **una hora** i té **45 ítems** repartits en sis exercicis: tres de **buits** (ompliu un text amb la forma correcta: pronoms, preposicions, verbs, accents), dos de **morfosintaxi** (transformar frases, triar l'opció correcta entre tres o quatre) i un de **lèxic** (sinònims, precisió, fraseologia).\n\nNo té mínim propi, però compta per al 65 % global, i a la pràctica és l'àrea que **compensa** una redacció o un oral ajustats. Una persona amb 35 de 45 a l'ús de la llengua té molt més marge que una amb 25.\n\nA diferència de l'escrita i l'oral, aquí no hi ha criteris subjectius: cada ítem és correcte o no. Això la fa l'àrea més entrenable amb repàs espaiat, perquè els errors es repeteixen i són previsibles. L'examen complet el tens a [examen C1 de català 2027](/ca/guia/examen-c1-catala-2027-model)."
+        "h2": "Com és l'àrea d'ús de la llengua",
+        "text": "Són **50 ítems en 45 minuts**, repartits en quatre exercicis, i valen el **20 % de la nota**. No té mínim propi, però els punts compten per arribar als 65 sobre 100.\n\n| Exercici | Què hi ha | Ítems |\n|---|---|---|\n| 1 | Un text amb buits; escrius tu la paraula (preposicions, pronoms, relatius, connectors) | 15 |\n| 2 | Un text amb buits i tres opcions per triar | 10 |\n| 3 | Lèxic: de tres opcions, en tries **les dues** que són bones | 10 |\n| 4 | Lèxic: tries l'únic context, de tres, on encaixa una paraula o expressió | 15 |\n\nLa meitat de l'àrea és **vocabulari**. Si només repasses gramàtica, prepares 25 ítems de 50. On encaixa dins de l'examen és a [examen C1 de català 2027](/ca/guia/examen-c1-catala-2027-model)."
       },
       {
-        "h2": "Els deu errors que més punts fan perdre",
-        "text": "Després de corregir milers d'ítems, el patró és clar. Aquests són els deu punts que més sovint fallen els candidats al C1:\n\n1. **Pronoms febles *en* i *hi***: oblidar-los (*No ho sé, no ho he pensat* per *No ho sé, no hi he pensat*) o posar-los de més.\n2. ***Per* i *per a*** davant d'infinitiu i de nom.\n3. **Accents diacrítics**: *és/es*, *són/son*, *més/mes*, *té/te*, *dóna* (que ja no en porta des del 2016).\n4. **Castellanismes lèxics**: *tenir que*, *algo*, *donar-se compte*, *a nivell de*, *bueno*.\n5. ***Lo* neutre**: *lo que passa* per *el que passa* / *allò que passa*.\n6. **Ser i estar**: *està content* (correcte) però *la botiga està tancada* / *és tancada* segons el matís.\n7. **Relatius**: *el qual*, *la qual cosa*, *on*, *qui*; el «que» universal.\n8. **Concordances del participi** amb el pronom (*les he vistes*).\n9. **Verbs irregulars i velaritzats**: *vull/vulgui*, *puc/pugui*, *sàpiga*, *càpiga*.\n10. **Apostrofació i contraccions**: *l'1 de maig*, *la una*, *d'Osca*, *per l'*, *pel*.\n\nCada punt té la seva guia: [pronoms en i hi](/ca/guia/pronoms-febles-en-hi-examen-catala), [per i per a](/ca/guia/per-i-per-a-examen-c1) i [castellanismes](/ca/guia/castellanismes-mes-frequents-examen-catala)."
+        "h2": "Com repartir els 45 minuts",
+        "text": "Surt a menys d'un minut per ítem, així que cal un ordre:\n\n- **Exercici 1 (15 min).** Llegeix el text sencer abans d'omplir res. Després, a cada buit, pregunta't quina *classe* de paraula falta: preposició, pronom, relatiu o connector. Fixa't en el verb que ve després.\n- **Exercici 2 (7 min).** Llegeix la frase amb cadascuna de les tres opcions.\n- **Exercici 3 (8 min).** Busca la que **no** hi encaixa. És més ràpid que confirmar-ne dues.\n- **Exercici 4 (12 min).** Mira amb quines paraules sol anar l'expressió i en quin registre.\n- **Últims 3 minuts.** Repassa que no hagis deixat res en blanc i que a l'exercici 3 hi hagi dues respostes marcades."
       },
       {
-        "h2": "Com són els exercicis de buits i com atacar-los",
-        "text": "Els tres exercicis de buits presenten un text (sovint un article periodístic o un fragment divulgatiu) amb forats. Hi ha tres variants:\n\n- **Buits oberts**: no hi ha opcions. Has d'escriure la forma correcta del verb, el pronom, la preposició o l'article. Aquí es castiguen l'ortografia i els accents.\n- **Buits amb opcions**: tries entre tres o quatre formes. Les distractores són sempre errors habituals (*per/per a*, *amb/en*, *cap/cap a*).\n- **Buits de lèxic**: tries la paraula precisa segons el context i el registre.\n\nL'estratègia: llegeix **tot el paràgraf** abans d'omplir res, perquè un pronom feble depèn del que s'ha dit abans; resol primer els buits que saps segur i torna als dubtosos amb el temps restant; i no deixis cap buit en blanc, perquè no hi ha penalització per error.\n\nA Aprova entrenes exactament aquests formats, amb un botó «Per què?» a cada ítem que t'explica la regla en dues línies i et dona dos ítems bessons per consolidar-la."
+        "h2": "Els deu errors de gramàtica que has de corregir",
+        "text": "1. **Pronoms «en» i «hi»** que falten: *Has pensat en el regal? No, no **hi** he pensat*. Guia: [pronoms en i hi](/ca/guia/pronoms-febles-en-hi-examen-catala).\n2. **«Per» i «per a»**: *treballa **per** guanyar-se la vida*, *un regal **per a** la Marta*. Guia: [per i per a](/ca/guia/per-i-per-a-examen-c1).\n3. **Preposició davant de «que»**: cau sempre. *Estic segur **que** vindrà*, no *segur de que*.\n4. **Relatius**: *la persona **amb qui** parlo*, *el motiu **pel qual** ha vingut*, *la feina **a què** es dedica*.\n5. **«Lo» neutre**: *lo que passa* és **el que passa**.\n6. **Accents diacrítics**: en queden quinze, com ara *és*, *més*, *mà*, *són*, *té* i *ús*. *Dona* i *soc* ja no en porten.\n7. **Verbs velaritzats**: *vulgui*, *pugui*, *sàpiga*, *càpiga*, *visqui*.\n8. **Apòstrof**: *l'examen*, però *la universitat* i *la hipòtesi*, perquè la *i* o la *u* àtones inicials d'un nom femení no s'apostrofen.\n9. **«Ser» i «estar»**: *La reunió **és** a les deu*, *El llibre **és** a la taula*.\n10. **Calcs**: *tenir que*, *donar-se compte*, *a nivell de*. La llista és a [castellanismes més freqüents](/ca/guia/castellanismes-mes-frequents-examen-catala)."
       },
       {
-        "h2": "Morfosintaxi i lèxic: transformar i precisar",
-        "text": "Els dos exercicis de **morfosintaxi** et demanen reescriure frases: passar d'actiu a passiu, substituir un complement per un pronom feble (*Posa el llibre a la taula* → *Posa-l'hi*), canviar el temps verbal o unir dues frases amb un relatiu. Aquí no val «sonar bé»: has de saber la regla, perquè una combinació de pronoms mal escrita (*li ho* / *l'hi*) és error complet.\n\nL'exercici de **lèxic** busca precisió i registre formal: triar entre *provar*, *tastar* i *emprovar*; saber que en català no «es dona suport» a algú amb *recolzar* sinó amb *donar suport*; distingir *nombre* i *número*, *medi* i *mitjà*, *composar* i *compondre*. També hi entren frases fetes i locucions (*a tort i a dret*, *fer el cor fort*).\n\nPer preparar-ho, la millor eina és el **repàs espaiat**: cada ítem que falles torna a sortir just abans que l'oblidis, amb la regla al costat. A Aprova funciona amb l'algorisme FSRS, el mateix model de memòria que fan servir les millors apps de targetes, i cada error teu es converteix en targeta automàticament."
+        "h2": "Com guanyar vocabulari per als exercicis 3 i 4",
+        "text": "El lèxic no s'aprèn amb llistes soltes. Aquestes tres coses donen més resultat:\n\n- **Llegeix premsa en català cada dia** i apunta la paraula *amb la seva companyia*: no *presa*, sinó *prendre una decisió*.\n- **Estudia parelles que es confonen**: *medi* i *mitjà*, *nombre* i *número*, *provar*, *tastar* i *emprovar-se*, *sentir* i *escoltar*.\n- **Aprèn locucions amb un exemple teu**: *a tort i a dret*, *fer-se càrrec de*, *de cap i de nou*, *anar a l'una*.\n\nPer a cada paraula nova, escriu una frase on hi encaixi i una on no. És exactament el que et demana l'exercici 4."
       },
       {
-        "h2": "Pla de treball per a l'ús de la llengua",
-        "text": "Si l'àrea 2 és el teu punt feble (el diagnòstic gratuït de 12 minuts t'ho dirà), aquest és un pla realista de sis setmanes:\n\n- **Setmanes 1 i 2**: pronoms febles (*en*, *hi*, combinacions) i *per/per a*. Deu minuts al dia d'ítems amb explicació.\n- **Setmanes 3 i 4**: accents diacrítics, apostrofació, verbs irregulars. Un dictat curt cada dos dies.\n- **Setmanes 5 i 6**: castellanismes lèxics, relatius, lèxic de precisió. Un exercici de transformació al dia.\n- **Cada setmana**: un bloc complet de 45 ítems amb rellotge d'una hora, per acostumar-te al ritme.\n\nUn simulacre complet al mes és gratis a Aprova; les minisessions diàries i el repàs espaiat també. Si vols simulacres il·limitats i correccions sense límit, Premium costa 9,99 €/mes, 59,99 €/any o 24,99 € el passi de convocatòria de tres mesos, i es cancel·la amb un clic. Si tens menys de tres mesos, segueix [el pla intensiu](/ca/guia/com-aprovar-el-c1-de-catala-en-3-mesos)."
+        "h2": "Un pla de sis setmanes amb deu minuts al dia",
+        "text": "- **Setmanes 1 i 2**: pronoms febles i *per/per a*.\n- **Setmana 3**: relatius i preposicions.\n- **Setmana 4**: verbs, accents i apòstrofs.\n- **Setmanes 5 i 6**: lèxic i castellanismes.\n- **Cada diumenge**: 50 ítems seguits en 45 minuts.\n\nA Aprova practiques amb ítems que porten la regla explicada, amb enllaç a la font. Cada error es guarda i torna uns dies després, abans que se t'oblidi. El [diagnòstic de 12 minuts](/ca/diagnostic) t'indica per quin punt has de començar.\n\nEl diagnòstic és gratuït i no cal registre. Si crees un compte, tens set dies amb tot obert i sense targeta; després tries entre la versió gratuïta i Premium. Els preus són a [aquesta pàgina](/ca/preus).\n\nSi la prova és d'aquí a tres mesos, combina-ho amb [el pla complet per al C1](/ca/guia/com-aprovar-el-c1-de-catala-en-3-mesos)."
       }
     ],
     "es": [
       {
-        "h2": "Cómo es el área 2 del C1: 45 ítems en una hora",
-        "text": "El **uso de la lengua** es el área 2 del C1 y vale el **30 % de la nota**. Dura **una hora** y tiene **45 ítems** repartidos en seis ejercicios: tres de **huecos** (rellenar un texto con la forma correcta: pronombres, preposiciones, verbos, acentos), dos de **morfosintaxis** (transformar frases, elegir la opción correcta entre tres o cuatro) y uno de **léxico** (sinónimos, precisión, fraseología).\n\nNo tiene mínimo propio, pero cuenta para el 65 % global, y en la práctica es el área que **compensa** una redacción o una oral ajustadas. Una persona con 35 de 45 en el uso de la lengua tiene mucho más margen que una con 25.\n\nA diferencia de la escrita y la oral, aquí no hay criterios subjetivos: cada ítem es correcto o no. Eso la convierte en el área más entrenable con repaso espaciado, porque los errores se repiten y son previsibles. El examen completo lo tienes en [examen C1 de catalán 2027](/es/guia/examen-c1-catala-2027-model)."
+        "h2": "Cómo es el área de uso de la lengua",
+        "text": "Son **50 ítems en 45 minutos**, repartidos en cuatro ejercicios, y valen el **20 % de la nota**. No tiene mínimo propio, pero los puntos cuentan para llegar a los 65 sobre 100.\n\n| Ejercicio | Qué hay | Ítems |\n|---|---|---|\n| 1 | Un texto con huecos; escribes tú la palabra (preposiciones, pronombres, relativos, conectores) | 15 |\n| 2 | Un texto con huecos y tres opciones para elegir | 10 |\n| 3 | Léxico: de tres opciones, eliges **las dos** que son buenas | 10 |\n| 4 | Léxico: eliges el único contexto, de tres, donde encaja una palabra o expresión | 15 |\n\nLa mitad del área es **vocabulario**. Si solo repasas gramática, preparas 25 ítems de 50. Dónde encaja dentro del examen está en [examen C1 de catalán 2027](/es/guia/examen-c1-catala-2027-model)."
       },
       {
-        "h2": "Los diez errores que más puntos hacen perder",
-        "text": "Después de corregir miles de ítems, el patrón es claro. Estos son los diez puntos que más a menudo fallan los candidatos al C1:\n\n1. **Pronombres débiles *en* e *hi***: olvidarlos (*No ho sé, no ho he pensat* por *No ho sé, no hi he pensat*) o ponerlos de más.\n2. ***Per* y *per a*** delante de infinitivo y de nombre.\n3. **Acentos diacríticos**: *és/es*, *són/son*, *més/mes*, *té/te*, *dóna* (que ya no lleva desde 2016).\n4. **Castellanismos léxicos**: *tenir que*, *algo*, *donar-se compte*, *a nivell de*, *bueno*.\n5. ***Lo* neutro**: *lo que passa* por *el que passa* / *allò que passa*.\n6. **Ser y estar**: *està content* (correcto) pero *la botiga està tancada* / *és tancada* según el matiz.\n7. **Relativos**: *el qual*, *la qual cosa*, *on*, *qui*; el «que» universal.\n8. **Concordancias del participio** con el pronombre (*les he vistes*).\n9. **Verbos irregulares y velarizados**: *vull/vulgui*, *puc/pugui*, *sàpiga*, *càpiga*.\n10. **Apostrofación y contracciones**: *l'1 de maig*, *la una*, *d'Osca*, *per l'*, *pel*.\n\nCada punto tiene su guía: [pronombres en e hi](/es/guia/pronoms-febles-en-hi-examen-catala), [per y per a](/es/guia/per-i-per-a-examen-c1) y [castellanismos](/es/guia/castellanismes-mes-frequents-examen-catala)."
+        "h2": "Cómo repartir los 45 minutos",
+        "text": "Sale a menos de un minuto por ítem, así que hace falta un orden:\n\n- **Ejercicio 1 (15 min).** Lee el texto entero antes de rellenar nada. Después, en cada hueco, pregúntate qué *clase* de palabra falta: preposición, pronombre, relativo o conector. Fíjate en el verbo que viene después.\n- **Ejercicio 2 (7 min).** Lee la frase con cada una de las tres opciones.\n- **Ejercicio 3 (8 min).** Busca la que **no** encaja. Es más rápido que confirmar dos.\n- **Ejercicio 4 (12 min).** Mira con qué palabras suele ir la expresión y en qué registro.\n- **Últimos 3 minutos.** Repasa que no hayas dejado nada en blanco y que en el ejercicio 3 haya dos respuestas marcadas."
       },
       {
-        "h2": "Cómo son los ejercicios de huecos y cómo atacarlos",
-        "text": "Los tres ejercicios de huecos presentan un texto (a menudo un artículo periodístico o un fragmento divulgativo) con agujeros. Hay tres variantes:\n\n- **Huecos abiertos**: no hay opciones. Tienes que escribir la forma correcta del verbo, el pronombre, la preposición o el artículo. Aquí se castigan la ortografía y los acentos.\n- **Huecos con opciones**: eliges entre tres o cuatro formas. Los distractores son siempre errores habituales (*per/per a*, *amb/en*, *cap/cap a*).\n- **Huecos de léxico**: eliges la palabra precisa según el contexto y el registro.\n\nLa estrategia: lee **todo el párrafo** antes de rellenar nada, porque un pronombre débil depende de lo que se ha dicho antes; resuelve primero los huecos que sabes seguro y vuelve a los dudosos con el tiempo restante; y no dejes ningún hueco en blanco, porque no hay penalización por error.\n\nEn Aprova entrenas exactamente estos formatos, con un botón «¿Por qué?» en cada ítem que te explica la regla en dos líneas y te da dos ítems gemelos para consolidarla."
+        "h2": "Los diez errores de gramática que tienes que quitarte",
+        "text": "1. **Pronombres «en» e «hi»** que faltan: *Has pensat en el regal? No, no **hi** he pensat*. Guía: [pronombres en e hi](/es/guia/pronoms-febles-en-hi-examen-catala).\n2. **«Per» y «per a»**: *treballa **per** guanyar-se la vida*, *un regal **per a** la Marta*. Guía: [per y per a](/es/guia/per-i-per-a-examen-c1).\n3. **Preposición delante de «que»**: cae siempre. *Estic segur **que** vindrà*, no *segur de que*.\n4. **Relativos**: *la persona **amb qui** parlo*, *el motiu **pel qual** ha vingut*, *la feina **a què** es dedica*.\n5. **«Lo» neutro**: *lo que passa* es **el que passa**.\n6. **Acentos diacríticos**: quedan quince, como *és*, *més*, *mà*, *són*, *té* y *ús*. *Dona* y *soc* ya no lo llevan.\n7. **Verbos velarizados**: *vulgui*, *pugui*, *sàpiga*, *càpiga*, *visqui*.\n8. **Apóstrofo**: *l'examen*, pero *la universitat* y *la hipòtesi*, porque la *i* o la *u* átonas iniciales de un nombre femenino no se apostrofan.\n9. **«Ser» y «estar»**: *La reunió **és** a les deu*, *El llibre **és** a la taula*.\n10. **Calcos**: *tenir que*, *donar-se compte*, *a nivell de*. La lista está en [castellanismos más frecuentes](/es/guia/castellanismes-mes-frequents-examen-catala)."
       },
       {
-        "h2": "Morfosintaxis y léxico: transformar y precisar",
-        "text": "Los dos ejercicios de **morfosintaxis** te piden reescribir frases: pasar de activa a pasiva, sustituir un complemento por un pronombre débil (*Posa el llibre a la taula* → *Posa-l'hi*), cambiar el tiempo verbal o unir dos frases con un relativo. Aquí no vale «sonar bien»: tienes que saber la regla, porque una combinación de pronombres mal escrita (*li ho* / *l'hi*) es error completo.\n\nEl ejercicio de **léxico** busca precisión y registro formal: elegir entre *provar*, *tastar* y *emprovar*; saber que en catalán no «se apoya» a alguien con *recolzar* sino con *donar suport*; distinguir *nombre* y *número*, *medi* y *mitjà*, *composar* y *compondre*. También entran frases hechas y locuciones (*a tort i a dret*, *fer el cor fort*).\n\nPara prepararlo, la mejor herramienta es el **repaso espaciado**: cada ítem que fallas vuelve a salir justo antes de que lo olvides, con la regla al lado. En Aprova funciona con el algoritmo FSRS, el mismo modelo de memoria que usan las mejores apps de tarjetas, y cada error tuyo se convierte en tarjeta automáticamente."
+        "h2": "Cómo ganar vocabulario para los ejercicios 3 y 4",
+        "text": "El léxico no se aprende con listas sueltas. Estas tres cosas dan más resultado:\n\n- **Lee prensa en catalán cada día** y apunta la palabra *con su compañía*: no *presa*, sino *prendre una decisió*.\n- **Estudia parejas que se confunden**: *medi* y *mitjà*, *nombre* y *número*, *provar*, *tastar* y *emprovar-se*, *sentir* y *escoltar*.\n- **Aprende locuciones con un ejemplo tuyo**: *a tort i a dret*, *fer-se càrrec de*, *de cap i de nou*, *anar a l'una*.\n\nPara cada palabra nueva, escribe una frase donde encaje y otra donde no. Es exactamente lo que te pide el ejercicio 4."
       },
       {
-        "h2": "Plan de trabajo para el uso de la lengua",
-        "text": "Si el área 2 es tu punto débil (el diagnóstico gratuito de 12 minutos te lo dirá), este es un plan realista de seis semanas:\n\n- **Semanas 1 y 2**: pronombres débiles (*en*, *hi*, combinaciones) y *per/per a*. Diez minutos al día de ítems con explicación.\n- **Semanas 3 y 4**: acentos diacríticos, apostrofación, verbos irregulares. Un dictado corto cada dos días.\n- **Semanas 5 y 6**: castellanismos léxicos, relativos, léxico de precisión. Un ejercicio de transformación al día.\n- **Cada semana**: un bloque completo de 45 ítems con reloj de una hora, para acostumbrarte al ritmo.\n\nUn simulacro completo al mes es gratis en Aprova; las minisesiones diarias y el repaso espaciado también. Si quieres simulacros ilimitados y correcciones sin límite, Premium cuesta 9,99 €/mes, 59,99 €/año o 24,99 € el pase de convocatoria de tres meses, y se cancela con un clic. Si tienes menos de tres meses, sigue [el plan intensivo](/es/guia/com-aprovar-el-c1-de-catala-en-3-mesos)."
+        "h2": "Un plan de seis semanas con diez minutos al día",
+        "text": "- **Semanas 1 y 2**: pronombres débiles y *per/per a*.\n- **Semana 3**: relativos y preposiciones.\n- **Semana 4**: verbos, acentos y apóstrofos.\n- **Semanas 5 y 6**: léxico y castellanismos.\n- **Cada domingo**: 50 ítems seguidos en 45 minutos.\n\nEn Aprova practicas con ítems que llevan la regla explicada, con enlace a la fuente. Cada error se guarda y vuelve unos días después, antes de que se te olvide. El [diagnóstico de 12 minutos](/es/diagnostic) te indica por qué punto tienes que empezar.\n\nEl diagnóstico es gratuito y no hace falta registro. Si creas una cuenta, tienes siete días con todo abierto y sin tarjeta; después eliges entre la versión gratuita y Premium. Los precios están en [esta página](/es/preus).\n\nSi la prueba es dentro de tres meses, combínalo con [el plan completo para el C1](/es/guia/com-aprovar-el-c1-de-catala-en-3-mesos)."
       }
     ]
   },
   "faq": {
     "ca": [
       {
-        "p": "Quants ítems té l'ús de la llengua del C1?",
-        "r": "45 ítems en una hora: tres exercicis de buits, dos de morfosintaxi i un de lèxic. Val el 30 % de la nota."
+        "p": "L'ús de la llengua del C1 té nota mínima?",
+        "r": "No. Val 20 punts dels 100 i no és eliminatori. L'única àrea amb mínim propi és l'escrita: 31,5 punts de 50."
       },
       {
-        "p": "L'ús de la llengua té nota mínima?",
-        "r": "No té mínim propi, però compta per al 65 % global. Els mínims propis són a l'escrita (25 de 40) i a l'oral (19 de 30)."
+        "p": "A l'exercici 3 he de marcar una resposta o dues?",
+        "r": "Dues. De les tres opcions, dues són correctes i una no hi encaixa. Marcar-ne només una és un error freqüent de lectura de l'enunciat."
       },
       {
-        "p": "Resten punts les respostes errònies?",
-        "r": "No hi ha penalització per error a l'ús de la llengua, així que no deixis cap ítem en blanc."
+        "p": "És millor contestar o deixar en blanc?",
+        "r": "El model oficial no esmenta cap descompte per resposta errònia. Llegeix les instruccions del teu quadern el dia de la prova i, si no diuen el contrari, contesta-ho tot."
       },
       {
-        "p": "Com sé quins errors em fan perdre més punts?",
-        "r": "El diagnòstic gratuït d'Aprova, de 12 minuts i sense registre, et dona els tres punts febles d'ús de la llengua i els converteix en targetes de repàs."
+        "p": "«Dona» i «soc» porten accent?",
+        "r": "No. Des de la reforma ortogràfica del 2016 s'escriuen sense: «Dona'm la mà», «Soc de Lleida». Escriure «dóna» o «sóc» compta com a falta."
       }
     ],
     "es": [
       {
-        "p": "¿Cuántos ítems tiene el uso de la lengua del C1?",
-        "r": "45 ítems en una hora: tres ejercicios de huecos, dos de morfosintaxis y uno de léxico. Vale el 30 % de la nota."
+        "p": "¿El uso de la lengua del C1 tiene nota mínima?",
+        "r": "No. Vale 20 puntos de los 100 y no es eliminatorio. La única área con mínimo propio es la escrita: 31,5 puntos de 50."
       },
       {
-        "p": "¿El uso de la lengua tiene nota mínima?",
-        "r": "No tiene mínimo propio, pero cuenta para el 65 % global. Los mínimos propios están en la escrita (25 de 40) y en la oral (19 de 30)."
+        "p": "¿En el ejercicio 3 tengo que marcar una respuesta o dos?",
+        "r": "Dos. De las tres opciones, dos son correctas y una no encaja. Marcar solo una es un error frecuente de lectura del enunciado."
       },
       {
-        "p": "¿Restan puntos las respuestas erróneas?",
-        "r": "No hay penalización por error en el uso de la lengua, así que no dejes ningún ítem en blanco."
+        "p": "¿Es mejor contestar o dejar en blanco?",
+        "r": "El modelo oficial no menciona ningún descuento por respuesta errónea. Lee las instrucciones de tu cuaderno el día de la prueba y, si no dicen lo contrario, contéstalo todo."
       },
       {
-        "p": "¿Cómo sé qué errores me hacen perder más puntos?",
-        "r": "El diagnóstico gratuito de Aprova, de 12 minutos y sin registro, te da los tres puntos débiles de uso de la lengua y los convierte en tarjetas de repaso."
+        "p": "¿«Dona» y «soc» llevan acento?",
+        "r": "No. Desde la reforma ortográfica de 2016 se escriben sin él: «Dona'm la mà», «Soc de Lleida». Escribir «dóna» o «sóc» cuenta como falta."
       }
     ]
   },
   "cta": {
-    "ca": "Fes el diagnòstic gratuït: en 12 minuts saps la teva probabilitat d'aprovar.",
-    "es": "Haz el diagnóstico gratuito: en 12 minutos sabes tu probabilidad de aprobar."
+    "ca": "Fes el diagnòstic gratuït: en 12 minuts saps la teva probabilitat d'aprovar la part escrita.",
+    "es": "Haz el diagnóstico gratuito: en 12 minutos sabes tu probabilidad de aprobar la parte escrita."
   },
-  "revisio": "sessio"
+  "revisio": "sessio",
+  "actualitzat": "2026-12-23"
 }

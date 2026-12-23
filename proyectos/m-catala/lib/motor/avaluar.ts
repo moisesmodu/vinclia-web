@@ -1,13 +1,16 @@
 import type { Item } from '../tipos';
 
-/** Normalització per comparar respostes: majúscules, apòstrofs tipogràfics, espais i puntuació final. */
+/** Normalització per comparar respostes: majúscules, NFC, apòstrofs, guionets i punts volats de qualsevol teclat, espais i puntuació final.
+ *  Els accents, la l·l i el guionet es conserven: són part de la resposta. */
 export function normalitzar(s: string): string {
-  return s.normalize('NFC').replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ').replace(/\s*'\s*/g, "'").replace(/[.!?;:,]+$/g, '').trim().toLowerCase();
+  return s.normalize('NFC').replace(/[\u00ad\u200b-\u200d\ufeff]/g, '')
+    .replace(/[’‘`´ʼʹ′＇]/g, "'").replace(/[‐‑‒−]/g, '-').replace(/ŀ/g, 'l·').replace(/Ŀ/g, 'L·').replace(/[•∙⋅‧・]/g, '·')
+    .replace(/\s+/g, ' ').replace(/\s*'\s*/g, "'").replace(/ ([,;:.!?])/g, '$1').trim().replace(/[\s.!?;:,…]+$/g, '').toLowerCase();
 }
 
 export const senseAccents = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-export type Avaluacio = { correcte: boolean; esperada: string[]; detall?: { paraula: string; ok: boolean }[]; precisio?: number; quasi?: boolean };
+export type Avaluacio = { correcte: boolean; esperada: string[]; detall?: { paraula: string; ok: boolean }[]; precisio?: number; errades?: number; quasi?: boolean };
 
 /** Opcions de comparació paraula a paraula. `tolerancia` = lletres de diferència (Levenshtein) admeses en paraules de més de
  *  `minLletres` lletres; `ignorarAccents` compara sense diacrítics (només per detectar el cas «només accents», mai per donar per bo). */
@@ -16,10 +19,10 @@ export type OpcionsAlineament = { tolerancia?: number; minLletres?: number; igno
 /** Corregeix una resposta segons el tipus d'ítem. `quasi` = només difereix en accents (es marca incorrecte però s'explica: «només accents»).
  *  - Opcions: índex exacte.
  *  - Dictat: comparació paraula a paraula **exacta** (tolerància 0): els accents, b/v, s/ss, l·l i apòstrofs són precisament el que
- *    s'avalua; correcte si ≥ 90 % de les paraules coincideixen.
- *  - Transformació: igualtat exacta amb alguna forma acceptada; si no, s'admet 1 lletra de diferència només en paraules de més de 8 lletres
- *    (errades de tecleig en formes llargues) i mai quan la diferència és només un accent.
- *  - Buits i resta: igualtat exacta després de normalitzar. */
+ *    s'avalua. Una sola paraula malament ja és una errada (i torna al repàs).
+ *    Una paraula de més, també: «ahir ahir» no és el text dictat.
+ *  - Transformació: igualtat exacta amb alguna forma acceptada; si no, s'admet una errada de tecleig evident (`esErradaDeTecleig`).
+ *  - Buits i resta: igualtat exacta després de normalitzar. Si el buit és un tros de paraula («guarda-___»), també val la paraula sencera. */
 export function avaluar(item: Item, resposta: string | number | null): Avaluacio {
   if (Array.isArray(item.opcions)) {
     const idx = typeof resposta === 'number' ? resposta : item.opcions.findIndex((o) => normalitzar(o) === normalitzar(String(resposta ?? '')));
@@ -31,34 +34,48 @@ export function avaluar(item: Item, resposta: string | number | null): Avaluacio
     const escrit = String(resposta ?? '');
     const detall = alinearParaules(objectiu, escrit, { tolerancia: 0 });
     const ok = detall.filter((d) => d.ok).length;
-    const precisio = detall.length ? ok / detall.length : 0;
-    const correcte = precisio >= 0.9 && detall.length > 0;
-    let quasi = false;
-    if (!correcte && detall.length) {
-      const senseAcc = alinearParaules(objectiu, escrit, { tolerancia: 0, ignorarAccents: true });
-      quasi = senseAcc.filter((d) => d.ok).length / senseAcc.length >= 0.9;
-    }
-    return { correcte, esperada: [objectiu], detall, precisio, quasi };
+    const falten = detall.length - ok;
+    const sobren = Math.max(0, paraulesDe(escrit, true).length - ok - falten); // les que no substitueixen cap paraula que falta
+    const correcte = ok === detall.length && detall.length > 0 && !sobren;
+    const quasi = !correcte && !sobren && detall.length > 0 && alinearParaules(objectiu, escrit, { tolerancia: 0, ignorarAccents: true }).every((d) => d.ok);
+    return { correcte, esperada: [objectiu], detall, precisio: detall.length ? ok / (detall.length + sobren) : 0, errades: falten + sobren, quasi };
   }
   const acceptades = ([] as string[]).concat(item.resposta as string | string[]).concat(item.variants ?? []);
   const r = normalitzar(String(resposta ?? ''));
   let ok = acceptades.some((a) => normalitzar(a) === r);
+  if (!ok && r && item.tipus === 'buits') {
+    const tros = item.enunciat?.match(/[^\s«»"()]*___[^\s«»"()]*/)?.[0] ?? '___';
+    if (tros !== '___') ok = acceptades.some((a) => normalitzar(tros.replace('___', a)) === r || (tros.includes('-___') && `-${normalitzar(a)}` === r) || (tros.includes('___-') && `${normalitzar(a)}-` === r));
+  }
   if (!ok && item.tipus === 'transformacio') ok = acceptades.some((a) => igualsAmbTolerancia(normalitzar(a), r));
   const quasi = !ok && acceptades.some((a) => senseAccents(normalitzar(a)) === senseAccents(r));
   return { correcte: ok, esperada: acceptades, quasi };
 }
 
-/** Dues frases són «iguals amb tolerància» si tenen les mateixes paraules i cada parella coincideix o bé difereix en una sola lletra en una
- *  paraula de més de 8 lletres, sempre que la diferència no sigui només d'accents. */
+/** Errada de tecleig evident en una paraula de més de 8 lletres: s'ha menjat o s'ha repetit una «a», «e» o «o» sense accent abans de les dues
+ *  últimes lletres («comunicrà» per «comunicarà»). Res més: canviar una lletra o tocar la terminació és una altra forma del verb
+ *  («comunicaré»), i una consonant de menys és una falta d'ortografia («necesita»), que és el que s'avalua. */
+export function esErradaDeTecleig(a: string, b: string, minLletres = 8): boolean {
+  const [llarga, curta] = a.length > b.length ? [a, b] : [b, a];
+  if (llarga.length - curta.length !== 1 || curta.length <= minLletres) return false;
+  let i = 0;
+  while (i < curta.length && llarga[i] === curta[i]) i++;
+  return llarga.slice(i + 1) === curta.slice(i) && 'aeo'.includes(llarga[i]) && i <= llarga.length - 3 && llarga[i] !== llarga[i - 1];
+}
+
+/** Dues frases són «iguals amb tolerància» si tenen les mateixes paraules i cada parella coincideix o només hi ha una errada de tecleig. */
 export function igualsAmbTolerancia(a: string, b: string, minLletres = 8): boolean {
   const ta = a.split(/\s+/).filter(Boolean), tb = b.split(/\s+/).filter(Boolean);
-  if (ta.length !== tb.length) return false;
-  return ta.every((x, i) => {
-    const y = tb[i];
-    if (x === y) return true;
-    if (senseAccents(x) === senseAccents(y)) return false; // només accents: no s'admet
-    return x.length > minLletres && y.length > minLletres && levenshtein(x, y) <= 1;
-  });
+  return ta.length === tb.length && ta.every((x, i) => x === tb[i] || esErradaDeTecleig(x, tb[i], minLletres));
+}
+
+/** Paraules d'un text ja normalitzades. `exacte` (dictat): la l·l i el guionet formen part de la paraula. Sense (reconeixement de veu): el
+ *  reconeixedor no els escriu, de manera que no compten. */
+export function paraulesDe(s: string, exacte = false): string[] {
+  const n = normalitzar(s);
+  return exacte
+    ? n.replace(/[^\p{L}\p{N}'· -]/gu, ' ').split(/\s+/).map((x) => x.replace(/^-+|-+$/g, '')).filter((x) => /[\p{L}\p{N}]/u.test(x))
+    : n.replace(/[^\p{L}\p{N}' -]/gu, '').split(/[\s-]+/).filter(Boolean);
 }
 
 /** Alineament per paraules (LCS) entre l'objectiu i el que s'ha escrit o reconegut. Per defecte (alineació de l'ASR a l'oral) tolera una
@@ -66,8 +83,7 @@ export function igualsAmbTolerancia(a: string, b: string, minLletres = 8): boole
 export function alinearParaules(objectiu: string, escrit: string, opcions: OpcionsAlineament = {}): { paraula: string; ok: boolean }[] {
   const { tolerancia = 1, minLletres = 5, ignorarAccents = false } = opcions;
   const prep = (s: string) => (ignorarAccents ? senseAccents(s) : s);
-  const tok = (s: string) => normalitzar(s).replace(/[^\p{L}\p{N}' -]/gu, '').split(/[\s-]+/).filter(Boolean);
-  const a = tok(objectiu), b = tok(escrit);
+  const a = paraulesDe(objectiu, tolerancia === 0), b = paraulesDe(escrit, tolerancia === 0);
   const igual = (x: string, y: string) => { const px = prep(x), py = prep(y); return px === py || (tolerancia > 0 && px.length > minLletres && levenshtein(px, py) <= tolerancia); };
   const n = a.length, m = b.length;
   const L: number[][] = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));

@@ -64,7 +64,7 @@ Fet a Lleida · Preu clar · Cancel·la amb un clic
 2. «Avui: 15 minuts» · Un pla cap a la data del teu examen.
 3. «3 errors prioritaris i la regla» · Correcció de la redacció en menys d'un minut.
 4. «Examinador de veu catalana» · Simulacre oral amb nota per criteris.
-5. «Gratis: 1 simulacre al mes» · Premium 9,99 €/mes · Cancel·la amb un clic.
+5. «Gratis: diagnòstic i 7 dies de tot» · Premium 9,99 €/mes · Cancel·la amb un clic.
 
 **Paraules clau (per a l'ASO; Play no té camp propi, van al text)**
 certificat de català, C1 català, B2 català, B1 català, nivell C, examen de català, suficiència, Política Lingüística, oposicions Catalunya, simulacre català, corrector català, pronoms febles, castellanismes
@@ -129,7 +129,7 @@ Hecho en Lleida · Precio claro · Cancela en un clic
 2. «Hoy: 15 minutos» · Un plan hacia la fecha de tu examen.
 3. «3 errores prioritarios y la regla» · Corrección de la redacción en menos de un minuto.
 4. «Examinador de voz catalana» · Simulacro oral con nota por criterios.
-5. «Gratis: 1 simulacro al mes» · Premium 9,99 €/mes · Cancela en un clic.
+5. «Gratis: diagnóstico y 7 días de todo» · Premium 9,99 €/mes · Cancela en un clic.
 
 **Palabras clave**
 certificado de catalán, C1 catalán, B2 catalán, B1 catalán, nivel C catalán, examen de catalán, suficiencia, oposiciones Cataluña, catalán para oposiciones, simulacro catalán, corrector catalán, aprender catalán, test de nivel de catalán

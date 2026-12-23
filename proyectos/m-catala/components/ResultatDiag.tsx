@@ -14,14 +14,16 @@ export default function ResultatDiag({ idioma, resultat, examen, punts, sons, co
   const nomArea = (id: string) => examen.arees.find((x) => x.id === id)?.nom[idioma] ?? id;
   const nomPunt = (id: string) => punts.find((x) => x.id === id)?.nom[idioma] ?? id;
   const frase = fraseResultat(resultat, examen, idioma, nomArea, nomPunt);
+  const senseOral = resultat.oralMesurat === false;
+  const escritSenseNota = resultat.arees.some((a) => a.id === 'escrit' && a.estimada);
   const llindar = examen.aptoGlobal ?? examen.parts.escrita.minim ?? 60;
   return (
     <div>
       {!compacte ? <>
-        <Dial valor={resultat.probabilitat} etiqueta={((resultat as { oralMesurat?: boolean }).oralMesurat === false ? t(idioma).nou.probEscrita : d.probabilitat).toLowerCase()} llindar={llindar} />
+        <Dial valor={resultat.probabilitat} etiqueta={senseOral ? t(idioma).nou.probEscrita : d.probabilitat} llindar={llindar} />
         <div className="mx-auto mt-3 flex max-w-[40ch] items-start justify-center gap-3"><Volat mida={44} postura={resultat.probabilitat >= llindar ? 'content' : 'pensa'} aterra className="mt-0.5 shrink-0" /><p className="text-left text-[19px] leading-snug">{frase}</p></div>
         <p className="mt-2 text-center text-[13px] text-terciari">{examen.curt} · {d.repetir}</p>
-        {(resultat as { oralMesurat?: boolean }).oralMesurat === false ? <p className="mx-auto mt-2 max-w-[44ch] text-center text-[14px] text-secundari">{t(idioma).nou.oralNoMesurat}</p> : null}
+        {senseOral ? <p className="mx-auto mt-2 max-w-[44ch] text-center text-[14px] text-secundari">{t(idioma).nou.oralNoMesurat}</p> : null}
       </> : null}
 
       <div className={`${compacte ? '' : 'mt-8'} grid gap-5`}>
@@ -30,12 +32,13 @@ export default function ResultatDiag({ idioma, resultat, examen, punts, sons, co
           const part = examen.parts[def.part];
           const minim = a.minim ?? part.minim ?? undefined;
           const punts2 = def.puntsMax ? Math.round((a.nota / 100) * def.puntsMax * 2) / 2 : undefined;
-          return <Escala key={a.id} nom={def.nom[idioma]} valor={a.nota} minim={minim} punts={punts2} max={def.puntsMax} extra={a.estimada ? <span className="xip ml-2 align-middle">{t(idioma).simulacre.estimat.replace(/[()]/g, '')}</span> : null} />;
+          return <Escala key={a.id} nom={def.nom[idioma]} valor={a.estimada ? null : a.nota} buit={t(idioma).nou.noMesurat} minim={minim} llindar={llindar} punts={punts2} max={def.puntsMax}  />;
         })}
+        {escritSenseNota ? <p className="text-[14px] text-secundari">{t(idioma).nou.escritSenseNota}</p> : null}
       </div>
-      <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-1 text-[15px] sm:grid-cols-3">
-        {(['escrita', 'oral'] as const).map((p) => <div key={p} className="flex items-baseline justify-between border-b border-linia py-2"><dt className="text-secundari">{t(idioma).simulacre.part[p]}{resultat.parts[p].estimada || (p === 'oral' && (resultat as { oralMesurat?: boolean }).oralMesurat === false) ? <span className="xip ml-2">{t(idioma).simulacre.estimat.replace(/[()]/g, '')}</span> : null}</dt><dd className="num text-[17px]"><span className={resultat.parts[p].estimada || (p === 'oral' && (resultat as { oralMesurat?: boolean }).oralMesurat === false) ? 'text-terciari' : resultat.parts[p].ok ? 'text-apte' : 'text-vermell'}>{resultat.parts[p].nota} %</span>{resultat.parts[p].minim !== null ? <span className="text-[13px] font-normal text-terciari"> / {resultat.parts[p].minim}</span> : null}</dd></div>)}
-        {examen.aptoGlobal ? <div className="flex items-baseline justify-between border-b border-linia py-2"><dt className="text-secundari">{t(idioma).simulacre.global}</dt><dd className="num text-[17px]"><span className={resultat.global >= examen.aptoGlobal ? 'text-apte' : 'text-vermell'}>{resultat.global} %</span><span className="text-[13px] font-normal text-terciari"> / {examen.aptoGlobal}</span></dd></div> : null}
+      <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-1 text-[15px] ">
+        {(['escrita', 'oral'] as const).filter((p) => !resultat.parts[p].estimada).map((p) => <Fila key={p} nom={t(idioma).simulacre.part[p]} nota={resultat.parts[p].nota} minim={resultat.parts[p].minim} llindar={llindar} />)}
+        {examen.aptoGlobal && !escritSenseNota ? <Fila nom={senseOral ? `${t(idioma).simulacre.global} (${t(idioma).simulacre.part.escrita.toLowerCase()})` : t(idioma).simulacre.global} nota={senseOral ? resultat.globalEscrit ?? resultat.global : resultat.global} minim={examen.aptoGlobal} llindar={llindar} /> : null}
       </dl>
 
       {resultat.febles.length || resultat.sons.length ? <div className="mt-8 grid gap-8 sm:grid-cols-2">
@@ -55,4 +58,8 @@ export default function ResultatDiag({ idioma, resultat, examen, punts, sons, co
       </> : null}
     </div>
   );
+}
+
+function Fila({ nom, nota, minim, llindar }: { nom: string; nota: number; minim: number | null; llindar: number }) {
+  return <div className="flex items-baseline justify-between gap-3 border-b border-linia py-2"><dt className="text-secundari">{nom}</dt><dd className="num shrink-0 text-[17px]"><span className={nota >= (minim ?? llindar) ? 'text-apte' : 'text-vermell'}>{nota} %</span>{minim !== null ? <span className="text-[13px] font-normal text-terciari"> / {minim}</span> : null}</dd></div>;
 }

@@ -2,17 +2,22 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { meta } from '@/lib/meta';
 import { esIdioma, t } from '@/lib/i18n';
-import { marca, examens, nivellsActius, pais, preu, BANC, convocatories, urlBase } from '@/lib/datos';
+import { marca, examens, nivellsActius, pais, preu, BANC, convocatories, urlBase, guiaExamen } from '@/lib/datos';
+import { requisitsApte } from '@/lib/apte';
+import { jsonLd } from '@/lib/seo';
 import type { Idioma, Nivell } from '@/lib/tipos';
 import DemoItem from '@/components/DemoItem';
 import BotoSeguir from '@/components/BotoSeguir';
 import Volat from '@/components/Volat';
+import ExempleCorreccio from '@/components/ExempleCorreccio';
 
 export const revalidate = 86400; // els comptes enrere de les inscripcions es refan cada dia
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params; const l = (esIdioma(lang) ? lang : 'ca') as Idioma;
-  return { ...meta(l, '', t(l).nou.heroTitol, t(l).nou.heroText), title: { absolute: `${marca.nombre} · ${t(l).nou.heroTitol}` } };
+  return { ...meta(l, '', t(l).nou.heroTitol, l === 'ca'
+    ? 'Test de nivell de català gratis en 12 minuts: probabilitat d\'aprovar el B1, el B2 o el C1, nota per àrea i què has de treballar. Sense registre.'
+    : 'Test de nivel de catalán gratis en 12 minutos: probabilidad de aprobar el B1, el B2 o el C1, nota por área y qué debes trabajar. Sin registro.'), title: { absolute: `${marca.nombre} · ${t(l).nou.heroTitol}` } };
 }
 
 /** Portada: el ganxo és la necessitat (taxa, mesos, plaça) amb la data real de la propera inscripció, i una pregunta real per respondre. */
@@ -30,7 +35,7 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
   const dies = (iso: string) => Math.round((new Date(iso).getTime() - avui.getTime()) / 86400000);
   const data = (iso: string) => new Intl.DateTimeFormat(idioma === 'ca' ? 'ca-ES' : 'es-ES', { day: 'numeric', month: 'long' }).format(new Date(iso));
   const properes = nivellsActius().map((niv: Nivell) => {
-    const c = convocatories.filter((x) => (x.nivell === niv || x.nivells?.includes(niv)) && x.inscripcio && dies(x.inscripcio.fi) >= 0).sort((a, b) => a.inscripcio!.inici.localeCompare(b.inscripcio!.inici))[0];
+    const c = convocatories.filter((x) => x.organisme === 'dpl' && (x.nivell === niv || x.nivells?.includes(niv)) && x.inscripcio && dies(x.inscripcio.fi) >= 0).sort((a, b) => a.inscripcio!.inici.localeCompare(b.inscripcio!.inici))[0];
     return c ? { niv, c } : null;
   }).filter(Boolean) as { niv: Nivell; c: (typeof convocatories)[number] }[];
   const agrupades = properes.reduce<{ nivs: Nivell[]; c: (typeof convocatories)[number] }[]>((acc, { niv, c }) => {
@@ -43,12 +48,12 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
     { '@type': 'Organization', '@id': `${base}/#org`, name: marca.nombre, url: base, logo: `${base}/icons/icon-512.png`, slogan: marca.lema[idioma], address: { '@type': 'PostalAddress', addressLocality: 'Lleida', addressCountry: 'ES' } },
     { '@type': 'WebSite', '@id': `${base}/#web`, url: `${base}/${idioma}`, name: marca.nombre, inLanguage: idioma === 'ca' ? 'ca' : 'es', publisher: { '@id': `${base}/#org` } },
     { '@type': 'WebApplication', name: marca.nombre, url: `${base}/${idioma}`, applicationCategory: 'EducationalApplication', operatingSystem: 'Web', inLanguage: ['ca', 'es'], description: n.heroText, publisher: { '@id': `${base}/#org` },
-      offers: [{ '@type': 'Offer', name: idioma === 'ca' ? 'Diagnòstic' : 'Diagnóstico', price: '0', priceCurrency: 'EUR' }, ...pais.planes.map((p) => ({ '@type': 'Offer', name: d.preus.plans[p.id] ?? p.id, price: (p.importe / 100).toFixed(2), priceCurrency: 'EUR' }))] },
+      offers: [{ '@type': 'Offer', name: idioma === 'ca' ? 'Diagnòstic' : 'Diagnóstico', price: '0', priceCurrency: 'EUR' }, ...pais.planes.filter((p) => p.activo).map((p) => ({ '@type': 'Offer', name: d.preus.plans[p.id] ?? p.id, price: (p.importe / 100).toFixed(2), priceCurrency: 'EUR' }))] },
   ] };
 
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonld).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(jsonld)} />
       {/* Portada: llibreta quadriculada de boli; en Volat és el punt final de la frase */}
       <section className="quadricula-boli text-white">
         <div className="contenedor-portada flow-root pt-12 sm:pt-20 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,460px)] lg:items-center lg:gap-12 lg:pb-20">
@@ -70,7 +75,8 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
       {demo && regla ? <div className="h-10 sm:h-14 lg:hidden" aria-hidden="true" /> : null}
 
       <div className="contenedor-portada">
-        <div className="lg:grid lg:grid-cols-2 lg:gap-16">
+        <ExempleCorreccio idioma={idioma} />
+        <div className="linia lg:grid lg:grid-cols-2 lg:gap-16">
           {/* Properes inscripcions: la data real, el compte enrere i la taxa */}
           {agrupades.length ? <section className="seccio">
             <h2>{n.properes}</h2>
@@ -116,13 +122,14 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
 
         <section className="seccio linia">
           <h2>{h.examens}</h2>
-          <div className="mt-5 grid gap-x-10 gap-y-6 sm:grid-cols-2">
-            {(['B1', 'B2', 'C1', 'C2'] as const).map((nv) => { const e = examens[nv]; return (
+          <div className="mt-5 grid gap-x-10 gap-y-6 md:grid-cols-3">
+            {nivellsActius().map((nv) => { const e = examens[nv]; return (
               <div key={nv} className="border-t-[1.5px] border-tinta pt-3">
-                <div className="flex items-baseline justify-between"><span className="num text-[32px]">{nv}</span>{!e.actiu ? <span className="xip">{d.comencar.proximament}</span> : null}</div>
+                <div className="flex items-baseline justify-between"><span className="num text-[32px]">{nv}</span></div>
                 <p className="mt-1 text-[15px] text-secundari">{e.usos[idioma]}</p>
                 <ul className="mt-3 space-y-1 text-[14px]">{e.arees.map((a) => <li key={a.id} className="flex justify-between gap-2"><span className="min-w-0 truncate">{a.nom[idioma].replace(/^Àrea \d · |^Área \d · /, '')}</span><span className="num shrink-0">{String(a.pes).replace(".", ",")} %</span></li>)}</ul>
-                <p className="mt-3 text-[13px] text-terciari">{idioma === 'ca' ? 'Apte' : 'Apto'}: {e.aptoGlobal ? `${e.aptoGlobal} % global` : ''}{e.parts.escrita.minim ? `${e.aptoGlobal ? ' i ' : ''}${e.parts.escrita.minim} % ${idioma === 'ca' ? 'escrita i' : 'escrita y'} ${e.parts.oral.minim} % oral` : ''}{e.parts.escrita.minimPunts ? ` · ${e.parts.escrita.minimPunts} ${idioma === 'ca' ? 'i' : 'y'} ${e.parts.oral.minimPunts} ${idioma === 'ca' ? 'punts' : 'puntos'}` : ''}</p>
+                <p className="mt-3 text-[14px] text-secundari">{d.simulacre.perApte(requisitsApte(e, idioma))}</p>
+                <Link href={l(guiaExamen(nv))} className="mt-2 inline-flex min-h-11 items-center text-[15px] underline">{d.simulacre.comEs(nv)}</Link>
               </div>); })}
           </div>
         </section>
@@ -131,8 +138,8 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
           <div><h2>{h.per}</h2><ul className="mt-4 space-y-2 text-[16px] leading-relaxed">{h.perLlista.map((x) => <li key={x} className="border-l-[3px] border-boli pl-3">{x}</li>)}</ul></div>
           <div>
             <h2>{n.unPreu}</h2>
-            <p className="mt-4 text-[16px] leading-relaxed">{d.preus.gratisTitol}: {d.preus.gratis.slice(0, 3).join(', ').toLowerCase()}.</p>
-            <p className="mt-2 text-[16px] leading-relaxed">Premium: <span className="num text-[22px]">{preu(999)}</span> {n.perMes}, <span className="num text-[22px]">{preu(anual.importe)}</span> {n.perAny} {idioma === 'ca' ? 'o passi de convocatòria' : 'o pase de convocatoria'} <span className="num text-[22px]">{preu(2499)}</span>.</p>
+            <p className="mt-4 text-[16px] leading-relaxed">{n.gratisFrase}</p>
+            <p className="mt-2 text-[16px] leading-relaxed">Premium: <span className="num text-[22px]">{preu(pais.planes.find((p) => p.id === 'mensual')!.importe)}</span> {n.perMes}, <span className="num text-[22px]">{preu(anual.importe)}</span> {n.perAny} {idioma === 'ca' ? 'o passi de convocatòria' : 'o pase de convocatoria'} <span className="num text-[22px]">{preu(pais.planes.find((p) => p.id === 'pase')!.importe)}</span>.</p>
             <p className="mt-2 text-[14px] text-terciari">{d.preus.ivaInclos}. {d.preus.avis}</p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link href={l('/comencar')} className="boton-primari">{h.cta}</Link>
@@ -142,8 +149,8 @@ export default async function Inici({ params }: { params: Promise<{ lang: string
         </section>
 
         <section className="seccio linia">
-          <p className="max-w-[60ch] text-[15px] leading-relaxed text-secundari">{idioma === 'ca' ? `${BANC.resum.total} exercicis, ${Object.keys(BANC.textos).length} textos i ${Object.keys(BANC.tasques).length} tasques escrites, validats amb LanguageTool i revisats per mostreig. Explicacions en català, castellà, anglès, àrab, romanès i francès.` : `${BANC.resum.total} ejercicios, ${Object.keys(BANC.textos).length} textos y ${Object.keys(BANC.tasques).length} tareas escritas, validados con LanguageTool y revisados por muestreo. Explicaciones en catalán, castellano, inglés, árabe, rumano y francés.`}</p>
-          <div className="mt-5 flex flex-wrap gap-2">{nivellsActius().map((nv) => <Link key={nv} href={l(`/guia/examen-${nv.toLowerCase()}-catala-2027${nv === 'C1' ? '-model' : nv === 'B2' ? '-prova' : ''}`)} className="xip no-underline hover:border-boli hover:text-boli">{`Examen ${nv} 2027`}</Link>)}<Link href={l('/convocatories')} className="xip-boli no-underline">{d.nav.convocatories}</Link></div>
+          <p className="max-w-[60ch] text-[15px] leading-relaxed text-secundari">{idioma === 'ca' ? `${BANC.resum.total} exercicis, ${Object.keys(BANC.textos).length} textos i ${Object.keys(BANC.tasques).length} tasques escrites, comprovats amb LanguageTool. Explicacions en català, castellà, anglès, àrab, romanès i francès.` : `${BANC.resum.total} ejercicios, ${Object.keys(BANC.textos).length} textos y ${Object.keys(BANC.tasques).length} tareas escritas, comprobados con LanguageTool. Explicaciones en catalán, castellano, inglés, árabe, rumano y francés.`}</p>
+          <p className="mt-4"><Link href={l('/guia')} className="boton-text">{d.simulacre.totesGuies}</Link></p>
         </section>
       </div>
 

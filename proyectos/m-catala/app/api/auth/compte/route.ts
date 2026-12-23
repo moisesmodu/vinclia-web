@@ -15,7 +15,13 @@ export async function DELETE(req: Request) {
   const b = await req.json().catch(() => null);
   if (!comprobarClave(String(b?.clau ?? '').slice(0, 200), u.hash)) return error('credencials', 401);
   if (modoPago() === 'stripe' && u.subscripcioId) {
-    try { await stripe().subscriptions.cancel(u.subscripcioId); } catch (e) { console.error('esborrar compte: cancel·lació Stripe', e); }
+    // Si no es pot cancel·lar, no s'esborra res: sense compte, la persona continuaria pagant i no ho podria aturar.
+    try {
+      const sub = await stripe().subscriptions.retrieve(u.subscripcioId);
+      if (!['canceled', 'incomplete_expired'].includes(sub.status)) await stripe().subscriptions.cancel(sub.id);
+    } catch (e) {
+      if ((e as { code?: string }).code !== 'resource_missing') { console.error('esborrar compte: cancel·lació Stripe', e); return error('Stripe no respon', 503); }
+    }
   }
   await db.$transaction([
     db.simulacre.deleteMany({ where: { usuariId: u.id } }),

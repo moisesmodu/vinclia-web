@@ -18,7 +18,7 @@ const puntsObjectiu = puntForcat ? [puntForcat] : punts.sort((a, b) => compte[a.
 const reglesDisponibles = Object.values(regles).filter((r) => puntsObjectiu.includes(r.punt) && r.nivells.includes(nivell));
 const esquema = fs.readFileSync(path.join(RAIZ, 'motor', 'ESQUEMA.md'), 'utf8').split('## 3.')[0];
 const exemples = existents.slice(0, 3).map((i) => { const { _f, ...r } = i; return r; });
-const seguent = existents.length + 1;
+const seguent = Math.max(0, ...existents.map((i) => Number(i.id.split('-').at(-1)) || 0)) + 1; // l'id més alt, no el nombre: si n'hi ha d'esborrats, no se'n repeteix cap
 
 const prompt = `Ets filòleg/òloga de català i autor/a de material per al certificat ${nivell} de la Direcció General de Política Lingüística. Escriu ${n} ítems NOUS de tipus "${tipus}" (àrea "us"), en català normatiu, sobre aquests punts del programa: ${puntsObjectiu.join(', ')}, repartits entre aquestes regles (camp "regla"): ${reglesDisponibles.map((r) => `${r.id} (${r.titol.ca})`).join('; ')}.
 Segueix exactament aquest esquema:

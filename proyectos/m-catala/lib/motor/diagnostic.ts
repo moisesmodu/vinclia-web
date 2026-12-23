@@ -35,11 +35,13 @@ export function seguentItem(pool: Item[], respostes: RespostaDiag[], theta: numb
   if (!candidats.length) return null;
   const minVist = Math.min(...candidats.map((i) => puntsVistos.get(i.punt) ?? 0));
   const prioritaris = candidats.filter((i) => (puntsVistos.get(i.punt) ?? 0) === minVist);
-  prioritaris.sort((x, y) => Math.abs(x.dificultat - theta) - Math.abs(y.dificultat - theta) || ((hash(x.id + llavor) % 7) - (hash(y.id + llavor) % 7)));
+  // Dins de la mateixa franja de dificultat (0,25) decideix la llavor del dia: qui repeteix el diagnòstic no es troba els mateixos ítems.
+  const franja = (i: Item) => Math.round(Math.abs(i.dificultat - theta) / 0.25);
+  prioritaris.sort((x, y) => franja(x) - franja(y) || hash(`${llavor}|${x.id}`) - hash(`${llavor}|${y.id}`));
   return prioritaris[0];
 }
 
-function hash(s: string) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
+function hash(s: string) { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); h = Math.imul(h ^ (h >>> 15), 0x5bd1e995); return (h ^ (h >>> 13)) >>> 0; }
 
 /** Actualització de theta: pas decreixent amb el nombre de respostes (aproximació MAP ràpida, suficient per a 12–15 ítems). */
 export function actualitzarTheta(theta: number, r: RespostaDiag, n: number): number {
@@ -77,21 +79,22 @@ export function confiancaPunts(respostes: { punt: string; correcte: boolean }[],
 
 export function puntsFebles(respostes: RespostaDiag[], punts: Punt[], n = 3) {
   const c = confiancaPunts(respostes, punts);
-  const ambDades = c.filter((x) => x.n > 0).sort((a, b) => a.confianca - b.confianca || b.n - a.n);
-  const sense = punts.filter((p) => !ambDades.some((x) => x.punt === p.id)).sort((a, b) => b.pes - a.pes).map((p) => ({ punt: p.id, confianca: 50, n: 0 }));
-  return [...ambDades, ...sense].slice(0, n).map(({ punt, confianca }) => ({ punt, confianca }));
+  // Un punt encertat (67) no és més feble que un que no s'ha preguntat (50): s'ordena tot per confiança i, a igualtat, pel que s'ha vist i pel pes.
+  const pes = new Map(punts.map((p) => [p.id, p.pes]));
+  return c.sort((a, b) => a.confianca - b.confianca || b.n - a.n || (pes.get(b.punt) ?? 0) - (pes.get(a.punt) ?? 0)).slice(0, n).map(({ punt, confianca }) => ({ punt, confianca }));
 }
 
 // ---------------------------------------------------------------------------------------------------------------------------------
 // Probabilitat d'aprovar
 // ---------------------------------------------------------------------------------------------------------------------------------
 
-/** Una condició d'aptitud de l'examen, en percentatge: una part sencera (B1/B2: 60 % de l'escrita i 60 % de l'oral), una àrea amb
- *  mínim propi (C1: àrea 1 ≥ 25/40, àrea 3 ≥ 19/30) o el global (C1 ≥ 65 %, C2 ≥ 70 %). */
+/** Una condició d'aptitud de l'examen, en percentatge: una part sencera (B2: 60 % de l'expressió oral i 60 % del conjunt de la resta), una
+ *  àrea amb mínim propi (C1: àrea 1 ≥ 31,5/50) o el global (C1 ≥ 65 %, B1 ≥ 60 %, sense mínims per part). Els valors surten de
+ *  config/examens.json. */
 export type CondicioExamen = { id: string; tipus: 'part' | 'area' | 'global'; part: PartExamen | 'global'; area?: Area; minim: number };
 
 /** Condicions efectives d'un nivell a partir de config/examens.json, sense duplicats: si una part té un mínim i està formada per una sola
- *  àrea que també en té (el cas de l'oral a C1 abans de la correcció de la configuració), només compta la de l'àrea. */
+ *  àrea que també en té, només compta la de l'àrea. */
 export function condicionsExamen(examen: Examen): CondicioExamen[] {
   const res: CondicioExamen[] = [];
   for (const a of examen.arees) if (a.minimPunts && a.puntsMax) res.push({ id: `area:${a.id}`, tipus: 'area', part: a.part, area: a.id, minim: (100 * a.minimPunts) / a.puntsMax });
@@ -110,8 +113,10 @@ export function condicionsExamen(examen: Examen): CondicioExamen[] {
  *  convocatòries. ρ és la correlació entre els errors de les àrees d'un mateix candidat (model d'un factor comú: nivell general i estat
  *  del dia). Amb ρ = 0,5 un candidat exactament a tots els mínims surt al 32–36 %; amb ρ = 0,8, al 40–42 %, que és el que es vol
  *  comunicar («estàs al límit, meitat i meitat») i és coherent amb les correlacions entre components que publiquen els exàmens de
- *  llengua (0,6–0,8). Les mostres són deterministes (llavor derivada de les notes) perquè el resultat no balli entre renderitzats. */
+ *  llengua (0,6–0,8). La llavor és fixa i no depèn de les notes: el resultat no balla entre renderitzats i, com que tots els candidats
+ *  es comparen amb les mateixes mostres, millorar una nota mai fa baixar la probabilitat. */
 export const SIMULACIO = { mostres: 2000, sigma: 9, rho: 0.8 } as const;
+const LLAVOR = 20270508;
 
 function rngMulberry(llavor: number) {
   let a = llavor >>> 0;
@@ -129,8 +134,7 @@ export function simularAprovat(arees: AreaNota[], condicions: CondicioExamen[], 
   const { mostres, sigma, rho } = { ...SIMULACIO, ...opcions };
   const mesurades = arees.filter((a) => !a.estimada);
   if (!mesurades.length || !condicions.length) return 0.5;
-  const llavor = opcions.llavor ?? mesurades.reduce((h, a) => (h * 31 + Math.round(a.nota) + a.id.length) | 0, 7) >>> 0;
-  const r = rngMulberry(llavor);
+  const r = rngMulberry(opcions.llavor ?? LLAVOR);
   const sqRho = Math.sqrt(rho), sqResta = Math.sqrt(1 - rho);
   let ok = 0;
   const mostra = mesurades.map((a) => ({ ...a }));
@@ -150,17 +154,36 @@ export function simularAprovat(arees: AreaNota[], condicions: CondicioExamen[], 
   return ok / mostres;
 }
 
+/** Pes de la nota de lectura del diagnòstic dins de l'àrea que inclou la comprensió lectora, als nivells sense àrea pròpia. */
+export const PES_LECTURA_INTEGRADA = 0.2;
+
+/** Notes vàlides (0–100) per a les àrees que té l'examen. El C1 i el B1 no tenen àrea de comprensió lectora: s'hi avalua dins de «Comprensió
+ *  lectora i expressió escrita» (`escrit`), a través del text que escriu el candidat. Per això el bloc de lectura del diagnòstic hi entra
+ *  amb un pes petit (`PES_LECTURA_INTEGRADA`) i només si l'escrit s'ha mesurat: contestar un test de lectura no demostra que se sàpiga
+ *  redactar, i sense redacció l'àrea continua sense mesurar. */
+export function notesPerExamen(examen: Examen, notes: NotesArea): NotesArea {
+  const res: NotesArea = {};
+  for (const [k, v] of Object.entries(notes) as [Area, unknown][]) if (typeof v === 'number' && Number.isFinite(v)) res[k] = Math.max(0, Math.min(100, v));
+  if (res.lectura !== undefined && !examen.arees.some((a) => a.id === 'lectura')) {
+    if (res.escrit !== undefined) res.escrit = (1 - PES_LECTURA_INTEGRADA) * res.escrit + PES_LECTURA_INTEGRADA * res.lectura;
+    delete res.lectura;
+  }
+  return res;
+}
+
 export type ProbabilitatAprovar = Pick<ResultatDiagnostic, 'probabilitat' | 'global' | 'globalEscrit' | 'oralMesurat' | 'parts' | 'arees' | 'condicions'>;
 
 /** Probabilitat d'aprovar a partir de les notes previstes per àrea (0–100).
  *  - Les condicions surten de `condicionsExamen` (una sola escala, sense comptar l'oral dues vegades).
+ *  - La lectura, al C1 i al B1, compta dins de l'àrea d'escrit (vegeu `notesPerExamen`).
  *  - Si l'oral no s'ha mesurat (`notes.oral` absent): `oralMesurat = false`, les condicions que depenen de l'oral es descarten i el
  *    global que es comprova és el de la part escrita (`globalEscrit`). No s'inventa cap nota oral per a la probabilitat; a `arees`
  *    l'oral apareix amb la mitjana de les àrees mesurades i `estimada: true`, només a títol informatiu.
  *  - Les altres àrees no mesurades (p. ex. comprensió oral sense àudio) s'estimen igual, es marquen `estimada` i no entren a la simulació.
  *  La probabilitat és la fracció de mostres que compleixen totes les condicions alhora (vegeu `SIMULACIO`), acotada a [2, 97]. */
-export function probabilitatAprovar(examen: Examen, notes: NotesArea, opcions: Partial<typeof SIMULACIO> & { llavor?: number } = {}): ProbabilitatAprovar {
-  const mesurades = Object.entries(notes).filter((e): e is [Area, number] => typeof e[1] === 'number');
+export function probabilitatAprovar(examen: Examen, notesBrutes: NotesArea, opcions: Partial<typeof SIMULACIO> & { llavor?: number } = {}): ProbabilitatAprovar {
+  const notes = notesPerExamen(examen, notesBrutes);
+  const mesurades = Object.entries(notes) as [Area, number][];
   const mitjana = mesurades.length ? mesurades.reduce((s, [, v]) => s + v, 0) / mesurades.length : 50;
   const areesNota: AreaNota[] = examen.arees.map((a) => {
     const nota = notes[a.id];
@@ -192,11 +215,11 @@ export function probabilitatAprovar(examen: Examen, notes: NotesArea, opcions: P
 /** Sons difícils per defecte segons la llengua habitual (quan no hi ha dades orals). */
 export function sonsPerDefecte(l1: string, idsDisponibles: string[]): string[] {
   const pref: Record<string, string[]> = {
-    es: ['vocal-neutra', 'e-oberta', 'o-oberta', 'essa-sonora', 'ela-geminada', 'xeix'],
-    ar: ['e-oberta', 'o-oberta', 'vocal-neutra', 'ela-geminada', 'ny', 'xeix'],
-    ro: ['vocal-neutra', 'ela-velar', 'll', 'xeix', 'r-final'],
-    fr: ['ll', 'r-final', 'ela-velar', 'ny', 'essa-sonora'],
-    en: ['e-oberta', 'o-oberta', 'ela-geminada', 'll', 'r-final'],
+    es: ['vocal-neutra', 'e-oberta-tancada', 'o-oberta-tancada', 'essa-sonora', 'ela-geminada', 'xeix'],
+    ar: ['e-oberta-tancada', 'o-oberta-tancada', 'vocal-neutra', 'ela-geminada', 'ny', 'xeix'],
+    ro: ['vocal-neutra', 'ela-velar', 'll', 'xeix', 'r-final-muda'],
+    fr: ['ll', 'r-final-muda', 'ela-velar', 'ny', 'essa-sonora'],
+    en: ['e-oberta-tancada', 'o-oberta-tancada', 'ela-geminada', 'll', 'r-final-muda'],
   };
   const llista = (pref[l1] ?? pref.es).filter((s) => idsDisponibles.includes(s));
   const resta = idsDisponibles.filter((s) => !llista.includes(s));

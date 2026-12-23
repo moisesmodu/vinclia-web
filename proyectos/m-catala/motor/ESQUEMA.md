@@ -40,6 +40,7 @@ Campos comunes:
   "resposta": "…",                  // string, array de strings aceptados, o índice (number) cuando hay opcions
   "opcions": ["…", "…", "…"],       // opcional salvo en castellanismes y lexic-opcio; 3 o 4 opciones distintas
   "pista": "…",                     // opcional, una frase
+  "exercici": 3,                    // opcional, solo C1: ejercicio del examen (1 huecos abiertos, 2 huecos con opciones, 3 elegir las dos correctas, 4 único contexto adecuado)
   "diagnostic": true,               // puede salir en el diagnóstico adaptativo
   "gratis": true,                   // visible sin suscripción (al menos un 30 % de cada archivo)
   "revisio": "sessio",              // sessio (escrito en modo sesión) | ia (generado por modelo) | huma (revisado por filólogo)
@@ -72,19 +73,16 @@ sin copiar frases literales de libros de editoriales ni de los modelos de la DPL
 
 ## 4. Tareas escritas · `contenido/tasques/<id>.json`
 ```json
-{ "id": "c1-escrit-0001", "nivell": "C1", "tipus": "argumentatiu-3-fonts",   // correu | text-informatiu | argumentatiu-3-fonts | nota | carta-formal
+{ "id": "c1-escrit-0001", "nivell": "C1", "tipus": "argumentatiu-3-fonts",   // C1: sintesi | argumentatiu-3-fonts · B2: carta-personal | carta-formal | argumentatiu | text-descriptiu · B1: missatge
   "titol": "…", "enunciat": "…", "fonts": [{ "titol": "…", "text": "… (80–150 palabras cada una, 3 en C1)" }],
-  "paraulesMin": 220, "paraulesMax": 280, "minuts": 90, "registre": "formal",
+  "paraulesMin": 240, "paraulesMax": 260, "minuts": 75, "registre": "formal",
   "guia": { "ca": "qué espera el corrector: tesis, 2 argumentos de las fuentes, contraargumento, conclusión" }, "revisio": "sessio" }
 ```
 
-## 5. Simulacros · `contenido/simulacres/<nivell>-<n>.json`
-```json
-{ "id": "c1-simulacre-1", "nivell": "C1", "nom": "Simulacre C1 · model 1",
-  "arees": { "escrit": { "tasca": "c1-escrit-0001" }, "us": { "items": ["c1-buits-0001", "…45 ids…"] } },
-  "revisio": "sessio" }
-```
-B1 y B2 llevan además `co` (textIds) y `lectura` (textIds). Los tiempos y mínimos salen de `config/examens.json`.
+## 5. Simulacros
+No se escriben a mano: `motor/muntar.mjs` los monta al compilar con la estructura de `config/examens.json` (áreas, tiempos, número de
+ítems y tareas). Cada uno lleva `oficial` (lo que tiene el examen) e `inclou` (lo que tiene el simulacro); si falta algo, `complet: false`
+y la app lo dice antes de empezar.
 
 ## 6. Oral · `contenido/oral/sons.json` y `contenido/oral/lectures.json`
 `sons.json`: catálogo de sonidos difíciles por lengua materna (`es` por defecto): id, nombre, descripción (ca, es), palabras ejemplo, pista articulatoria.
