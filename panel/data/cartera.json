@@ -1,0 +1,101 @@
+{
+  "actualizado": "2026-12-23",
+  "objetivos": [
+    {
+      "nombre": "Primer objetivo",
+      "mensual": 1000,
+      "plazo": "2027-10"
+    },
+    {
+      "nombre": "Cubrir la cuota de autónomo y los costes",
+      "mensual": 350,
+      "plazo": "2027-03"
+    },
+    {
+      "nombre": "Libertad financiera (gastos personales cubiertos)",
+      "mensual": 3000,
+      "plazo": "2028-10"
+    }
+  ],
+  "escenario": "S1 prudente (pendiente de confirmar por Moisés)",
+  "costesFijosMes": 25,
+  "inversionAcumulada": 0,
+  "decisionesPendientes": [
+    {
+      "texto": "1 · Abrir el Mac para que la sesión del VPS ejecute el encargo. Lo primero es que CCSE Fácil cobre de verdad",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/DESPLIEGUE-VPS.md"
+    },
+    {
+      "texto": "2 · Aprobar y publicar los mensajes de enero de CCSE Fácil y el de Reyes de Lunilla, antes del 6/1 (10 minutos al día)",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/piezas/a-ccse/enero-2027.md"
+    },
+    {
+      "texto": "3 · Google Ads de enero: la aprobación era para diciembre. Propuesta: 150 € solo para Oposita, cuando ya mida",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/PLAN-30-DIAS.md"
+    },
+    {
+      "texto": "4 · Si escribir una disculpa breve a las ocho entidades que recibieron correos repetidos",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/marketing/ENVIADOS.md"
+    },
+    {
+      "texto": "Después del 23/1, sin prisa: AdSense (mensaje RGPD de los dos sitios), Google Play de CCSE Fácil (identidad ya verificada), buzón de Harvey, cuenta de Udemy y dominios nuvolet.games y aprovacatala.cat",
+      "donde": "https://github.com/moisesmodu/vinclia-web/blob/claude/estrategia-ingresos-recurrentes-tx0rvw/PLAN-30-DIAS.md"
+    }
+  ],
+  "reglas": [
+    "Correo de contacto hola@numimates.com en todos los proyectos hasta tener dominio propio; nunca el personal ni Algorithmics",
+    "Monetizar primero: ningún proyecto está hecho sin cobro real activo, pago ofrecido en la primera sesión de uso y plan del primer euro a 14 días (SESIONES.md)",
+    "Nada sale hacia fuera sin aprobación de Moisés.",
+    "Ningún gasto nuevo de más de 20 €/mes sin anotarlo antes.",
+    "Cada sesión actualiza panel/data/proyectos.json al terminar.",
+    "Parar cualquier anuncio que no baje de 25 € por cliente al tercer mes.",
+    "Todo nace preparado para varios países; el segundo mercado (EE. UU. en español casi siempre) se abre solo con datos del primero.",
+    "Ninguna sesión pide claves ni cuentas a Moisés: usa los secretos del entorno o deja DESPLIEGUE.md para la sesión del Mac."
+  ],
+  "juicioCartera": {
+    "p1000a6": 17,
+    "p1000a12": 66,
+    "p350a6": 65,
+    "p350a12": 87,
+    "mediana6": 500,
+    "mediana12": 1400,
+    "nucleo": [
+      "A CCSE",
+      "B Oposiciones",
+      "P Webs",
+      "G Cuentos (solo si empieza esta semana)"
+    ],
+    "fecha": "2026-10-24"
+  },
+  "panelUrl": "https://cartera-moisesmodu-3705s-projects.vercel.app",
+  "decisionesTomadas": [
+    {
+      "fecha": "2026-11-01",
+      "texto": "Google Ads aprobado: 300 €/mes en diciembre (220 € Oposita con CPA máx. 25 €, 80 € CCSE con CPA máx. 9 €). Excepción a la regla de VIABILIDAD §5; se revisa a los 14 días"
+    },
+    {
+      "fecha": "2026-11-02",
+      "texto": "Juegos aparcado tras los rechazos de CrazyGames y GameMonetize; el núcleo de la cartera pasa a A, B, G, N y P"
+    },
+    {
+      "fecha": "2026-11-02",
+      "texto": "Moisés: «haz lo que pueda». Se envían los 9 correos aprobados el 1/11 y se prepara el motor de ventas; las ofertas en Stripe real y el envío automático esperan su autorización"
+    },
+    {
+      "fecha": "2026-12-19",
+      "texto": "QuinaGana (producto Vinclia, fuera de la cartera) desactivado temporalmente por consumir casi todo el uso de Neon y Vercel: proyecto pausado en Vercel y compute de Neon suspendido y bloqueado (407 h activas y 4,5 GB desde el 12/11). Causa probable: páginas públicas force-dynamic que consultan la base de datos en cada visita de los rastreadores. Reactivar solo tras cachear las páginas públicas"
+    },
+    {
+      "fecha": "2026-12-19",
+      "texto": "Moisés: «lo quiero todo en mi VPS». Las webs de marca están ahí desde el 1/12; Vercel queda para los DNS y lo que falte por mover"
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Plan de 30 días (PLAN-30-DIAS.md): solo CCSE Fácil, Oposita, NetoClaro e ImpuestoClaro, y Lunilla hasta Reyes. El resto, aparcado hasta el 23/1"
+    },
+    {
+      "fecha": "2026-12-23",
+      "texto": "Pausada la ronda diaria de Harvey: repitió los mismos correos a ocho entidades, ocho veces como mínimo. El envío ya comprueba el historial antes de salir"
+    }
+  ]
+}
