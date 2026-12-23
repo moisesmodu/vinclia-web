@@ -12,12 +12,14 @@ const METODO_US = `<h2>Cómo calculamos</h2><p>Cada calculadora aplica paso a pa
 <h2>De dónde salen los datos</h2><p>Las cifras (tramos federales, deducción estándar, tope del Seguro Social, crédito por hijos, salario mínimo, tramos y deducciones de cada estado) están en archivos separados por año, cada una con su fuente oficial: IRS (Rev. Proc. 2025-32 para 2026), SSA, Departamento de Trabajo y departamentos de impuestos estatales. Las que no se han podido confirmar en la página oficial se marcan como pendientes de verificar y se revisan cada semana.</p>
 <h2>Cómo se actualiza</h2><p>Cada semana se revisan las publicaciones del IRS, la SSA y los estados. Si cambia una cifra, se actualiza el archivo de parámetros, se ejecutan las pruebas automáticas de cálculo y se vuelve a publicar el sitio; la fecha de cada página indica su última revisión.</p>`;
 
-// Analítica que de verdad carga el sitio (Base.astro): Vercel Web Analytics si se compila en Vercel, Umami si tiene ID.
+// Analítica que de verdad carga el sitio (Base.astro): Vercel Web Analytics si se compila en Vercel, Umami propio si la construcción
+// define UMAMI_SRC (el servidor) y UMAMI_ID (el sitio).
 // La política de privacidad y la de cookies la describen tal cual; si no hay ninguna, lo dicen.
 function analitica(lang: Lang): { nombre: string; privacidad: string } {
   const es = lang === 'es';
   const vercel = analiticaVercel(), umami = !!sitio.umami.id;
-  const nombre = [vercel && 'Vercel Web Analytics', umami && 'Umami'].filter(Boolean).join(es ? ' y ' : ' i ');
+  const propia = umami && !/cloud\.umami\.is/.test(sitio.umami.src);
+  const nombre = [vercel && 'Vercel Web Analytics', umami && (propia ? (es ? 'Umami en un servidor propio' : 'Umami en un servidor propi') : 'Umami')].filter(Boolean).join(es ? ' y ' : ' i ');
   if (!nombre) return { nombre: '', privacidad: '' };
   return {
     nombre,
@@ -63,7 +65,7 @@ ${an.privacidad}
 <li><strong>Compras:</strong> si compras un producto digital, el pago lo procesa Stripe Payments Europe, Ltd. (responsable independiente de los datos de pago). Nosotros recibimos tu nombre, tu correo y el importe para entregarte el producto, atender reclamaciones y cumplir las obligaciones fiscales. Base legal: el contrato (art. 6.1.b RGPD) y la obligación legal (art. 6.1.c). Se conservan el tiempo que exige la ley tributaria.</li>
 <li><strong>Correo:</strong> si nos escribes, usamos tu dirección solo para responderte y la borramos cuando ya no es necesaria. Base legal: tu consentimiento.</li>
 ${ads ? `<li><strong>Publicidad:</strong> el sitio muestra anuncios de Google AdSense. Google y sus socios pueden usar cookies e identificadores para mostrar anuncios y medirlos, personalizados o no según lo que elijas en el aviso de consentimiento (marco TCF 2.2 de IAB Europe). Base legal: tu consentimiento, que puedes retirar en cualquier momento desde «Gestionar cookies». Más información en <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cómo usa Google la información de los sitios que usan sus servicios</a>.</li>` : ''}</ul>
-<h2>Encargados y transferencias</h2><p>El alojamiento lo presta Cloudflare, Inc. o Vercel Inc., con cláusulas contractuales tipo de la Comisión Europea para cualquier transferencia fuera del Espacio Económico Europeo.${ads ? ' Google Ireland Ltd. actúa como responsable independiente para la publicidad.' : ''}</p>
+<h2>Encargados y transferencias</h2><p>El sitio se aloja en un servidor propio alojado en un proveedor de infraestructura, que actúa como encargado del tratamiento.${ads ? ' Google Ireland Ltd. actúa como responsable independiente para la publicidad.' : ''}</p>
 <h2>Tus derechos</h2><p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a ${t.email}. Si no te atendemos bien, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>`,
       } : {
         titulo: `Política de privacitat · ${n}`, descripcion: `Quines dades es tracten a ${n}, amb quina base legal i com exercir els teus drets.`,
@@ -73,7 +75,7 @@ ${an.privacidad}
 <li><strong>Compres:</strong> si compres un producte digital, el pagament el processa Stripe Payments Europe, Ltd. (responsable independent de les dades de pagament). Nosaltres rebem el teu nom, el teu correu i l’import per lliurar-te el producte, atendre reclamacions i complir les obligacions fiscals. Base legal: el contracte (art. 6.1.b RGPD) i l’obligació legal (art. 6.1.c). Es conserven el temps que exigeix la llei tributària.</li>
 <li><strong>Correu:</strong> si ens escrius, fem servir la teva adreça només per respondre’t i l’esborrem quan ja no cal. Base legal: el teu consentiment.</li>
 ${ads ? `<li><strong>Publicitat:</strong> el lloc mostra anuncis de Google AdSense. Google i els seus socis poden fer servir galetes i identificadors per mostrar anuncis i mesurar-los, personalitzats o no segons el que triïs a l’avís de consentiment (marc TCF 2.2 d’IAB Europe). Base legal: el teu consentiment, que pots retirar en qualsevol moment des de «Gestiona les galetes». Més informació a <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">com fa servir Google la informació dels llocs que utilitzen els seus serveis</a>.</li>` : ''}</ul>
-<h2>Encarregats i transferències</h2><p>L’allotjament el presta Cloudflare, Inc. o Vercel Inc., amb clàusules contractuals tipus de la Comissió Europea per a qualsevol transferència fora de l’Espai Econòmic Europeu.${ads ? ' Google Ireland Ltd. actua com a responsable independent per a la publicitat.' : ''}</p>
+<h2>Encarregats i transferències</h2><p>El lloc s’allotja en un servidor propi allotjat en un proveïdor d’infraestructura, que actua com a encarregat del tractament.${ads ? ' Google Ireland Ltd. actua com a responsable independent per a la publicitat.' : ''}</p>
 <h2>Els teus drets</h2><p>Pots demanar accés, rectificació, supressió, oposició, limitació i portabilitat escrivint a ${t.email}. Si no t’atenem bé, pots reclamar davant l’Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>`,
       };
     case 'cookies':

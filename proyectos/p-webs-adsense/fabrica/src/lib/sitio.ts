@@ -23,6 +23,7 @@ export const sitio = {
     domicilio: env('LEGAL_ADRECA') || base.titular.domicilio,
     email: env('LEGAL_EMAIL_SITIO') || env('LEGAL_EMAIL') || base.titular.email,
   },
+  // Analítica propia sin cookies: se activa al construir con UMAMI_SRC (URL de script.js) y UMAMI_ID (id del sitio)
   umami: { src: env('UMAMI_SRC') || base.umami.src, id: env('UMAMI_ID') || base.umami.id },
   searchConsole: { verificacion: env('GOOGLE_SITE_VERIFICATION') || env('GSC_VERIFICACION') || base.searchConsole.verificacion },
 };
