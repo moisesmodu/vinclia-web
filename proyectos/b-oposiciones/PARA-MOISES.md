@@ -10,3 +10,8 @@ Producción: https://placa-oposicions.vercel.app · plan del primer euro en `MON
 3. Opcional: **dominio propio** (`placa.cat` o `treuplaca.cat`).
 
 Mes 2: aprobar o no los anuncios de búsqueda de 100 €/mes (campaña lista en `marketing/google-ads/`, sin activar).
+
+## Soporte (tarea semanal del 21/12/2026)
+
+Mensajes de contacto abiertos en la tabla `Errata`: 6, todos spam comercial en inglés (indexación en Google de pago e
+Instagram). No hay que contestar ninguno; los he marcado como resueltos. No había erratas de preguntas.

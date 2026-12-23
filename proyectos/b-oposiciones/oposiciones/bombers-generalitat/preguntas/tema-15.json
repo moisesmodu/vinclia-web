@@ -330,5 +330,340 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-011",
+    "tema": 15,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el CTE, ¿a qué obras de edificación de nueva construcción no se aplica?",
+      "opciones": [
+        "A las construcciones de sencillez técnica y escasa entidad constructiva, sin carácter residencial ni público, de una sola planta y que no afecten a la seguridad de las personas",
+        "A las viviendas unifamiliares aisladas de hasta dos plantas",
+        "A los edificios de titularidad pública destinados a uso administrativo",
+        "A las naves industriales de una sola planta, sea cual sea su superficie"
+      ],
+      "explicacion": "El artículo 2.2 del CTE solo excluye de las obras de nueva construcción las de sencillez técnica y escasa entidad, no residenciales ni públicas, de una planta y sin afectar a la seguridad de las personas."
+    },
+    "ca": {
+      "enunciado": "Segons el CTE, a quines obres d'edificació de nova construcció no s'aplica?",
+      "opciones": [
+        "A les construccions de senzillesa tècnica i escassa entitat constructiva, sense caràcter residencial ni públic, d'una sola planta i que no afectin la seguretat de les persones",
+        "Als habitatges unifamiliars aïllats de fins a dues plantes",
+        "Als edificis de titularitat pública destinats a ús administratiu",
+        "A les naus industrials d'una sola planta, sigui quina sigui la superfície"
+      ],
+      "explicacion": "L'article 2.2 del CTE només exclou de les obres de nova construcció les de senzillesa tècnica i escassa entitat, no residencials ni públiques, d'una planta i sense afectar la seguretat de les persones."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-5515",
+      "norma": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515#a2"
+    },
+    "cita": "excepto a aquellas construcciones de sencillez técnica y de escasa entidad constructiva, que no tengan carácter residencial o público, ya sea de forma eventual o permanente, que se desarrollen en una sola planta y no afecten a la seguridad de las personas",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-012",
+    "tema": 15,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el CTE, los Documentos Reconocidos son:",
+      "opciones": [
+        "Los Documentos Básicos de obligado cumplimiento que forman la parte II del CTE",
+        "Las licencias de obra otorgadas por los ayuntamientos conforme al CTE",
+        "Documentos técnicos sin carácter reglamentario, reconocidos por el Ministerio e inscritos en un registro público",
+        "Los proyectos de ejecución visados por el colegio profesional"
+      ],
+      "explicacion": "El artículo 4.1 del CTE crea los Documentos Reconocidos como complemento, sin carácter reglamentario, de los Documentos Básicos, que sí son reglamentarios."
+    },
+    "ca": {
+      "enunciado": "Segons el CTE, els documents reconeguts són:",
+      "opciones": [
+        "Els documents bàsics d'obligat compliment que formen la part II del CTE",
+        "Les llicències d'obra atorgades pels ajuntaments d'acord amb el CTE",
+        "Documents tècnics sense caràcter reglamentari, reconeguts pel Ministeri i inscrits en un registre públic",
+        "Els projectes d'execució visats pel col·legi professional"
+      ],
+      "explicacion": "L'article 4.1 del CTE crea els documents reconeguts com a complement, sense caràcter reglamentari, dels documents bàsics, que sí que són reglamentaris."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-5515",
+      "norma": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "articulo": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515#a4"
+    },
+    "cita": "se crean los Documentos Reconocidos del CTE, definidos como documentos técnicos, sin carácter reglamentario, que cuenten con el reconocimiento del Ministerio de Vivienda que mantendrá un registro público de los mismos",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-013",
+    "tema": 15,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "La exigencia básica SE 2 «Aptitud al servicio» del CTE pretende, entre otras cosas, que:",
+      "opciones": [
+        "La estructura mantenga su resistencia al fuego el tiempo necesario",
+        "No se produzcan deformaciones inadmisibles",
+        "Se limite el riesgo de propagación del incendio por el exterior",
+        "Se reduzca la demanda energética del edificio"
+      ],
+      "explicacion": "El artículo 10.2 del CTE vincula la aptitud al servicio con el uso previsto: que no se produzcan deformaciones inadmisibles, que se limite a un nivel aceptable la probabilidad de un comportamiento dinámico inadmisible y que no se produzcan degradaciones o anomalías inadmisibles. La resistencia al fuego de la estructura es la exigencia SI 6."
+    },
+    "ca": {
+      "enunciado": "L'exigència bàsica SE 2 «Aptitud al servei» del CTE pretén, entre altres coses, que:",
+      "opciones": [
+        "L'estructura mantingui la seva resistència al foc el temps necessari",
+        "No es produeixin deformacions inadmissibles",
+        "Es limiti el risc de propagació de l'incendi per l'exterior",
+        "Es redueixi la demanda energètica de l'edifici"
+      ],
+      "explicacion": "L'article 10.2 del CTE vincula l'aptitud al servei amb l'ús previst: que no es produeixin deformacions inadmissibles, que es limiti a un nivell acceptable la probabilitat d'un comportament dinàmic inadmissible i que no es produeixin degradacions o anomalies inadmissibles. La resistència al foc de l'estructura és l'exigència SI 6."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-5515",
+      "norma": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "articulo": "10.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515#a10"
+    },
+    "cita": "Exigencia básica SE 2: Aptitud al servicio: la aptitud al servicio será conforme con el uso previsto del edificio, de forma que no se produzcan deformaciones inadmisibles",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-014",
+    "tema": 15,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Cuál de estos Documentos Básicos del CTE corresponde al requisito básico de seguridad estructural?",
+      "opciones": [
+        "DB-SI Seguridad en caso de incendio",
+        "DB-HE Ahorro de energía",
+        "DB-HR Protección frente al ruido",
+        "DB-SE-M Madera"
+      ],
+      "explicacion": "El artículo 10.3 del CTE cita como documentos de seguridad estructural el DB SE, el DB-SE-AE, el DB-SE-C, el DB-SE-A, el DB-SE-F y el DB-SE-M Madera."
+    },
+    "ca": {
+      "enunciado": "Quin d'aquests documents bàsics del CTE correspon al requisit bàsic de seguretat estructural?",
+      "opciones": [
+        "DB-SI Seguretat en cas d'incendi",
+        "DB-HE Estalvi d'energia",
+        "DB-HR Protecció davant del soroll",
+        "DB-SE-M Fusta"
+      ],
+      "explicacion": "L'article 10.3 del CTE cita com a documents de seguretat estructural el DB SE, el DB-SE-AE, el DB-SE-C, el DB-SE-A, el DB-SE-F i el DB-SE-M Fusta."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-5515",
+      "norma": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "articulo": "10.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515#a10"
+    },
+    "cita": "«DB-SE-F Fábrica» y «DB-SE-M Madera», especifican parámetros objetivos y procedimientos cuyo cumplimiento asegura la satisfacción de las exigencias básicas y la superación de los niveles mínimos de calidad propios del requisito básico de seguridad estructural",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-015",
+    "tema": 15,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el CTE, en todo cambio de uso característico de un edificio existente:",
+      "opciones": [
+        "Solo hay que cumplir el Documento Básico de seguridad en caso de incendio",
+        "No se aplica el CTE si las obras no afectan a la estructura",
+        "Se deben cumplir las exigencias básicas del CTE",
+        "Basta con mantener las condiciones preexistentes"
+      ],
+      "explicacion": "El artículo 2.6 del CTE obliga a cumplir las exigencias básicas en todo cambio de uso característico de un edificio existente; si el cambio afecta solo a una parte, en los términos de los Documentos Básicos."
+    },
+    "ca": {
+      "enunciado": "Segons el CTE, en tot canvi d'ús característic d'un edifici existent:",
+      "opciones": [
+        "Només cal complir el document bàsic de seguretat en cas d'incendi",
+        "No s'aplica el CTE si les obres no afecten l'estructura",
+        "S'han de complir les exigències bàsiques del CTE",
+        "N'hi ha prou de mantenir les condicions preexistents"
+      ],
+      "explicacion": "L'article 2.6 del CTE obliga a complir les exigències bàsiques en tot canvi d'ús característic d'un edifici existent; si el canvi afecta només una part, en els termes dels documents bàsics."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-5515",
+      "norma": "Real Decreto 314/2006, de 17 de marzo, por el que se aprueba el Código Técnico de la Edificación",
+      "articulo": "2.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515#a2"
+    },
+    "cita": "En todo cambio de uso característico de un edificio existente se deberán cumplir las exigencias básicas del CTE.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-016",
+    "tema": 15,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "El forjado es el elemento estructural que:",
+      "opciones": [
+        "Transmite las cargas del edificio directamente al terreno",
+        "Forma los suelos y techos de cada planta y transmite sus cargas a vigas, muros o pilares",
+        "Cierra la fachada sin tener función resistente",
+        "Une las zapatas entre sí para evitar desplazamientos"
+      ],
+      "explicacion": "El forjado es el elemento horizontal que separa las plantas, recibe las cargas de uso y las transmite a vigas, muros o pilares; la transmisión al terreno corresponde a la cimentación."
+    },
+    "ca": {
+      "enunciado": "El forjat és l'element estructural que:",
+      "opciones": [
+        "Transmet les càrregues de l'edifici directament al terreny",
+        "Forma els terres i sostres de cada planta i transmet les seves càrregues a bigues, murs o pilars",
+        "Tanca la façana sense tenir funció resistent",
+        "Uneix les sabates entre si per evitar desplaçaments"
+      ],
+      "explicacion": "El forjat és l'element horitzontal que separa les plantes, rep les càrregues d'ús i les transmet a bigues, murs o pilars; la transmissió al terreny correspon a la fonamentació."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26 (tema corregit el 21/10/2026)",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-017",
+    "tema": 15,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "La zapata es un tipo de cimentación:",
+      "opciones": [
+        "Superficial, que reparte sobre el terreno la carga de un pilar o de un muro",
+        "Profunda, que transmite la carga a estratos resistentes por punta y fuste",
+        "Que se utiliza solo para contener tierras en desniveles",
+        "Formada por elementos hincados en el terreno a gran profundidad"
+      ],
+      "explicacion": "La zapata es una cimentación superficial que amplía la base de apoyo de pilares o muros para repartir la carga; los pilotes, que trabajan por punta y fuste, son cimentaciones profundas."
+    },
+    "ca": {
+      "enunciado": "La sabata és un tipus de fonamentació:",
+      "opciones": [
+        "Superficial, que reparteix sobre el terreny la càrrega d'un pilar o d'un mur",
+        "Profunda, que transmet la càrrega a estrats resistents per punta i fust",
+        "Que s'utilitza només per contenir terres en desnivells",
+        "Formada per elements clavats al terreny a gran profunditat"
+      ],
+      "explicacion": "La sabata és una fonamentació superficial que amplia la base de suport de pilars o murs per repartir la càrrega; els pilots, que treballen per punta i fust, són fonamentacions profundes."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26 (tema corregit el 21/10/2026)",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-018",
+    "tema": 15,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "El dintel es el elemento horizontal que:",
+      "opciones": [
+        "Forma la huella de cada peldaño de una escalera",
+        "Remata la parte superior de un muro para protegerlo de la lluvia",
+        "Refuerza la base de un pilar sobre la zapata",
+        "Salva la luz de un hueco (puerta o ventana) y soporta la carga del muro situado encima"
+      ],
+      "explicacion": "El dintel cubre la parte superior de un hueco y desvía hacia los lados la carga del muro que tiene encima; si falla, puede desprenderse la fábrica situada sobre el hueco."
+    },
+    "ca": {
+      "enunciado": "La llinda és l'element horitzontal que:",
+      "opciones": [
+        "Forma la petja de cada graó d'una escala",
+        "Remata la part superior d'un mur per protegir-lo de la pluja",
+        "Reforça la base d'un pilar sobre la sabata",
+        "Salva la llum d'un buit (porta o finestra) i suporta la càrrega del mur situat a sobre"
+      ],
+      "explicacion": "La llinda cobreix la part superior d'un buit i desvia cap als costats la càrrega del mur que té a sobre; si falla, es pot desprendre l'obra de fàbrica situada damunt del buit."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26 (tema corregit el 21/10/2026)",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-019",
+    "tema": 15,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "En un incendio, una estructura de acero sin protección:",
+      "opciones": [
+        "Aumenta su resistencia a medida que se calienta",
+        "No se ve afectada hasta que alcanza su temperatura de fusión",
+        "Pierde capacidad resistente al calentarse y se dilata, por lo que puede deformarse y colapsar",
+        "Se comporta mejor que el hormigón porque conduce peor el calor"
+      ],
+      "explicacion": "El acero es incombustible, pero pierde resistencia con la temperatura mucho antes de fundirse y se dilata, lo que provoca deformaciones y empujes; por eso se protege con pinturas, morteros o placas."
+    },
+    "ca": {
+      "enunciado": "En un incendi, una estructura d'acer sense protecció:",
+      "opciones": [
+        "Augmenta la seva resistència a mesura que s'escalfa",
+        "No es veu afectada fins que arriba a la temperatura de fusió",
+        "Perd capacitat resistent quan s'escalfa i es dilata, de manera que es pot deformar i col·lapsar",
+        "Es comporta millor que el formigó perquè condueix pitjor la calor"
+      ],
+      "explicacion": "L'acer és incombustible, però perd resistència amb la temperatura molt abans de fondre's i es dilata, cosa que provoca deformacions i empentes; per això es protegeix amb pintures, morters o plaques."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26 (tema corregit el 21/10/2026)",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t15-020",
+    "tema": 15,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "El desconchamiento explosivo (spalling) del hormigón expuesto al fuego se debe principalmente a:",
+      "opciones": [
+        "La presión del vapor de agua contenido en el hormigón y a las tensiones térmicas, que hacen saltar la capa superficial",
+        "La combustión del cemento a altas temperaturas",
+        "La fusión de las armaduras de acero en el interior de la pieza",
+        "La oxidación de los áridos por el oxígeno del aire"
+      ],
+      "explicacion": "El agua del hormigón se vaporiza y, junto con los gradientes de temperatura, genera presiones que arrancan la capa superficial; así quedan expuestas las armaduras y la pieza pierde sección resistente."
+    },
+    "ca": {
+      "enunciado": "L'escantellament explosiu (spalling) del formigó exposat al foc es deu principalment a:",
+      "opciones": [
+        "La pressió del vapor d'aigua contingut en el formigó i a les tensions tèrmiques, que fan saltar la capa superficial",
+        "La combustió del ciment a altes temperatures",
+        "La fusió de les armadures d'acer a l'interior de la peça",
+        "L'oxidació dels àrids per l'oxigen de l'aire"
+      ],
+      "explicacion": "L'aigua del formigó es vaporitza i, juntament amb els gradients de temperatura, genera pressions que arrenquen la capa superficial; així queden exposades les armadures i la peça perd secció resistent."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26 (tema corregit el 21/10/2026)",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

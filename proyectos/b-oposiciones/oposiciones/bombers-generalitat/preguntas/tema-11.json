@@ -330,5 +330,337 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-011",
+    "tema": 11,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Reglamento electrotécnico para baja tensión, ¿hasta qué tensión se considera «muy baja tensión» en corriente continua?",
+      "opciones": [
+        "Hasta 24 V",
+        "Hasta 50 V",
+        "Hasta 75 V",
+        "Hasta 120 V"
+      ],
+      "explicacion": "El artículo 2.6 del Reglamento define la «muy baja tensión» como la de hasta 50 V en corriente alterna y hasta 75 V en corriente continua."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament electrotècnic per a baixa tensió, fins a quina tensió es considera «molt baixa tensió» en corrent continu?",
+      "opciones": [
+        "Fins a 24 V",
+        "Fins a 50 V",
+        "Fins a 75 V",
+        "Fins a 120 V"
+      ],
+      "explicacion": "L'article 2.6 del Reglament defineix la «molt baixa tensió» com la de fins a 50 V en corrent altern i fins a 75 V en corrent continu."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-18099",
+      "norma": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión",
+      "articulo": "2.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2"
+    },
+    "cita": "«muy baja tensión» (hasta 50 V en corriente alterna y hasta 75 V en corriente continua)",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-012",
+    "tema": 11,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Cuál es la unidad de intensidad de corriente eléctrica en el Sistema Internacional de Unidades?",
+      "opciones": [
+        "El voltio (V)",
+        "El ohmio (Ω)",
+        "El vatio (W)",
+        "El amperio (A)"
+      ],
+      "explicacion": "La intensidad de corriente se mide en amperios (A). El voltio es la unidad de tensión, el ohmio la de resistencia y el vatio la de potencia."
+    },
+    "ca": {
+      "enunciado": "Quina és la unitat d'intensitat de corrent elèctric en el Sistema Internacional d'Unitats?",
+      "opciones": [
+        "El volt (V)",
+        "L'ohm (Ω)",
+        "El watt (W)",
+        "L'ampere (A)"
+      ],
+      "explicacion": "La intensitat de corrent es mesura en amperes (A). El volt és la unitat de tensió, l'ohm la de resistència i el watt la de potència."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-013",
+    "tema": 11,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "La corriente eléctrica que circula siempre en el mismo sentido, como la que suministra una batería, se denomina:",
+      "opciones": [
+        "Corriente alterna",
+        "Corriente trifásica",
+        "Corriente continua",
+        "Corriente inducida"
+      ],
+      "explicacion": "En la corriente continua las cargas circulan siempre en el mismo sentido (pilas, baterías). En la corriente alterna el sentido se invierte periódicamente, como ocurre en la red de distribución."
+    },
+    "ca": {
+      "enunciado": "El corrent elèctric que circula sempre en el mateix sentit, com el que subministra una bateria, s'anomena:",
+      "opciones": [
+        "Corrent altern",
+        "Corrent trifàsic",
+        "Corrent continu",
+        "Corrent induït"
+      ],
+      "explicacion": "En el corrent continu les càrregues circulen sempre en el mateix sentit (piles, bateries). En el corrent altern el sentit s'inverteix periòdicament, com passa a la xarxa de distribució."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-014",
+    "tema": 11,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 3 del Reglamento electrotécnico para baja tensión, se entiende por instalación eléctrica:",
+      "opciones": [
+        "Toda red de distribución de energía eléctrica conectada a un centro de transformación",
+        "Todo receptor conectado a una fuente de suministro de baja tensión",
+        "Todo conjunto de conductores y protecciones situado aguas abajo del contador",
+        "Todo conjunto de aparatos y de circuitos asociados en previsión de un fin particular"
+      ],
+      "explicacion": "El artículo 3 define la instalación eléctrica como todo conjunto de aparatos y de circuitos asociados en previsión de un fin particular: producción, conversión, transformación, transmisión, distribución o utilización de la energía eléctrica."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 3 del Reglament electrotècnic per a baixa tensió, s'entén per instal·lació elèctrica:",
+      "opciones": [
+        "Tota xarxa de distribució d'energia elèctrica connectada a un centre de transformació",
+        "Tot receptor connectat a una font de subministrament de baixa tensió",
+        "Tot conjunt de conductors i proteccions situat aigües avall del comptador",
+        "Tot conjunt d'aparells i de circuits associats en previsió d'un fi particular"
+      ],
+      "explicacion": "L'article 3 defineix la instal·lació elèctrica com tot conjunt d'aparells i de circuits associats en previsió d'un fi particular: producció, conversió, transformació, transmissió, distribució o utilització de l'energia elèctrica."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-18099",
+      "norma": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión",
+      "articulo": "3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a3"
+    },
+    "cita": "Se entiende por instalación eléctrica todo conjunto de aparatos y de circuitos asociados en previsión de un fin particular",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-015",
+    "tema": 11,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Cuáles de las siguientes instalaciones y equipos quedan excluidos de la aplicación del Reglamento electrotécnico para baja tensión, según su artículo 2.4?",
+      "opciones": [
+        "Los de uso exclusivo en minas, automóviles, navíos y aeronaves",
+        "Las instalaciones generadoras de electricidad para consumo propio",
+        "Las ampliaciones de instalaciones anteriores a su entrada en vigor",
+        "Las instalaciones receptoras de corriente continua"
+      ],
+      "explicacion": "El artículo 2.4 excluye las instalaciones y equipos de uso exclusivo en minas, material de tracción, automóviles, navíos, aeronaves, sistemas de comunicación y usos militares, y los sujetos a reglamentación específica. Las generadoras para consumo propio, las receptoras y las ampliaciones sí entran en su campo de aplicación."
+    },
+    "ca": {
+      "enunciado": "Quines de les instal·lacions i equips següents queden exclosos de l'aplicació del Reglament electrotècnic per a baixa tensió, segons l'article 2.4?",
+      "opciones": [
+        "Els d'ús exclusiu en mines, automòbils, vaixells i aeronaus",
+        "Les instal·lacions generadores d'electricitat per a consum propi",
+        "Les ampliacions d'instal·lacions anteriors a la seva entrada en vigor",
+        "Les instal·lacions receptores de corrent continu"
+      ],
+      "explicacion": "L'article 2.4 exclou les instal·lacions i equips d'ús exclusiu en mines, material de tracció, automòbils, vaixells, aeronaus, sistemes de comunicació i usos militars, i els subjectes a reglamentació específica. Les generadores per a consum propi, les receptores i les ampliacions sí que entren en el seu camp d'aplicació."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-18099",
+      "norma": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión",
+      "articulo": "2.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2"
+    },
+    "cita": "Se excluyen de la aplicación de este Reglamento las instalaciones y equipos de uso exclusivo en minas, material de tracción, automóviles, navíos, aeronaves, sistemas de comunicación, y los usos militares",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-016",
+    "tema": 11,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En un circuito con varias resistencias conectadas en serie:",
+      "opciones": [
+        "La tensión es la misma en todas las resistencias y la intensidad se reparte entre ellas",
+        "La intensidad es la misma en todas las resistencias y la tensión total se reparte entre ellas",
+        "La intensidad y la tensión son las mismas en todas las resistencias",
+        "La resistencia equivalente es menor que la más pequeña de ellas"
+      ],
+      "explicacion": "En serie solo hay un camino para la corriente, de modo que la intensidad es la misma en todos los elementos y la tensión total es la suma de las caídas de tensión de cada uno. La primera opción describe la conexión en paralelo."
+    },
+    "ca": {
+      "enunciado": "En un circuit amb diverses resistències connectades en sèrie:",
+      "opciones": [
+        "La tensió és la mateixa en totes les resistències i la intensitat es reparteix entre elles",
+        "La intensitat és la mateixa en totes les resistències i la tensió total es reparteix entre elles",
+        "La intensitat i la tensió són les mateixes en totes les resistències",
+        "La resistència equivalent és més petita que la més petita de totes"
+      ],
+      "explicacion": "En sèrie només hi ha un camí per al corrent, de manera que la intensitat és la mateixa en tots els elements i la tensió total és la suma de les caigudes de tensió de cadascun. La primera opció descriu la connexió en paral·lel."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-017",
+    "tema": 11,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿De qué protege principalmente un interruptor magnetotérmico (pequeño interruptor automático)?",
+      "opciones": [
+        "De las corrientes de fuga a tierra",
+        "De las sobretensiones de origen atmosférico",
+        "De las sobrecargas y los cortocircuitos",
+        "De las variaciones de frecuencia de la red"
+      ],
+      "explicacion": "El magnetotérmico protege los circuitos frente a sobreintensidades: su parte térmica actúa ante las sobrecargas y su parte magnética ante los cortocircuitos. Las corrientes de fuga a tierra las detecta el interruptor diferencial."
+    },
+    "ca": {
+      "enunciado": "De què protegeix principalment un interruptor magnetotèrmic (petit interruptor automàtic)?",
+      "opciones": [
+        "Dels corrents de fuita a terra",
+        "De les sobretensions d'origen atmosfèric",
+        "De les sobrecàrregues i els curtcircuits",
+        "De les variacions de freqüència de la xarxa"
+      ],
+      "explicacion": "El magnetotèrmic protegeix els circuits davant de sobreintensitats: la part tèrmica actua davant les sobrecàrregues i la part magnètica davant els curtcircuits. Els corrents de fuita a terra els detecta l'interruptor diferencial."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-018",
+    "tema": 11,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Cuál es el principio de funcionamiento de un interruptor diferencial?",
+      "opciones": [
+        "Se dispara cuando la intensidad supera la nominal del circuito durante un tiempo prolongado",
+        "Se dispara cuando la tensión de la red supera un valor determinado",
+        "Se funde un hilo calibrado cuando se produce un cortocircuito",
+        "Compara la corriente que entra y la que sale del circuito y abre este cuando la diferencia, debida a una fuga a tierra, supera su sensibilidad"
+      ],
+      "explicacion": "El diferencial compara la intensidad que entra por la fase con la que retorna por el neutro; si hay una fuga a tierra (por ejemplo, a través de una persona), la diferencia hace que se dispare. El disparo por sobrecarga es propio del magnetotérmico y el hilo calibrado, del fusible."
+    },
+    "ca": {
+      "enunciado": "Quin és el principi de funcionament d'un interruptor diferencial?",
+      "opciones": [
+        "Es dispara quan la intensitat supera la nominal del circuit durant un temps prolongat",
+        "Es dispara quan la tensió de la xarxa supera un valor determinat",
+        "Es fon un fil calibrat quan es produeix un curtcircuit",
+        "Compara el corrent que entra i el que surt del circuit i l'obre quan la diferència, deguda a una fuita a terra, en supera la sensibilitat"
+      ],
+      "explicacion": "El diferencial compara la intensitat que entra per la fase amb la que retorna pel neutre; si hi ha una fuita a terra (per exemple, a través d'una persona), la diferència fa que es dispari. El disparament per sobrecàrrega és propi del magnetotèrmic i el fil calibrat, del fusible."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-019",
+    "tema": 11,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "A efectos de la documentación exigible y de la obligatoriedad de inspección inicial, el Reglamento electrotécnico para baja tensión considera modificaciones o reparaciones de importancia las que afectan a:",
+      "opciones": [
+        "Más del 50 por 100 de la potencia instalada",
+        "Más del 25 por 100 de la potencia instalada",
+        "Más del 50 por 100 de los circuitos de la instalación",
+        "Cualquier parte de una instalación anterior a su entrada en vigor"
+      ],
+      "explicacion": "El artículo 2.2 fija el umbral en más del 50 por 100 de la potencia instalada. También considera de importancia la modificación que afecte a líneas completas de procesos productivos con nuevos circuitos y cuadros, aun con reducción de potencia."
+    },
+    "ca": {
+      "enunciado": "A l'efecte de la documentació exigible i de l'obligatorietat d'inspecció inicial, el Reglament electrotècnic per a baixa tensió considera modificacions o reparacions d'importància les que afecten:",
+      "opciones": [
+        "Més del 50 per 100 de la potència instal·lada",
+        "Més del 25 per 100 de la potència instal·lada",
+        "Més del 50 per 100 dels circuits de la instal·lació",
+        "Qualsevol part d'una instal·lació anterior a la seva entrada en vigor"
+      ],
+      "explicacion": "L'article 2.2 fixa el llindar en més del 50 per 100 de la potència instal·lada. També considera d'importància la modificació que afecti línies completes de processos productius amb nous circuits i quadres, fins i tot amb reducció de potència."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2002-18099",
+      "norma": "Real Decreto 842/2002, de 2 de agosto, por el que se aprueba el Reglamento electrotécnico para baja tensión",
+      "articulo": "2.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099#a2"
+    },
+    "cita": "Se entenderá por modificaciones o reparaciones de importancia, a los efectos de la documentación exigible y de la obligatoriedad de inspección inicial, a las que afectan a más del 50 por 100 de la potencia instalada.",
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t11-020",
+    "tema": 11,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Por una resistencia de 10 Ω circula una corriente de 4 A. ¿Qué potencia disipa en forma de calor?",
+      "opciones": [
+        "40 W",
+        "160 W",
+        "400 W",
+        "2,5 W"
+      ],
+      "explicacion": "P = I² · R = 4² × 10 = 16 × 10 = 160 W. El valor de 40 corresponde a la tensión en bornes (V = I · R = 40 V), no a la potencia."
+    },
+    "ca": {
+      "enunciado": "Per una resistència de 10 Ω circula un corrent de 4 A. Quina potència dissipa en forma de calor?",
+      "opciones": [
+        "40 W",
+        "160 W",
+        "400 W",
+        "2,5 W"
+      ],
+      "explicacion": "P = I² · R = 4² × 10 = 16 × 10 = 160 W. El valor de 40 correspon a la tensió en borns (V = I · R = 40 V), no a la potència."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

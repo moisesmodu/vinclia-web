@@ -314,5 +314,549 @@
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-011",
+    "tema": 8,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la norma UNE-EN 2, los fuegos de clase A son los de:",
+      "opciones": [
+        "Gases inflamables",
+        "Metales combustibles",
+        "Materiales sólidos, normalmente de naturaleza orgánica, cuya combustión se realiza con formación de brasas",
+        "Líquidos inflamables y sólidos licuables"
+      ],
+      "explicacion": "La clase A agrupa los fuegos de materiales sólidos, generalmente orgánicos (madera, papel, tejidos), que arden formando brasas. Los líquidos son clase B, los gases clase C y los metales clase D."
+    },
+    "ca": {
+      "enunciado": "Segons la norma UNE-EN 2, els focs de classe A són els de:",
+      "opciones": [
+        "Gasos inflamables",
+        "Metalls combustibles",
+        "Materials sòlids, normalment de naturalesa orgànica, la combustió dels quals es produeix amb formació de brases",
+        "Líquids inflamables i sòlids liquables"
+      ],
+      "explicacion": "La classe A agrupa els focs de materials sòlids, generalment orgànics (fusta, paper, teixits), que cremen formant brases. Els líquids són classe B, els gasos classe C i els metalls classe D."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-012",
+    "tema": 8,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "El incendio de una fuga de propano corresponde, según la norma UNE-EN 2, a la:",
+      "opciones": [
+        "Clase A",
+        "Clase B",
+        "Clase D",
+        "Clase C"
+      ],
+      "explicacion": "La clase C comprende los fuegos de gases, como el propano, el butano o el metano. La clase B es la de líquidos o sólidos licuables."
+    },
+    "ca": {
+      "enunciado": "L'incendi d'una fuita de propà correspon, segons la norma UNE-EN 2, a la:",
+      "opciones": [
+        "Classe A",
+        "Classe B",
+        "Classe D",
+        "Classe C"
+      ],
+      "explicacion": "La classe C comprèn els focs de gasos, com ara el propà, el butà o el metà. La classe B és la de líquids o sòlids liquables."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-013",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Cerrar la válvula que alimenta una fuga de gas en llamas es un ejemplo de extinción por:",
+      "opciones": [
+        "Enfriamiento",
+        "Eliminación del combustible",
+        "Sofocación",
+        "Inhibición"
+      ],
+      "explicacion": "Al cerrar la válvula se suprime el aporte de combustible, uno de los lados del triángulo del fuego: es extinción por eliminación (o separación) del combustible. La sofocación actúa sobre el comburente y el enfriamiento sobre la energía."
+    },
+    "ca": {
+      "enunciado": "Tancar la vàlvula que alimenta una fuita de gas en flames és un exemple d'extinció per:",
+      "opciones": [
+        "Refredament",
+        "Eliminació del combustible",
+        "Sufocació",
+        "Inhibició"
+      ],
+      "explicacion": "En tancar la vàlvula se suprimeix l'aportació de combustible, un dels costats del triangle del foc: és extinció per eliminació (o separació) del combustible. La sufocació actua sobre el comburent i el refredament sobre l'energia."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-014",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "La temperatura mínima a la que una sustancia en contacto con el aire arde espontáneamente, sin necesidad de llama ni chispa, se denomina:",
+      "opciones": [
+        "Punto de inflamación",
+        "Punto de combustión",
+        "Temperatura de autoignición",
+        "Punto de ebullición"
+      ],
+      "explicacion": "La temperatura de autoignición es aquella a la que la sustancia arde por sí sola, sin foco externo. En el punto de inflamación y en el punto de combustión hace falta aplicar una fuente de ignición."
+    },
+    "ca": {
+      "enunciado": "La temperatura mínima a la qual una substància en contacte amb l'aire crema espontàniament, sense necessitat de flama ni espurna, s'anomena:",
+      "opciones": [
+        "Punt d'inflamació",
+        "Punt de combustió",
+        "Temperatura d'autoignició",
+        "Punt d'ebullició"
+      ],
+      "explicacion": "La temperatura d'autoignició és aquella a la qual la substància crema per si sola, sense focus extern. En el punt d'inflamació i en el punt de combustió cal aplicar una font d'ignició."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-015",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Una mezcla de vapor combustible y aire cuya concentración está por debajo del límite inferior de inflamabilidad:",
+      "opciones": [
+        "No puede arder porque es demasiado pobre en combustible",
+        "No puede arder porque es demasiado rica en combustible",
+        "Arde con una llama más intensa de lo normal",
+        "Se inflama espontáneamente a temperatura ambiente"
+      ],
+      "explicacion": "Por debajo del límite inferior de inflamabilidad hay demasiado poco combustible en el aire para que la mezcla arda; por encima del límite superior, hay demasiado y falta oxígeno. Solo arde entre los dos límites."
+    },
+    "ca": {
+      "enunciado": "Una mescla de vapor combustible i aire la concentració de la qual és per sota del límit inferior d'inflamabilitat:",
+      "opciones": [
+        "No pot cremar perquè és massa pobra en combustible",
+        "No pot cremar perquè és massa rica en combustible",
+        "Crema amb una flama més intensa del que és normal",
+        "S'inflama espontàniament a temperatura ambient"
+      ],
+      "explicacion": "Per sota del límit inferior d'inflamabilitat hi ha massa poc combustible a l'aire perquè la mescla cremi; per sobre del límit superior, n'hi ha massa i falta oxigen. Només crema entre els dos límits."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-016",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "La espuma extingue un incendio de líquidos inflamables principalmente porque:",
+      "opciones": [
+        "Inhibe químicamente la reacción en cadena",
+        "Disuelve el combustible y lo vuelve incombustible",
+        "Reacciona con el oxígeno del aire y lo consume",
+        "Forma una capa sobre el combustible que lo aísla del aire"
+      ],
+      "explicacion": "La espuma cubre la superficie del líquido y lo separa del aire (sofocación), además de frenar la emisión de vapores; el agua que contiene aporta también cierto enfriamiento. La inhibición es propia de los polvos químicos."
+    },
+    "ca": {
+      "enunciado": "L'escuma extingeix un incendi de líquids inflamables principalment perquè:",
+      "opciones": [
+        "Inhibeix químicament la reacció en cadena",
+        "Dissol el combustible i el fa incombustible",
+        "Reacciona amb l'oxigen de l'aire i el consumeix",
+        "Forma una capa sobre el combustible que l'aïlla de l'aire"
+      ],
+      "explicacion": "L'escuma cobreix la superfície del líquid i el separa de l'aire (sufocació), a més de frenar l'emissió de vapors; l'aigua que conté aporta també un cert refredament. La inhibició és pròpia de les pols químiques."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-017",
+    "tema": 8,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "El polvo químico polivalente, también llamado polvo ABC, es apto para fuegos de:",
+      "opciones": [
+        "Clase A únicamente",
+        "Clases A, B y C",
+        "Clase D únicamente",
+        "Clase F únicamente"
+      ],
+      "explicacion": "Como indica su nombre, el polvo polivalente ABC es eficaz en fuegos de sólidos (A), líquidos (B) y gases (C). Los fuegos de metales (D) requieren polvos especiales."
+    },
+    "ca": {
+      "enunciado": "La pols química polivalent, també anomenada pols ABC, és apta per a focs de:",
+      "opciones": [
+        "Classe A únicament",
+        "Classes A, B i C",
+        "Classe D únicament",
+        "Classe F únicament"
+      ],
+      "explicacion": "Com indica el nom, la pols polivalent ABC és eficaç en focs de sòlids (A), líquids (B) i gasos (C). Els focs de metalls (D) requereixen pols especials."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-018",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Por qué no debe proyectarse agua a chorro sobre un recipiente con aceite ardiendo?",
+      "opciones": [
+        "Porque el agua aporta oxígeno a la combustión",
+        "Porque el agua se descompone y actúa como combustible",
+        "Porque el agua se vaporiza bruscamente y proyecta el aceite inflamado",
+        "Porque el agua inhibe la reacción en cadena y la invierte"
+      ],
+      "explicacion": "El agua, más densa que el aceite, se hunde en él y se vaporiza de golpe al contacto con el aceite a alta temperatura; la expansión del vapor proyecta aceite ardiendo y extiende el fuego."
+    },
+    "ca": {
+      "enunciado": "Per què no s'ha de projectar aigua a raig sobre un recipient amb oli encès?",
+      "opciones": [
+        "Perquè l'aigua aporta oxigen a la combustió",
+        "Perquè l'aigua es descompon i actua com a combustible",
+        "Perquè l'aigua es vaporitza bruscament i projecta l'oli inflamat",
+        "Perquè l'aigua inhibeix la reacció en cadena i la inverteix"
+      ],
+      "explicacion": "L'aigua, més densa que l'oli, s'enfonsa i es vaporitza de cop en contacte amb l'oli a alta temperatura; l'expansió del vapor projecta oli encès i estén el foc."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-019",
+    "tema": 8,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Qué propiedades físicas hacen que el agua sea un agente extintor tan eficaz por enfriamiento?",
+      "opciones": [
+        "Su baja densidad y su baja viscosidad",
+        "Su conductividad eléctrica y su tensión superficial",
+        "Su bajo punto de congelación y su transparencia",
+        "Su elevado calor específico y su elevado calor latente de vaporización"
+      ],
+      "explicacion": "El agua absorbe mucho calor al calentarse (alto calor específico) y, sobre todo, al pasar a vapor (alto calor latente de vaporización), por lo que retira mucha energía del fuego. Su conductividad eléctrica es, al contrario, un inconveniente."
+    },
+    "ca": {
+      "enunciado": "Quines propietats físiques fan que l'aigua sigui un agent extintor tan eficaç per refredament?",
+      "opciones": [
+        "La baixa densitat i la baixa viscositat",
+        "La conductivitat elèctrica i la tensió superficial",
+        "El baix punt de congelació i la transparència",
+        "L'elevada calor específica i l'elevada calor latent de vaporització"
+      ],
+      "explicacion": "L'aigua absorbeix molta calor quan s'escalfa (alta calor específica) i, sobretot, quan passa a vapor (alta calor latent de vaporització), de manera que retira molta energia del foc. La conductivitat elèctrica és, al contrari, un inconvenient."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-020",
+    "tema": 8,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "El fenómeno que se produce cuando entra aire bruscamente en un recinto cerrado lleno de gases de incendio calientes y pobres en oxígeno, provocando su combustión súbita y violenta, se denomina:",
+      "opciones": [
+        "Backdraft (explosión de humo por entrada de aire)",
+        "Flashover (combustión súbita generalizada)",
+        "Boilover",
+        "BLEVE"
+      ],
+      "explicacion": "El backdraft se produce en recintos con poca ventilación, cuando la entrada súbita de aire aporta el oxígeno que les faltaba a los gases calientes. El flashover es el paso a la combustión generalizada de todo el recinto por la radiación, sin necesidad de esa entrada de aire."
+    },
+    "ca": {
+      "enunciado": "El fenomen que es produeix quan entra aire bruscament en un recinte tancat ple de gasos d'incendi calents i pobres en oxigen, i en provoca la combustió sobtada i violenta, s'anomena:",
+      "opciones": [
+        "Backdraft (explosió de fum per entrada d'aire)",
+        "Flashover (combustió sobtada generalitzada)",
+        "Boilover",
+        "BLEVE"
+      ],
+      "explicacion": "El backdraft es produeix en recintes amb poca ventilació, quan l'entrada sobtada d'aire aporta l'oxigen que els faltava als gasos calents. El flashover és el pas a la combustió generalitzada de tot el recinte per la radiació, sense necessitat d'aquesta entrada d'aire."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-021",
+    "tema": 8,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Cerrar la válvula de una conducción de gas que alimenta un incendio es un ejemplo del mecanismo de extinción denominado:",
+      "opciones": [
+        "Enfriamiento",
+        "Sofocación",
+        "Eliminación del combustible (desalimentación)",
+        "Inhibición"
+      ],
+      "explicacion": "Al cortar el aporte de gas se retira el combustible del triángulo del fuego: es la eliminación del combustible o desalimentación. El enfriamiento actúa sobre el calor, la sofocación sobre el comburente y la inhibición sobre la reacción en cadena."
+    },
+    "ca": {
+      "enunciado": "Tancar la vàlvula d'una conducció de gas que alimenta un incendi és un exemple del mecanisme d'extinció anomenat:",
+      "opciones": [
+        "Refredament",
+        "Sufocació",
+        "Eliminació del combustible (desalimentació)",
+        "Inhibició"
+      ],
+      "explicacion": "En tallar l'aportació de gas es retira el combustible del triangle del foc: és l'eliminació del combustible o desalimentació. El refredament actua sobre la calor, la sufocació sobre el comburent i la inhibició sobre la reacció en cadena."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-022",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una combustión muy rápida cuyo frente de llama se propaga a velocidad subsónica (inferior a la del sonido en el medio) se denomina:",
+      "opciones": [
+        "Detonación",
+        "Combustión lenta",
+        "Incandescencia",
+        "Deflagración"
+      ],
+      "explicacion": "En la deflagración el frente de llama avanza a velocidad subsónica; en la detonación lo hace a velocidad supersónica, acompañado de una onda de choque."
+    },
+    "ca": {
+      "enunciado": "Una combustió molt ràpida el front de flama de la qual es propaga a velocitat subsònica (inferior a la del so en el medi) s'anomena:",
+      "opciones": [
+        "Detonació",
+        "Combustió lenta",
+        "Incandescència",
+        "Deflagració"
+      ],
+      "explicacion": "En la deflagració el front de flama avança a velocitat subsònica; en la detonació ho fa a velocitat supersònica, acompanyat d'una ona de xoc."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-023",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una mezcla de gas combustible y aire cuya concentración de combustible está por debajo del límite inferior de inflamabilidad:",
+      "opciones": [
+        "Arde con más violencia, porque le sobra oxígeno",
+        "No arde, porque es demasiado pobre en combustible",
+        "No arde, porque es demasiado rica en combustible",
+        "Arde solo si no se le aplica una fuente de ignición"
+      ],
+      "explicacion": "Por debajo del límite inferior de inflamabilidad la mezcla es demasiado pobre en combustible para arder; por encima del límite superior es demasiado rica. Solo arde dentro del rango comprendido entre ambos límites."
+    },
+    "ca": {
+      "enunciado": "Una mescla de gas combustible i aire en què la concentració de combustible és per sota del límit inferior d'inflamabilitat:",
+      "opciones": [
+        "Crema amb més violència, perquè li sobra oxigen",
+        "No crema, perquè és massa pobra en combustible",
+        "No crema, perquè és massa rica en combustible",
+        "Crema només si no s'hi aplica una font d'ignició"
+      ],
+      "explicacion": "Per sota del límit inferior d'inflamabilitat la mescla és massa pobra en combustible per cremar; per sobre del límit superior és massa rica. Només crema dins del rang comprès entre tots dos límits."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-024",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El polvo extintor polivalente recibe también el nombre de polvo ABC porque es adecuado para fuegos de:",
+      "opciones": [
+        "Aceites, butano y carbón",
+        "Sólidos, metales e ingredientes para cocinar",
+        "Sólidos, líquidos y gases",
+        "Líquidos, gases y metales"
+      ],
+      "explicacion": "El polvo polivalente es apto para las clases A (sólidos), B (líquidos) y C (gases) de la norma UNE-EN 2. El polvo convencional o BC no es adecuado para la clase A, y los metales (clase D) requieren polvos específicos."
+    },
+    "ca": {
+      "enunciado": "La pols extintora polivalent rep també el nom de pols ABC perquè és adequada per a focs de:",
+      "opciones": [
+        "Olis, butà i carbó",
+        "Sòlids, metalls i ingredients per cuinar",
+        "Sòlids, líquids i gasos",
+        "Líquids, gasos i metalls"
+      ],
+      "explicacion": "La pols polivalent és apta per a les classes A (sòlids), B (líquids) i C (gasos) de la norma UNE-EN 2. La pols convencional o BC no és adequada per a la classe A, i els metalls (classe D) requereixen pols específiques."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-025",
+    "tema": 8,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "La espuma física aplicada sobre un líquido inflamable incendiado extingue principalmente por:",
+      "opciones": [
+        "Inhibición de la reacción en cadena",
+        "Dilución del combustible con agua",
+        "Eliminación del combustible",
+        "Sofocación, al formar una capa que aísla el combustible del aire"
+      ],
+      "explicacion": "La espuma flota sobre el líquido y forma una capa que lo separa del aire e impide la salida de vapores (sofocación); de forma secundaria enfría, por el agua que contiene."
+    },
+    "ca": {
+      "enunciado": "L'escuma física aplicada sobre un líquid inflamable incendiat extingeix principalment per:",
+      "opciones": [
+        "Inhibició de la reacció en cadena",
+        "Dilució del combustible amb aigua",
+        "Eliminació del combustible",
+        "Sufocació, perquè forma una capa que aïlla el combustible de l'aire"
+      ],
+      "explicacion": "L'escuma sura sobre el líquid i forma una capa que el separa de l'aire i impedeix la sortida de vapors (sufocació); de manera secundària refreda, per l'aigua que conté."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-026",
+    "tema": 8,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Por qué no debe utilizarse agua para extinguir un fuego de metales alcalinos como el sodio o el potasio?",
+      "opciones": [
+        "Porque reaccionan violentamente con el agua y liberan hidrógeno, que es inflamable",
+        "Porque el agua se congela al entrar en contacto con el metal",
+        "Porque el agua no moja las superficies metálicas",
+        "Porque el agua solo extingue por inhibición y estos fuegos requieren sofocación"
+      ],
+      "explicacion": "Los metales alcalinos reaccionan de forma violenta y exotérmica con el agua y desprenden hidrógeno, que puede inflamarse o explotar. Los fuegos de clase D se combaten con agentes específicos para metales."
+    },
+    "ca": {
+      "enunciado": "Per què no s'ha d'utilitzar aigua per extingir un foc de metalls alcalins com el sodi o el potassi?",
+      "opciones": [
+        "Perquè reaccionen violentament amb l'aigua i alliberen hidrogen, que és inflamable",
+        "Perquè l'aigua es congela en entrar en contacte amb el metall",
+        "Perquè l'aigua no mulla les superfícies metàl·liques",
+        "Perquè l'aigua només extingeix per inhibició i aquests focs requereixen sufocació"
+      ],
+      "explicacion": "Els metalls alcalins reaccionen de manera violenta i exotèrmica amb l'aigua i desprenen hidrogen, que es pot inflamar o explotar. Els focs de classe D es combaten amb agents específics per a metalls."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
+  },
+  {
+    "id": "bomb-t08-027",
+    "tema": 8,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "La descomposición química de un material sólido por efecto del calor, que libera gases combustibles antes de que aparezca la llama, se denomina:",
+      "opciones": [
+        "Sublimación",
+        "Pirólisis",
+        "Inhibición",
+        "Convección"
+      ],
+      "explicacion": "La pirólisis es la descomposición térmica del material: el calor rompe sus moléculas y libera gases combustibles, que son los que arden con llama al mezclarse con el aire. La sublimación es un cambio de estado físico, sin descomposición química."
+    },
+    "ca": {
+      "enunciado": "La descomposició química d'un material sòlid per efecte de la calor, que allibera gasos combustibles abans que aparegui la flama, s'anomena:",
+      "opciones": [
+        "Sublimació",
+        "Piròlisi",
+        "Inhibició",
+        "Convecció"
+      ],
+      "explicacion": "La piròlisi és la descomposició tèrmica del material: la calor en trenca les molècules i allibera gasos combustibles, que són els que cremen amb flama en mesclar-se amb l'aire. La sublimació és un canvi d'estat físic, sense descomposició química."
+    },
+    "fuente": {
+      "tipo": "web",
+      "norma": "Departament d'Interior i Seguretat Pública · Guia orientativa d'estudi i manuals de referència del Cos de Bombers (temes 8-34), convocatòria 81/26",
+      "url": "https://interior.gencat.cat/ca/arees_dactuacio/bombers/convocatories/bombers-funcionaris/acces-a-bomber-a-de-1a-de-lescala-tecnica-81-26/"
+    },
+    "origen": "ia"
   }
 ]

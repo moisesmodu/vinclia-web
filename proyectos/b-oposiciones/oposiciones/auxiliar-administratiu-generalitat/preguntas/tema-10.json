@@ -838,5 +838,355 @@
     },
     "cita": "a) A comunicarse con las Administraciones Públicas a través de un Punto de Acceso General electrónico de la Administración.",
     "origen": "ia"
+  },
+  {
+    "id": "agen-t10-025",
+    "tema": 10,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Una gestoría está habilitada con carácter general por la Generalitat para realizar determinadas transacciones electrónicas en representación de los interesados. Uno de sus clientes quiere comparecer personalmente en su propio procedimiento. Según el artículo 5.7 de la Ley 39/2015:",
+      "opciones": [
+        "Puede hacerlo, porque el interesado siempre puede comparecer por sí mismo en el procedimiento",
+        "No puede, porque la habilitación excluye la actuación directa del interesado",
+        "Solo puede hacerlo si antes revoca la habilitación de la gestoría",
+        "Solo puede hacerlo si la Administración lo autoriza expresamente"
+      ],
+      "explicacion": "El artículo 5.7 permite habilitar a personas físicas o jurídicas para realizar transacciones electrónicas en representación de los interesados, pero precisa que el interesado siempre puede comparecer por sí mismo en el procedimiento."
+    },
+    "ca": {
+      "enunciado": "Una gestoria està habilitada amb caràcter general per la Generalitat per fer determinades transaccions electròniques en representació dels interessats. Un dels seus clients vol comparèixer personalment en el seu propi procediment. Segons l'article 5.7 de la Llei 39/2015:",
+      "opciones": [
+        "Ho pot fer, perquè l'interessat sempre pot comparèixer per si mateix en el procediment",
+        "No pot, perquè l'habilitació exclou l'actuació directa de l'interessat",
+        "Només ho pot fer si abans revoca l'habilitació de la gestoria",
+        "Només ho pot fer si l'Administració ho autoritza expressament"
+      ],
+      "explicacion": "L'article 5.7 permet habilitar persones físiques o jurídiques per fer transaccions electròniques en representació dels interessats, però precisa que l'interessat sempre pot comparèixer per si mateix en el procediment."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "5.7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+    },
+    "cita": "No obstante, siempre podrá comparecer el interesado por sí mismo en el procedimiento.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-026",
+    "tema": 10,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un ciudadano quiere revocar un poder inscrito en el registro electrónico de apoderamientos de la Generalitat y presenta la solicitud de revocación en el registro de su ayuntamiento. Según el artículo 6.7 de la Ley 39/2015:",
+      "opciones": [
+        "Solo puede presentarla en el registro de apoderamientos de la Generalitat",
+        "La revocación surte efectos desde la fecha de presentación en el registro del ayuntamiento",
+        "Debe formalizarla ante notario para que produzca efectos",
+        "Puede presentarla en cualquier registro, y la revocación surte efectos desde que se inscribe en el registro de la Administración ante la que tiene efectos el poder"
+      ],
+      "explicacion": "El artículo 6.7 permite dirigir a cualquier registro las solicitudes de inscripción, revocación, prórroga o denuncia del poder, que surten efectos desde que se inscriben en el registro de la Administración u organismo ante el que tiene efectos el poder."
+    },
+    "ca": {
+      "enunciado": "Un ciutadà vol revocar un poder inscrit en el registre electrònic d'apoderaments de la Generalitat i presenta la sol·licitud de revocació en el registre del seu ajuntament. Segons l'article 6.7 de la Llei 39/2015:",
+      "opciones": [
+        "Només la pot presentar en el registre d'apoderaments de la Generalitat",
+        "La revocació té efectes des de la data de presentació en el registre de l'ajuntament",
+        "L'ha de formalitzar davant notari perquè tingui efectes",
+        "La pot presentar en qualsevol registre, i la revocació té efectes des que s'inscriu en el registre de l'Administració davant la qual té efectes el poder"
+      ],
+      "explicacion": "L'article 6.7 permet adreçar a qualsevol registre les sol·licituds d'inscripció, revocació, pròrroga o denúncia del poder, que tenen efectes des que s'inscriuen en el registre de l'Administració o organisme davant el qual té efectes el poder."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "6.7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6"
+    },
+    "cita": "podrán dirigirse a cualquier registro, debiendo quedar inscrita esta circunstancia en el registro de la Administración u Organismo ante la que tenga efectos el poder y surtiendo efectos desde la fecha en la que se produzca dicha inscripción.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-027",
+    "tema": 10,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 6.3 de la Ley 39/2015, ¿cuál de los siguientes datos deben contener, como mínimo, los asientos de los registros electrónicos de apoderamientos?",
+      "opciones": [
+        "El domicilio profesional del apoderado",
+        "La retribución pactada entre poderdante y apoderado",
+        "El período de tiempo por el cual se otorga el poder",
+        "La identificación del notario que legitima el poder"
+      ],
+      "explicacion": "El artículo 6.3 exige que los asientos recojan, al menos, la identificación del poderdante y del apoderado, la fecha de inscripción, el período de tiempo por el cual se otorga el poder y el tipo de poder según las facultades que otorga."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 6.3 de la Llei 39/2015, quina de les dades següents han de contenir, com a mínim, els assentaments dels registres electrònics d'apoderaments?",
+      "opciones": [
+        "El domicili professional de l'apoderat",
+        "La retribució pactada entre poderdant i apoderat",
+        "El període de temps pel qual s'atorga el poder",
+        "La identificació del notari que legitima el poder"
+      ],
+      "explicacion": "L'article 6.3 exigeix que els assentaments recullin, com a mínim, la identificació del poderdant i de l'apoderat, la data d'inscripció, el període de temps pel qual s'atorga el poder i el tipus de poder segons les facultats que atorga."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "6.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6"
+    },
+    "cita": "d) Período de tiempo por el cual se otorga el poder.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-028",
+    "tema": 10,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 9.1 de la Ley 39/2015, las administraciones públicas están obligadas a verificar la identidad de los interesados en el procedimiento mediante la comprobación de:",
+      "opciones": [
+        "Su domicilio y número de teléfono",
+        "Su nombre y apellidos o denominación o razón social, que consten en el DNI o documento identificativo equivalente",
+        "Su certificado de empadronamiento",
+        "Su número de afiliación a la Seguridad Social"
+      ],
+      "explicacion": "El artículo 9.1 obliga a verificar la identidad comprobando el nombre y apellidos, o la denominación o razón social, que consten en el DNI o en un documento identificativo equivalente."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 9.1 de la Llei 39/2015, les administracions públiques estan obligades a verificar la identitat dels interessats en el procediment mitjançant la comprovació de:",
+      "opciones": [
+        "El seu domicili i número de telèfon",
+        "El seu nom i cognoms o denominació o raó social, que constin en el DNI o document identificatiu equivalent",
+        "El seu certificat d'empadronament",
+        "El seu número d'afiliació a la Seguretat Social"
+      ],
+      "explicacion": "L'article 9.1 obliga a verificar la identitat comprovant el nom i cognoms, o la denominació o raó social, que constin en el DNI o en un document identificatiu equivalent."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "9.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9"
+    },
+    "cita": "mediante la comprobación de su nombre y apellidos o denominación o razón social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-029",
+    "tema": 10,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 38.3 de la Ley 40/2015, en la creación de una sede electrónica debe garantizarse en todo caso:",
+      "opciones": [
+        "Que la sede funcione exclusivamente en horario de oficina",
+        "Que solo puedan acceder a ella las personas con certificado digital",
+        "La identificación del órgano titular de la sede y los medios disponibles para formular sugerencias y quejas",
+        "La publicación de los datos personales de los usuarios"
+      ],
+      "explicacion": "El artículo 38.3 deja a cada Administración las condiciones de creación de sus sedes, pero exige garantizar en todo caso la identificación del órgano titular y los medios para formular sugerencias y quejas."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 38.3 de la Llei 40/2015, en la creació d'una seu electrònica s'ha de garantir en tot cas:",
+      "opciones": [
+        "Que la seu funcioni exclusivament en horari d'oficina",
+        "Que només hi puguin accedir les persones amb certificat digital",
+        "La identificació de l'òrgan titular de la seu i els mitjans disponibles per formular suggeriments i queixes",
+        "La publicació de les dades personals dels usuaris"
+      ],
+      "explicacion": "L'article 38.3 deixa a cada Administració les condicions de creació de les seves seus, però exigeix garantir en tot cas la identificació de l'òrgan titular i els mitjans per formular suggeriments i queixes."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10566",
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "38.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38"
+    },
+    "cita": "En todo caso deberá garantizarse la identificación del órgano titular de la sede, así como los medios disponibles para la formulación de sugerencias y quejas.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-030",
+    "tema": 10,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 38.2 de la Ley 40/2015, el establecimiento de una sede electrónica conlleva la responsabilidad del titular respecto de:",
+      "opciones": [
+        "La integridad, veracidad y actualización de la información y los servicios accesibles a través de ella",
+        "La gratuidad de todos los servicios que se ofrecen en ella",
+        "La atención presencial de todas las consultas planteadas a través de ella",
+        "La traducción de sus contenidos a todas las lenguas oficiales"
+      ],
+      "explicacion": "El artículo 38.2 de la Ley 40/2015 atribuye al titular de la sede la responsabilidad por la integridad, veracidad y actualización de la información y los servicios a los que se accede a través de ella."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 38.2 de la Llei 40/2015, l'establiment d'una seu electrònica comporta la responsabilitat del titular respecte de:",
+      "opciones": [
+        "La integritat, la veracitat i l'actualització de la informació i els serveis accessibles a través seu",
+        "La gratuïtat de tots els serveis que s'hi ofereixen",
+        "L'atenció presencial de totes les consultes plantejades a través seu",
+        "La traducció dels seus continguts a totes les llengües oficials"
+      ],
+      "explicacion": "L'article 38.2 de la Llei 40/2015 atribueix al titular de la seu la responsabilitat per la integritat, la veracitat i l'actualització de la informació i els serveis als quals s'accedeix a través seu."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10566",
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "38.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38"
+    },
+    "cita": "El establecimiento de una sede electrónica conlleva la responsabilidad del titular respecto de la integridad, veracidad y actualización de la información y los servicios a los que pueda accederse a través de la misma.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-031",
+    "tema": 10,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 41.1 de la Ley 40/2015, es actuación administrativa automatizada cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración pública en el marco de un procedimiento administrativo y:",
+      "opciones": [
+        "Que haya firmado el titular del órgano con un certificado cualificado",
+        "Que se haya notificado en papel a la persona interesada",
+        "En la que la persona interesada haya renunciado al trámite de audiencia",
+        "En la que no haya intervenido de forma directa un empleado público"
+      ],
+      "explicacion": "El artículo 41.1 de la Ley 40/2015 define la actuación administrativa automatizada por dos notas: se realiza íntegramente por medios electrónicos y sin intervención directa de un empleado público."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 41.1 de la Llei 40/2015, és actuació administrativa automatitzada qualsevol acte o actuació feta íntegrament a través de mitjans electrònics per una Administració pública en el marc d'un procediment administratiu i:",
+      "opciones": [
+        "Que hagi signat el titular de l'òrgan amb un certificat qualificat",
+        "Que s'hagi notificat en paper a la persona interessada",
+        "En què la persona interessada hagi renunciat al tràmit d'audiència",
+        "En què no hagi intervingut de manera directa cap empleat públic"
+      ],
+      "explicacion": "L'article 41.1 de la Llei 40/2015 defineix l'actuació administrativa automatitzada per dues notes: es fa íntegrament per mitjans electrònics i sense intervenció directa de cap empleat públic."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10566",
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "41.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a41"
+    },
+    "cita": "realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa un empleado público.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-032",
+    "tema": 10,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 43.2 de la Ley 40/2015, por razones de seguridad pública, los sistemas de firma electrónica del personal al servicio de las administraciones públicas pueden referirse solo a:",
+      "opciones": [
+        "El nombre de pila del empleado público",
+        "El número de identificación profesional del empleado público",
+        "El código del puesto de trabajo en la relación de puestos",
+        "El número de afiliación a la Seguridad Social del empleado"
+      ],
+      "explicacion": "El artículo 43.2 permite que los sistemas de firma del personal identifiquen conjuntamente al titular del puesto y al órgano y, por razones de seguridad pública, que se refieran solo al número de identificación profesional del empleado."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 43.2 de la Llei 40/2015, per raons de seguretat pública, els sistemes de signatura electrònica del personal al servei de les administracions públiques es poden referir només a:",
+      "opciones": [
+        "El nom de pila de l'empleat públic",
+        "El número d'identificació professional de l'empleat públic",
+        "El codi del lloc de treball en la relació de llocs",
+        "El número d'afiliació a la Seguretat Social de l'empleat"
+      ],
+      "explicacion": "L'article 43.2 permet que els sistemes de signatura del personal identifiquin conjuntament el titular del lloc i l'òrgan i, per raons de seguretat pública, que es refereixin només al número d'identificació professional de l'empleat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10566",
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "43.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a43"
+    },
+    "cita": "Por razones de seguridad pública los sistemas de firma electrónica podrán referirse sólo el número de identificación profesional del empleado público.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-033",
+    "tema": 10,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En el registro de un departamento de la Generalitat, una ciudadana presenta un escrito dirigido a su ayuntamiento. Una vez anotado, según el artículo 42.1 de la Ley 26/2010, el órgano que lo ha recibido:",
+      "opciones": [
+        "Tiene la obligación de trasladarlo a la administración competente",
+        "Debe devolverlo a la ciudadana para que lo presente en el ayuntamiento",
+        "Debe tramitarlo y resolverlo él mismo",
+        "Debe archivarlo sin más trámite"
+      ],
+      "explicacion": "El artículo 42.1 de la Ley 26/2010 obliga a los órganos que reciben, a efectos de anotación registral, documentos dirigidos a otras administraciones a trasladarlos a la administración competente."
+    },
+    "ca": {
+      "enunciado": "En el registre d'un departament de la Generalitat, una ciutadana presenta un escrit adreçat al seu ajuntament. Un cop anotat, segons l'article 42.1 de la Llei 26/2010, l'òrgan que l'ha rebut:",
+      "opciones": [
+        "Té l'obligació de traslladar-lo a l'administració competent",
+        "L'ha de retornar a la ciutadana perquè el presenti a l'ajuntament",
+        "L'ha de tramitar i resoldre ell mateix",
+        "L'ha d'arxivar sense cap més tràmit"
+      ],
+      "explicacion": "L'article 42.1 de la Llei 26/2010 obliga els òrgans que reben, a l'efecte d'anotació registral, documents adreçats a altres administracions a traslladar-los a l'administració competent."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "42.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a42"
+    },
+    "cita": "Los órganos administrativos que, al efecto de la anotación en un registro, reciben los documentos dirigidos a otras administraciones públicas tienen la obligación de trasladarlos a la administración competente que corresponda",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t10-034",
+    "tema": 10,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Un ciudadano presenta en papel una solicitud en el registro del departamento A, aunque el órgano competente para tramitarla pertenece al departamento B; la solicitud entra en el registro de este órgano tres días después. Según el artículo 41.7 de la Ley 26/2010, el inicio del cómputo de los plazos que debe cumplir la Administración viene determinado por:",
+      "opciones": [
+        "La fecha y hora de presentación en el registro del departamento A",
+        "La fecha en que se entrega al ciudadano el recibo de presentación",
+        "La fecha en que el expediente se asigna al instructor",
+        "La fecha y hora de entrada en el registro del órgano competente para la tramitación"
+      ],
+      "explicacion": "El artículo 41.7 de la Ley 26/2010 establece que los plazos que deben cumplir los órganos administrativos se computan desde la fecha y hora de entrada en el registro del órgano competente para tramitar el procedimiento, no desde la presentación en otro registro."
+    },
+    "ca": {
+      "enunciado": "Un ciutadà presenta en paper una sol·licitud en el registre del departament A, tot i que l'òrgan competent per tramitar-la pertany al departament B; la sol·licitud entra en el registre d'aquest òrgan tres dies després. Segons l'article 41.7 de la Llei 26/2010, l'inici del còmput dels terminis que ha de complir l'Administració el determina:",
+      "opciones": [
+        "La data i l'hora de presentació en el registre del departament A",
+        "La data en què es lliura al ciutadà el rebut de presentació",
+        "La data en què l'expedient s'assigna a l'instructor",
+        "La data i l'hora d'entrada en el registre de l'òrgan competent per a la tramitació"
+      ],
+      "explicacion": "L'article 41.7 de la Llei 26/2010 estableix que els terminis que han de complir els òrgans administratius es computen des de la data i l'hora d'entrada en el registre de l'òrgan competent per tramitar el procediment, no des de la presentació en un altre registre."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "41.7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a41"
+    },
+    "cita": "El inicio del cómputo de los plazos que deben cumplir los órganos de las administraciones públicas viene determinado por la fecha y hora de entrada en el registro del órgano competente para la tramitación del procedimiento.",
+    "origen": "ia"
   }
 ]

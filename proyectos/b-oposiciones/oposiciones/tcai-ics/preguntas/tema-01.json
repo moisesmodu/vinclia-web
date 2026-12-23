@@ -768,5 +768,600 @@
     },
     "cita": "Corresponde a la Generalitat, en materia de sanidad y salud pública, la competencia exclusiva sobre la organización y el funcionamiento interno, la evaluación, la inspección y el control de centros, servicios y establecimientos sanitarios.",
     "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-023",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 15/1990, de ordenación sanitaria de Cataluña, ¿qué órgano actúa como órgano de contratación del Servicio Catalán de la Salud?",
+      "opciones": [
+        "El Consejo de Dirección",
+        "El consejero o consejera de Salud",
+        "El Director",
+        "El gerente de cada Región Sanitaria"
+      ],
+      "explicacion": "El artículo 17.1.f) atribuye al Director la función de actuar como órgano de contratación del Servicio Catalán de la Salud. El Consejo de Dirección aprueba propuestas generales, pero no contrata."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 15/1990, d'ordenació sanitària de Catalunya, quin òrgan actua com a òrgan de contractació del Servei Català de la Salut?",
+      "opciones": [
+        "El Consell de Direcció",
+        "El conseller o consellera de Salut",
+        "El director",
+        "El gerent de cada regió sanitària"
+      ],
+      "explicacion": "L'article 17.1.f) atribueix al director la funció d'actuar com a òrgan de contractació del Servei Català de la Salut. El Consell de Direcció aprova propostes generals, però no contracta."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "17.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a17"
+    },
+    "cita": "Corresponderán al Director las siguientes funciones: … f) Actuar como órgano de contratación del Servicio Catalán de la Salud.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-024",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 15/1990, ¿cuántos representantes del Departamento de Salud forman parte del Consejo de Dirección de cada Región Sanitaria?",
+      "opciones": [
+        "Seis",
+        "Cuatro",
+        "Dos",
+        "Ocho"
+      ],
+      "explicacion": "El artículo 25.1 compone el Consejo de Dirección de la Región Sanitaria con seis representantes del Departamento, dos de los consejos comarcales y dos de los ayuntamientos del territorio."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 15/1990, quants representants del Departament de Salut formen part del Consell de Direcció de cada regió sanitària?",
+      "opciones": [
+        "Sis",
+        "Quatre",
+        "Dos",
+        "Vuit"
+      ],
+      "explicacion": "L'article 25.1 compon el Consell de Direcció de la regió sanitària amb sis representants del Departament, dos dels consells comarcals i dos dels ajuntaments del territori."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "25.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a25"
+    },
+    "cita": "El Consejo de Dirección, órgano superior de gobierno de la Región Sanitaria, estará formado por: … a) Seis representantes del Departamento de Sanidad y Seguridad Social.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-025",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 15/1990, ¿con qué dotación mínima debe contar cada Área Básica de Salud?",
+      "opciones": [
+        "Con un hospital comarcal de referencia",
+        "Con un centro sociosanitario de media estancia",
+        "Con un servicio de urgencias hospitalarias",
+        "Con un Centro de Atención Primaria"
+      ],
+      "explicacion": "El artículo 42.1 dispone que las Áreas Básicas de Salud contarán, como mínimo, con un Centro de Atención Primaria. Los hospitales se asignan al Sector Sanitario, no a cada Área Básica."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 15/1990, amb quina dotació mínima ha de comptar cada àrea bàsica de salut?",
+      "opciones": [
+        "Amb un hospital comarcal de referència",
+        "Amb un centre sociosanitari de mitjana estada",
+        "Amb un servei d'urgències hospitalàries",
+        "Amb un centre d'atenció primària"
+      ],
+      "explicacion": "L'article 42.1 disposa que les àrees bàsiques de salut han de comptar, com a mínim, amb un centre d'atenció primària. Els hospitals s'assignen al sector sanitari, no a cada àrea bàsica."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "42.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a42"
+    },
+    "cita": "Las Áreas Básicas de Salud se delimitarán atendiendo a factores geográficos, demográficos, sociales, epidemiológicos y de vías de comunicación homogéneos, y contarán, como mínimo, con un Centro de Atención Primaria.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-026",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 15/1990, ¿qué implica la adscripción funcional al Servicio Catalán de la Salud de un centro del SISCAT que no está integrado en él?",
+      "opciones": [
+        "Que el centro pasa a ser de titularidad de la Generalitat",
+        "Que las entidades titulares siguen manteniendo la titularidad y la gestión del centro a todos los efectos",
+        "Que la gestión del centro se transfiere al Institut Català de la Salut",
+        "Que el personal del centro adquiere la condición de personal estatutario"
+      ],
+      "explicacion": "El artículo 46.2 establece que la adscripción funcional implica que las entidades y organismos titulares siguen manteniendo la titularidad y la gestión a todos los efectos; el CatSalut solo puede fijarles directrices y criterios de actuación vinculantes (art. 46.1)."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 15/1990, què implica l'adscripció funcional al Servei Català de la Salut d'un centre del SISCAT que no hi està integrat?",
+      "opciones": [
+        "Que el centre passa a ser de titularitat de la Generalitat",
+        "Que les entitats titulars continuen mantenint la titularitat i la gestió del centre a tots els efectes",
+        "Que la gestió del centre es transfereix a l'Institut Català de la Salut",
+        "Que el personal del centre adquireix la condició de personal estatutari"
+      ],
+      "explicacion": "L'article 46.2 estableix que l'adscripció funcional implica que les entitats i els organismes titulars continuen mantenint la titularitat i la gestió a tots els efectes; el CatSalut només els pot fixar directrius i criteris d'actuació vinculants (art. 46.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "46.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a46"
+    },
+    "cita": "implica que las entidades y los organismos que ostentan la titularidad y gestión de los mismos siguen manteniéndolas a todos los efectos.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-027",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "¿Cuáles son los órganos centrales de dirección y de gestión del Servicio Catalán de la Salud según el artículo 12 de la Ley 15/1990?",
+      "opciones": [
+        "El Consejo de Administración y el director o directora gerente",
+        "El Consejo Catalán de la Salud y los consejos de salud de región",
+        "El Consejo de Dirección, el Director y las unidades que establezca el Consejo de Dirección",
+        "El consejero de Salud, el secretario general y los gerentes de Región Sanitaria"
+      ],
+      "explicacion": "El artículo 12 estructura el CatSalut en el Consejo de Dirección, el Director y las unidades que se establezcan por acuerdo del Consejo de Dirección. El Consejo de Administración y el director gerente son los órganos de dirección del ICS, no del CatSalut."
+    },
+    "ca": {
+      "enunciado": "Quins són els òrgans centrals de direcció i de gestió del Servei Català de la Salut segons l'article 12 de la Llei 15/1990?",
+      "opciones": [
+        "El Consell d'Administració i el director o directora gerent",
+        "El Consell Català de la Salut i els consells de salut de regió",
+        "El Consell de Direcció, el director i les unitats que estableixi el Consell de Direcció",
+        "El conseller de Salut, el secretari general i els gerents de regió sanitària"
+      ],
+      "explicacion": "L'article 12 estructura el CatSalut en el Consell de Direcció, el director i les unitats que s'estableixin per acord del Consell de Direcció. El Consell d'Administració i el director gerent són els òrgans de direcció de l'ICS, no del CatSalut."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a12"
+    },
+    "cita": "El Servicio Catalán de la Salud se estructura en los siguientes órganos centrales de dirección y de gestión: … c) Las unidades que se establezcan por acuerdo del Consejo de Dirección.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-028",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Cuál de las siguientes figura expresamente entre las actividades que lleva a cabo el Servicio Catalán de la Salud según el artículo 8 de la Ley 15/1990?",
+      "opciones": [
+        "La expedición de los títulos de técnico en cuidados auxiliares de enfermería",
+        "La acreditación de los colegios profesionales sanitarios",
+        "La gestión de las prestaciones económicas por incapacidad temporal",
+        "La policía sanitaria mortuoria"
+      ],
+      "explicacion": "La letra n) del artículo 8 incluye la policía sanitaria mortuoria entre las actividades del CatSalut, junto con la atención primaria, la especializada, la sociosanitaria o la salud laboral. Las otras opciones no figuran en esa lista."
+    },
+    "ca": {
+      "enunciado": "Quina de les següents figura expressament entre les activitats que porta a terme el Servei Català de la Salut segons l'article 8 de la Llei 15/1990?",
+      "opciones": [
+        "L'expedició dels títols de tècnic en cures auxiliars d'infermeria",
+        "L'acreditació dels col·legis professionals sanitaris",
+        "La gestió de les prestacions econòmiques per incapacitat temporal",
+        "La policia sanitària mortuòria"
+      ],
+      "explicacion": "La lletra n) de l'article 8 inclou la policia sanitària mortuòria entre les activitats del CatSalut, juntament amb l'atenció primària, l'especialitzada, la sociosanitària o la salut laboral. Les altres opcions no figuren en aquesta llista."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "8",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a8"
+    },
+    "cita": "llevará a cabo las siguientes actividades: … n) Policía sanitaria mortuoria.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-029",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 14/1986, General de Sanidad, como regla general, ¿qué población debe abarcar cada Área de Salud?",
+      "opciones": [
+        "No inferior a 200.000 habitantes ni superior a 250.000",
+        "No inferior a 5.000 habitantes ni superior a 25.000",
+        "No inferior a 100.000 habitantes ni superior a 150.000",
+        "No inferior a 300.000 habitantes ni superior a 500.000"
+      ],
+      "explicacion": "El artículo 56.5 fija, como regla general, una población de entre 200.000 y 250.000 habitantes por Área de Salud, con excepciones para Baleares, Canarias, Ceuta y Melilla, y al menos un Área por provincia."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 14/1986, general de sanitat, com a regla general, quina població ha d'abastar cada àrea de salut?",
+      "opciones": [
+        "No inferior a 200.000 habitants ni superior a 250.000",
+        "No inferior a 5.000 habitants ni superior a 25.000",
+        "No inferior a 100.000 habitants ni superior a 150.000",
+        "No inferior a 300.000 habitants ni superior a 500.000"
+      ],
+      "explicacion": "L'article 56.5 fixa, com a regla general, una població d'entre 200.000 i 250.000 habitants per àrea de salut, amb excepcions per a les Balears, les Canàries, Ceuta i Melilla, i com a mínim una àrea per província."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1986-10499",
+      "norma": "Ley 14/1986, de 25 de abril, General de Sanidad",
+      "articulo": "cincuenta y seis",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentayseis"
+    },
+    "cita": "el Área de Salud extenderá su acción a una población no inferior a 200.000 habitantes ni superior a 250.000.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-030",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley General de Sanidad, ¿qué representación mínima deben tener las Corporaciones Locales en el órgano propio que dirige cada Área de Salud?",
+      "opciones": [
+        "El 25 por 100",
+        "Un tercio",
+        "El 50 por 100",
+        "El 40 por 100"
+      ],
+      "explicacion": "El artículo 56.3 exige que las Corporaciones Locales situadas en el Área de Salud participen en su órgano de dirección con una representación no inferior al 40 por 100."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei general de sanitat, quina representació mínima han de tenir les corporacions locals en l'òrgan propi que dirigeix cada àrea de salut?",
+      "opciones": [
+        "El 25 per 100",
+        "Un terç",
+        "El 50 per 100",
+        "El 40 per 100"
+      ],
+      "explicacion": "L'article 56.3 exigeix que les corporacions locals situades a l'àrea de salut participin en el seu òrgan de direcció amb una representació no inferior al 40 per 100."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1986-10499",
+      "norma": "Ley 14/1986, de 25 de abril, General de Sanidad",
+      "articulo": "cincuenta y seis",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentayseis"
+    },
+    "cita": "Las Áreas de Salud serán dirigidas por un órgano propio, donde deberán participar las Corporaciones Locales en ellas situadas con una representación no inferior al 40 por 100",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-031",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 14/1986, General de Sanidad, el Sistema Nacional de Salud es:",
+      "opciones": [
+        "El conjunto de los hospitales de titularidad estatal",
+        "El conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las Comunidades Autónomas",
+        "El organismo estatal que gestiona la asistencia sanitaria de la Seguridad Social",
+        "El órgano de coordinación entre el Ministerio de Sanidad y los colegios profesionales sanitarios"
+      ],
+      "explicacion": "El artículo 44.2 define el Sistema Nacional de Salud como el conjunto de los Servicios de Salud del Estado y de las Comunidades Autónomas; todas las estructuras y servicios públicos al servicio de la salud lo integran (art. 44.1)."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 14/1986, general de sanitat, el Sistema Nacional de Salut és:",
+      "opciones": [
+        "El conjunt dels hospitals de titularitat estatal",
+        "El conjunt dels serveis de salut de l'Administració de l'Estat i dels serveis de salut de les comunitats autònomes",
+        "L'organisme estatal que gestiona l'assistència sanitària de la Seguretat Social",
+        "L'òrgan de coordinació entre el Ministeri de Sanitat i els col·legis professionals sanitaris"
+      ],
+      "explicacion": "L'article 44.2 defineix el Sistema Nacional de Salut com el conjunt dels serveis de salut de l'Estat i de les comunitats autònomes; totes les estructures i els serveis públics al servei de la salut l'integren (art. 44.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1986-10499",
+      "norma": "Ley 14/1986, de 25 de abril, General de Sanidad",
+      "articulo": "cuarenta y cuatro",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acuarentaycuatro"
+    },
+    "cita": "El Sistema Nacional de Salud es el conjunto de los Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las Comunidades Autónomas en los términos establecidos en la presente Ley.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-032",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 16/2003, de cohesión y calidad del Sistema Nacional de Salud, ¿cómo se aprueba la cartera común de servicios del Sistema Nacional de Salud?",
+      "opciones": [
+        "Por ley de las Cortes Generales, a propuesta del Ministerio de Sanidad",
+        "Por orden de cada consejería autonómica competente en materia de salud",
+        "Por real decreto, después de acordarse en el seno del Consejo Interterritorial del Sistema Nacional de Salud",
+        "Por acuerdo de cada servicio de salud autonómico, sin intervención estatal"
+      ],
+      "explicacion": "El artículo 8.3 dispone que la cartera común se acuerda en el seno del Consejo Interterritorial del SNS y se aprueba mediante real decreto. Las comunidades autónomas pueden añadir carteras complementarias, pero no aprueban la común."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 16/2003, de cohesió i qualitat del Sistema Nacional de Salut, com s'aprova la cartera comuna de serveis del Sistema Nacional de Salut?",
+      "opciones": [
+        "Per llei de les Corts Generals, a proposta del Ministeri de Sanitat",
+        "Per ordre de cada conselleria autonòmica competent en matèria de salut",
+        "Per reial decret, després d'acordar-se en el si del Consell Interterritorial del Sistema Nacional de Salut",
+        "Per acord de cada servei de salut autonòmic, sense intervenció estatal"
+      ],
+      "explicacion": "L'article 8.3 disposa que la cartera comuna s'acorda en el si del Consell Interterritorial del SNS i s'aprova mitjançant reial decret. Les comunitats autònomes poden afegir-hi carteres complementàries, però no aproven la comuna."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-10715",
+      "norma": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+      "articulo": "8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a8"
+    },
+    "cita": "En el seno del Consejo Interterritorial del Sistema Nacional de Salud se acordará la cartera común de servicios del Sistema Nacional de Salud, que se aprobará mediante Real Decreto.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-033",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 12 de la Ley 15/1990, ¿cuáles son los órganos centrales de dirección y de gestión del Servicio Catalán de la Salud?",
+      "opciones": [
+        "El Consejo de Administración, el director gerente y las gerencias territoriales",
+        "El Consejo Catalán de la Salud, el presidente y los gerentes de las regiones sanitarias",
+        "El Consejo de Dirección, el director y las unidades que se establezcan por acuerdo del Consejo de Dirección",
+        "El Consejo Ejecutivo, el consejero de salud y los sectores sanitarios"
+      ],
+      "explicacion": "El artículo 12 enumera como órganos centrales el Consejo de Dirección, el director y las unidades que se establezcan por acuerdo del Consejo de Dirección. El Consejo de Administración y el director gerente son órganos del Institut Català de la Salut, no del Servicio Catalán de la Salud."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 12 de la Llei 15/1990, quins són els òrgans centrals de direcció i de gestió del Servei Català de la Salut?",
+      "opciones": [
+        "El Consell d'Administració, el director gerent i les gerències territorials",
+        "El Consell Català de la Salut, el president i els gerents de les regions sanitàries",
+        "El Consell de Direcció, el director i les unitats que s'estableixin per acord del Consell de Direcció",
+        "El Consell Executiu, el conseller de salut i els sectors sanitaris"
+      ],
+      "explicacion": "L'article 12 enumera com a òrgans centrals el Consell de Direcció, el director i les unitats que s'estableixin per acord del Consell de Direcció. El Consell d'Administració i el director gerent són òrgans de l'Institut Català de la Salut, no del Servei Català de la Salut."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "12",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a12"
+    },
+    "cita": "El Servicio Catalán de la Salud se estructura en los siguientes órganos centrales de dirección y de gestión: a) El Consejo de Dirección. b) El Director. c) Las unidades que se establezcan por acuerdo del Consejo de Dirección.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-034",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Qué requisito exige el artículo 17.2 de la Ley 15/1990 para que el director del Servicio Catalán de la Salud pueda delegar funciones específicas en los gerentes de las regiones sanitarias?",
+      "opciones": [
+        "La autorización previa del Consejo de Dirección del Servicio Catalán de la Salud",
+        "La autorización previa del consejero o consejera competente en materia de salud",
+        "El informe favorable del Consejo de Dirección de la región sanitaria afectada",
+        "Un acuerdo previo del Gobierno de la Generalitat"
+      ],
+      "explicacion": "El artículo 17.2 permite al director delegar en los gerentes de las regiones sanitarias funciones específicas relativas a su ámbito de actuación, con la autorización previa del Consejo de Dirección del Servicio Catalán de la Salud."
+    },
+    "ca": {
+      "enunciado": "Quin requisit exigeix l'article 17.2 de la Llei 15/1990 perquè el director del Servei Català de la Salut pugui delegar funcions específiques en els gerents de les regions sanitàries?",
+      "opciones": [
+        "L'autorització prèvia del Consell de Direcció del Servei Català de la Salut",
+        "L'autorització prèvia del conseller o consellera competent en matèria de salut",
+        "L'informe favorable del Consell de Direcció de la regió sanitària afectada",
+        "Un acord previ del Govern de la Generalitat"
+      ],
+      "explicacion": "L'article 17.2 permet al director delegar en els gerents de les regions sanitàries funcions específiques relatives al seu àmbit d'actuació, amb l'autorització prèvia del Consell de Direcció del Servei Català de la Salut."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "17.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a17"
+    },
+    "cita": "El Director podrá delegar en los Gerentes de las Regiones Sanitarias funciones específicas en lo relativo a su respectivo ámbito de actuación, con la autorización previa del Consejo de Dirección del Servicio Catalán de la Salud.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-035",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Además de sus reuniones periódicas y de los casos de urgencia a juicio del presidente, el Consejo de Dirección de una región sanitaria debe reunirse, según el artículo 27 de la Ley 15/1990, cuando lo solicite:",
+      "opciones": [
+        "Una cuarta parte de sus componentes",
+        "Un tercio de sus componentes",
+        "La mayoría absoluta de sus componentes",
+        "El 40 por 100 de sus componentes"
+      ],
+      "explicacion": "El artículo 27.1 dispone que el Consejo de Dirección de la región sanitaria se reúne como mínimo una vez cada dos meses y también en caso de urgencia a juicio del presidente o cuando lo solicite el 40 por 100 de sus componentes."
+    },
+    "ca": {
+      "enunciado": "A més de les seves reunions periòdiques i dels casos d'urgència a judici del president, el Consell de Direcció d'una regió sanitària s'ha de reunir, segons l'article 27 de la Llei 15/1990, quan ho sol·liciti:",
+      "opciones": [
+        "Una quarta part dels seus components",
+        "Un terç dels seus components",
+        "La majoria absoluta dels seus components",
+        "El 40 per 100 dels seus components"
+      ],
+      "explicacion": "L'article 27.1 disposa que el Consell de Direcció de la regió sanitària es reuneix com a mínim una vegada cada dos mesos i també en cas d'urgència a judici del president o quan ho sol·liciti el 40 per 100 dels seus components."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "27.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a27"
+    },
+    "cita": "El Consejo de Dirección deberá reunirse, como mínimo, una vez cada dos meses y también, en caso de urgencia a juicio del Presidente o cuando lo soliciten el 40 por 100 de sus componentes.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-036",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 42 de la Ley 15/1990, cada área básica de salud debe contar, como mínimo, con:",
+      "opciones": [
+        "Un hospital comarcal de referencia",
+        "Un centro de atención primaria",
+        "Un centro de urgencias de atención primaria abierto las 24 horas",
+        "Dos equipos de atención primaria"
+      ],
+      "explicacion": "El artículo 42.1 establece que las áreas básicas de salud se delimitan atendiendo a factores geográficos, demográficos, sociales, epidemiológicos y de vías de comunicación homogéneos, y que cuentan, como mínimo, con un centro de atención primaria."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 42 de la Llei 15/1990, cada àrea bàsica de salut ha de comptar, com a mínim, amb:",
+      "opciones": [
+        "Un hospital comarcal de referència",
+        "Un centre d'atenció primària",
+        "Un centre d'urgències d'atenció primària obert les 24 hores",
+        "Dos equips d'atenció primària"
+      ],
+      "explicacion": "L'article 42.1 estableix que les àrees bàsiques de salut es delimiten atenent factors geogràfics, demogràfics, socials, epidemiològics i de vies de comunicació homogenis, i que compten, com a mínim, amb un centre d'atenció primària."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "42.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a42"
+    },
+    "cita": "contarán, como mínimo, con un Centro de Atención Primaria",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-037",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 46 de la Ley 15/1990, la adscripción funcional al Servicio Catalán de la Salud de un centro del SISCAT no integrado en él implica que la entidad titular del centro:",
+      "opciones": [
+        "Sigue manteniendo la titularidad y la gestión del centro a todos los efectos",
+        "Conserva la titularidad, pero cede la gestión al Servicio Catalán de la Salud",
+        "Transfiere la titularidad a la Generalitat y conserva solo la gestión del centro",
+        "Pierde la titularidad y la gestión, que pasan al Institut Català de la Salut"
+      ],
+      "explicacion": "El artículo 46.2 dispone que las entidades y organismos titulares siguen manteniendo la titularidad y la gestión a todos los efectos. La adscripción funcional solo permite al Servicio Catalán de la Salud fijar directrices y criterios de actuación vinculantes (art. 46.1)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 46 de la Llei 15/1990, l'adscripció funcional al Servei Català de la Salut d'un centre del SISCAT que no hi està integrat implica que l'entitat titular del centre:",
+      "opciones": [
+        "Continua mantenint la titularitat i la gestió del centre a tots els efectes",
+        "Conserva la titularitat, però cedeix la gestió al Servei Català de la Salut",
+        "Transfereix la titularitat a la Generalitat i conserva només la gestió del centre",
+        "Perd la titularitat i la gestió, que passen a l'Institut Català de la Salut"
+      ],
+      "explicacion": "L'article 46.2 disposa que les entitats i els organismes titulars continuen mantenint la titularitat i la gestió a tots els efectes. L'adscripció funcional només permet al Servei Català de la Salut fixar directrius i criteris d'actuació vinculants (art. 46.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1990-20304",
+      "norma": "Llei 15/1990, de 9 de juliol, d'ordenació sanitària de Catalunya",
+      "articulo": "46.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-20304#a46"
+    },
+    "cita": "implica que las entidades y los organismos que ostentan la titularidad y gestión de los mismos siguen manteniéndolas a todos los efectos",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-038",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 8 de la Ley 16/2003, ¿cómo se establece la cartera común de servicios del Sistema Nacional de Salud?",
+      "opciones": [
+        "Se acuerda en la Comisión de Recursos Humanos del Sistema Nacional de Salud y se aprueba mediante orden ministerial",
+        "Se acuerda en el seno del Consejo Interterritorial del Sistema Nacional de Salud y se aprueba mediante real decreto",
+        "La aprueba cada comunidad autónoma mediante decreto, previo informe del ministerio competente en sanidad",
+        "La aprueban las Cortes Generales mediante ley, a propuesta del Consejo Interterritorial del Sistema Nacional de Salud"
+      ],
+      "explicacion": "El artículo 8.3 dispone que la cartera común de servicios se acuerda en el seno del Consejo Interterritorial del Sistema Nacional de Salud y se aprueba mediante real decreto."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 8 de la Llei 16/2003, com s'estableix la cartera comuna de serveis del Sistema Nacional de Salut?",
+      "opciones": [
+        "S'acorda a la Comissió de Recursos Humans del Sistema Nacional de Salut i s'aprova mitjançant ordre ministerial",
+        "S'acorda en el si del Consell Interterritorial del Sistema Nacional de Salut i s'aprova mitjançant reial decret",
+        "L'aprova cada comunitat autònoma mitjançant decret, amb l'informe previ del ministeri competent en sanitat",
+        "L'aproven les Corts Generals mitjançant llei, a proposta del Consell Interterritorial del Sistema Nacional de Salut"
+      ],
+      "explicacion": "L'article 8.3 disposa que la cartera comuna de serveis s'acorda en el si del Consell Interterritorial del Sistema Nacional de Salut i s'aprova mitjançant reial decret."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2003-10715",
+      "norma": "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud",
+      "articulo": "8.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-10715#a8"
+    },
+    "cita": "En el seno del Consejo Interterritorial del Sistema Nacional de Salud se acordará la cartera común de servicios del Sistema Nacional de Salud, que se aprobará mediante Real Decreto.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t01-039",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 23 del Estatuto de Autonomía de Cataluña, los usuarios de la sanidad pública tienen derecho al respeto de sus preferencias en lo que concierne a:",
+      "opciones": [
+        "La elección del horario de visita y del tipo de habitación",
+        "La elección del tratamiento farmacológico y del centro de internamiento",
+        "La elección de médico o médica y de centro sanitario",
+        "La elección de la región sanitaria y del área básica de salud de adscripción"
+      ],
+      "explicacion": "El artículo 23.2 del Estatuto reconoce a los usuarios de la sanidad pública el derecho al respeto de sus preferencias en la elección de médico o médica y de centro sanitario, en los términos y las condiciones que establecen las leyes."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 23 de l'Estatut d'autonomia de Catalunya, els usuaris de la sanitat pública tenen dret al respecte de llurs preferències pel que fa a:",
+      "opciones": [
+        "L'elecció de l'horari de visita i del tipus d'habitació",
+        "L'elecció del tractament farmacològic i del centre d'internament",
+        "L'elecció de metge o metgessa i de centre sanitari",
+        "L'elecció de la regió sanitària i de l'àrea bàsica de salut d'adscripció"
+      ],
+      "explicacion": "L'article 23.2 de l'Estatut reconeix als usuaris de la sanitat pública el dret al respecte de llurs preferències en l'elecció de metge o metgessa i de centre sanitari, en els termes i les condicions que estableixen les lleis."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2006-13087",
+      "norma": "Ley Orgánica 6/2006, de 19 de julio, de reforma del Estatuto de Autonomía de Cataluña",
+      "articulo": "23.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087#a23"
+    },
+    "cita": "Los usuarios de la sanidad pública tienen derecho al respeto de sus preferencias en lo que concierne a la elección de médico o médica y de centro sanitario",
+    "origen": "ia"
   }
 ]

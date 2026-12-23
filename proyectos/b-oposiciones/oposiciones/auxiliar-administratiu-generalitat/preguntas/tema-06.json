@@ -838,5 +838,355 @@
     },
     "cita": "Autorizar, limitar o denegar, en estos dos últimos casos de forma motivada, el acceso al expediente administrativo",
     "origen": "ia"
+  },
+  {
+    "id": "agen-t06-025",
+    "tema": 6,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "En un procedimiento se acordó como medida provisional la prestación de una fianza. Más tarde se dicta la resolución que pone fin al procedimiento y esta surte efectos. Según la Ley 39/2015, ¿qué ocurre con la medida provisional?",
+      "opciones": [
+        "Se extingue",
+        "Se mantiene hasta que la resolución sea firme en vía judicial",
+        "Debe confirmarse expresamente en un nuevo acuerdo en el plazo de quince días",
+        "Se convierte automáticamente en una sanción definitiva"
+      ],
+      "explicacion": "El artículo 56.5 de la Ley 39/2015 establece que las medidas provisionales se extinguen, en todo caso, cuando surte efectos la resolución administrativa que pone fin al procedimiento."
+    },
+    "ca": {
+      "enunciado": "En un procediment es va acordar com a mesura provisional la prestació d'una fiança. Més tard es dicta la resolució que posa fi al procediment i aquesta té efectes. Segons la Llei 39/2015, què passa amb la mesura provisional?",
+      "opciones": [
+        "S'extingeix",
+        "Es manté fins que la resolució sigui ferma en via judicial",
+        "S'ha de confirmar expressament en un nou acord en el termini de quinze dies",
+        "Es converteix automàticament en una sanció definitiva"
+      ],
+      "explicacion": "L'article 56.5 de la Llei 39/2015 estableix que les mesures provisionals s'extingeixen, en tot cas, quan té efectes la resolució administrativa que posa fi al procediment."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "56.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a56"
+    },
+    "cita": "En todo caso, se extinguirán cuando surta efectos la resolución administrativa que ponga fin al procedimiento correspondiente.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-026",
+    "tema": 6,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 39/2015, si el denunciante ha participado en la infracción junto con otros infractores, es el primero en aportar elementos de prueba que permiten iniciar el procedimiento (sin que la Administración dispusiera de elementos suficientes), repara el perjuicio causado y cesa en su participación sin destruir pruebas, el órgano competente para resolver:",
+      "opciones": [
+        "Puede reducirle la multa, pero no eximirle de ella",
+        "Debe eximirle del pago de la multa o de la sanción no pecuniaria que le correspondería",
+        "Debe imponerle la sanción en su grado mínimo",
+        "Debe archivar el procedimiento respecto de todos los infractores"
+      ],
+      "explicacion": "El artículo 62.4 obliga a eximir al denunciante que sea el primero en aportar pruebas en esas condiciones y repare el perjuicio; la simple reducción está prevista para cuando no se cumple alguna de esas condiciones pero aporta un valor añadido significativo."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 39/2015, si el denunciant ha participat en la infracció juntament amb altres infractors, és el primer a aportar elements de prova que permeten iniciar el procediment (sense que l'Administració disposés d'elements suficients), repara el perjudici causat i cessa en la seva participació sense destruir proves, l'òrgan competent per resoldre:",
+      "opciones": [
+        "Li pot reduir la multa, però no eximir-lo de pagar-la",
+        "L'ha d'eximir del pagament de la multa o de la sanció no pecuniària que li correspondria",
+        "Li ha d'imposar la sanció en el grau mínim",
+        "Ha d'arxivar el procediment respecte de tots els infractors"
+      ],
+      "explicacion": "L'article 62.4 obliga a eximir el denunciant que sigui el primer a aportar proves en aquestes condicions i repari el perjudici; la simple reducció està prevista per quan no es compleix alguna d'aquestes condicions però aporta un valor afegit significatiu."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "62.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a62"
+    },
+    "cita": "el órgano competente para resolver el procedimiento deberá eximir al denunciante del pago de la multa que le correspondería u otro tipo de sanción de carácter no pecuniario, cuando sea el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-027",
+    "tema": 6,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 39/2015, los procedimientos de naturaleza sancionadora:",
+      "opciones": [
+        "Pueden iniciarse de oficio o a solicitud del denunciante",
+        "Se inician siempre de oficio, y un mismo órgano instruye y resuelve",
+        "Se inician siempre de oficio y separan la fase instructora y la sancionadora, que se encomiendan a órganos distintos",
+        "Se inician a solicitud de la persona interesada y los instruye el órgano que resuelve"
+      ],
+      "explicacion": "El artículo 63.1 de la Ley 39/2015 dispone que los procedimientos sancionadores se inician siempre de oficio y exige separar la fase instructora de la sancionadora, encomendándolas a órganos distintos."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 39/2015, els procediments de naturalesa sancionadora:",
+      "opciones": [
+        "Es poden iniciar d'ofici o a sol·licitud del denunciant",
+        "S'inicien sempre d'ofici, i un mateix òrgan instrueix i resol",
+        "S'inicien sempre d'ofici i separen la fase instructora i la sancionadora, que s'encomanen a òrgans diferents",
+        "S'inicien a sol·licitud de la persona interessada i els instrueix l'òrgan que resol"
+      ],
+      "explicacion": "L'article 63.1 de la Llei 39/2015 disposa que els procediments sancionadors s'inicien sempre d'ofici i exigeix separar la fase instructora de la sancionadora, encomanant-les a òrgans diferents."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "63.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a63"
+    },
+    "cita": "Los procedimientos de naturaleza sancionadora se iniciarán siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-028",
+    "tema": 6,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una empresa recibe la notificación del acuerdo de iniciación de un procedimiento sancionador, que contiene un pronunciamiento preciso acerca de la responsabilidad imputada, y no formula alegaciones en el plazo previsto. Según la Ley 39/2015:",
+      "opciones": [
+        "El procedimiento debe archivarse por falta de contradicción",
+        "Se entiende que la empresa reconoce su responsabilidad y la sanción se reduce automáticamente",
+        "Debe abrirse obligatoriamente un período de prueba",
+        "El acuerdo de iniciación podrá ser considerado propuesta de resolución"
+      ],
+      "explicacion": "Según el artículo 64.2.f), el acuerdo de iniciación debe advertir de que, si no se presentan alegaciones en plazo, podrá ser considerado propuesta de resolución cuando contenga un pronunciamiento preciso sobre la responsabilidad imputada."
+    },
+    "ca": {
+      "enunciado": "Una empresa rep la notificació de l'acord d'iniciació d'un procediment sancionador, que conté un pronunciament precís sobre la responsabilitat imputada, i no formula al·legacions en el termini previst. Segons la Llei 39/2015:",
+      "opciones": [
+        "El procediment s'ha d'arxivar per manca de contradicció",
+        "S'entén que l'empresa reconeix la seva responsabilitat i la sanció es redueix automàticament",
+        "S'ha d'obrir obligatòriament un període de prova",
+        "L'acord d'iniciació podrà ser considerat proposta de resolució"
+      ],
+      "explicacion": "Segons l'article 64.2.f), l'acord d'iniciació ha d'advertir que, si no es presenten al·legacions en termini, podrà ser considerat proposta de resolució quan contingui un pronunciament precís sobre la responsabilitat imputada."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "64.2.f",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a64"
+    },
+    "cita": "en caso de no efectuar alegaciones en el plazo previsto sobre el contenido del acuerdo de iniciación, éste podrá ser considerado propuesta de resolución cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-029",
+    "tema": 6,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un ciudadano se lesiona una pierna al caer en una dependencia de la Generalitat por un desperfecto del suelo y quiere reclamar responsabilidad patrimonial. Según la Ley 39/2015, el plazo de un año para reclamar empieza a computarse:",
+      "opciones": [
+        "Desde la curación o la determinación del alcance de las secuelas",
+        "Desde el día de la caída, en todo caso",
+        "Desde que presenta la primera queja ante la Administración",
+        "Desde que recibe el primer informe médico de urgencias"
+      ],
+      "explicacion": "El artículo 67.1 fija en un año la prescripción del derecho a reclamar y precisa que, en caso de daños físicos o psíquicos, el plazo se computa desde la curación o la determinación del alcance de las secuelas."
+    },
+    "ca": {
+      "enunciado": "Un ciutadà es lesiona una cama en caure en una dependència de la Generalitat per un desperfecte del terra i vol reclamar responsabilitat patrimonial. Segons la Llei 39/2015, el termini d'un any per reclamar comença a computar-se:",
+      "opciones": [
+        "Des de la curació o la determinació de l'abast de les seqüeles",
+        "Des del dia de la caiguda, en tot cas",
+        "Des que presenta la primera queixa davant l'Administració",
+        "Des que rep el primer informe mèdic d'urgències"
+      ],
+      "explicacion": "L'article 67.1 fixa en un any la prescripció del dret a reclamar i precisa que, en cas de danys físics o psíquics, el termini es computa des de la curació o la determinació de l'abast de les seqüeles."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "67.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a67"
+    },
+    "cita": "En caso de daños de carácter físico o psíquico a las personas, el plazo empezará a computarse desde la curación o la determinación del alcance de las secuelas.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-030",
+    "tema": 6,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 39/2015, de acuerdo con el principio de simplificación administrativa, los trámites que por su naturaleza admitan un impulso simultáneo y cuyo cumplimiento sucesivo no sea obligado:",
+      "opciones": [
+        "Se tramitarán por riguroso orden de incoación",
+        "Se acordarán en un solo acto",
+        "Requerirán un acuerdo motivado para cada uno de ellos",
+        "Quedarán en suspenso hasta que concluya el trámite anterior"
+      ],
+      "explicacion": "El artículo 72.1 de la Ley 39/2015 (concentración de trámites) obliga a acordar en un solo acto todos los trámites que admitan un impulso simultáneo y no deban cumplirse sucesivamente."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 39/2015, d'acord amb el principi de simplificació administrativa, els tràmits que per la seva naturalesa admetin un impuls simultani i el compliment successiu dels quals no sigui obligat:",
+      "opciones": [
+        "Es tramitaran per ordre rigorós d'incoació",
+        "S'acordaran en un sol acte",
+        "Requeriran un acord motivat per a cadascun",
+        "Quedaran en suspens fins que acabi el tràmit anterior"
+      ],
+      "explicacion": "L'article 72.1 de la Llei 39/2015 (concentració de tràmits) obliga a acordar en un sol acte tots els tràmits que admetin un impuls simultani i no s'hagin de complir successivament."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "72.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a72"
+    },
+    "cita": "De acuerdo con el principio de simplificación administrativa, se acordarán en un solo acto todos los trámites que, por su naturaleza, admitan un impulso simultáneo y no sea obligado su cumplimiento sucesivo.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-031",
+    "tema": 6,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 39/2015, cuando lo considere necesario, el instructor, a petición de los interesados, puede decidir la apertura de un período extraordinario de prueba por un plazo:",
+      "opciones": [
+        "No inferior a diez días ni superior a treinta",
+        "No superior a quince días",
+        "No superior a diez días",
+        "No superior a veinte días"
+      ],
+      "explicacion": "El artículo 77.2 permite al instructor, a petición de los interesados, abrir un período extraordinario de prueba no superior a diez días; el período ordinario es de entre diez y treinta días."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 39/2015, quan ho consideri necessari, l'instructor, a petició dels interessats, pot decidir l'obertura d'un període extraordinari de prova per un termini:",
+      "opciones": [
+        "No inferior a deu dies ni superior a trenta",
+        "No superior a quinze dies",
+        "No superior a deu dies",
+        "No superior a vint dies"
+      ],
+      "explicacion": "L'article 77.2 permet a l'instructor, a petició dels interessats, obrir un període extraordinari de prova no superior a deu dies; el període ordinari és d'entre deu i trenta dies."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "77.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a77"
+    },
+    "cita": "el instructor, a petición de los interesados, podrá decidir la apertura de un período extraordinario de prueba por un plazo no superior a diez días.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-032",
+    "tema": 6,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "En un procedimiento se solicita un informe preceptivo a otro órgano de la misma Administración, que no lo emite en el plazo señalado. Según la Ley 39/2015:",
+      "opciones": [
+        "Se entiende emitido en sentido favorable",
+        "Deben proseguirse las actuaciones prescindiendo del informe",
+        "Debe archivarse el procedimiento",
+        "Se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento"
+      ],
+      "explicacion": "El artículo 80.3 permite proseguir las actuaciones si el informe no se emite en plazo, salvo que sea preceptivo: en ese caso se podrá suspender el plazo máximo para resolver, conforme al artículo 22.1.d)."
+    },
+    "ca": {
+      "enunciado": "En un procediment es demana un informe preceptiu a un altre òrgan de la mateixa Administració, que no l'emet en el termini assenyalat. Segons la Llei 39/2015:",
+      "opciones": [
+        "S'entén emès en sentit favorable",
+        "S'han de continuar les actuacions prescindint de l'informe",
+        "S'ha d'arxivar el procediment",
+        "Es podrà suspendre el transcurs del termini màxim legal per resoldre el procediment"
+      ],
+      "explicacion": "L'article 80.3 permet continuar les actuacions si l'informe no s'emet en termini, llevat que sigui preceptiu: en aquest cas es podrà suspendre el termini màxim per resoldre, d'acord amb l'article 22.1.d)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "80.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80"
+    },
+    "cita": "se podrán proseguir las actuaciones salvo cuando se trate de un informe preceptivo, en cuyo caso se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-033",
+    "tema": 6,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 26/2010, el trámite de información pública:",
+      "opciones": [
+        "No puede ser inferior a diez días y se anuncia solo en el tablón de anuncios del órgano",
+        "No puede ser inferior a veinte días y se realiza mediante anuncio en el diario o boletín oficial y publicación en la sede electrónica",
+        "No puede ser superior a quince días y se notifica individualmente a cada vecino",
+        "Dura un mes y se anuncia en un periódico de gran difusión"
+      ],
+      "explicacion": "El artículo 52.2 de la Ley 26/2010 fija una duración mínima de veinte días para la información pública y exige anunciarla en el diario o boletín oficial y en la sede electrónica, salvo que el procedimiento específico disponga otra cosa."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 26/2010, el tràmit d'informació pública:",
+      "opciones": [
+        "No pot ser inferior a deu dies i s'anuncia només al tauler d'anuncis de l'òrgan",
+        "No pot ser inferior a vint dies i es fa mitjançant un anunci en el diari o butlletí oficial i la publicació a la seu electrònica",
+        "No pot ser superior a quinze dies i es notifica individualment a cada veí",
+        "Dura un mes i s'anuncia en un diari de gran difusió"
+      ],
+      "explicacion": "L'article 52.2 de la Llei 26/2010 fixa una durada mínima de vint dies per a la informació pública i exigeix anunciar-la en el diari o butlletí oficial i a la seu electrònica, llevat que el procediment específic disposi una altra cosa."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "52.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a52"
+    },
+    "cita": "El trámite de información pública, que no puede ser inferior a veinte días, se realiza, en todos los casos, mediante anuncio publicado en el correspondiente diario o boletín oficial, así como por medios electrónicos con la publicación en la sede electrónica",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t06-034",
+    "tema": 6,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 26/2010, si el trámite de audiencia a las personas interesadas se lleva a cabo por medios electrónicos:",
+      "opciones": [
+        "No es necesario dejar constancia escrita del trámite",
+        "Basta con un correo electrónico de confirmación enviado por el instructor",
+        "Debe repetirse presencialmente para que tenga validez",
+        "Debe extenderse un acta firmada electrónicamente por la persona interesada y por el instructor o instructora del procedimiento"
+      ],
+      "explicacion": "El artículo 51.2 de la Ley 26/2010 admite la audiencia por escrito, oral o por medios electrónicos y, en este último caso, exige un acta firmada electrónicamente por la persona interesada y por el instructor o instructora."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 26/2010, si el tràmit d'audiència a les persones interessades es fa per mitjans electrònics:",
+      "opciones": [
+        "No cal deixar constància escrita del tràmit",
+        "N'hi ha prou amb un correu electrònic de confirmació enviat per l'instructor",
+        "S'ha de repetir presencialment perquè sigui vàlid",
+        "S'ha d'estendre una acta signada electrònicament per la persona interessada i per l'instructor o instructora del procediment"
+      ],
+      "explicacion": "L'article 51.2 de la Llei 26/2010 admet l'audiència per escrit, oral o per mitjans electrònics i, en aquest darrer cas, exigeix una acta signada electrònicament per la persona interessada i per l'instructor o instructora."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "51.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a51"
+    },
+    "cita": "Si la audiencia se lleva a cabo por medios electrónicos, debe extenderse acta de la misma firmada electrónicamente por la persona interesada y por el instructor o instructora del procedimiento.",
+    "origen": "ia"
   }
 ]

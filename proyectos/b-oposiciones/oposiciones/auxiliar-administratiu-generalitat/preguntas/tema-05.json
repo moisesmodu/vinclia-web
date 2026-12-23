@@ -838,5 +838,355 @@
     },
     "cita": "En los procedimientos en que la Administración ejerza potestades sancionadoras o, en general, de intervención, susceptibles de producir efectos desfavorables o de gravamen, se produce la caducidad",
     "origen": "ia"
+  },
+  {
+    "id": "agen-t05-025",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 11.2 de la Ley 39/2015, ¿para cuál de las siguientes actuaciones requieren las administraciones públicas a los interesados el uso obligatorio de firma?",
+      "opciones": [
+        "Desistir de acciones",
+        "Consultar el estado de tramitación del procedimiento",
+        "Obtener copia de los documentos del expediente",
+        "Recibir información y orientación sobre los requisitos de una solicitud"
+      ],
+      "explicacion": "El artículo 11.2 de la Ley 39/2015 solo exige firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para el resto basta con acreditar la identidad (art. 11.1)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 11.2 de la Llei 39/2015, per a quina de les actuacions següents requereixen les administracions públiques a les persones interessades l'ús obligatori de signatura?",
+      "opciones": [
+        "Desistir d'accions",
+        "Consultar l'estat de tramitació del procediment",
+        "Obtenir còpia dels documents de l'expedient",
+        "Rebre informació i orientació sobre els requisits d'una sol·licitud"
+      ],
+      "explicacion": "L'article 11.2 de la Llei 39/2015 només exigeix signatura per formular sol·licituds, presentar declaracions responsables o comunicacions, interposar recursos, desistir d'accions i renunciar a drets. Per a la resta n'hi ha prou d'acreditar la identitat (art. 11.1)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "11.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a11"
+    },
+    "cita": "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para: … Desistir de acciones.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-026",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona es notificada del mismo acto por dos cauces: el día 4 recibe la notificación en papel en su domicilio y el día 6 accede a ella en la sede electrónica. Según la Ley 39/2015, ¿qué fecha se toma como fecha de notificación?",
+      "opciones": [
+        "El día 6, porque la notificación electrónica prevalece sobre la practicada en papel",
+        "La que elija el interesado, que debe comunicarla a la Administración",
+        "El día 4, porque es la que se produjo en primer lugar",
+        "El día 6, porque es la última que se produjo"
+      ],
+      "explicacion": "El artículo 41.7 de la Ley 39/2015 dispone que, cuando el interesado es notificado por distintos cauces, se toma como fecha de notificación la de aquella que se haya producido en primer lugar."
+    },
+    "ca": {
+      "enunciado": "Una persona és notificada del mateix acte per dues vies: el dia 4 rep la notificació en paper al seu domicili i el dia 6 hi accedeix a la seu electrònica. Segons la Llei 39/2015, quina data es pren com a data de notificació?",
+      "opciones": [
+        "El dia 6, perquè la notificació electrònica preval sobre la practicada en paper",
+        "La que triï la persona interessada, que l'ha de comunicar a l'Administració",
+        "El dia 4, perquè és la que es va produir en primer lloc",
+        "El dia 6, perquè és l'última que es va produir"
+      ],
+      "explicacion": "L'article 41.7 de la Llei 39/2015 disposa que, quan la persona interessada és notificada per diferents vies, es pren com a data de notificació la d'aquella que s'hagi produït en primer lloc."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "41.7",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+    },
+    "cita": "Cuando el interesado fuera notificado por distintos cauces, se tomará como fecha de notificación la de aquélla que se hubiera producido en primer lugar.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-027",
+    "tema": 5,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 44 de la Ley 39/2015, cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o, intentada esta, no se haya podido practicar, la notificación se hace por medio de un anuncio publicado en:",
+      "opciones": [
+        "El tablón de edictos del ayuntamiento del último domicilio del interesado",
+        "El «Boletín Oficial del Estado»",
+        "El diario oficial de la comunidad autónoma correspondiente",
+        "La sede electrónica del órgano que dictó el acto"
+      ],
+      "explicacion": "El artículo 44 de la Ley 39/2015 exige el anuncio en el «Boletín Oficial del Estado». La publicación en el boletín autonómico o provincial o en el tablón de edictos del ayuntamiento es solo previa y facultativa."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 44 de la Llei 39/2015, quan les persones interessades en un procediment siguin desconegudes, s'ignori el lloc de la notificació o, un cop intentada, no s'hagi pogut practicar, la notificació es fa per mitjà d'un anunci publicat:",
+      "opciones": [
+        "Al tauler d'edictes de l'ajuntament de l'últim domicili de la persona interessada",
+        "Al «Boletín Oficial del Estado»",
+        "Al diari oficial de la comunitat autònoma corresponent",
+        "A la seu electrònica de l'òrgan que va dictar l'acte"
+      ],
+      "explicacion": "L'article 44 de la Llei 39/2015 exigeix l'anunci al «Boletín Oficial del Estado». La publicació al butlletí autonòmic o provincial o al tauler d'edictes de l'ajuntament és només prèvia i facultativa."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "44",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a44"
+    },
+    "cita": "la notificación se hará por medio de un anuncio publicado en el «Boletín Oficial del Estado»",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-028",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Mientras se tramita un procedimiento, la persona que lo inició transmite a otra la relación jurídica de la que deriva su condición de interesada. Según el artículo 4.3 de la Ley 39/2015:",
+      "opciones": [
+        "El procedimiento debe archivarse y el adquirente debe presentar una nueva solicitud",
+        "El adquirente solo puede intervenir si todavía no se ha abierto el trámite de audiencia",
+        "El adquirente necesita la autorización previa del órgano instructor para intervenir",
+        "El derechohabiente sucede en la condición de interesado cualquiera que sea el estado del procedimiento"
+      ],
+      "explicacion": "El artículo 4.3 de la Ley 39/2015 establece que, cuando la condición de interesado deriva de una relación jurídica transmisible, el derechohabiente sucede en tal condición cualquiera que sea el estado del procedimiento."
+    },
+    "ca": {
+      "enunciado": "Mentre es tramita un procediment, la persona que el va iniciar transmet a una altra la relació jurídica de la qual deriva la seva condició d'interessada. Segons l'article 4.3 de la Llei 39/2015:",
+      "opciones": [
+        "El procediment s'ha d'arxivar i l'adquirent ha de presentar una nova sol·licitud",
+        "L'adquirent només hi pot intervenir si encara no s'ha obert el tràmit d'audiència",
+        "L'adquirent necessita l'autorització prèvia de l'òrgan instructor per intervenir-hi",
+        "El drethavent succeeix en la condició d'interessat sigui quin sigui l'estat del procediment"
+      ],
+      "explicacion": "L'article 4.3 de la Llei 39/2015 estableix que, quan la condició d'interessat deriva d'una relació jurídica transmissible, el drethavent succeeix en aquesta condició sigui quin sigui l'estat del procediment."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "4.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a4"
+    },
+    "cita": "el derecho-habiente sucederá en tal condición cualquiera que sea el estado del procedimiento",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-029",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un gestor acude a una oficina de la Generalitat para realizar, en nombre de un cliente, una gestión de mero trámite, sin aportar ningún documento que acredite la representación. Según la Ley 39/2015:",
+      "opciones": [
+        "Se presume la representación, por tratarse de un acto o gestión de mero trámite",
+        "Debe acreditar la representación, porque es exigible para cualquier actuación en nombre de otra persona",
+        "No puede actuar hasta que el cliente comparezca personalmente para ratificar la gestión",
+        "Solo puede actuar si el poder consta inscrito en el registro electrónico de apoderamientos"
+      ],
+      "explicacion": "El artículo 5.3 de la Ley 39/2015 solo exige acreditar la representación para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos; para los actos y gestiones de mero trámite se presume."
+    },
+    "ca": {
+      "enunciado": "Un gestor va a una oficina de la Generalitat per fer, en nom d'un client, una gestió de mer tràmit, sense aportar cap document que acrediti la representació. Segons la Llei 39/2015:",
+      "opciones": [
+        "Es presumeix la representació, perquè es tracta d'un acte o gestió de mer tràmit",
+        "Ha d'acreditar la representació, perquè és exigible per a qualsevol actuació en nom d'una altra persona",
+        "No pot actuar fins que el client comparegui personalment per ratificar la gestió",
+        "Només pot actuar si el poder consta inscrit al registre electrònic d'apoderaments"
+      ],
+      "explicacion": "L'article 5.3 de la Llei 39/2015 només exigeix acreditar la representació per formular sol·licituds, presentar declaracions responsables o comunicacions, interposar recursos, desistir d'accions i renunciar a drets; per als actes i gestions de mer tràmit es presumeix."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "5.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+    },
+    "cita": "Para los actos y gestiones de mero trámite se presumirá aquella representación.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-030",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según la Ley 39/2015, los poderes inscritos en el registro electrónico de apoderamientos tienen una validez determinada máxima de:",
+      "opciones": [
+        "Un año a contar desde la fecha de inscripción",
+        "Tres años a contar desde la fecha de inscripción",
+        "Cinco años a contar desde la fecha de inscripción",
+        "Diez años a contar desde la fecha de inscripción"
+      ],
+      "explicacion": "El artículo 6.6 de la Ley 39/2015 fija una validez determinada máxima de cinco años desde la fecha de inscripción; antes de que finalice, el poderdante puede revocar o prorrogar el poder en cualquier momento."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 39/2015, els poders inscrits al registre electrònic d'apoderaments tenen una validesa determinada màxima de:",
+      "opciones": [
+        "Un any a comptar de la data d'inscripció",
+        "Tres anys a comptar de la data d'inscripció",
+        "Cinc anys a comptar de la data d'inscripció",
+        "Deu anys a comptar de la data d'inscripció"
+      ],
+      "explicacion": "L'article 6.6 de la Llei 39/2015 fixa una validesa determinada màxima de cinc anys des de la data d'inscripció; abans que finalitzi, el poderdant pot revocar o prorrogar el poder en qualsevol moment."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "6.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6"
+    },
+    "cita": "Los poderes inscritos en el registro tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-031",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una empresa obligada a recibir notificaciones electrónicas tiene una notificación a su disposición en la sede electrónica de un departamento y no accede a su contenido. Según la Ley 39/2015, la notificación se entiende rechazada:",
+      "opciones": [
+        "Cuando hayan transcurrido diez días hábiles desde la puesta a disposición",
+        "Cuando hayan transcurrido diez días naturales desde la puesta a disposición",
+        "Cuando haya transcurrido un mes desde la puesta a disposición",
+        "En ningún caso, porque entonces debe intentarse la notificación en papel"
+      ],
+      "explicacion": "El artículo 43.2 de la Ley 39/2015 establece que la notificación electrónica obligatoria o expresamente elegida se entiende rechazada a los diez días naturales de su puesta a disposición sin acceder a su contenido. Es una excepción a la regla general de cómputo por días hábiles."
+    },
+    "ca": {
+      "enunciado": "Una empresa obligada a rebre notificacions electròniques té una notificació a la seva disposició a la seu electrònica d'un departament i no accedeix al seu contingut. Segons la Llei 39/2015, la notificació s'entén rebutjada:",
+      "opciones": [
+        "Quan hagin transcorregut deu dies hàbils des de la posada a disposició",
+        "Quan hagin transcorregut deu dies naturals des de la posada a disposició",
+        "Quan hagi transcorregut un mes des de la posada a disposició",
+        "En cap cas, perquè aleshores s'ha d'intentar la notificació en paper"
+      ],
+      "explicacion": "L'article 43.2 de la Llei 39/2015 estableix que la notificació electrònica obligatòria o expressament triada s'entén rebutjada al cap de deu dies naturals de la posada a disposició sense accedir al seu contingut. És una excepció a la regla general de còmput per dies hàbils."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "43.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+    },
+    "cita": "se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-032",
+    "tema": 5,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 48.3 de la Ley 39/2015, la realización de actuaciones administrativas fuera del tiempo establecido para ellas:",
+      "opciones": [
+        "Determina en todo caso la nulidad de pleno derecho del acto",
+        "Determina en todo caso la anulabilidad del acto",
+        "No afecta en ningún caso a la validez del acto",
+        "Solo implica la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo"
+      ],
+      "explicacion": "El artículo 48.3 de la Ley 39/2015 limita la anulabilidad por actuaciones extemporáneas a los casos en que lo imponga la naturaleza del término o plazo; en los demás, es una irregularidad no invalidante."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 48.3 de la Llei 39/2015, la realització d'actuacions administratives fora del temps establert per a aquestes:",
+      "opciones": [
+        "Determina en tot cas la nul·litat de ple dret de l'acte",
+        "Determina en tot cas l'anul·labilitat de l'acte",
+        "No afecta en cap cas la validesa de l'acte",
+        "Només implica l'anul·labilitat de l'acte quan així ho imposi la naturalesa del terme o termini"
+      ],
+      "explicacion": "L'article 48.3 de la Llei 39/2015 limita l'anul·labilitat per actuacions extemporànies als casos en què ho imposi la naturalesa del terme o termini; en els altres, és una irregularitat no invalidant."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "48.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+    },
+    "cita": "La realización de actuaciones administrativas fuera del tiempo establecido para ellas sólo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-033",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Se intenta entregar una notificación en papel en el domicilio del interesado un martes a las 10:00 horas y nadie se hace cargo de ella. Según la Ley 39/2015, el segundo intento debe realizarse:",
+      "opciones": [
+        "Dentro de los tres días siguientes, a cualquier hora distinta de las 10:00",
+        "Dentro de los cinco días siguientes y después de las 15:00 horas",
+        "Dentro de los tres días siguientes y después de las 15:00 horas",
+        "Al día siguiente, a la misma hora que el primer intento"
+      ],
+      "explicacion": "El artículo 42.2 de la Ley 39/2015 exige repetir el intento una sola vez dentro de los tres días siguientes; si el primero fue antes de las quince horas, el segundo debe ser después de las quince horas, con un margen mínimo de tres horas entre ambos."
+    },
+    "ca": {
+      "enunciado": "S'intenta lliurar una notificació en paper al domicili de la persona interessada un dimarts a les 10:00 hores i ningú no se'n fa càrrec. Segons la Llei 39/2015, el segon intent s'ha de fer:",
+      "opciones": [
+        "Dins els tres dies següents, a qualsevol hora diferent de les 10:00",
+        "Dins els cinc dies següents i després de les 15:00 hores",
+        "Dins els tres dies següents i després de les 15:00 hores",
+        "L'endemà, a la mateixa hora que el primer intent"
+      ],
+      "explicacion": "L'article 42.2 de la Llei 39/2015 exigeix repetir l'intent una sola vegada dins els tres dies següents; si el primer es va fer abans de les quinze hores, el segon ha de ser després de les quinze hores, amb un marge mínim de tres hores entre tots dos."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "42.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+    },
+    "cita": "intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes. En caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento deberá realizarse después de las quince horas y viceversa",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t05-034",
+    "tema": 5,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 53 de la Ley 26/2010, ¿en cuál de los siguientes supuestos quedan exceptuadas las administraciones públicas catalanas de la obligación de dictar resolución expresa?",
+      "opciones": [
+        "En la finalización del procedimiento por pacto o convenio",
+        "En la caducidad del procedimiento",
+        "En el desistimiento de la solicitud",
+        "En la desaparición sobrevenida del objeto del procedimiento"
+      ],
+      "explicacion": "El artículo 53.3 de la Ley 26/2010 solo exceptúa la finalización por pacto o convenio y los procedimientos sometidos únicamente a comunicación previa. En la caducidad, el desistimiento o la desaparición del objeto sí hay que resolver, declarando la circunstancia que concurre (art. 53.2)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 53 de la Llei 26/2010, en quin dels supòsits següents queden exceptuades les administracions públiques catalanes de l'obligació de dictar resolució expressa?",
+      "opciones": [
+        "En la finalització del procediment per pacte o conveni",
+        "En la caducitat del procediment",
+        "En el desistiment de la sol·licitud",
+        "En la desaparició sobrevinguda de l'objecte del procediment"
+      ],
+      "explicacion": "L'article 53.3 de la Llei 26/2010 només exceptua la finalització per pacte o conveni i els procediments sotmesos únicament a comunicació prèvia. En la caducitat, el desistiment o la desaparició de l'objecte sí que cal resoldre, declarant la circumstància que concorre (art. 53.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "53.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a53"
+    },
+    "cita": "Se exceptúan de la obligación a que se refiere el apartado 1 los supuestos de finalización del procedimiento por pacto o convenio",
+    "origen": "ia"
   }
 ]

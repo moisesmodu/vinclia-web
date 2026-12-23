@@ -488,5 +488,565 @@
     },
     "cita": "Cuando se propusiere la revisión total de la Constitución o una parcial que afecte al Título preliminar, al Capítulo segundo, Sección primera del Título I, o al Título II, se procederá a la aprobación del principio por mayoría de dos tercios de cada Cámara, y a la disolución inmediata de las Cortes.",
     "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-015",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 3.1 de la Constitución, respecto del castellano, todos los españoles tienen:",
+      "opciones": [
+        "El deber de conocerlo y el derecho a usarlo",
+        "El derecho a conocerlo y el deber de usarlo",
+        "El derecho a conocerlo y a usarlo, sin ningún deber",
+        "El deber de conocerlo y de usarlo en sus relaciones con la Administración"
+      ],
+      "explicacion": "El artículo 3.1 CE establece que el castellano es la lengua española oficial del Estado y que todos los españoles tienen el deber de conocerla y el derecho a usarla; el deber es de conocimiento, no de uso."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 3.1 de la Constitució, pel que fa al castellà, tots els espanyols tenen:",
+      "opciones": [
+        "El deure de conèixer-lo i el dret d'usar-lo",
+        "El dret de conèixer-lo i el deure d'usar-lo",
+        "El dret de conèixer-lo i d'usar-lo, sense cap deure",
+        "El deure de conèixer-lo i d'usar-lo en les seves relacions amb l'Administració"
+      ],
+      "explicacion": "L'article 3.1 CE estableix que el castellà és la llengua espanyola oficial de l'Estat i que tots els espanyols tenen el deure de conèixer-la i el dret d'usar-la; el deure és de coneixement, no d'ús."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "3.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3"
+    },
+    "cita": "El castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-016",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 4.1 de la Constitución, la franja amarilla de la bandera de España es:",
+      "opciones": [
+        "De la misma anchura que cada una de las rojas",
+        "De la mitad de anchura que cada una de las rojas",
+        "De doble anchura que cada una de las rojas",
+        "De triple anchura que cada una de las rojas"
+      ],
+      "explicacion": "El artículo 4.1 CE describe la bandera con tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 4.1 de la Constitució, la franja groga de la bandera d'Espanya és:",
+      "opciones": [
+        "De la mateixa amplada que cadascuna de les vermelles",
+        "De la meitat d'amplada que cadascuna de les vermelles",
+        "De doble amplada que cadascuna de les vermelles",
+        "De triple amplada que cadascuna de les vermelles"
+      ],
+      "explicacion": "L'article 4.1 CE descriu la bandera amb tres franges horitzontals, vermella, groga i vermella, i la groga és de doble amplada que cadascuna de les vermelles."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "4.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4"
+    },
+    "cita": "La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-017",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 11.2 de la Constitución, ¿quién no podrá ser privado de su nacionalidad?",
+      "opciones": [
+        "Ningún español que resida en España",
+        "Ningún español de origen",
+        "Ningún español mayor de edad",
+        "Ningún español que tenga doble nacionalidad"
+      ],
+      "explicacion": "El artículo 11.2 CE protege a los españoles de origen: ninguno podrá ser privado de su nacionalidad. La garantía no depende de la residencia ni de la edad."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 11.2 de la Constitució, qui no pot ser privat de la seva nacionalitat?",
+      "opciones": [
+        "Cap espanyol que resideixi a Espanya",
+        "Cap espanyol d'origen",
+        "Cap espanyol major d'edat",
+        "Cap espanyol que tingui doble nacionalitat"
+      ],
+      "explicacion": "L'article 11.2 CE protegeix els espanyols d'origen: cap d'ells no pot ser privat de la seva nacionalitat. La garantia no depèn de la residència ni de l'edat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "11.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11"
+    },
+    "cita": "Ningún español de origen podrá ser privado de su nacionalidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-018",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 13.2 de la Constitución, atendiendo a criterios de reciprocidad, puede reconocerse por tratado o ley a los extranjeros el derecho de sufragio activo y pasivo en:",
+      "opciones": [
+        "Las elecciones generales",
+        "Las elecciones autonómicas",
+        "Los referéndums de ámbito estatal",
+        "Las elecciones municipales"
+      ],
+      "explicacion": "El artículo 13.2 CE reserva a los españoles los derechos del artículo 23, con la única salvedad del sufragio activo y pasivo en las elecciones municipales, que puede reconocerse a extranjeros por tratado o ley atendiendo a la reciprocidad."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 13.2 de la Constitució, atenent criteris de reciprocitat, es pot reconèixer per tractat o llei als estrangers el dret de sufragi actiu i passiu a:",
+      "opciones": [
+        "Les eleccions generals",
+        "Les eleccions autonòmiques",
+        "Els referèndums d'àmbit estatal",
+        "Les eleccions municipals"
+      ],
+      "explicacion": "L'article 13.2 CE reserva als espanyols els drets de l'article 23, amb l'única excepció del sufragi actiu i passiu a les eleccions municipals, que es pot reconèixer als estrangers per tractat o llei atenent la reciprocitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "13.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+    },
+    "cita": "Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-019",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "¿Qué establece el artículo 16.3 de la Constitución sobre las confesiones religiosas?",
+      "opciones": [
+        "Que ninguna confesión tendrá carácter estatal",
+        "Que la religión católica es la religión oficial del Estado",
+        "Que los poderes públicos no mantendrán relaciones de cooperación con ninguna confesión",
+        "Que solo las confesiones inscritas en un registro público tendrán carácter oficial"
+      ],
+      "explicacion": "El artículo 16.3 CE declara que ninguna confesión tendrá carácter estatal, aunque los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones."
+    },
+    "ca": {
+      "enunciado": "Què estableix l'article 16.3 de la Constitució sobre les confessions religioses?",
+      "opciones": [
+        "Que cap confessió no tindrà caràcter estatal",
+        "Que la religió catòlica és la religió oficial de l'Estat",
+        "Que els poders públics no mantindran relacions de cooperació amb cap confessió",
+        "Que només les confessions inscrites en un registre públic tindran caràcter oficial"
+      ],
+      "explicacion": "L'article 16.3 CE declara que cap confessió no tindrà caràcter estatal, tot i que els poders públics mantindran relacions de cooperació amb l'Església catòlica i les altres confessions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "16.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+    },
+    "cita": "Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-020",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el artículo 20.5 de la Constitución, el secuestro de publicaciones, grabaciones y otros medios de información solo podrá acordarse:",
+      "opciones": [
+        "Por orden del Ministerio del Interior",
+        "Por acuerdo del Consejo de Ministros",
+        "En virtud de resolución judicial",
+        "Por decisión del Ministerio Fiscal"
+      ],
+      "explicacion": "El artículo 20.5 CE solo permite el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial; ninguna autoridad gubernativa ni el Ministerio Fiscal pueden acordarlo."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 20.5 de la Constitució, el segrest de publicacions, enregistraments i altres mitjans d'informació només es pot acordar:",
+      "opciones": [
+        "Per ordre del Ministeri de l'Interior",
+        "Per acord del Consell de Ministres",
+        "En virtut de resolució judicial",
+        "Per decisió del Ministeri Fiscal"
+      ],
+      "explicacion": "L'article 20.5 CE només permet el segrest de publicacions, enregistraments i altres mitjans d'informació en virtut de resolució judicial; cap autoritat governativa ni el Ministeri Fiscal no el poden acordar."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "20.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+    },
+    "cita": "Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-021",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 25.3 de la Constitución, la Administración civil:",
+      "opciones": [
+        "Podrá imponer sanciones privativas de libertad de hasta seis meses",
+        "No podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad",
+        "Solo podrá imponer sanciones privativas de libertad con autorización judicial",
+        "Podrá imponer la privación de libertad solo como sanción subsidiaria"
+      ],
+      "explicacion": "El artículo 25.3 CE prohíbe a la Administración civil imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad; por eso tampoco cabe como sanción subsidiaria."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 25.3 de la Constitució, l'Administració civil:",
+      "opciones": [
+        "Pot imposar sancions privatives de llibertat de fins a sis mesos",
+        "No pot imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat",
+        "Només pot imposar sancions privatives de llibertat amb autorització judicial",
+        "Pot imposar la privació de llibertat només com a sanció subsidiària"
+      ],
+      "explicacion": "L'article 25.3 CE prohibeix a l'Administració civil imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat; per això tampoc no és possible com a sanció subsidiària."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "25.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+    },
+    "cita": "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-022",
+    "tema": 1,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 27.4 de la Constitución, la enseñanza básica es:",
+      "opciones": [
+        "Voluntaria y gratuita",
+        "Obligatoria, pero gratuita solo en los centros públicos",
+        "Gratuita, pero obligatoria solo hasta los doce años",
+        "Obligatoria y gratuita"
+      ],
+      "explicacion": "El artículo 27.4 CE dispone literalmente que la enseñanza básica es obligatoria y gratuita, sin distinguir entre centros ni fijar edades."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 27.4 de la Constitució, l'ensenyament bàsic és:",
+      "opciones": [
+        "Voluntari i gratuït",
+        "Obligatori, però gratuït només als centres públics",
+        "Gratuït, però obligatori només fins als dotze anys",
+        "Obligatori i gratuït"
+      ],
+      "explicacion": "L'article 27.4 CE disposa literalment que l'ensenyament bàsic és obligatori i gratuït, sense distingir entre centres ni fixar edats."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "27.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27"
+    },
+    "cita": "La enseñanza básica es obligatoria y gratuita.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-023",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 31.1 de la Constitución, el sistema tributario justo mediante el que todos contribuyen al sostenimiento de los gastos públicos se inspira en los principios de:",
+      "opciones": [
+        "Igualdad y progresividad",
+        "Proporcionalidad y suficiencia",
+        "Generalidad y neutralidad",
+        "Eficiencia y economía"
+      ],
+      "explicacion": "El artículo 31.1 CE habla de un sistema tributario justo inspirado en los principios de igualdad y progresividad, sin alcance confiscatorio. La eficiencia y la economía son criterios del gasto público (art. 31.2)."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 31.1 de la Constitució, el sistema tributari just mitjançant el qual tothom contribueix al sosteniment de les despeses públiques s'inspira en els principis de:",
+      "opciones": [
+        "Igualtat i progressivitat",
+        "Proporcionalitat i suficiència",
+        "Generalitat i neutralitat",
+        "Eficiència i economia"
+      ],
+      "explicacion": "L'article 31.1 CE parla d'un sistema tributari just inspirat en els principis d'igualtat i progressivitat, sense abast confiscatori. L'eficiència i l'economia són criteris de la despesa pública (art. 31.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "31.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31"
+    },
+    "cita": "Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica mediante un sistema tributario justo inspirado en los principios de igualdad y progresividad que, en ningún caso, tendrá alcance confiscatorio.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-024",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 169 de la Constitución, ¿en qué circunstancias no podrá iniciarse la reforma constitucional?",
+      "opciones": [
+        "Mientras las Cortes Generales estén disueltas",
+        "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116",
+        "Durante los seis meses siguientes a la celebración de elecciones generales",
+        "Mientras esté en trámite una moción de censura"
+      ],
+      "explicacion": "El artículo 169 CE impide iniciar la reforma constitucional en tiempo de guerra o mientras esté vigente alguno de los estados del artículo 116 (alarma, excepción o sitio). La moción de censura en trámite impide la disolución de las Cámaras (art. 115.2), no la reforma."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 169 de la Constitució, en quines circumstàncies no es pot iniciar la reforma constitucional?",
+      "opciones": [
+        "Mentre les Corts Generals estiguin dissoltes",
+        "En temps de guerra o de vigència d'algun dels estats previstos a l'article 116",
+        "Durant els sis mesos següents a la celebració d'eleccions generals",
+        "Mentre estigui en tràmit una moció de censura"
+      ],
+      "explicacion": "L'article 169 CE impedeix iniciar la reforma constitucional en temps de guerra o mentre sigui vigent algun dels estats de l'article 116 (alarma, excepció o setge). La moció de censura en tràmit impedeix la dissolució de les cambres (art. 115.2), no la reforma."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "169",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169"
+    },
+    "cita": "No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-025",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "¿Qué garantía establece el artículo 11.2 de la Constitución en materia de nacionalidad?",
+      "opciones": [
+        "Ningún español podrá adquirir otra nacionalidad sin perder la española",
+        "Ningún español podrá ser privado de su nacionalidad si no es por sentencia judicial firme",
+        "Ningún extranjero residente podrá ser privado de la nacionalidad española adquirida",
+        "Ningún español de origen podrá ser privado de su nacionalidad"
+      ],
+      "explicacion": "El artículo 11.2 CE dispone que ningún español de origen podrá ser privado de su nacionalidad. La garantía se limita a los españoles de origen y no prevé la excepción de la sentencia judicial."
+    },
+    "ca": {
+      "enunciado": "Quina garantia estableix l'article 11.2 de la Constitució en matèria de nacionalitat?",
+      "opciones": [
+        "Cap espanyol no pot adquirir una altra nacionalitat sense perdre l'espanyola",
+        "Cap espanyol no pot ser privat de la seva nacionalitat si no és per sentència judicial ferma",
+        "Cap estranger resident no pot ser privat de la nacionalitat espanyola adquirida",
+        "Cap espanyol d'origen no pot ser privat de la seva nacionalitat"
+      ],
+      "explicacion": "L'article 11.2 CE disposa que cap espanyol d'origen no pot ser privat de la seva nacionalitat. La garantia es limita als espanyols d'origen i no preveu l'excepció de la sentència judicial."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "11.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11"
+    },
+    "cita": "Ningún español de origen podrá ser privado de su nacionalidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-026",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según el artículo 13.2 de la Constitución, ¿en qué elecciones puede reconocerse a los extranjeros, por tratado o ley y atendiendo a criterios de reciprocidad, el derecho de sufragio activo y pasivo?",
+      "opciones": [
+        "En las elecciones autonómicas",
+        "En las elecciones municipales",
+        "En las elecciones al Senado",
+        "En las elecciones al Congreso de los Diputados"
+      ],
+      "explicacion": "El artículo 13.2 CE reserva a los españoles los derechos del artículo 23, salvo lo que, con criterios de reciprocidad, se establezca por tratado o ley para el sufragio activo y pasivo en las elecciones municipales."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 13.2 de la Constitució, en quines eleccions es pot reconèixer als estrangers, per tractat o llei i atenent criteris de reciprocitat, el dret de sufragi actiu i passiu?",
+      "opciones": [
+        "En les eleccions autonòmiques",
+        "En les eleccions municipals",
+        "En les eleccions al Senat",
+        "En les eleccions al Congrés dels Diputats"
+      ],
+      "explicacion": "L'article 13.2 CE reserva als espanyols els drets de l'article 23, llevat del que, amb criteris de reciprocitat, s'estableixi per tractat o llei per al sufragi actiu i passiu en les eleccions municipals."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "13.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+    },
+    "cita": "Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-027",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 22.3 de la Constitución, las asociaciones deben inscribirse en un registro:",
+      "opciones": [
+        "Como requisito para adquirir personalidad jurídica",
+        "Para obtener la autorización administrativa previa",
+        "A efectos de control de sus fines y medios",
+        "A los solos efectos de publicidad"
+      ],
+      "explicacion": "El artículo 22.3 CE dispone que las asociaciones constituidas al amparo de ese artículo deberán inscribirse en un registro a los solos efectos de publicidad; la inscripción no es una autorización ni un control."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 22.3 de la Constitució, les associacions s'han d'inscriure en un registre:",
+      "opciones": [
+        "Com a requisit per adquirir personalitat jurídica",
+        "Per obtenir l'autorització administrativa prèvia",
+        "A l'efecte de control dels seus fins i mitjans",
+        "Únicament a efectes de publicitat"
+      ],
+      "explicacion": "L'article 22.3 CE disposa que les associacions constituïdes a l'empara d'aquest article s'han d'inscriure en un registre únicament a efectes de publicitat; la inscripció no és una autorització ni un control."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "22.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+    },
+    "cita": "Las asociaciones constituidas al amparo de este artículo deberán inscribirse en un registro a los solos efectos de publicidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-028",
+    "tema": 1,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "¿Qué límite impone el artículo 25.3 de la Constitución a la potestad sancionadora de la Administración civil?",
+      "opciones": [
+        "No puede imponer sanciones económicas sin autorización judicial",
+        "No puede imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad",
+        "No puede imponer sanciones a los funcionarios públicos",
+        "No puede imponer sanciones que no hayan sido confirmadas por un tribunal"
+      ],
+      "explicacion": "El artículo 25.3 CE prohíbe a la Administración civil imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad. Sí puede imponer otras sanciones, como las multas."
+    },
+    "ca": {
+      "enunciado": "Quin límit imposa l'article 25.3 de la Constitució a la potestat sancionadora de l'Administració civil?",
+      "opciones": [
+        "No pot imposar sancions econòmiques sense autorització judicial",
+        "No pot imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat",
+        "No pot imposar sancions als funcionaris públics",
+        "No pot imposar sancions que no hagin estat confirmades per un tribunal"
+      ],
+      "explicacion": "L'article 25.3 CE prohibeix a l'Administració civil imposar sancions que, directament o subsidiàriament, impliquin privació de llibertat. Sí que pot imposar altres sancions, com ara les multes."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "25.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+    },
+    "cita": "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-029",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la redacción vigente del artículo 49.2 de la Constitución, ¿a las necesidades específicas de qué personas con discapacidad se atenderá particularmente?",
+      "opciones": [
+        "A las de las mujeres y los menores",
+        "A las de las personas mayores y los menores",
+        "A las de las mujeres y las personas mayores",
+        "A las de los menores y las personas en situación de dependencia"
+      ],
+      "explicacion": "El artículo 49.2 CE, en la redacción dada por la reforma de 15 de febrero de 2024, establece que se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad."
+    },
+    "ca": {
+      "enunciado": "Segons la redacció vigent de l'article 49.2 de la Constitució, a les necessitats específiques de quines persones amb discapacitat s'atendrà particularment?",
+      "opciones": [
+        "A les de les dones i els menors",
+        "A les de les persones grans i els menors",
+        "A les de les dones i les persones grans",
+        "A les dels menors i les persones en situació de dependència"
+      ],
+      "explicacion": "L'article 49.2 CE, en la redacció donada per la reforma de 15 de febrer de 2024, estableix que s'atendran particularment les necessitats específiques de les dones i els menors amb discapacitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "49.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49"
+    },
+    "cita": "Se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "ajun-t01-030",
+    "tema": 1,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El artículo 166 de la Constitución dispone que la iniciativa de reforma constitucional se ejercerá en los términos previstos en:",
+      "opciones": [
+        "El apartado 1 del artículo 87, exclusivamente",
+        "Los apartados 1, 2 y 3 del artículo 87",
+        "Los apartados 1 y 2 del artículo 87",
+        "Los apartados 2 y 3 del artículo 87"
+      ],
+      "explicacion": "El artículo 166 CE remite a los apartados 1 y 2 del artículo 87 (Gobierno, Congreso, Senado y Asambleas de las Comunidades Autónomas). No remite al apartado 3, que regula la iniciativa popular, por lo que esta queda excluida de la reforma constitucional."
+    },
+    "ca": {
+      "enunciado": "L'article 166 de la Constitució disposa que la iniciativa de reforma constitucional s'exerceix en els termes previstos en:",
+      "opciones": [
+        "L'apartat 1 de l'article 87, exclusivament",
+        "Els apartats 1, 2 i 3 de l'article 87",
+        "Els apartats 1 i 2 de l'article 87",
+        "Els apartats 2 i 3 de l'article 87"
+      ],
+      "explicacion": "L'article 166 CE remet als apartats 1 i 2 de l'article 87 (Govern, Congrés, Senat i assemblees de les comunitats autònomes). No remet a l'apartat 3, que regula la iniciativa popular, de manera que aquesta queda exclosa de la reforma constitucional."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1978-31229",
+      "norma": "Constitución Española",
+      "articulo": "166",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166"
+    },
+    "cita": "La iniciativa de reforma constitucional se ejercerá en los términos previstos en los apartados 1 y 2 del artículo 87.",
+    "origen": "ia"
   }
 ]

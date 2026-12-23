@@ -768,5 +768,355 @@
     },
     "cita": "El servicio de prevención habrá de contar, como mínimo, con dos de las especialidades o disciplinas preventivas previstas en el artículo 34 de la presente disposición",
     "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-023",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Según la Ley 31/1995, el coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+      "opciones": [
+        "Se reparte a partes iguales entre empresario y trabajadores",
+        "No deberá recaer en modo alguno sobre los trabajadores",
+        "Lo asumen los trabajadores cuando se trata de equipos de protección individual",
+        "Lo soporta la mutua de accidentes de trabajo"
+      ],
+      "explicacion": "El artículo 14.5 de la Ley 31/1995 dispone que el coste de las medidas de seguridad y salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores, tampoco en el caso de los EPI."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 31/1995, el cost de les mesures relatives a la seguretat i la salut en el treball:",
+      "opciones": [
+        "Es reparteix a parts iguals entre l'empresari i els treballadors",
+        "No ha de recaure de cap manera sobre els treballadors",
+        "L'assumeixen els treballadors quan es tracta d'equips de protecció individual",
+        "El suporta la mútua d'accidents de treball"
+      ],
+      "explicacion": "L'article 14.5 de la Llei 31/1995 disposa que el cost de les mesures de seguretat i salut en el treball no ha de recaure de cap manera sobre els treballadors, tampoc en el cas dels EPI."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "14.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a14"
+    },
+    "cita": "El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-024",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 31/1995, los equipos de protección individual deberán utilizarse:",
+      "opciones": [
+        "Siempre, como primera medida preventiva en cualquier puesto",
+        "Solo cuando lo solicite expresamente el trabajador",
+        "Únicamente en las actividades incluidas en el anexo I del Reglamento de los Servicios de Prevención",
+        "Cuando los riesgos no se puedan evitar o limitar suficientemente por medios de protección colectiva o medidas de organización del trabajo"
+      ],
+      "explicacion": "El artículo 17.2 configura los EPI como medida subsidiaria: se utilizan cuando los riesgos no se pueden evitar o limitar suficientemente con protección colectiva o con medidas, métodos o procedimientos de organización del trabajo."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 31/1995, els equips de protecció individual s'han d'utilitzar:",
+      "opciones": [
+        "Sempre, com a primera mesura preventiva en qualsevol lloc de treball",
+        "Només quan ho sol·liciti expressament el treballador",
+        "Únicament en les activitats incloses en l'annex I del Reglament dels serveis de prevenció",
+        "Quan els riscos no es puguin evitar o limitar prou per mitjans de protecció col·lectiva o mesures d'organització del treball"
+      ],
+      "explicacion": "L'article 17.2 configura els EPI com a mesura subsidiària: s'utilitzen quan els riscos no es poden evitar o limitar prou amb protecció col·lectiva o amb mesures, mètodes o procediments d'organització del treball."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "17.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a17"
+    },
+    "cita": "Los equipos de protección individual deberán utilizarse cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-025",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 20 de la Ley 31/1995, al analizar las posibles situaciones de emergencia, el empresario debe adoptar las medidas necesarias en materia de:",
+      "opciones": [
+        "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores",
+        "Vigilancia de la salud, formación y auditoría",
+        "Coordinación de actividades empresariales y subcontratación",
+        "Equipos de trabajo, señalización y ergonomía"
+      ],
+      "explicacion": "El artículo 20 obliga al empresario a analizar las posibles situaciones de emergencia y adoptar medidas en materia de primeros auxilios, lucha contra incendios y evacuación, designando al personal encargado de ponerlas en práctica."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 20 de la Llei 31/1995, en analitzar les possibles situacions d'emergència, l'empresari ha d'adoptar les mesures necessàries en matèria de:",
+      "opciones": [
+        "Primers auxilis, lluita contra incendis i evacuació dels treballadors",
+        "Vigilància de la salut, formació i auditoria",
+        "Coordinació d'activitats empresarials i subcontractació",
+        "Equips de treball, senyalització i ergonomia"
+      ],
+      "explicacion": "L'article 20 obliga l'empresari a analitzar les possibles situacions d'emergència i adoptar mesures en matèria de primers auxilis, lluita contra incendis i evacuació, i designar el personal encarregat de posar-les en pràctica."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "20",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a20"
+    },
+    "cita": "deberá analizar las posibles situaciones de emergencia y adoptar las medidas necesarias en materia de primeros auxilios, lucha contra incendios y evacuación de los trabajadores",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-026",
+    "tema": 7,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Entre la documentación que el empresario debe elaborar y conservar a disposición de la autoridad laboral figura la relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral:",
+      "opciones": [
+        "De cualquier duración, aunque sea inferior a una jornada",
+        "Superior a tres días de trabajo",
+        "Superior a un día de trabajo",
+        "Superior a quince días de trabajo"
+      ],
+      "explicacion": "El artículo 23.1.e de la Ley 31/1995 incluye la relación de accidentes de trabajo y enfermedades profesionales que hayan causado una incapacidad laboral superior a un día de trabajo, además de su notificación a la autoridad laboral."
+    },
+    "ca": {
+      "enunciado": "Entre la documentació que l'empresari ha d'elaborar i conservar a disposició de l'autoritat laboral hi ha la relació d'accidents de treball i malalties professionals que hagin causat al treballador una incapacitat laboral:",
+      "opciones": [
+        "De qualsevol durada, encara que sigui inferior a una jornada",
+        "Superior a tres dies de treball",
+        "Superior a un dia de treball",
+        "Superior a quinze dies de treball"
+      ],
+      "explicacion": "L'article 23.1.e de la Llei 31/1995 inclou la relació d'accidents de treball i malalties professionals que hagin causat una incapacitat laboral superior a un dia de treball, a més de la seva notificació a l'autoritat laboral."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "23.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a23"
+    },
+    "cita": "Relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a un día de trabajo.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-027",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según la Ley 31/1995, ¿a partir de cuántos trabajadores la participación de estos en materia preventiva se canaliza a través de sus representantes y de la representación especializada?",
+      "opciones": [
+        "Cincuenta o más trabajadores",
+        "Diez o más trabajadores",
+        "Treinta o más trabajadores",
+        "Seis o más trabajadores"
+      ],
+      "explicacion": "El artículo 34.1 dispone que en las empresas o centros de trabajo con seis o más trabajadores la participación se canaliza a través de sus representantes y de la representación especializada; el umbral de 50 es el del Comité de Seguridad y Salud."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 31/1995, a partir de quants treballadors la participació d'aquests en matèria preventiva es canalitza a través dels seus representants i de la representació especialitzada?",
+      "opciones": [
+        "Cinquanta o més treballadors",
+        "Deu o més treballadors",
+        "Trenta o més treballadors",
+        "Sis o més treballadors"
+      ],
+      "explicacion": "L'article 34.1 disposa que a les empreses o centres de treball amb sis o més treballadors la participació es canalitza a través dels seus representants i de la representació especialitzada; el llindar de 50 és el del Comitè de Seguretat i Salut."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "34.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a34"
+    },
+    "cita": "En las empresas o centros de trabajo que cuenten con seis o más trabajadores, la participación de éstos se canalizará a través de sus representantes y de la representación especializada que se regula en este capítulo.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-028",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Los informes que deben emitir los Delegados de Prevención cuando el empresario les consulta las decisiones del artículo 33 de la Ley 31/1995 deben elaborarse, con carácter general, en el plazo de:",
+      "opciones": [
+        "Diez días",
+        "Quince días",
+        "Un mes",
+        "Cuarenta y ocho horas"
+      ],
+      "explicacion": "El artículo 36.3 fija un plazo de quince días (o el tiempo imprescindible si se trata de prevenir riesgos inminentes); transcurrido sin informe, el empresario puede poner en práctica su decisión."
+    },
+    "ca": {
+      "enunciado": "Els informes que han d'emetre els delegats de prevenció quan l'empresari els consulta les decisions de l'article 33 de la Llei 31/1995 s'han d'elaborar, amb caràcter general, en el termini de:",
+      "opciones": [
+        "Deu dies",
+        "Quinze dies",
+        "Un mes",
+        "Quaranta-vuit hores"
+      ],
+      "explicacion": "L'article 36.3 fixa un termini de quinze dies (o el temps imprescindible si es tracta de prevenir riscos imminents); transcorregut sense informe, l'empresari pot posar en pràctica la seva decisió."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "36.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a36"
+    },
+    "cita": "deberán elaborarse en un plazo de quince días, o en el tiempo imprescindible cuando se trate de adoptar medidas dirigidas a prevenir riesgos inminentes",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-029",
+    "tema": 7,
+    "dificultad": 1,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según la Ley 31/1995, el Comité de Seguridad y Salud se reunirá:",
+      "opciones": [
+        "Trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo",
+        "Mensualmente, sin excepción",
+        "Una vez al año, coincidiendo con la memoria anual",
+        "Solo cuando lo convoque la Inspección de Trabajo"
+      ],
+      "explicacion": "El artículo 38.3 establece que el Comité de Seguridad y Salud se reúne trimestralmente y siempre que lo solicite alguna de las representaciones, y que adopta sus propias normas de funcionamiento."
+    },
+    "ca": {
+      "enunciado": "Segons la Llei 31/1995, el Comitè de Seguretat i Salut es reunirà:",
+      "opciones": [
+        "Trimestralment i sempre que ho sol·liciti alguna de les representacions que en formen part",
+        "Mensualment, sense excepció",
+        "Un cop l'any, coincidint amb la memòria anual",
+        "Només quan el convoqui la Inspecció de Treball"
+      ],
+      "explicacion": "L'article 38.3 estableix que el Comitè de Seguretat i Salut es reuneix trimestralment i sempre que ho sol·liciti alguna de les representacions, i que adopta les seves pròpies normes de funcionament."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1995-24292",
+      "norma": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales",
+      "articulo": "38.3",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292#a38"
+    },
+    "cita": "El Comité de Seguridad y Salud se reunirá trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-030",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, el Plan de prevención de riesgos laborales debe ser:",
+      "opciones": [
+        "Aprobado por la Inspección de Trabajo y conocido por los delegados de prevención",
+        "Aprobado por el Comité de Seguridad y Salud y conocido solo por los mandos",
+        "Aprobado por la dirección de la empresa, asumido por toda su estructura organizativa y conocido por todos sus trabajadores",
+        "Elaborado y aprobado por el servicio de prevención ajeno"
+      ],
+      "explicacion": "El artículo 2.1 del Reglamento de los Servicios de Prevención exige que el Plan sea aprobado por la dirección de la empresa, asumido por toda su estructura organizativa (en particular, por todos sus niveles jerárquicos) y conocido por todos los trabajadores."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament dels serveis de prevenció, el Pla de prevenció de riscos laborals ha de ser:",
+      "opciones": [
+        "Aprovat per la Inspecció de Treball i conegut pels delegats de prevenció",
+        "Aprovat pel Comitè de Seguretat i Salut i conegut només pels comandaments",
+        "Aprovat per la direcció de l'empresa, assumit per tota la seva estructura organitzativa i conegut per tots els seus treballadors",
+        "Elaborat i aprovat pel servei de prevenció aliè"
+      ],
+      "explicacion": "L'article 2.1 del Reglament dels serveis de prevenció exigeix que el Pla sigui aprovat per la direcció de l'empresa, assumit per tota la seva estructura organitzativa (en particular, per tots els seus nivells jeràrquics) i conegut per tots els treballadors."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1997-1853",
+      "norma": "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención",
+      "articulo": "2.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853#a2"
+    },
+    "cita": "El Plan de prevención de riesgos laborales debe ser aprobado por la dirección de la empresa, asumido por toda su estructura organizativa, en particular por todos sus niveles jerárquicos, y conocido por todos sus trabajadores.",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-031",
+    "tema": 7,
+    "dificultad": 3,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Cuando el empresario asume personalmente la actividad de prevención conforme al Reglamento de los Servicios de Prevención, ¿qué actividad queda en todo caso excluida de esa asunción personal?",
+      "opciones": [
+        "La evaluación de riesgos",
+        "La vigilancia de la salud de los trabajadores",
+        "La planificación de la actividad preventiva",
+        "La información y formación de los trabajadores"
+      ],
+      "explicacion": "El artículo 11.1 permite al empresario desarrollar personalmente la actividad preventiva con excepción de la vigilancia de la salud, que debe cubrirse con alguna de las restantes modalidades de organización preventiva (art. 11.2)."
+    },
+    "ca": {
+      "enunciado": "Quan l'empresari assumeix personalment l'activitat de prevenció d'acord amb el Reglament dels serveis de prevenció, quina activitat queda en tot cas exclosa d'aquesta assumpció personal?",
+      "opciones": [
+        "L'avaluació de riscos",
+        "La vigilància de la salut dels treballadors",
+        "La planificació de l'activitat preventiva",
+        "La informació i formació dels treballadors"
+      ],
+      "explicacion": "L'article 11.1 permet a l'empresari desenvolupar personalment l'activitat preventiva amb excepció de la vigilància de la salut, que s'ha de cobrir amb alguna de les altres modalitats d'organització preventiva (art. 11.2)."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1997-1853",
+      "norma": "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención",
+      "articulo": "11.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853#a11"
+    },
+    "cita": "El empresario podrá desarrollar personalmente la actividad de prevención, con excepción de las actividades relativas a la vigilancia de la salud de los trabajadores",
+    "origen": "ia"
+  },
+  {
+    "id": "tcai-t07-032",
+    "tema": 7,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el Reglamento de los Servicios de Prevención, si en la evaluación de riesgos existe duda sobre el resultado:",
+      "opciones": [
+        "Se repetirá la evaluación al cabo de un año",
+        "Se aplicará el criterio que proponga el trabajador afectado",
+        "Se esperará a la siguiente visita de la Inspección de Trabajo",
+        "Deberán adoptarse las medidas preventivas más favorables, desde el punto de vista de la prevención"
+      ],
+      "explicacion": "El artículo 5.2 exige que el procedimiento de evaluación proporcione confianza sobre su resultado y que, en caso de duda, se adopten las medidas preventivas más favorables desde el punto de vista de la prevención."
+    },
+    "ca": {
+      "enunciado": "Segons el Reglament dels serveis de prevenció, si en l'avaluació de riscos hi ha dubte sobre el resultat:",
+      "opciones": [
+        "Es repetirà l'avaluació al cap d'un any",
+        "S'aplicarà el criteri que proposi el treballador afectat",
+        "S'esperarà a la visita següent de la Inspecció de Treball",
+        "S'han d'adoptar les mesures preventives més favorables, des del punt de vista de la prevenció"
+      ],
+      "explicacion": "L'article 5.2 exigeix que el procediment d'avaluació proporcioni confiança sobre el seu resultat i que, en cas de dubte, s'adoptin les mesures preventives més favorables des del punt de vista de la prevenció."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-1997-1853",
+      "norma": "Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención",
+      "articulo": "5.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853#a5"
+    },
+    "cita": "En caso de duda deberán adoptarse las medidas preventivas más favorables, desde el punto de vista de la prevención.",
+    "origen": "ia"
   }
 ]

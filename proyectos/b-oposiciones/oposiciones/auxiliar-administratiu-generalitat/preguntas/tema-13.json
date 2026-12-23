@@ -814,5 +814,355 @@
       "url": "https://eapc.gencat.cat/"
     },
     "origen": "ia"
+  },
+  {
+    "id": "agen-t13-025",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Un departamento debe notificar a una persona, que está obligada a relacionarse electrónicamente, una resolución que va acompañada de un cheque a su favor. Según el artículo 41.2 de la Ley 39/2015, ¿cómo debe practicarse esta notificación?",
+      "opciones": [
+        "Por medios no electrónicos, porque en ningún caso se notifican electrónicamente las notificaciones que contienen medios de pago a favor de los obligados",
+        "Por medios electrónicos, porque la persona está obligada a relacionarse electrónicamente con la Administración",
+        "Por medios electrónicos, adjuntando una copia digitalizada del cheque a la notificación",
+        "Por el medio que elija la persona interesada en el momento de la puesta a disposición"
+      ],
+      "explicacion": "El artículo 41.2.b excluye en todo caso de la notificación electrónica las notificaciones que contienen medios de pago a favor de los obligados, como cheques, aunque la persona esté obligada a relacionarse por medios electrónicos."
+    },
+    "ca": {
+      "enunciado": "Un departament ha de notificar a una persona, que està obligada a relacionar-se electrònicament, una resolució que va acompanyada d'un xec a favor seu. Segons l'article 41.2 de la Llei 39/2015, com s'ha de practicar aquesta notificació?",
+      "opciones": [
+        "Per mitjans no electrònics, perquè en cap cas no es notifiquen electrònicament les notificacions que contenen mitjans de pagament a favor dels obligats",
+        "Per mitjans electrònics, perquè la persona està obligada a relacionar-se electrònicament amb l'Administració",
+        "Per mitjans electrònics, adjuntant una còpia digitalitzada del xec a la notificació",
+        "Pel mitjà que esculli la persona interessada en el moment de la posada a disposició"
+      ],
+      "explicacion": "L'article 41.2.b exclou en tot cas de la notificació electrònica les notificacions que contenen mitjans de pagament a favor dels obligats, com ara xecs, encara que la persona estigui obligada a relacionar-se per mitjans electrònics."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "41.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+    },
+    "cita": "En ningún caso se efectuarán por medios electrónicos las siguientes notificaciones: … b) Las que contengan medios de pago a favor de los obligados, tales como cheques.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-026",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 1,
+    "es": {
+      "enunciado": "Una persona física, no obligada a relacionarse electrónicamente, recibe las notificaciones de la Generalitat en e-NOTUM y ahora quiere volver a recibirlas en papel. Según el artículo 41.1 de la Ley 39/2015:",
+      "opciones": [
+        "No puede cambiar de medio hasta que finalice el procedimiento en curso",
+        "Puede decidirlo y comunicarlo en cualquier momento, mediante los modelos normalizados que se establezcan",
+        "Solo puede hacerlo una vez al año, mediante solicitud motivada",
+        "Necesita la autorización previa del órgano que tramita el procedimiento"
+      ],
+      "explicacion": "El artículo 41.1 permite a los interesados no obligados decidir y comunicar en cualquier momento, con los modelos normalizados, que las notificaciones sucesivas se practiquen o dejen de practicarse por medios electrónicos."
+    },
+    "ca": {
+      "enunciado": "Una persona física, no obligada a relacionar-se electrònicament, rep les notificacions de la Generalitat a e-NOTUM i ara vol tornar a rebre-les en paper. Segons l'article 41.1 de la Llei 39/2015:",
+      "opciones": [
+        "No pot canviar de mitjà fins que no acabi el procediment en curs",
+        "Pot decidir-ho i comunicar-ho en qualsevol moment, mitjançant els models normalitzats que s'estableixin",
+        "Només pot fer-ho una vegada l'any, mitjançant una sol·licitud motivada",
+        "Necessita l'autorització prèvia de l'òrgan que tramita el procediment"
+      ],
+      "explicacion": "L'article 41.1 permet als interessats no obligats decidir i comunicar en qualsevol moment, amb els models normalitzats, que les notificacions successives es practiquin o deixin de practicar-se per mitjans electrònics."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "41.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+    },
+    "cita": "Los interesados que no estén obligados a recibir notificaciones electrónicas, podrán decidir y comunicar en cualquier momento a la Administración Pública, mediante los modelos normalizados que se establezcan al efecto, que las notificaciones sucesivas se practiquen o dejen de practicarse por medios electrónicos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-027",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 2,
+    "es": {
+      "enunciado": "Una persona interesada rechaza expresamente la notificación de un acto administrativo. Según el artículo 41.5 de la Ley 39/2015, ¿qué consecuencia tiene?",
+      "opciones": [
+        "La Administración debe repetir la notificación por un medio distinto",
+        "El procedimiento queda suspendido hasta que la persona acepte la notificación",
+        "Se hace constar en el expediente, se da por efectuado el trámite y sigue el procedimiento",
+        "La notificación debe publicarse obligatoriamente en el Boletín Oficial del Estado"
+      ],
+      "explicacion": "Según el artículo 41.5, el rechazo se hace constar en el expediente, con las circunstancias del intento y el medio, y se da por efectuado el trámite, de modo que el procedimiento continúa."
+    },
+    "ca": {
+      "enunciado": "Una persona interessada rebutja expressament la notificació d'un acte administratiu. Segons l'article 41.5 de la Llei 39/2015, quina conseqüència té?",
+      "opciones": [
+        "L'Administració ha de repetir la notificació per un mitjà diferent",
+        "El procediment queda suspès fins que la persona accepti la notificació",
+        "Es fa constar a l'expedient, es dona per efectuat el tràmit i continua el procediment",
+        "La notificació s'ha de publicar obligatòriament al Butlletí Oficial de l'Estat"
+      ],
+      "explicacion": "Segons l'article 41.5, el rebuig es fa constar a l'expedient, amb les circumstàncies de l'intent i el mitjà, i es dona per efectuat el tràmit, de manera que el procediment continua."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "41.5",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+    },
+    "cita": "Cuando el interesado o su representante rechace la notificación de una actuación administrativa, se hará constar en el expediente, especificándose las circunstancias del intento de notificación y el medio, dando por efectuado el trámite y siguiéndose el procedimiento.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-028",
+    "tema": 13,
+    "dificultad": 1,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Una notificación se pone a disposición en la sede electrónica el día 3 y la persona interesada accede a su contenido el día 6. Según el artículo 43.2 de la Ley 39/2015, ¿cuándo se entiende practicada?",
+      "opciones": [
+        "El día 3, fecha de la puesta a disposición",
+        "El día 4, día siguiente a la puesta a disposición",
+        "El día 13, al cumplirse diez días naturales desde la puesta a disposición",
+        "El día 6, momento en que se produce el acceso a su contenido"
+      ],
+      "explicacion": "El artículo 43.2 dispone que las notificaciones electrónicas se entienden practicadas en el momento en que se produce el acceso a su contenido; los diez días naturales solo operan para entenderla rechazada si no se accede."
+    },
+    "ca": {
+      "enunciado": "Una notificació es posa a disposició a la seu electrònica el dia 3 i la persona interessada n'accedeix al contingut el dia 6. Segons l'article 43.2 de la Llei 39/2015, quan s'entén practicada?",
+      "opciones": [
+        "El dia 3, data de la posada a disposició",
+        "El dia 4, l'endemà de la posada a disposició",
+        "El dia 13, en complir-se deu dies naturals des de la posada a disposició",
+        "El dia 6, moment en què es produeix l'accés al contingut"
+      ],
+      "explicacion": "L'article 43.2 disposa que les notificacions electròniques s'entenen practicades en el moment en què es produeix l'accés al contingut; els deu dies naturals només operen per entendre-la rebutjada si no s'hi accedeix."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "43.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+    },
+    "cita": "Las notificaciones por medios electrónicos se entenderán practicadas en el momento en que se produzca el acceso a su contenido.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-029",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 43.4 de la Ley 39/2015, los interesados pueden acceder a las notificaciones desde:",
+      "opciones": [
+        "El Punto de Acceso General electrónico de la Administración, que funciona como un portal de acceso",
+        "Únicamente el correo electrónico que hayan designado para recibir los avisos",
+        "Únicamente la oficina de asistencia en materia de registro más próxima a su domicilio",
+        "El tablón edictal único del Boletín Oficial del Estado"
+      ],
+      "explicacion": "El artículo 43.4 prevé que el Punto de Acceso General electrónico funcione como portal de acceso a las notificaciones; el correo electrónico designado solo sirve para los avisos, no para practicar notificaciones."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 43.4 de la Llei 39/2015, els interessats poden accedir a les notificacions des de:",
+      "opciones": [
+        "El punt d'accés general electrònic de l'Administració, que funciona com un portal d'accés",
+        "Únicament el correu electrònic que hagin designat per rebre els avisos",
+        "Únicament l'oficina d'assistència en matèria de registres més propera al seu domicili",
+        "El tauler edictal únic del Butlletí Oficial de l'Estat"
+      ],
+      "explicacion": "L'article 43.4 preveu que el punt d'accés general electrònic funcioni com a portal d'accés a les notificacions; el correu electrònic designat només serveix per als avisos, no per practicar notificacions."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "43.4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+    },
+    "cita": "Los interesados podrán acceder a las notificaciones desde el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-030",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "La convocatoria de un proceso selectivo de la Generalitat indica que las sucesivas publicaciones se harán en la sede electrónica. El tribunal publica la lista de aprobados solo en el tablón físico de la oficina. Según el artículo 45.1 de la Ley 39/2015, esa publicación:",
+      "opciones": [
+        "Es válida, porque el tablón físico garantiza igualmente la publicidad",
+        "Carece de validez, porque se ha hecho en un lugar distinto del indicado en la convocatoria",
+        "Es válida si además se notifica individualmente a cada aspirante",
+        "Es válida, porque en los procedimientos selectivos el tribunal elige libremente el medio de publicación"
+      ],
+      "explicacion": "El artículo 45.1.b exige que la convocatoria de un procedimiento selectivo indique el medio de las sucesivas publicaciones, y declara sin validez las que se hagan en lugares distintos."
+    },
+    "ca": {
+      "enunciado": "La convocatòria d'un procés selectiu de la Generalitat indica que les publicacions successives es faran a la seu electrònica. El tribunal publica la llista d'aprovats només al tauler físic de l'oficina. Segons l'article 45.1 de la Llei 39/2015, aquesta publicació:",
+      "opciones": [
+        "És vàlida, perquè el tauler físic garanteix igualment la publicitat",
+        "No té validesa, perquè s'ha fet en un lloc diferent de l'indicat a la convocatòria",
+        "És vàlida si a més es notifica individualment a cada aspirant",
+        "És vàlida, perquè en els procediments selectius el tribunal tria lliurement el mitjà de publicació"
+      ],
+      "explicacion": "L'article 45.1.b exigeix que la convocatòria d'un procediment selectiu indiqui el mitjà de les publicacions successives, i declara sense validesa les que es facin en llocs diferents."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "45.1",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a45"
+    },
+    "cita": "Cuando se trate de actos integrantes de un procedimiento selectivo o de concurrencia competitiva de cualquier tipo. En este caso, la convocatoria del procedimiento deberá indicar el medio donde se efectuarán las sucesivas publicaciones, careciendo de validez las que se lleven a cabo en lugares distintos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-031",
+    "tema": 13,
+    "dificultad": 3,
+    "correcta": 2,
+    "es": {
+      "enunciado": "El primer intento de notificación en papel en el domicilio de la persona interesada se hace el lunes a las 11:00 y no hay nadie que se haga cargo. Según el artículo 42.2 de la Ley 39/2015, ¿cuál de estos segundos intentos sería correcto?",
+      "opciones": [
+        "El martes a las 13:00",
+        "El martes a las 14:30",
+        "El miércoles a las 16:00",
+        "El lunes de la semana siguiente a las 17:00"
+      ],
+      "explicacion": "El segundo intento debe hacerse dentro de los tres días siguientes y, si el primero fue antes de las quince horas, después de las quince horas, con un margen mínimo de tres horas; el miércoles a las 16:00 cumple todo ello, mientras que el lunes siguiente queda fuera de los tres días."
+    },
+    "ca": {
+      "enunciado": "El primer intent de notificació en paper al domicili de la persona interessada es fa dilluns a les 11.00 i no hi ha ningú que se'n faci càrrec. Segons l'article 42.2 de la Llei 39/2015, quin d'aquests segons intents seria correcte?",
+      "opciones": [
+        "Dimarts a les 13.00",
+        "Dimarts a les 14.30",
+        "Dimecres a les 16.00",
+        "Dilluns de la setmana següent a les 17.00"
+      ],
+      "explicacion": "El segon intent s'ha de fer dins dels tres dies següents i, si el primer va ser abans de les quinze hores, després de les quinze hores, amb un marge mínim de tres hores; dimecres a les 16.00 compleix tot això, mentre que el dilluns següent queda fora dels tres dies."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2015-10565",
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "42.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+    },
+    "cita": "En caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-032",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 3,
+    "es": {
+      "enunciado": "Según el artículo 4 de la Ley 29/2010, ¿qué principio obliga a las entidades del sector público de Cataluña a permitir el uso de los medios electrónicos con independencia de las opciones tecnológicas escogidas por los destinatarios y a promover el uso de estándares abiertos?",
+      "opciones": [
+        "El principio de proximidad",
+        "El principio de accesibilidad",
+        "El principio de proporcionalidad",
+        "El principio de neutralidad tecnológica"
+      ],
+      "explicacion": "El principio séptimo del artículo 4 de la Ley 29/2010, la neutralidad tecnológica, es el que exige no condicionar el uso de medios electrónicos a una tecnología concreta y promover los estándares abiertos; la accesibilidad se refiere a evitar discriminaciones por el medio o por discapacidad."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 4 de la Llei 29/2010, quin principi obliga les entitats del sector públic de Catalunya a permetre l'ús dels mitjans electrònics amb independència de les opcions tecnològiques escollides pels destinataris i a promoure l'ús d'estàndards oberts?",
+      "opciones": [
+        "El principi de proximitat",
+        "El principi d'accessibilitat",
+        "El principi de proporcionalitat",
+        "El principi de neutralitat tecnològica"
+      ],
+      "explicacion": "El principi setè de l'article 4 de la Llei 29/2010, la neutralitat tecnològica, és el que exigeix no condicionar l'ús de mitjans electrònics a una tecnologia concreta i promoure els estàndards oberts; l'accessibilitat es refereix a evitar discriminacions pel mitjà o per discapacitat."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13843",
+      "norma": "Ley 29/2010, de 3 de agosto, del uso de los medios electrónicos en el sector público de Cataluña",
+      "articulo": "4",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13843#a4"
+    },
+    "cita": "Las entidades del sector público deben permitir el uso de los medios electrónicos independientemente de las opciones tecnológicas escogidas por los destinatarios y deben promover el uso de estándares abiertos.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-033",
+    "tema": 13,
+    "dificultad": 3,
+    "correcta": 0,
+    "es": {
+      "enunciado": "Según el artículo 20 de la Ley 29/2010, el Marco de interoperabilidad del sector público de Cataluña se aprueba:",
+      "opciones": [
+        "Por decreto del Gobierno de la Generalitat, previo informe del órgano de representación local en las instituciones de la Generalitat",
+        "Por resolución del Consorcio Administración Abierta Electrónica de Cataluña, que es quien lo elabora",
+        "Por ley del Parlamento de Cataluña, a propuesta del Gobierno",
+        "Por orden del consejero competente en materia de administración digital, previo informe de la Comisión Jurídica Asesora"
+      ],
+      "explicacion": "El artículo 20 distingue la elaboración, que corresponde al Consorcio AOC con participación de las entidades del sector público, de la aprobación, que se hace por decreto del Gobierno previo informe del órgano de representación local."
+    },
+    "ca": {
+      "enunciado": "Segons l'article 20 de la Llei 29/2010, el Marc d'interoperabilitat del sector públic de Catalunya s'aprova:",
+      "opciones": [
+        "Per decret del Govern de la Generalitat, amb l'informe previ de l'òrgan de representació local a les institucions de la Generalitat",
+        "Per resolució del Consorci Administració Oberta Electrònica de Catalunya, que és qui l'elabora",
+        "Per llei del Parlament de Catalunya, a proposta del Govern",
+        "Per ordre del conseller competent en matèria d'administració digital, amb l'informe previ de la Comissió Jurídica Assessora"
+      ],
+      "explicacion": "L'article 20 distingeix l'elaboració, que correspon al Consorci AOC amb la participació de les entitats del sector públic, de l'aprovació, que es fa per decret del Govern amb l'informe previ de l'òrgan de representació local."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13843",
+      "norma": "Ley 29/2010, de 3 de agosto, del uso de los medios electrónicos en el sector público de Cataluña",
+      "articulo": "20.2",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13843#a20"
+    },
+    "cita": "El Marco de interoperabilidad del sector público de Cataluña es aprobado por un decreto del Gobierno de la Generalidad, previo informe del órgano de representación local en las instituciones de la Generalidad.",
+    "origen": "ia"
+  },
+  {
+    "id": "agen-t13-034",
+    "tema": 13,
+    "dificultad": 2,
+    "correcta": 1,
+    "es": {
+      "enunciado": "En un procedimiento de la Generalitat hay tres personas interesadas y solo una de ellas acepta comunicarse por medios electrónicos. Ninguna está obligada a hacerlo. Según el artículo 43.6 de la Ley 26/2010:",
+      "opciones": [
+        "La aceptación de una vincula a las demás, para no duplicar los canales del procedimiento",
+        "La aceptación de una no presupone la de las demás, que pueden comunicarse con la Administración por otros medios",
+        "Las tres deben elegir de común acuerdo un único medio de comunicación",
+        "La Administración puede imponer el medio electrónico a todas si una lo ha aceptado"
+      ],
+      "explicacion": "El artículo 43.6 de la Ley 26/2010 establece que la solicitud o aceptación de medios electrónicos por una de las personas interesadas no presupone la de las demás, que conservan su derecho a usar otros medios."
+    },
+    "ca": {
+      "enunciado": "En un procediment de la Generalitat hi ha tres persones interessades i només una d'elles accepta comunicar-se per mitjans electrònics. Cap no hi està obligada. Segons l'article 43.6 de la Llei 26/2010:",
+      "opciones": [
+        "L'acceptació d'una vincula les altres, per no duplicar els canals del procediment",
+        "L'acceptació d'una no pressuposa la de les altres, que poden comunicar-se amb l'Administració per altres mitjans",
+        "Les tres han de triar de comú acord un únic mitjà de comunicació",
+        "L'Administració pot imposar el mitjà electrònic a totes si una l'ha acceptat"
+      ],
+      "explicacion": "L'article 43.6 de la Llei 26/2010 estableix que la sol·licitud o l'acceptació de mitjans electrònics per una de les persones interessades no pressuposa la de les altres, que conserven el dret a fer servir altres mitjans."
+    },
+    "fuente": {
+      "tipo": "boe",
+      "id": "BOE-A-2010-13313",
+      "norma": "Ley 26/2010, de 3 de agosto, de régimen jurídico y de procedimiento de las administraciones públicas de Cataluña",
+      "articulo": "43.6",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-13313#a43"
+    },
+    "cita": "Si en un mismo procedimiento concurren diversas personas interesadas, la solicitud o la aceptación del uso de medios electrónicos por parte de una de ellas no presupone las del resto de ellas, que pueden ejercer su derecho a comunicarse con la administración por otros medios.",
+    "origen": "ia"
   }
 ]
