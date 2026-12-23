@@ -5,8 +5,10 @@ h1: "Calculadora del modelo 303"
 descripcion: "Calcula tu modelo 303 de IVA: IVA repercutido de tus ventas menos el IVA soportado deducible y las cuotas a compensar. Con el plazo de cada trimestre."
 resumen: "Escribe tus ventas del trimestre por tipo de IVA y el IVA de tus gastos, y verás si el 303 te sale a ingresar, a compensar o a devolver, y hasta cuándo puedes presentarlo."
 palabraClave: "calculadora modelo 303"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 43/2026: modelo 130, gastos de autónomos y Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Ley 37/1992 del IVA (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740"
   - nombre: "Agencia Tributaria: calendario del contribuyente"
@@ -14,6 +16,8 @@ fuentes:
   - nombre: "Agencia Tributaria: sede electrónica"
     url: "https://sede.agenciatributaria.gob.es"
 faq:
+  - p: "¿Puedo declarar el IVA una sola vez al año en 2027?"
+    r: "Desde 2027 hay un régimen especial voluntario de declaración anual para autónomos y entidades en atribución de rentas con menos de 85.000 € de volumen de operaciones. Sustituye el 303 trimestral por una declaración anual, con tres pagos a cuenta durante el año. Esta calculadora es para quien sigue en el régimen trimestral."
   - p: "¿Qué IVA puedo deducir?"
     r: "El de los gastos relacionados con tu actividad, siempre que tengas una factura completa a tu nombre. Los tickets simplificados sin tus datos no sirven para deducir."
   - p: "¿Tengo que presentar el 303 si no he facturado nada?"

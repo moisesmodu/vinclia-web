@@ -5,8 +5,10 @@ h1: "Autònom o assalariat?"
 descripcion: "Compara el net anual que et queda amb el mateix cost com a assalariat o com a autònom el 2027: Seguretat Social, quota d’autònoms i IRPF per comunitat."
 resumen: "Escriu el que paga l’empresa o el client l’any i veuràs què et queda net com a assalariat i com a autònom, amb la diferència entre tots dos."
 palabraClave: "autònom o assalariat"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 43/2026: model 130, despeses d’autònoms i Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Llei 35/2006 de l’IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Llei general de la Seguretat Social (BOE)"
@@ -33,7 +35,7 @@ La xifra de partida és el que paga l’empresa o el client: el **cost empresa t
 
 1. **Brut de l’assalariat.** Es busca per aproximacions successives el sou brut que, sumant-hi la cotització a càrrec de l’empresa, dona el cost indicat.
 2. **Net de l’assalariat.** Brut menys la Seguretat Social del treballador i menys l’IRPF real anual de la teva comunitat (reducció per rendiments del treball, 2.000 € d’altres despeses, mínim personal i escales estatal i autonòmica). Es calcula amb 14 pagues, tot i que el net anual no canvia.
-3. **Net de l’autònom.** Facturació menys les despeses que tindries, menys la quota d’autònoms (base mínima del teu tram al 31,60 % el 2027, o 80 € amb tarifa plana) i menys l’IRPF, després de restar un 5 % de despeses de difícil justificació amb un màxim de 2.000 €.
+3. **Net de l’autònom.** Facturació menys les despeses que tindries, menys la quota d’autònoms (base mínima del teu tram al 31,60 % el 2027, o 80 € amb tarifa plana) i menys l’IRPF, després de restar un 5 % de despeses de difícil justificació amb un màxim de 2.000 € (el 2026, un 10 % amb un màxim de 3.000 €).
 4. **Diferència.** Net anual de l’autònom menys net anual de l’assalariat.
 
 ## Exemple

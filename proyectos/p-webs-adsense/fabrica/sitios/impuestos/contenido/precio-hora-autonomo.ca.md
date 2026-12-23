@@ -5,8 +5,10 @@ h1: "Calculadora de preu per hora d’autònom"
 descripcion: "Calcula quin preu per hora has de cobrar com a autònom el 2027 per guanyar el net que vols, després de despeses, quota d’autònoms i IRPF de la teva comunitat."
 resumen: "Indica el net que vols guanyar al mes, les teves hores facturables i les despeses, i veuràs el preu per hora sense IVA i la facturació que necessites."
 palabraClave: "calculadora preu hora autònom"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 43/2026: model 130, despeses d’autònoms i Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Llei 35/2006 de l’IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Agència Tributària: estimació directa simplificada"
@@ -32,7 +34,7 @@ Té en compte les despeses de la teva activitat, la **quota d’autònoms** per 
 1. **Objectiu anual.** Net mensual desitjat × 12.
 2. **Facturació necessària.** La calculadora prova diferents facturacions anuals per aproximacions successives fins a trobar la que deixa exactament aquest net. A cada prova resta les despeses mensuals × 12, la quota d’autònoms i l’IRPF.
 3. **Quota d’autònoms.** Al rendiment (facturació menys despeses) se li resta un 7 %, es divideix entre 12 i s’aplica el tipus de cotització a la base mínima del tram: 31,60 % el 2027. Amb tarifa plana, 80 € al mes.
-4. **IRPF.** Rendiment net menys un 5 % de despeses de difícil justificació (màxim 2.000 €), amb l’escala estatal i la de la teva comunitat i el mínim personal (5.550 € a la part estatal).
+4. **IRPF.** Rendiment net menys un 5 % de despeses de difícil justificació (màxim 2.000 €; el 2026, un 10 % amb un màxim de 3.000 €), amb l’escala estatal i la de la teva comunitat i el mínim personal (5.550 € a la part estatal).
 5. **Preu per hora.** Facturació anual ÷ 12 ÷ hores facturables al mes.
 
 ## Exemple

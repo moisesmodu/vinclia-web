@@ -5,8 +5,10 @@ h1: "Calculadora de tarifa plana d’autònoms"
 descripcion: "Calcula quant estalvies amb la tarifa plana de 80 € el 2027, quan s’acaba i quina quota pagaràs després segons el rendiment net previst. Amb pròrroga."
 resumen: "Indica la teva data d’alta i el rendiment net que preveus i veuràs l’estalvi de la tarifa plana, la data en què s’acaba i la quota que pagaràs després."
 palabraClave: "calculadora tarifa plana autònoms"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret 1013/2026, salari mínim interprofessional per al 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189"
   - nombre: "Llei general de la Seguretat Social (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
   - nombre: "Ordre PJC/297/2026 de bases i tipus de cotització (BOE)"
@@ -33,7 +35,7 @@ Aquesta calculadora compara aquests 80 € amb la quota que et tocaria pel teu t
 
 1. **Rendiment computable.** Al rendiment net anual previst se li resta un 7 % de despeses genèriques i es divideix entre 12.
 2. **Quota normal.** Amb aquesta xifra mensual es busca el tram de la taula d’autònoms i s’aplica el tipus de cotització a la base mínima del tram: 31,60 % el 2027 (31,50 % el 2026).
-3. **Durada.** 12 mesos. Si marques la pròrroga i el rendiment anual previst és inferior al SMI anual (17.094 €), s’hi sumen 12 mesos més.
+3. **Durada.** 12 mesos. Si marques la pròrroga i el rendiment anual previst és inferior al SMI anual (18.004 € el 2027, 17.094 € el 2026), s’hi sumen 12 mesos més.
 4. **Estalvi.** (Quota normal − 80 €) × nombre de mesos amb tarifa plana.
 5. **Data de fi.** La data d’alta més els mesos de tarifa plana, menys un dia.
 
@@ -41,4 +43,4 @@ La calculadora fa servir 80 € al mes. Algunes fonts indiquen que s’hi suma l
 
 ## Exemple
 
-Amb alta l’1 de gener de 2027 i 18.000 € de rendiment previst, el rendiment computable és de 1.395 € al mes i la quota normal seria de 303,61 €. Com que 18.000 € supera el SMI, no hi ha pròrroga: 12 mesos a 80 € suposen un estalvi de 2.683,32 € i la tarifa plana s’acaba el 31 de desembre de 2027. Amb 15.000 € de rendiment i pròrroga, la quota normal seria de 268,50 €, la reducció dura 24 mesos i l’estalvi arriba a 4.524 €.
+Amb alta l’1 de gener de 2027 i 18.000 € de rendiment previst, el rendiment computable és de 1.395 € al mes i la quota normal seria de 303,61 €. Com que 18.000 € no arriba al SMI del 2027, 18.004 €, pots demanar la pròrroga: 24 mesos a 80 € suposen un estalvi de 5.366,64 € i la tarifa plana s’acaba el 31 de desembre de 2028. Sense pròrroga, l’estalvi és de 2.683,32 € en 12 mesos. Amb 15.000 € de rendiment i pròrroga, la quota normal seria de 268,50 € i l’estalvi, de 4.524 €.

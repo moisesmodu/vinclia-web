@@ -5,8 +5,10 @@ h1: "Calculadora d’IRPF 2026 i 2027"
 descripcion: "Calcula la quota d’IRPF de la teva renda amb l’escala estatal i la de la teva comunitat. Sou, activitat i estalvi, i si la declaració surt a pagar o a retornar."
 resumen: "Escriu el teu sou brut, el que guanyes com a autònom i els teus interessos, i veuràs la quota d’IRPF, el tipus mitjà i marginal i si la renda et sortirà a pagar o a retornar."
 palabraClave: "calculadora irpf 2026 i 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 38/2026: IRPF dels sous baixos des del 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120"
   - nombre: "Llei 35/2006 de l’IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Agència Tributària: gravamen estatal de la base liquidable general"
@@ -33,7 +35,7 @@ Després resta el que ja t’han retingut i et diu si la renda et sortiria **a p
 2. **Base liquidable general.** Al rendiment del treball s’hi suma el rendiment net de la teva activitat (si és negatiu, resta). La base no baixa mai de zero. Els interessos, dividends i guanys formen una base de l’estalvi a part.
 3. **Mínim personal i familiar.** 5.550 € per tu (o el mínim propi de la teva comunitat per a la part autonòmica), més 1.150 € si tens 65 anys o més, 2.400 €, 2.700 €, 4.000 € i 4.500 € pel primer, segon, tercer i quart fill, i els imports per discapacitat. Per defecte els fills es reparteixen al 50 % amb l’altre progenitor. El mínim s’aplica primer a la base general i el que sobra, a la de l’estalvi.
 4. **Quotes.** S’aplica l’escala estatal (del 9,5 % al 24,5 %) i la de la teva comunitat a la base general, i a cadascuna se li resta la quota que correspon al seu mínim. La base de l’estalvi tributa del 19 % al 30 %.
-5. **Deducció per rendiments del treball.** Si els teus rendiments íntegres del treball no passen de 17.094 €, es resten 590,89 €. La deducció baixa de manera lineal fins a desaparèixer a 20.048,45 €. La calculadora no comprova el límit de 6.500 € d’altres rendes que la llei posa a aquesta deducció i a la reducció del pas 1.
+5. **Deducció per rendiments del treball.** Si els teus rendiments íntegres del treball no passen de 18.004 €, el 2027 es resten 1.033,58 €. La deducció baixa de manera lineal fins a desaparèixer a 23.171,89 €. El 2026 són 590,89 € fins a 17.094 € i desapareix a 20.048,45 €. La calculadora no comprova el límit de 6.500 € d’altres rendes que la llei posa a aquesta deducció i a la reducció del pas 1.
 6. **Resultat.** Quota líquida menys retencions i pagaments a compte. Si surt positiu, a pagar; si surt negatiu, a retornar.
 
 ## Exemple

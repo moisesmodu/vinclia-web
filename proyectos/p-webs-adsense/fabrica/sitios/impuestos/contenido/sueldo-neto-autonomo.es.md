@@ -5,8 +5,10 @@ h1: "Calculadora de sueldo neto de autónomo"
 descripcion: "Calcula cuánto te queda limpio como autónomo en 2027: resta gastos, la cuota por tramos de rendimiento y el IRPF de tu comunidad. Método y fuentes publicados."
 resumen: "Escribe lo que facturas y tus gastos y verás tu neto mensual y anual después de pagar la cuota de autónomos y el IRPF de tu comunidad."
 palabraClave: "calculadora sueldo neto autónomo"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 43/2026: modelo 130, gastos de autónomos y Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Ley 35/2006 del IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Agencia Tributaria: estimación directa simplificada"
@@ -34,7 +36,7 @@ El resultado es orientativo. Usa la situación familiar que indiques, pero no ap
 1. **Rendimiento previo.** Facturación anual menos gastos deducibles, sin contar todavía la cuota de autónomos.
 2. **Cuota de autónomos.** Al rendimiento previo se le resta un 7 % de gastos genéricos y se divide entre 12. Con esa cifra mensual se busca el tramo de la tabla y se aplica el tipo de cotización a la base mínima del tramo: 31,60 % en 2027 (31,50 % en 2026). Con tarifa plana, la cuota es de 80 € al mes.
 3. **Rendimiento neto.** Rendimiento previo menos la cuota anual.
-4. **Gastos de difícil justificación.** Se resta un 5 % del rendimiento neto, con un máximo de 2.000 € al año.
+4. **Gastos de difícil justificación.** Se resta un 5 % del rendimiento neto, con un máximo de 2.000 € al año. Solo en 2026 es un 10 %, con un máximo de 3.000 €.
 5. **IRPF.** Sobre la base resultante se aplican la escala estatal y la de tu comunidad, y se resta el mínimo personal y familiar (5.550 € por ti en la parte estatal, más hijos, edad o discapacidad).
 6. **Neto.** Neto anual = facturación − gastos − cuota − IRPF. El neto mensual es el anual dividido entre 12.
 

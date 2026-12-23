@@ -5,8 +5,10 @@ h1: "Calculadora del model 303"
 descripcion: "Calcula el resultat del model 303 d’IVA: IVA repercutit de les vendes menys l’IVA suportat deduïble i les quotes a compensar. Amb el termini de cada trimestre."
 resumen: "Escriu les teves vendes del trimestre per tipus d’IVA i l’IVA de les despeses, i veuràs si el 303 et surt a ingressar, a compensar o a retornar, i fins quan el pots presentar."
 palabraClave: "calculadora model 303"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Reial decret llei 43/2026: model 130, despeses d’autònoms i Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Llei 37/1992 de l’IVA (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740"
   - nombre: "Agència Tributària: calendari del contribuent"
@@ -14,6 +16,8 @@ fuentes:
   - nombre: "Agència Tributària: seu electrònica"
     url: "https://sede.agenciatributaria.gob.es"
 faq:
+  - p: "Puc declarar l’IVA un sol cop l’any el 2027?"
+    r: "Des del 2027 hi ha un règim especial voluntari de declaració anual per a autònoms i entitats en atribució de rendes amb menys de 85.000 € de volum d’operacions. Substitueix el 303 trimestral per una declaració anual, amb tres pagaments a compte durant l’any. Aquesta calculadora és per a qui continua en el règim trimestral."
   - p: "Quin IVA puc deduir?"
     r: "El de les despeses relacionades amb la teva activitat, sempre que tinguis una factura completa a nom teu. Els tiquets simplificats sense les teves dades no serveixen per deduir."
   - p: "He de presentar el 303 si no he facturat res?"

@@ -5,8 +5,10 @@ h1: "Calculadora de IRPF 2026 y 2027"
 descripcion: "Calcula la cuota de IRPF de tu renta con la escala estatal y la de tu comunidad. Sueldo, actividad y ahorro, y si la declaración sale a pagar o a devolver."
 resumen: "Escribe tu sueldo bruto, lo que ganas como autónomo y tus intereses, y verás la cuota de IRPF, tu tipo medio y marginal y si la renta te saldrá a pagar o a devolver."
 palabraClave: "calculadora irpf 2026 y 2027"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 38/2026: IRPF de los sueldos bajos desde 2027 (BOE)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24120"
   - nombre: "Ley 35/2006 del IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Agencia Tributaria: gravamen estatal de la base liquidable general"
@@ -33,7 +35,7 @@ Después resta lo que ya te han retenido y te dice si la renta te saldría **a p
 2. **Base liquidable general.** Al rendimiento del trabajo se suma el rendimiento neto de tu actividad (si es negativo, resta). La base nunca baja de cero. Los intereses, dividendos y ganancias forman una base del ahorro aparte.
 3. **Mínimo personal y familiar.** 5.550 € por ti (o el mínimo propio de tu comunidad para la parte autonómica), más 1.150 € si tienes 65 años o más, 2.400 €, 2.700 €, 4.000 € y 4.500 € por el primer, segundo, tercer y cuarto hijo, y los importes por discapacidad. Por defecto los hijos se reparten al 50 % con el otro progenitor. El mínimo se aplica primero a la base general y lo que sobra, a la del ahorro.
 4. **Cuotas.** Se aplica la escala estatal (del 9,5 % al 24,5 %) y la de tu comunidad a la base general, y a cada una se le resta la cuota que corresponde a su mínimo. La base del ahorro tributa del 19 % al 30 %.
-5. **Deducción por rendimientos del trabajo.** Si tus rendimientos íntegros del trabajo no pasan de 17.094 €, se restan 590,89 €. La deducción baja de forma lineal hasta desaparecer en 20.048,45 €. La calculadora no comprueba el límite de 6.500 € de otras rentas que la ley pone a esta deducción y a la reducción del paso 1.
+5. **Deducción por rendimientos del trabajo.** Si tus rendimientos íntegros del trabajo no pasan de 18.004 €, en 2027 se restan 1.033,58 €. La deducción baja de forma lineal hasta desaparecer en 23.171,89 €. En 2026 son 590,89 € hasta 17.094 € y desaparece en 20.048,45 €. La calculadora no comprueba el límite de 6.500 € de otras rentas que la ley pone a esta deducción y a la reducción del paso 1.
 6. **Resultado.** Cuota líquida menos retenciones y pagos a cuenta. Si sale positivo, a pagar; si sale negativo, a devolver.
 
 ## Ejemplo

@@ -5,8 +5,10 @@ h1: "¿Autónomo o asalariado?"
 descripcion: "Compara el neto anual que te queda con el mismo coste como asalariado o como autónomo en 2027: Seguridad Social, cuota de autónomos e IRPF por comunidad."
 resumen: "Escribe lo que paga la empresa o el cliente al año y verás qué te queda limpio como asalariado y como autónomo, con la diferencia entre ambos."
 palabraClave: "autónomo o asalariado"
-actualizado: 2026-11-01
+actualizado: 2026-12-23
 fuentes:
+  - nombre: "Real Decreto-ley 43/2026: modelo 130, gastos de autónomos y Verifactu (BOE)"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701"
   - nombre: "Ley 35/2006 del IRPF (BOE)"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   - nombre: "Ley General de la Seguridad Social (BOE)"
@@ -33,7 +35,7 @@ La cifra de partida es lo que paga la empresa o el cliente: el **coste empresa t
 
 1. **Bruto del asalariado.** Se busca por aproximaciones sucesivas el sueldo bruto que, sumándole la cotización a cargo de la empresa, da el coste indicado.
 2. **Neto del asalariado.** Bruto menos la Seguridad Social del trabajador y menos el IRPF real anual de tu comunidad (reducción por rendimientos del trabajo, 2.000 € de otros gastos, mínimo personal y escalas estatal y autonómica). Se calcula con 14 pagas, aunque el neto anual no cambia.
-3. **Neto del autónomo.** Facturación menos los gastos que tendrías, menos la cuota de autónomos (base mínima de tu tramo al 31,60 % en 2027, o 80 € con tarifa plana) y menos el IRPF, tras restar un 5 % de gastos de difícil justificación con un máximo de 2.000 €.
+3. **Neto del autónomo.** Facturación menos los gastos que tendrías, menos la cuota de autónomos (base mínima de tu tramo al 31,60 % en 2027, o 80 € con tarifa plana) y menos el IRPF, tras restar un 5 % de gastos de difícil justificación con un máximo de 2.000 € (en 2026, un 10 % con un máximo de 3.000 €).
 4. **Diferencia.** Neto anual del autónomo menos neto anual del asalariado.
 
 ## Ejemplo
