@@ -9,7 +9,7 @@ import { Cabecera } from '@/components/Cabecera';
 import { Pie } from '@/components/Pie';
 import { RegistrarSW } from '@/components/RegistrarSW';
 import { AvisoRecuperacion } from '@/components/AvisoRecuperacion';
-import { Analytics } from '@vercel/analytics/next';
+import { Medicion } from '@/components/Medicion';
 import { Atribucion } from '@/components/Atribucion';
 import { HREFLANG } from '@/lib/seo';
 
@@ -45,7 +45,6 @@ export default async function Layout({ children, params }: { children: React.Rea
   const { locale } = await params;
   if (!esLocale(locale)) notFound();
   const l = locale as Locale;
-  const umami = process.env.NEXT_PUBLIC_UMAMI_SRC;
   return (
     <html lang={l} dir={RTL.includes(l) ? 'rtl' : 'ltr'} className={`${outfit.variable} ${noto.variable}`}>
       <head>
@@ -68,9 +67,8 @@ export default async function Layout({ children, params }: { children: React.Rea
         <RegistrarSW />
         {/* Atribución sin cookies: gclid y utm_* de la URL → almacenamiento local 30 días → metadatos del pago (lib/atribucion.ts). */}
         <Atribucion />
-        {umami && <script defer src={umami} data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID} />}
-        {/* Vercel Web Analytics: sin cookies; recoge ruta y utm_* de cada pieza de marketing (marketing/MEDICION.md). */}
-        <Analytics />
+        {/* Umami propio: sin cookies; recoge ruta y utm_* de cada pieza de marketing (marketing/MEDICION.md). */}
+        <Medicion />
       </body>
     </html>
   );

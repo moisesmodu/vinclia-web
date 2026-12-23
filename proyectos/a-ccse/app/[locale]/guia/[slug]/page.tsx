@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { LOCALES, type Locale } from '@/lib/config';
 import { guias, leerDoc } from '@/lib/contenido';
 import { traductor } from '@/lib/i18n';
+import { CuentaAtras } from '@/components/home/CuentaAtras';
 import { alternasMapa, equivalentesGuia } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -23,6 +24,7 @@ export default async function Guia({ params }: { params: Promise<{ locale: Local
   return (
     <article className="mx-auto max-w-3xl">
       <h1 className="text-3xl font-black leading-tight">{d.meta.h1}</h1>
+      <div className="mt-4"><CuentaAtras /></div>
       <div className="prosa mt-4" dangerouslySetInnerHTML={{ __html: d.html }} />
       <div className="tarjeta mt-8 flex flex-wrap items-center justify-between gap-3 p-5">
         <p className="font-semibold">{t('inicio.sinRegistro')}</p>

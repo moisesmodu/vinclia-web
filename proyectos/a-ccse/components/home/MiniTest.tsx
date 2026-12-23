@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
-import { track } from '@vercel/analytics';
+import { medir } from '@/lib/medir';
 import { POR_ID, IDS_GRATIS, deTarea } from '@/lib/preguntas';
 import { useEstado } from '../Estado';
 import { useBanco } from '../useBanco';
@@ -56,7 +56,7 @@ export function MiniTest() {
         bloqueada={false}
       />
       {elegida !== null && (
-        <button className="boton boton-1 justify-self-end" onClick={() => { setElegida(null); if (i + 1 === IDS.length) track('minitest_terminado', { aciertos, locale }); setI(i + 1); }}>
+        <button className="boton boton-1 justify-self-end" onClick={() => { setElegida(null); if (i + 1 === IDS.length) medir('minitest_terminado', { aciertos, locale }); setI(i + 1); }}>
           {i + 1 < IDS.length ? t('test.siguiente') : t('test.terminar')} →
         </button>
       )}

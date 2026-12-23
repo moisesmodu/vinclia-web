@@ -15,10 +15,12 @@ Si empiezas un pago y no lo terminas, te mostramos un aviso en la app. Solo si e
 
 Sin cuenta, tu progreso solo se guarda en tu dispositivo (almacenamiento local del navegador) y no lo recibimos.
 
+Contamos las visitas con una analítica propia (Umami) instalada en nuestro servidor: sin cookies, sin guardar tu dirección IP y sin seguirte en otras webs. Solo vemos cifras agregadas (páginas, país, procedencia).
+
 No pedimos ni guardamos el número de tarjeta: el pago lo procesa **Stripe Payments Europe Ltd.** No vendemos datos ni los usamos para publicidad.
 
 ## Encargados de tratamiento
-Vercel Inc. (alojamiento), Neon Inc. (base de datos), Stripe (pagos) y, si pides recuperar la contraseña, Resend (envío de correo). Algunos están en EE. UU. y se acogen al Marco de Privacidad de Datos UE-EE. UU. o a cláusulas contractuales tipo.
+El proveedor de infraestructura del servidor propio donde están la web y su base de datos, Stripe (pagos) y, si pides recuperar la contraseña, Resend (envío de correo). Algunos están en EE. UU. y se acogen al Marco de Privacidad de Datos UE-EE. UU. o a cláusulas contractuales tipo.
 
 ## Tus derechos
 Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a {{EMAIL}}. Si no quedas satisfecho, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).

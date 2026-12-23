@@ -1,13 +1,13 @@
 ---
 titulo: Examen CCSE fechas 2027: convocatorias y plazos de inscripción
-descripcion: Fechas del examen CCSE en 2027: convocatorias de cada mes, cuándo abre y cierra la inscripción, convocatoria de noviembre de 2026 y cómo apuntarte paso a paso.
+descripcion: Fechas del examen CCSE en 2027: convocatorias de cada mes, cuándo cierra la inscripción de enero, febrero y marzo y cómo apuntarte paso a paso.
 h1: Fechas del examen CCSE en 2027
 clave: examen CCSE fechas 2027
 ---
 
 El examen CCSE se celebra varias veces al año, así que no tienes que esperar mucho para presentarte. En esta página tienes las **fechas del examen CCSE de 2027**, los plazos de inscripción y lo que debes hacer para apuntarte. Recuerda que el calendario lo fija el Instituto Cervantes y puede cambiar: **confirma siempre las fechas en examenes.cervantes.es**.
 
-Si todavía llegas a la de este año, tienes la guía del [examen CCSE de noviembre de 2026](/es/guia/examen-ccse-noviembre-2026); si no, la de la [inscripción para enero de 2027](/es/guia/inscripcion-ccse-enero-2027), que abre el 23 de noviembre.
+La próxima es la del **28 de enero de 2027**, con inscripción **hasta el 7 de enero**: tienes los pasos en la guía de [inscripción para enero de 2027](/es/guia/inscripcion-ccse-enero-2027).
 
 ## La regla general: el último jueves del mes
 
@@ -19,11 +19,11 @@ El CCSE se celebra el **último jueves de cada mes, salvo en agosto y diciembre*
 
 Para 2027, el Instituto Cervantes ha publicado como **oficiales** las convocatorias del **28 de enero, 25 de febrero y 18 de marzo**. Las demás están **previstas**: 29 de abril, 27 de mayo, 24 de junio, 29 de julio, 30 de septiembre, 28 de octubre y 25 de noviembre. Fíjate en que la de marzo no cae en el último jueves del mes, así que no des nada por supuesto y comprueba cada fecha antes de organizarte.
 
-La **inscripción para las convocatorias de 2027 abre el 23 de noviembre de 2026**.
+La **inscripción para las convocatorias de 2027 está abierta** desde el 23 de noviembre de 2026.
 
-## ¿Y si quiero examinarme antes?
+## ¿Y si no llego a la de enero?
 
-Todavía queda una convocatoria en 2026: el examen del **26 de noviembre de 2026**, con inscripción **hasta el 5 de noviembre de 2026**. En diciembre no hay examen, así que si no llegas a ese plazo, la siguiente oportunidad será la de enero de 2027.
+El plazo de enero cierra el **7 de enero de 2027**, justo después de Reyes. Si se te pasa, la siguiente es la del **25 de febrero**, con inscripción **hasta el 4 de febrero**, y después la del **18 de marzo**, con inscripción **hasta el 25 de febrero**.
 
 ## Cómo elegir convocatoria
 

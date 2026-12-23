@@ -1,6 +1,6 @@
 ---
-titulo: Examen CCSE 2026-2027: fechas, precio (85 €) e inscripción
-descripcion: Cómo es el examen CCSE para la nacionalidad española: 25 preguntas en 45 minutos, 85 € con dos intentos, fechas de 2026 y 2027 y cómo inscribirte paso a paso.
+titulo: Examen CCSE 2027: fechas, precio (85 €) e inscripción
+descripcion: Cómo es el examen CCSE para la nacionalidad española: 25 preguntas en 45 minutos, 85 € con dos intentos, fechas de 2027 y cómo inscribirte paso a paso.
 h1: Cómo es el examen CCSE: fechas, precio e inscripción
 ---
 Si vas a pedir la nacionalidad española por residencia, tarde o temprano te toca el examen CCSE. La buena noticia es que es una prueba sencilla si te la preparas: las preguntas son públicas y más del 98 % de los candidatos aprueba. Aquí tienes todo lo que necesitas saber, explicado sin rodeos.
@@ -9,7 +9,7 @@ Si vas a pedir la nacionalidad española por residencia, tarde o temprano te toc
 - **Precio:** 85 €, con dos oportunidades incluidas.
 - **Formato:** 25 preguntas tipo test en 45 minutos; apruebas con 15 aciertos (60 %).
 - **Idioma:** el examen es siempre en español.
-- **Fechas:** el último jueves de cada mes, salvo agosto y diciembre. La próxima es la de [noviembre de 2026](/es/guia/examen-ccse-noviembre-2026) (inscripción hasta el 5 de noviembre); la [inscripción para enero de 2027](/es/guia/inscripcion-ccse-enero-2027) abre el 23 de noviembre.
+- **Fechas:** el último jueves de cada mes, salvo agosto y diciembre. La próxima es la del 28 de enero de 2027 y la [inscripción para enero](/es/guia/inscripcion-ccse-enero-2027) está abierta hasta el 7 de enero.
 
 ## Quién tiene que hacerlo
 
@@ -45,7 +45,7 @@ El examen se celebra el último jueves de cada mes, excepto en agosto y diciembr
 
 {{FECHAS}}
 
-La regla práctica es fácil de recordar: **último jueves del mes**. Pero lo importante es la inscripción, que **cierra unas 3 semanas antes** del examen. Por ejemplo, para la convocatoria del 26 de noviembre de 2026, la inscripción termina el 5 de noviembre. La inscripción para las convocatorias de 2027 abre el 23 de noviembre de 2026. Algunas fechas de 2027 ya son oficiales y otras están previstas, así que confirma siempre las fechas en examenes.cervantes.es antes de organizarte.
+La regla práctica es fácil de recordar: **último jueves del mes**. Pero lo importante es la inscripción, que **cierra unas 3 semanas antes** del examen. Por ejemplo, para la convocatoria del 28 de enero de 2027, la inscripción termina el 7 de enero. La inscripción para las convocatorias de 2027 está abierta desde el 23 de noviembre de 2026. Algunas fechas de 2027 ya son oficiales y otras están previstas, así que confirma siempre las fechas en examenes.cervantes.es antes de organizarte.
 
 ## Precio
 

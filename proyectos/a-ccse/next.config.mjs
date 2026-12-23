@@ -6,7 +6,11 @@ const nextConfig = {
   outputFileTracingIncludes: { '/api/banco': ['./content/i18n/**'], '/[locale]/preguntas/[id]': ['./content/i18n/es.json'] },
   // El gancho /nuevo-en-espana apunta a la web real de N (tuspapeles.app) con utm para medir la venta cruzada.
   async redirects() {
-    return [{ source: '/nuevo-en-espana', destination: 'https://tuspapeles.app/es/guias/nacionalidad?utm_source=a-ccse&utm_medium=cruzada&utm_campaign=enlace', permanent: true }];
+    return [
+      // Convocatoria pasada: su guía lleva a la de enero de 2027.
+      { source: '/es/guia/examen-ccse-noviembre-2026', destination: '/es/guia/inscripcion-ccse-enero-2027', permanent: true },
+      { source: '/nuevo-en-espana', destination: 'https://tuspapeles.app/es/guias/nacionalidad?utm_source=a-ccse&utm_medium=cruzada&utm_campaign=enlace', permanent: true },
+    ];
   },
   async headers() {
     return [

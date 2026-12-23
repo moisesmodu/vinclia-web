@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { PAIS, precioTexto } from '@/lib/config';
-import { track } from '@vercel/analytics';
+import { medir } from '@/lib/medir';
 import { useEstado } from './Estado';
 import { FormCuenta } from './Cuenta';
 
@@ -20,7 +20,7 @@ export function Precio() {
   async function pagar() {
     setOcupado(true);
     setMsg(null);
-    track('checkout_iniciado', { locale, origen: 'precio' });
+    medir('checkout_iniciado', { locale, origen: 'precio' });
     try {
       const r = await fetch('/api/stripe/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ locale, atribucion: leerAtribucion() }) });
       const d = await r.json();
