@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next';
 import { BANC, urlBase, guiaActualitzada, convocatoriesActualitzades } from '@/lib/datos';
 import { DOCS } from '@/lib/legal';
+import { videoDeGuia } from '@/lib/videos';
+import type { Idioma } from '@/lib/tipos';
 
 /** Sitemap: només rutes públiques indexables; lastModified és la data de compilació del banc, no «ara». */
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,6 +17,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const dates = new Map<string, Date>([['/convocatories', new Date(`${convocatoriesActualitzades}T00:00:00Z`)], ...BANC.seo.map((p): [string, Date] => [`/guia/${p.slug}`, new Date(`${guiaActualitzada(p)}T00:00:00Z`)])]);
   const out: MetadataRoute.Sitemap = [];
-  for (const l of ['ca', 'es']) for (const [r, priority, changeFrequency] of rutes) out.push({ url: `${base}/${l}${r}`, lastModified: dates.get(r) ?? data, changeFrequency, priority, alternates: alt(r) });
+  for (const l of ['ca', 'es'] as Idioma[]) for (const [r, priority, changeFrequency] of rutes) {
+    const v = r.startsWith('/guia/') ? videoDeGuia(r.slice(6), l) : null;
+    out.push({ url: `${base}/${l}${r}`, lastModified: dates.get(r) ?? data, changeFrequency, priority, alternates: alt(r), ...(v ? { videos: [{ title: v.titol, description: v.descripcio, thumbnail_loc: `${base}/video/${v.fitxer}.jpg`, content_loc: `${base}/video/${v.fitxer}.mp4`, duration: v.segons, publication_date: v.data }] } : {}) });
+  }
   return out;
 }

@@ -11,6 +11,7 @@ const GRUPS: [string, Record<Idioma, string>][] = [
   ['calendari', { ca: 'Calendari i inscripció', es: 'Calendario e inscripción' }],
   ['cos', { ca: 'Quin nivell demana cada cos', es: 'Qué nivel pide cada cuerpo' }],
   ['guia', { ca: 'Preparar l\'examen', es: 'Preparar el examen' }],
+  ['dubte', { ca: 'Dubtes de català, amb test', es: 'Dudas de catalán, con test' }],
 ];
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> { const { lang } = await params; const l = (esIdioma(lang) ? lang : 'ca') as Idioma; return meta(l, '/guia', SEO.guia[l].titol, SEO.guia[l].text); }
 export default async function Pagina({ params }: { params: Promise<{ lang: string }> }) {

@@ -183,6 +183,15 @@ for (const p of seo) {
   const d = `${p._f}`;
   if (!/^[a-z0-9-]+$/.test(p.slug ?? '') || slugs.has(p.slug)) err(d, 'slug inválido o repetido'); slugs.add(p.slug);
   for (const l of ['ca', 'es']) { if (!esTexto(p.titol?.[l], 10) || !esTexto(p.descripcio?.[l], 40) || !Array.isArray(p.seccions?.[l]) || p.seccions[l].length < 3) err(d, `${l}: titol, descripcio y mínimo 3 seccions`); }
+  if (p.test !== undefined) {
+    if (!Array.isArray(p.test) || p.test.length < 5) err(d, 'test: mínimo 5 preguntas');
+    else p.test.forEach((q, i) => {
+      if (typeof q.frase !== 'string' || q.frase.split('___').length !== 2) err(d, `test ${i + 1}: la frase necesita un solo «___»`);
+      if (!Array.isArray(q.opcions) || q.opcions.length < 2 || new Set(q.opcions).size !== q.opcions.length || !(Number.isInteger(q.bona) && q.bona >= 0 && q.bona < q.opcions.length)) err(d, `test ${i + 1}: opcions repetidas o índice bona fuera de rango`);
+      for (const l of ['ca', 'es']) if (!esTexto(q.perque?.[l], 10)) err(d, `test ${i + 1}: falta perque.${l}`);
+    });
+  } else if (/test d'aquesta pàgina|exercicis d'aquesta pàgina|test de esta página|ejercicios de esta página/i.test(JSON.stringify(p.seccions))) err(d, 'el texto habla del test de la página pero no hay test');
+  for (const l of ['ca', 'es']) for (const m of JSON.stringify([p.seccions?.[l], p.faq?.[l]] ?? '').matchAll(/\/(ca|es)\/guia\/([a-z0-9-]+)/g)) { if (m[1] !== l) err(d, `${l}: enlace a la otra lengua (${m[0]})`); if (!seo.some((x) => x.slug === m[2])) err(d, `${l}: enlace a una guía que no existe (${m[2]})`); }
 }
 
 // Resumen

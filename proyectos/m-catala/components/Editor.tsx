@@ -46,7 +46,7 @@ export default function Editor({ idioma, tasca, context, onCorregit, senseQuota,
   const enviar = async () => {
     setEnviant(true); setErr(''); onEnviant?.(true);
     try {
-      const r = await fetch('/api/corregir', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, nivell: tasca.nivell, tascaId: tasca.id, idiomaExpl: estat?.perfil?.idiomaExpl ?? idioma, context }) });
+      const r = await fetch('/api/corregir', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, nivell: tasca.nivell, tascaId: tasca.id, idiomaExpl: estat?.perfil?.idiomaExpl ?? idioma, context }), signal: AbortSignal.timeout(90_000) });
       if (r.status === 402) { setErr(d.quotaEsgotada); setEnviant(false); onEnviant?.(false); return; }
       const j = (await r.json()) as ResultatCorreccio & { error?: string };
       if (j.error) { setErr(t(idioma).comu.error); setEnviant(false); onEnviant?.(false); return; }

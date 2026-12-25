@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -8,6 +9,9 @@ import { md } from '@/lib/md';
 import { meta } from '@/lib/meta';
 import { jsonLd, molles } from '@/lib/seo';
 import Molles from '@/components/Molles';
+import TestGuia from '@/components/TestGuia';
+import VideoGuia from '@/components/VideoGuia';
+import { videoDeGuia } from '@/lib/videos';
 
 type P = { params: Promise<{ lang: string; slug: string }> };
 export const generateStaticParams = () => ['ca', 'es'].flatMap((lang) => BANC.seo.map((p) => ({ lang, slug: p.slug })));
@@ -22,11 +26,12 @@ const ancora = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f·]/g, '
 export default async function Pagina({ params }: P) {
   const { lang, slug } = await params; const idioma = (esIdioma(lang) ? lang : 'ca') as Idioma; const p = paginaSeo(slug); if (!p) notFound();
   const ca = idioma === 'ca'; const base = urlBase(); const url = `${base}/${idioma}/guia/${slug}`;
-  const faq = p.faq?.[idioma] ?? []; const seccions = p.seccions[idioma]; const modificat = guiaActualitzada(p);
+  const faq = p.faq?.[idioma] ?? []; const seccions = p.seccions[idioma]; const modificat = guiaActualitzada(p); const video = videoDeGuia(slug, idioma); const test = p.test ?? []; const titolTest = ca ? `Test: ${test.length} frases amb la solució explicada` : `Test: ${test.length} frases con la solución explicada`;
   const passos: [string, string][] = [[t(idioma).pie.guies, '/guia'], [p.titol[idioma], `/guia/${slug}`]];
   const dades = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Article', '@id': `${url}#article`, headline: p.titol[idioma], description: p.descripcio[idioma], inLanguage: idioma, dateModified: modificat, mainEntityOfPage: url, image: `${base}/og/aprova-${idioma}.png`, author: { '@type': 'Organization', name: marca.nombre, url: base }, publisher: { '@type': 'Organization', '@id': `${base}/#org`, name: marca.nombre, logo: { '@type': 'ImageObject', url: `${base}/icons/icon-512.png` } } },
     molles(idioma, passos),
+    ...(video ? [{ '@type': 'VideoObject', '@id': `${url}#video`, name: video.titol, description: video.descripcio, thumbnailUrl: `${base}/video/${video.fitxer}.jpg`, contentUrl: `${base}/video/${video.fitxer}.mp4`, uploadDate: `${video.data}T09:00:00+01:00`, duration: `PT${video.segons}S`, inLanguage: video.idioma, transcript: video.transcripcio, width: 720, height: 1280, publisher: { '@id': `${base}/#org` } }] : []),
     ...(faq.length ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })) }] : []),
   ] };
   // Primer les del mateix nivell i tipus, després les del mateix nivell, després les del mateix tipus.
@@ -44,12 +49,14 @@ export default async function Pagina({ params }: P) {
           <p className="font-semibold">{ca ? 'En aquesta guia' : 'En esta guía'}</p>
           <ol className="mt-1 text-[16px]">
             {seccions.map((s) => <li key={s.h2}><a className="inline-flex min-h-9 items-center py-1 text-secundari no-underline hover:text-boli hover:underline" href={`#${ancora(s.h2)}`}>{s.h2}</a></li>)}
+            {test.length ? <li><a className="inline-flex min-h-9 items-center py-1 font-semibold text-boli" href="#test">{titolTest}</a></li> : null}
             {faq.length ? <li><a className="inline-flex min-h-9 items-center py-1 text-secundari no-underline hover:text-boli hover:underline" href="#preguntes">{ca ? 'Preguntes freqüents' : 'Preguntas frecuentes'}</a></li> : null}
           </ol>
         </nav>
       ) : null}
       <div className="prosa">
-        {seccions.map((s) => <section key={s.h2}><h2 id={ancora(s.h2)} className="scroll-mt-20">{s.h2}</h2><div dangerouslySetInnerHTML={{ __html: md(s.text) }} /></section>)}
+        {seccions.map((s, i) => <Fragment key={s.h2}><section><h2 id={ancora(s.h2)} className="scroll-mt-20">{s.h2}</h2><div dangerouslySetInnerHTML={{ __html: md(s.text) }} /></section>{i === 0 && video ? <VideoGuia idioma={idioma} video={video} /> : null}</Fragment>)}
+        {test.length ? <section><h2 id="test" className="scroll-mt-20">{titolTest}</h2><TestGuia idioma={idioma} preguntes={test} /></section> : null}
         {faq.length ? <section><h2 id="preguntes" className="scroll-mt-20">{ca ? 'Preguntes freqüents' : 'Preguntas frecuentes'}</h2><div className="divide-y divide-linia border-y border-linia">{faq.map((f) => <details key={f.p} className="group"><summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 py-3 font-semibold [&::-webkit-details-marker]:hidden">{f.p}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true" className="shrink-0 text-boli transition-transform duration-150 group-open:rotate-45"><path d="M12 5v14 M5 12h14" /></svg></summary><div className="pb-2" dangerouslySetInnerHTML={{ __html: md(f.r) }} /></details>)}</div></section> : null}
       </div>
       <div className="regla my-10"><p className="text-[18px] font-semibold">{p.cta?.[idioma]}</p><p className="mt-1 text-[15px] text-secundari">{t(idioma).hero.ctaSub}</p><Link href={`/${idioma}/comencar`} className="boton-primari mt-4">{t(idioma).hero.cta}</Link></div>

@@ -53,9 +53,12 @@ export type Convocatoria = {
   prova: string; resultats?: string; taxa?: number | null; taxaNota?: Texto; verificat: boolean; url: string; llocs?: Texto;
 };
 
+/** Pregunta del mini-test d'una guia: frase amb «___», opcions, índex de la bona i el motiu. */
+export type PreguntaGuia = { frase: string; opcions: string[]; bona: number; perque: Texto };
+
 export type PaginaSeo = {
   slug: string; nivell?: string; tipus: string; titol: Texto; descripcio: Texto; paraulesClau: Record<Idioma, string[]>;
-  seccions: Record<Idioma, { h2: string; text: string }[]>; faq?: Record<Idioma, { p: string; r: string }[]>; cta?: Texto; actualitzat?: string;
+  seccions: Record<Idioma, { h2: string; text: string }[]>; faq?: Record<Idioma, { p: string; r: string }[]>; cta?: Texto; actualitzat?: string; test?: PreguntaGuia[];
 };
 
 export type Banc = {

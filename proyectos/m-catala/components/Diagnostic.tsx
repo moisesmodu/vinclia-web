@@ -81,7 +81,7 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, sons
     if (!nivell) return;
     setCorregint(true);
     try {
-      const r = await fetch('/api/corregir', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, nivell, tascaId: tascaDiag?.id, idiomaExpl: perfil?.idiomaExpl, context: 'diagnostic' }) });
+      const r = await fetch('/api/corregir', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, nivell, tascaId: tascaDiag?.id, idiomaExpl: perfil?.idiomaExpl, context: 'diagnostic' }), signal: AbortSignal.timeout(60_000) });
       const j = await r.json();
       setNotaEscrit(typeof j?.nota?.percent === 'number' ? j.nota.percent : null);
     } catch { setNotaEscrit(null); } // sense nota, l'àrea queda sense mesurar: no s'inventa cap número
@@ -127,7 +127,7 @@ export default function Diagnostic({ idioma, examens, convocatories, punts, sons
   return (
     <div className="contenedor py-6">
       {bloc !== 'resultat' ? <Cap actual={bloc} /> : null}
-      {bloc === 'us' && item ? <ItemVista key={item.id} item={item} regles={banc.regles} idioma={idioma} idiomaExpl={perfil.idiomaExpl} onResultat={(a) => respondreUs(a.correcte)} onSeguent={() => startTransition(seguentUs)} numero={`${resp.length + 1}/${N_US}`} /> : null}
+      {bloc === 'us' && item ? <ItemVista key={item.id} item={item} regles={banc.regles} idioma={idioma} idiomaExpl={perfil.idiomaExpl} onResultat={(a) => respondreUs(a.correcte)} onSeguent={() => startTransition(seguentUs)} numero={`${resp.some((r) => r.itemId === item.id) ? resp.length : resp.length + 1}/${N_US}`} /> : null}
 
       {bloc === 'lectura' && textL ? (
         <PreguntesText text={textL} preguntes={preguntesL} idx={lecturaIdx} idioma={idioma} onResposta={(ok) => { setLecturaOk((v) => [...v, ok]); if (lecturaIdx + 1 < preguntesL.length) setLecturaIdx(lecturaIdx + 1); else setBloc(textCo ? 'co' : 'escrit'); }} />
