@@ -1,6 +1,8 @@
 // Configura Stripe (cuenta Numi Mates) para el proyecto A de forma idempotente: producto, precio y webhook.
 // Uso: STRIPE_KEY=sk_test_... SITE_URL=https://ccse-en-tu-idioma.vercel.app node scripts/stripe-configurar.mjs
-// Por la salida estándar solo sale el secreto del webhook (cuando lo crea), para pasarlo por tubería a `vercel env add`.
+// Por la salida estándar solo sale el secreto del webhook (cuando lo crea), para pasarlo por tubería al gestor de variables.
+// --rotar: borra el webhook de esta URL en este modo y lo crea de nuevo, para obtener un secreto nuevo (Stripe no vuelve
+// a mostrar el de un webhook existente). Úsalo cuando la web no tiene el secreto del modo (p. ej. el modo real en el VPS).
 import Stripe from 'stripe';
 import { readFileSync } from 'node:fs';
 const PAIS = JSON.parse(readFileSync(new URL('../config/paises/es.json', import.meta.url), 'utf8'));
@@ -28,7 +30,13 @@ if (!precio) {
   } else console.error(`Producto ya con nombre comercial: ${prod.id}`);
 }
 const url = `${sitio}/api/stripe/webhook`;
-const ya = (await s.webhookEndpoints.list({ limit: 100 })).data.find((w) => w.url === url);
+const rotar = process.argv.includes('--rotar');
+let ya = (await s.webhookEndpoints.list({ limit: 100 })).data.find((w) => w.url === url);
+if (ya && rotar) {
+  await s.webhookEndpoints.del(ya.id);
+  console.error(`Webhook ${ya.id} borrado para rotar el secreto.`);
+  ya = undefined;
+}
 const EVENTOS = ['checkout.session.completed', 'checkout.session.async_payment_succeeded', 'checkout.session.expired'];
 if (ya) {
   await s.webhookEndpoints.update(ya.id, { enabled_events: EVENTOS });

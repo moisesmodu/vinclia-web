@@ -158,3 +158,28 @@ Ejecutado el 2026-10-28
 Publicado el commit dd3cee4 en https://ccsefacil.com: `/es/guia/examen-ccse-noviembre-2026` y `/es/guia/inscripcion-ccse-enero-2027` responden y la portada enlaza a tuspapeles.app. `@vercel/analytics` va en el código; las visitas se ven en Vercel → Analytics. Pendiente (Moisés): `GOOGLE_SITE_VERIFICATION` o el TXT de Search Console.
 
 Ejecutado el 2026-10-31
+
+## 26/12/2026 · Aviso de Stripe «Problemas de entrega de webhooks» (ccsefacil.com, modo real)
+**Qué pasaba.** El webhook de modo real `we_1UWQT94NbKzEdcfBLUQW6o7s` (`https://ccsefacil.com/api/stripe/webhook`) fallaba
+desde el 23/12: 40 intentos con respuesta 400 (`firma_invalida`). La web del VPS solo conoce el secreto del modo prueba, y
+ese webhook recibe también los `checkout.session.expired` de los otros productos de la cuenta Numi Mates (Tus Papeles,
+Lunilla y pagos sin proyecto). **No se ha perdido ningún pago de CCSE:** no hay ninguna sesión de Checkout real con
+`metadata.proyecto=a-ccse` desde el 25/10 (CCSE sigue cobrando en modo prueba).
+
+**Qué se ha hecho.**
+- Webhook de modo real **desactivado** el 26/12. Es reversible y para los fallos antes de que Stripe lo apagara solo el 1/1/2027.
+- Código (rama `claude/a-ccse`): el webhook prueba la firma con todos los secretos conocidos, que se leen de
+  `STRIPE_WEBHOOK_SECRET`, `STRIPE_WEBHOOK_SECRET_LIVE` y `STRIPE_WEBHOOK_SECRET_TEST` (admiten listas separadas por comas)
+  y de los guardados en la base. Responde 200 e ignora los eventos bien firmados de otros productos.
+- `scripts/stripe-configurar.mjs --rotar` borra el webhook de esa URL en ese modo y lo crea de nuevo. Por la salida
+  estándar solo sale el secreto nuevo.
+
+**Qué falta (sesión del VPS, tarea 1 de DESPLIEGUE-VPS.md: paso a cobro real).**
+1. Desplegar la rama `claude/a-ccse` en la aplicación de ccsefacil.com en Coolify.
+2. Crear el webhook real con un secreto nuevo y llevarlo a Coolify sin que salga en pantalla:
+   `STRIPE_KEY="$STRIPE_SECRET_KEY" SITE_URL=https://ccsefacil.com node scripts/stripe-configurar.mjs --rotar > /tmp/whsec_live`
+   → el contenido de `/tmp/whsec_live` va a la variable `STRIPE_WEBHOOK_SECRET_LIVE` de la aplicación → `rm /tmp/whsec_live`.
+   El secreto de prueba que ya hay queda en `STRIPE_WEBHOOK_SECRET` (o se mueve a `STRIPE_WEBHOOK_SECRET_TEST`).
+3. `STRIPE_MODO=live` y `STRIPE_SECRET_KEY` real. Redesplegar.
+4. Comprobación: en el panel de Stripe → Webhooks → el nuevo endpoint de ccsefacil.com, «Enviar evento de prueba»
+   (`checkout.session.completed`) debe dar 200. Con una cuenta de prueba, el botón de pagar abre una sesión `cs_live_`.

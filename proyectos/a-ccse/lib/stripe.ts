@@ -32,11 +32,33 @@ const CLAVE_WEBHOOK = () => `stripe_webhook_secret_${modoStripe()}`;
 export const EVENTOS_WEBHOOK = ['checkout.session.completed', 'checkout.session.async_payment_succeeded', 'checkout.session.expired'] as const;
 export const URL_WEBHOOK = () => `${SITE_URL}/api/stripe/webhook`;
 
-/** Secreto del webhook: variable de entorno o el que la app guardó al crearlo sola. */
+/** Secreto del webhook del modo actual: variable de entorno o el que la app guardó al crearlo sola. */
 export async function secretoWebhook(): Promise<string | null> {
   if (process.env.STRIPE_WEBHOOK_SECRET) return process.env.STRIPE_WEBHOOK_SECRET;
   const c = await db().config.findUnique({ where: { clave: CLAVE_WEBHOOK() } });
   return c?.valor ?? null;
+}
+
+/**
+ * Todos los secretos con los que puede venir firmado un evento: el de modo prueba y el de modo real conviven durante el
+ * paso a cobro real (si no, Stripe recibe 400 en los eventos del otro modo y avisa por correo). Admite listas separadas
+ * por comas en STRIPE_WEBHOOK_SECRET, STRIPE_WEBHOOK_SECRET_LIVE y STRIPE_WEBHOOK_SECRET_TEST, más los guardados en la base.
+ */
+export async function secretosWebhook(): Promise<string[]> {
+  const deEntorno = [process.env.STRIPE_WEBHOOK_SECRET, process.env.STRIPE_WEBHOOK_SECRET_LIVE, process.env.STRIPE_WEBHOOK_SECRET_TEST]
+    .flatMap((v) => (v ?? '').split(','))
+    .map((v) => v.trim())
+    .filter(Boolean);
+  const deBase = await db()
+    .config.findMany({ where: { clave: { in: ['stripe_webhook_secret_test', 'stripe_webhook_secret_live'] } } })
+    .then((r) => r.map((c) => c.valor))
+    .catch(() => [] as string[]);
+  return [...new Set([...deEntorno, ...deBase])];
+}
+
+/** Solo los pagos de este proyecto: la cuenta Numi Mates comparte webhooks y eventos con otros productos. */
+export function esDeEsteProyecto(sesion: Stripe.Checkout.Session) {
+  return sesion.metadata?.proyecto === 'a-ccse' || sesion.metadata?.producto === 'a-ccse';
 }
 
 /** Crea el endpoint del webhook en Stripe la primera vez (solo con URL pública https). Nunca rompe el pago. */

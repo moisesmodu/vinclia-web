@@ -103,6 +103,10 @@
    {
     "fecha": "2026-10-28",
     "texto": "Correo de contacto hola@numimates.com (aviso legal y respuesta); remitente noreply@numimates.com; sin Algorithmics"
+   },
+   {
+    "fecha": "2026-12-26",
+    "texto": "Aviso de Stripe: el webhook real de ccsefacil.com fallaba desde el 23/12 (400, el VPS no tiene el secreto del modo real). Sin pagos de CCSE perdidos (ninguno real). Webhook real desactivado, código que acepta los secretos de prueba y real e ignora otros productos, y --rotar para recrearlo al pasar a cobro real"
    }
   ],
   "proximos": [

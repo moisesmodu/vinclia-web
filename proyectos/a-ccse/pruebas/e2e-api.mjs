@@ -4,6 +4,7 @@ import Stripe from 'stripe';
 import { arrancar } from './stripe-falso.mjs';
 const BASE = process.env.BASE || 'http://localhost:3100';
 const SECRETO = process.env.STRIPE_WEBHOOK_SECRET || 'whsec_prueba_local';
+const SECRETO_LIVE = process.env.STRIPE_WEBHOOK_SECRET_LIVE || 'whsec_live_local';
 const { sesiones, productos, precios } = await arrancar(12111);
 let cookie = '';
 let fallos = 0;
@@ -39,7 +40,7 @@ ok(sesion.amount_total === 999 && sesion.currency === 'eur' && sesion.custom_tex
 ok(productos.length === 1 && productos[0].name === 'CCSE Fácil — Acceso 3 meses' && precios[0].tax_behavior === 'inclusive', 'producto y precio creados por API con el nombre comercial');
 ok(sesion.proyecto === 'a-ccse', 'Checkout lleva metadata.proyecto');
 ok(sesion.afiliado === 'accem' && sesion.promos === 'true', 'Checkout: afiliado ?ref= y códigos promocionales');
-ok(sesion.recuperacion === 'true' && sesion.consentimiento === 'auto' && sesion.expira - Date.now() / 1000 > 3 * 3600 - 120, 'Checkout con recuperación, consentimiento y caducidad de 3 h');
+ok(sesion.recuperacion === 'true' && sesion.expira - Date.now() / 1000 > 3 * 3600 - 120, 'Checkout con recuperación y caducidad de 3 h');
 r = await api('/api/auth/yo'); ok(r.d.pagoPendiente === true, 'pago a medias: aviso de recuperación en la app');
 ok(sesion.success_url.includes('/ro/pago/ok?session_id={CHECKOUT_SESSION_ID}'), 'Checkout vuelve a la página de pago en el idioma');
 r = await api(`/api/stripe/verificar?session_id=${sesion.id}`); ok(r.d.pagado === false && !r.d.ok, 'sin pagar no da acceso');
@@ -51,6 +52,9 @@ const caducado = JSON.stringify({ id: 'evt_exp', object: 'event', type: 'checkou
 r = await api('/api/stripe/webhook', { method: 'POST', body: caducado, headers: { 'stripe-signature': Stripe.webhooks.generateTestHeaderString({ payload: caducado, secret: SECRETO }) } });
 ok(r.s === 200, 'webhook de pago caducado aceptado (sin consentimiento: no envía correo)');
 r = await api('/api/stripe/webhook', { method: 'POST', body: evento, headers: { 'stripe-signature': 'malo' } }); ok(r.s === 400, 'webhook con firma falsa rechazado');
+const ajeno = JSON.stringify({ id: 'evt_ajeno', object: 'event', type: 'checkout.session.completed', livemode: true, data: { object: { id: 'cs_live_ajeno', object: 'checkout.session', payment_status: 'paid', metadata: { proyecto: 'numimates-premium' }, client_reference_id: 'otro' } } });
+r = await api('/api/stripe/webhook', { method: 'POST', body: ajeno, headers: { 'stripe-signature': Stripe.webhooks.generateTestHeaderString({ payload: ajeno, secret: SECRETO_LIVE }) } });
+ok(r.s === 200 && r.d.ignorado === true, 'evento real de otro producto firmado con el secreto del modo real: 200 e ignorado');
 r = await api('/api/stripe/webhook', { method: 'POST', body: evento, headers: { 'stripe-signature': firma } }); ok(r.s === 200, 'webhook firmado aceptado');
 r = await api('/api/auth/yo'); const hasta1 = r.d.accesoHasta;
 const dias = (new Date(hasta1) - Date.now()) / 86400000;

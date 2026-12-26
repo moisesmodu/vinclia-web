@@ -45,7 +45,7 @@ await p.getByRole('button', { name: 'Entregar' }).first().click();
 await p.waitForSelector('text=/APTO/');
 ok(await p.locator('text=/Nota: \\d+\\/25/').count() > 0, 'nota del simulacro');
 const gancho = p.locator('[data-gancho="proyecto-n"] a');
-ok((await gancho.getAttribute('href')) === '/nuevo-en-espana', 'tarjeta "Siguiente paso: tus trámites" apunta a /nuevo-en-espana');
+ok(/tuspapeles\.app|\/nuevo-en-espana/.test((await gancho.getAttribute('href')) ?? ''), 'tarjeta "Siguiente paso: tus trámites" apunta al proyecto N (tuspapeles.app)');
 ok(await p.locator('text=/están en el acceso completo/').count() > 0, 'preguntas no gratis del simulacro muestran el muro en la revisión');
 await p.screenshot({ path: `${OUT}/4-resultado.png`, fullPage: false });
 await gancho.scrollIntoViewIfNeeded(); await p.screenshot({ path: `${OUT}/5-siguiente-paso.png` });
